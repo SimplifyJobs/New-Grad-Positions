@@ -371068,5 +371068,23 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "American Express Global Business Travel",
+        "id": "83a7d2f8-a424-4128-a111-85fe46f531b8",
+        "title": "Solutions Engineer",
+        "active": true,
+        "date_updated": 1795919411,
+        "date_posted": 1794873600,
+        "url": "https://travelhrportal.wd1.myworkdayjobs.com/jobs/job/Manchester-United-Kingdom/Solutions-Engineer_J-83663",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/American-Express-Global-Business-Travel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
