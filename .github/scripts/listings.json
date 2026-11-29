@@ -371086,5 +371086,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "TTM Technologies",
+        "id": "25d815fb-7852-422c-9aa1-51f65c1a673e",
+        "title": "Electrical Design Engineer 1",
+        "active": true,
+        "date_updated": 1795921437,
+        "date_posted": 1794182400,
+        "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Electrical-Design-Engineer-I_R18517",
+        "locations": [
+            "Farmingdale, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/TTM-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
