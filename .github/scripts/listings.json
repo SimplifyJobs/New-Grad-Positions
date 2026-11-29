@@ -369602,5 +369602,25 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Blackhall & Powis",
+        "id": "109de3bd-9aef-4044-ad42-35fe6dec74ac",
+        "title": "Graduate GIS Analyst",
+        "active": true,
+        "date_updated": 1795993563,
+        "date_posted": 1795993464,
+        "url": "https://blackhallpowis.bamboohr.com/careers/61/",
+        "locations": [
+            "Inverness, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Blackhall-Powis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
