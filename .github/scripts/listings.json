@@ -230,110 +230,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "27c8c092-9788-42b4-af73-1cec394e8ff4",
-        "title": "Field Service Engineer 1",
-        "active": false,
-        "date_updated": 1775296511,
-        "date_posted": 1775295217,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Service-Engineer-1--Northern-VA-and-DC_R4036427-1",
-        "locations": [
-            "Washington, DC",
-            "Virginia"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "630b30e3-52a6-484f-8be3-f5fb7a80f33b",
-        "title": "Field Service Engineer 1",
-        "active": false,
-        "date_updated": 1775296362,
-        "date_posted": 1775295222,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Service-Engineer-1_R4035192-2",
-        "locations": [
-            "Mobile, AL"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Microchip Technology",
-        "id": "5d079718-3490-46a1-b454-655028933380",
-        "title": "Engineer 2 - Architecture",
-        "active": false,
-        "date_updated": 1775297768,
-        "date_posted": 1775295625,
-        "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/CA---San-Jose---3850-N-First-St/Engineer-II---Architecture_R1200-26",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Microchip-Technology",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Arrow Electronics",
-        "id": "b2f7f2fe-d15b-4950-8e33-5c6a234457b9",
-        "title": "SQM Financial Data Analyst",
-        "active": false,
-        "date_updated": 1775296981,
-        "date_posted": 1775295391,
-        "url": "https://arrow.wd1.myworkdayjobs.com/ac/job/Purchase-New-York/SQM-Financial-Data-Analyst_R242574",
-        "locations": [
-            "White Plains, NY"
-        ],
-        "company_url": "https://simplify.jobs/c/Arrow-Electronics",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Simpro",
-        "id": "07e73864-5575-4f6e-852e-7bcea4c541d8",
-        "title": "Customer Operations Analyst",
-        "active": false,
-        "date_updated": 1775298069,
-        "date_posted": 1775295389,
-        "url": "https://simpro.wd3.myworkdayjobs.com/simPRO_External_Careers/job/Miami-Office/Customer-Operations-Analyst_JR101828",
-        "locations": [
-            "Miami, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/Simpro",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "4654947b-a29e-496f-bb39-1aa1b0b3fd88",
@@ -373,27 +269,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "37af37dd-c844-4cad-aa52-3c95edc25c59",
-        "title": "Field Service Engineer 1",
-        "active": false,
-        "date_updated": 1775298166,
-        "date_posted": 1775295241,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Service-Engineer-1---Long-Island--NY_R4031346",
-        "locations": [
-            "Long Island, New York"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Dave & Busters",
         "id": "09e91ab6-b357-41bc-b10a-3c0392f1a94c",
         "title": "Support Technician",
@@ -426,27 +301,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "03304c9f-e174-499c-9c08-e45635792502",
-        "title": "Field Service Engineer 1",
-        "active": false,
-        "date_updated": 1775298579,
-        "date_posted": 1775295143,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Service-Engineer-1_R4038689-1",
-        "locations": [
-            "Memphis, TN"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
     },
     {
         "source": "Simplify",
@@ -1042,27 +896,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "935522eb-70a8-4d7f-abbe-01fa130ab79b",
-        "title": "Field Service Engineer 1",
-        "active": false,
-        "date_updated": 1775383265,
-        "date_posted": 1775295195,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Service-Engineer-1-HC_R4036677-1",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "03c461fb-f41e-434f-8de5-c33f0865f65f",
@@ -1601,27 +1434,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "afa59863-bc71-45c6-9234-1179162718d5",
-        "title": "MR Calibration Engineer",
-        "active": false,
-        "date_updated": 1775470789,
-        "date_posted": 1775295204,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/MR-Calibration-Engineer_R4037522-1",
-        "locations": [
-            "Dallas, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
     },
     {
         "source": "Simplify",
@@ -310961,7 +310773,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "1b0f87a8-276f-4a3a-9c55-02609b1b724d",
         "title": "VLSI Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1792028051,
         "date_posted": 1791936000,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/VLSI-Engineer-I---0T1191_1214956",
@@ -316272,7 +316084,7 @@
         "company_name": "Graphcore",
         "id": "7ce4affd-d940-4b3d-bdee-81fa1a080638",
         "title": "Graduate Firmware Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792506658,
         "date_posted": 1792506465,
         "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894608002",
@@ -316313,7 +316125,7 @@
         "company_name": "Graphcore",
         "id": "511298c0-51b4-4e6a-b652-7668b948d3c8",
         "title": "Graduate SoC Architecture Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792506658,
         "date_posted": 1792506467,
         "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894348002",
@@ -327723,7 +327535,7 @@
         "company_name": "Graphcore",
         "id": "47048299-bbc1-47d6-9473-633b8726c4f4",
         "title": "Graduate Manufacturing Operations - Product Test",
-        "active": true,
+        "active": false,
         "date_updated": 1793090028,
         "date_posted": 1792506466,
         "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894081002",
@@ -332453,7 +332265,7 @@
         "company_name": "Graphcore",
         "id": "42448006-76e1-4dab-882e-ac500fd25af8",
         "title": "Graduate Manufacturing Operations - Product Test",
-        "active": true,
+        "active": false,
         "date_updated": 1793236156,
         "date_posted": 1792490253,
         "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8901919002",
@@ -332474,7 +332286,7 @@
         "company_name": "Graphcore",
         "id": "4082fdde-4f01-4939-b1c5-a0a7233d41ce",
         "title": "Software Engineer New Grad - AI Compute Libraries & Performance",
-        "active": true,
+        "active": false,
         "date_updated": 1793236157,
         "date_posted": 1792498541,
         "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902321002",
@@ -332513,7 +332325,7 @@
         "company_name": "Graphcore",
         "id": "46d28ec8-cb92-42fe-8852-dd99969ab9cd",
         "title": "Graduate Silicon Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793236166,
         "date_posted": 1792492713,
         "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902080002",
@@ -332576,7 +332388,7 @@
         "company_name": "Graphcore",
         "id": "6e534ed9-0112-4ac1-b75a-9ace1edc0747",
         "title": "Graduate Hardware Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793236158,
         "date_posted": 1792492435,
         "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902076002",
@@ -359189,7 +359001,7 @@
         "company_name": "ViaSat",
         "id": "4ca8e85c-0166-4ed6-98aa-1dced50cbae5",
         "title": "Associate Software Engineer \u2013 Early Career",
-        "active": true,
+        "active": false,
         "date_updated": 1795129934,
         "date_posted": 1795113420,
         "url": "https://careers.viasat.com/jobs/7077?icims=1&lang=en-us",
