@@ -2,46 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "The Boeing Company",
-        "id": "68b56d9e-460e-492d-aade-445c94334836",
-        "title": "Software Engineer-Developer",
-        "active": false,
-        "date_updated": 1775298421,
-        "date_posted": 1775297989,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Ridley-Park-PA/Software-Engineer-Developer--Associate-or-Experienced-_JR2025483251-1",
-        "locations": [
-            "Chester, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Globus Medical",
-        "id": "4ee5f3a1-8ba2-4881-bbf4-7c01c3144f12",
-        "title": "Project Engineer",
-        "active": false,
-        "date_updated": 1775298421,
-        "date_posted": 1775298352,
-        "url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Project-Engineer_JR104978-1",
-        "locations": [
-            "King of Prussia, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Globus-Medical",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Northrop Grumman",
         "id": "77f35aee-bc8a-49f4-8bd3-d943985dbd39",
         "title": "Algorithms Software Engineer - Level 2 or 3",
@@ -60,44 +20,6 @@
             "Master's",
             "PhD"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "691ff95e-e170-4abc-aa1e-ac70b53f11f2",
-        "title": "Associate Design and Analysis Engineer - Electronic Systems Design & Analysis",
-        "active": false,
-        "date_updated": 1775303461,
-        "date_posted": 1775297938,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Design-and-Analysis-Engineer--Electronic-Sys-Design---Analy-_JR2025489431-1",
-        "locations": [
-            "Hazelwood, MO"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Jonas Software",
-        "id": "2bf837f4-2dee-4219-8ab6-1913926fddaf",
-        "title": "BI Reporting Developer Analyst",
-        "active": false,
-        "date_updated": 1775300302,
-        "date_posted": 1775297661,
-        "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/BI-Reporting-Developer-Analyst_R49412-2",
-        "locations": [
-            "Markham, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Jonas-Software",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -166,47 +88,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Northrop Grumman",
-        "id": "494b25b0-08fd-4327-895c-92a03be4f674",
-        "title": "Engineer / Principal Engineer - Material Process",
-        "active": false,
-        "date_updated": 1775299321,
-        "date_posted": 1775297725,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/Engineer---Principal-Engineer---Material-Process_R10225045",
-        "locations": [
-            "Palmdale, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Northrop Grumman",
-        "id": "8f864d60-339d-4b19-ace8-3147873ec6fc",
-        "title": "Embedded Software Engineer",
-        "active": false,
-        "date_updated": 1775303461,
-        "date_posted": 1775298141,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Georgia-Warner-Robins/Embedded-Software-Engineer---Level-1-and-2_R10227850",
-        "locations": [
-            "Warner Robins, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Bank of America",
         "id": "3794db4d-6427-4840-b37a-cf1173cb852b",
@@ -248,44 +129,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Schweitzer Engineering Laboratories",
-        "id": "379da727-9a92-482a-bd2a-639f066f8cc5",
-        "title": "Embedded Systems Engineer",
-        "active": false,
-        "date_updated": 1775297521,
-        "date_posted": 1775297512,
-        "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/FPGA-Design-Engineer_2025-18317",
-        "locations": [
-            "Moscow, ID"
-        ],
-        "company_url": "https://simplify.jobs/c/SEL",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Dave & Busters",
-        "id": "09e91ab6-b357-41bc-b10a-3c0392f1a94c",
-        "title": "Support Technician",
-        "active": false,
-        "date_updated": 1775298421,
-        "date_posted": 1775297762,
-        "url": "https://daveandbusters.wd1.myworkdayjobs.com/dave_and_busters_careers/job/DB0181---Scranton-PA/Support-Technician_R-1003458",
-        "locations": [
-            "Dunmore, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Dave-And-Busters",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "88fd1908-4676-49aa-8a1e-36a143d48702",
@@ -301,26 +144,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Johnson Controls",
-        "id": "28795922-760d-4edc-9e5e-d7908a921479",
-        "title": "Equipment Systems Application Engineer",
-        "active": false,
-        "date_updated": 1775303717,
-        "date_posted": 1775297859,
-        "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/San-Antonio-Texas-United-States-of-America/Equipment-Systems-Application-Engineer--hybrid-_WD30265395",
-        "locations": [
-            "San Antonio, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Johnson-Controls",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -340,27 +163,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Elekta",
-        "id": "a61d1008-152e-4915-aec5-bc00790e4bc8",
-        "title": "Associate Field Service Engineer",
-        "active": false,
-        "date_updated": 1775298421,
-        "date_posted": 1775297959,
-        "url": "https://elekta.wd3.myworkdayjobs.com/Elekta_Careers/job/Louisiana--Home-Based/Associate-Field-Service-Engineer---Baton-Rouge--LA_R2024-0706",
-        "locations": [
-            "Shreveport, LA",
-            "Baton Rouge, LA"
-        ],
-        "company_url": "https://simplify.jobs/c/Elekta",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
         ]
     },
     {
@@ -402,48 +204,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Northrop Grumman",
-        "id": "e1f92ba6-b4ea-4da3-87bd-61b787e2cfad",
-        "title": "Associate Electronics Engineer",
-        "active": false,
-        "date_updated": 1775304014,
-        "date_posted": 1775298519,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Magna/Associate-Engineer-Electronics_R10228039",
-        "locations": [
-            "West Valley City, UT"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Northrop Grumman",
-        "id": "42bd049b-ccba-4cd4-9b9b-cc6b3b8d18b8",
-        "title": "Software Engineer - Space Systems",
-        "active": false,
-        "date_updated": 1775302741,
-        "date_posted": 1775298544,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/Software-Engineer---Level-T02-T03--Space-Systems-_R10222829",
-        "locations": [
-            "El Segundo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
         ]
     },
     {
@@ -502,27 +262,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Northrop Grumman",
-        "id": "9ff71ac5-29bd-4253-a902-6463b0957650",
-        "title": "Software Engineer - Embedded and Real Time",
-        "active": false,
-        "date_updated": 1775303055,
-        "date_posted": 1775298343,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/Engineer-Software---Embedded-and-Real-Time--Melbourne-FL-_R10222827",
-        "locations": [
-            "Melbourne, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Apex Fintech Solutions",
         "id": "475a7b53-4f64-4781-b6c7-0dfe6b215f7e",
@@ -535,26 +274,6 @@
             "Austin, TX"
         ],
         "company_url": "https://simplify.jobs/c/Apex-Fintech-Solutions",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "b381b9ff-2013-49e6-891c-c85f6a6139ad",
-        "title": "Associate Test & Evaluation Lab Tech - Metrology & Calibration",
-        "active": false,
-        "date_updated": 1775303821,
-        "date_posted": 1775298174,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Salt-Lake-City-UT/Associate-Test---Evaluation-Lab-Tech--Metrology---Calibration-_JR2026502141-1",
-        "locations": [
-            "Salt Lake City, UT"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -621,67 +340,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Intel",
-        "id": "2da18d89-6f69-495a-8c20-1e04f9c8493f",
-        "title": "Junior CPU Design Verification Engineer",
-        "active": false,
-        "date_updated": 1775302471,
-        "date_posted": 1775298122,
-        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Texas-Austin/Junior-CPU-Design-Verification-Engineer_JR0282204",
-        "locations": [
-            "Austin, TX",
-            "Hillsboro, OR"
-        ],
-        "company_url": "https://simplify.jobs/c/Intel",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Zurn Elkay Water Solutions",
-        "id": "f72ec598-6026-461b-abcb-0b6c45b2bcaf",
-        "title": "Product Specialist 2",
-        "active": false,
-        "date_updated": 1775302399,
-        "date_posted": 1775297656,
-        "url": "https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Downers-Grove-IL/Specialist-II--Product_REQ-019536-1",
-        "locations": [
-            "Downers Grove, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Zurn-Elkay-Water-Solutions",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Northrop Grumman",
-        "id": "6b62d65b-f5d4-4a04-990c-bf1f6db41467",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1775303461,
-        "date_posted": 1775298328,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/Software-Engineer---Level---2-or-3_R10227859",
-        "locations": [
-            "Colorado Springs, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
         ]
     },
     {
@@ -11644,27 +11302,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Integer Holdings Corporation",
-        "id": "e467c3e6-ee6d-4f51-b472-9d1911a4659a",
-        "title": "Senior R&D Technician",
-        "active": false,
-        "date_updated": 1776078530,
-        "date_posted": 1775297434,
-        "url": "https://integer.wd1.myworkdayjobs.com/External/job/Plymouth-MN/Senior-R-D-Technician_R34461",
-        "locations": [
-            "Wayzata, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/Integer-Holdings-Corporation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
         ]
     },
     {
@@ -37157,7 +36794,7 @@
         "company_name": "The Boeing Company",
         "id": "31ac1bea-e976-40b4-83d2-322d74703e39",
         "title": "ASIC/FPGA Verification Engineer Lead - Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1777621301,
         "date_posted": 1777327680,
         "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---El-Segundo-CA/ASIC-FPGA-Verification-Engineer----Associate--Experienced--or-Lead----SoCal_JR2025480380",
@@ -296922,7 +296559,7 @@
         "company_name": "RTX",
         "id": "6584bc88-6ac4-454b-a776-bd454c927ac6",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1791240285,
         "date_posted": 1791158400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I--Onsite-_01879432",
@@ -316006,7 +315643,7 @@
         "company_name": "Graphcore",
         "id": "bada8fff-3e65-4d24-96d8-d438f022b5fe",
         "title": "Graduate Software Engineer - Analysis Tools",
-        "active": true,
+        "active": false,
         "date_updated": 1792506603,
         "date_posted": 1792506467,
         "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894145002",
@@ -316024,7 +315661,7 @@
         "company_name": "Graphcore",
         "id": "7fe517f1-666e-4254-9197-ffddf4517b66",
         "title": "Graduate Systems Software Engineer - Drivers and Utilities",
-        "active": true,
+        "active": false,
         "date_updated": 1792506658,
         "date_posted": 1792506469,
         "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894887002",
@@ -316063,7 +315700,7 @@
         "company_name": "Graphcore",
         "id": "8df87a27-5493-456e-a7b5-d96eed5e09e2",
         "title": "Graduate Software Engineer - Frameworks",
-        "active": true,
+        "active": false,
         "date_updated": 1792506603,
         "date_posted": 1792506468,
         "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894466002",
@@ -332141,7 +331778,7 @@
         "company_name": "Graphcore",
         "id": "bb693dbb-d43f-421b-b316-c504bc57c193",
         "title": "Graduate Software Engineer - Accelerator Modelling",
-        "active": true,
+        "active": false,
         "date_updated": 1793236146,
         "date_posted": 1792498410,
         "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902319002",
@@ -332244,7 +331881,7 @@
         "company_name": "Graphcore",
         "id": "9aa3ccff-9a01-41c5-9614-304c1c357cdc",
         "title": "Graduate Software Engineer - Frameworks",
-        "active": true,
+        "active": false,
         "date_updated": 1793236146,
         "date_posted": 1792497712,
         "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902281002",
@@ -343612,7 +343249,7 @@
         "company_name": "Graphcore",
         "id": "7e8f108e-2c9a-44d6-a6c2-c45e1ec06ace",
         "title": "Graduate Silicon Architect",
-        "active": true,
+        "active": false,
         "date_updated": 1793893892,
         "date_posted": 1793876651,
         "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8931568002",
@@ -365473,7 +365110,7 @@
         "company_name": "Phoenix Software",
         "id": "7cc64135-819c-4a5e-8a53-5c84fcf35b06",
         "title": "Data and Support Analyst - ITAM/FinOps",
-        "active": true,
+        "active": false,
         "date_updated": 1795793042,
         "date_posted": 1795792881,
         "url": "https://apply.workable.com/phoenix-software/j/61ACB83711/apply",
