@@ -1,75 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Uber",
-        "id": "2bdbeb10-61a2-4a61-ace1-2826c35b1deb",
-        "title": "Graduate Software Engineer 1",
-        "active": false,
-        "date_updated": 1775284169,
-        "date_posted": 1775282808,
-        "url": "https://www.uber.com/global/en/careers/list/158014/",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Uber",
-        "id": "8a232b83-5ddd-4876-81a0-72ebbe85473d",
-        "title": "Graduate Software Engineer 1",
-        "active": false,
-        "date_updated": 1775284561,
-        "date_posted": 1775282808,
-        "url": "https://www.uber.com/global/en/careers/list/158009/",
-        "locations": [
-            "Seattle, WA",
-            "SF",
-            "NYC",
-            "Sunnyvale, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Uber",
-        "id": "99719cf7-1026-4771-b52b-e69f114fc2fd",
-        "title": "Graduate Software Engineer 1",
-        "active": false,
-        "date_updated": 1775284297,
-        "date_posted": 1775282808,
-        "url": "https://www.uber.com/global/en/careers/list/158011/",
-        "locations": [
-            "Seattle, WA",
-            "SF",
-            "NYC",
-            "Sunnyvale, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "University of Chicago",
         "id": "294980b2-d9dd-43cd-a8b8-023cbd30e16e",
@@ -1782,26 +1713,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Candescent",
-        "id": "afb3caa4-2889-4c7d-8ca8-6154d1c62c68",
-        "title": "Enterprise Systems Consultant - Salesforce",
-        "active": false,
-        "date_updated": 1775465821,
-        "date_posted": 1775282787,
-        "url": "https://candescent.wd501.myworkdayjobs.com/Hiring/job/US---Georgia---Atlanta-Office/Enterprise-Systems-Consultant---Salesforce_R0001397",
-        "locations": [
-            "Atlanta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Candescent",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -197268,7 +197179,7 @@
         "company_name": "Polaris",
         "id": "601c9bc9-49e0-4394-be4f-8a40c9b2ffba",
         "title": "Digital & IT Leadership Development Program Associate - Predictive Data Science",
-        "active": true,
+        "active": false,
         "date_updated": 1786180501,
         "date_posted": 1786147200,
         "url": "https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Medina-MN-USA/Digital---IT-Leadership-Development-Program-Associate---Predictive-Data-Science_R30564",
@@ -336906,7 +336817,7 @@
         "company_name": "TSC",
         "id": "84065753-ccf1-41f7-91ec-a542e6109e68",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1793371752,
         "date_posted": 1793318400,
         "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Huntsville-AL-Discovery/Software-Engineer-I_JR2897",
@@ -341954,7 +341865,7 @@
         "company_name": "RTX",
         "id": "4e2e8507-6e85-4e7f-85df-9db34db8690a",
         "title": "Electrical Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1793845488,
         "date_posted": 1793750400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Test-Solutions-Northeast-Electrical-Engineer-I_01886761",
@@ -346944,7 +346855,7 @@
         "company_name": "Perplexity AI",
         "id": "72f871b3-7dc6-4dd8-9772-c6e0268eb857",
         "title": "Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives",
-        "active": true,
+        "active": false,
         "date_updated": 1794095408,
         "date_posted": 1794009600,
         "url": "https://jobs.ashbyhq.com/perplexity/1056951e-8a42-4330-b72c-90162b3cd1c9/application?embed=true",
@@ -368262,7 +368173,7 @@
         "company_name": "Tokyo Electron",
         "id": "60cd07a7-522a-4d30-988d-a8a2fd6cb302",
         "title": "Automation Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795827649,
         "date_posted": 1795478400,
         "url": "https://tel.wd3.myworkdayjobs.com/tel-careers/job/Chaska/Automation-Engineer_R26-02663",
