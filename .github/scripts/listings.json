@@ -368055,5 +368055,48 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Element Materials Technology",
+        "id": "912125cf-84b1-4355-83be-3af469919d0a",
+        "title": "Associate Test Technician",
+        "active": true,
+        "date_updated": 1796054820,
+        "date_posted": 1795996800,
+        "url": "https://element-ext-us.icims.com/jobs/21055/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Columbia, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Element-Materials-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Fiserv",
+        "id": "189c9730-b01a-4cbf-86ce-7ddc5aee5fea",
+        "title": "Software Development Engineering - Professional II",
+        "active": true,
+        "date_updated": 1796054417,
+        "date_posted": 1795996800,
+        "url": "https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Software-Development-Engineering---Professional-II_R-10407128",
+        "locations": [
+            "King of Prussia, PA",
+            "Alpharetta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Fiserv",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
