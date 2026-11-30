@@ -311978,7 +311978,7 @@
         "company_name": "Boeing",
         "id": "cc5f8f12-49b2-4ed7-a4ea-f15345eb95e7",
         "title": "Associate Simulation Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792075325,
         "date_posted": 1792022400,
         "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---Crawley-UK/Associate-Simulation-Software-Engineer_JR2026526967-1",
@@ -342595,7 +342595,7 @@
         "company_name": "Rolls-Royce",
         "id": "866c8c5a-7b30-481c-bf0d-698990614b64",
         "title": "Integrated Control Systems Engineer - Software",
-        "active": true,
+        "active": false,
         "date_updated": 1793846702,
         "date_posted": 1793750400,
         "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Integrated-Control-Systems-Engineer--Software-_JR6162819",
@@ -344259,7 +344259,7 @@
         "company_name": "Google",
         "id": "fc220677-a2f4-4242-869b-bc904b43547f",
         "title": "Software Developer 2 \u2013 Early Career",
-        "active": true,
+        "active": false,
         "date_updated": 1793876814,
         "date_posted": 1793616986,
         "url": "https://www.google.com/about/careers/applications/jobs/results/93868335938052806",
@@ -367504,7 +367504,7 @@
         "company_name": "State of Nebraska",
         "id": "ff15da76-4925-4d8c-8f77-32854e06e66d",
         "title": "Information Technology Applications Developer - Webteam Java",
-        "active": true,
+        "active": false,
         "date_updated": 1795828862,
         "date_posted": 1794960000,
         "url": "https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Information-Technology-Applications-Developer---WebTeam-Java_JR2026-00030592-1",
@@ -369399,5 +369399,44 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MSCI",
+        "id": "e6cacc81-542e-4bda-8cb8-94e57cda058b",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796025265,
+        "date_posted": 1795996800,
+        "url": "https://globalcareers-msci.icims.com/jobs/6079/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/MSCI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Perplexity AI",
+        "id": "5a82b32e-ad48-4cee-9768-d32b98646db0",
+        "title": "Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives",
+        "active": true,
+        "date_updated": 1796024387,
+        "date_posted": 1795996800,
+        "url": "https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application?embed=true",
+        "locations": [
+            "Washington, DC",
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/PerplexityAI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
