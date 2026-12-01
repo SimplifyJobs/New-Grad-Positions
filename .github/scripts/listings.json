@@ -155877,7 +155877,7 @@
         "company_name": "Quantum",
         "id": "e5892aa7-3c5f-4ce8-81b1-9c90e2a80f59",
         "title": "Graduate Commercial Insights Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1784712079,
         "date_posted": 1784711755,
         "url": "https://jobs.ashbyhq.com/quantum/24e8d551-3081-4356-a2ce-13235537e88d/application?embed=true",
@@ -219729,7 +219729,7 @@
         "company_name": "TikTok",
         "id": "f3bdb586-bbfb-45b8-95e7-a64529d56300",
         "title": "Machine Learning Engineer Graduate - E-Commerce Supply Chain & Logistics - LLM/Agent",
-        "active": false,
+        "active": true,
         "date_updated": 1787190481,
         "date_posted": 1787190346,
         "url": "https://lifeattiktok.com/search/7675842865566222597",
@@ -302598,7 +302598,7 @@
         "company_name": "RTX",
         "id": "9199e425-2144-4178-bac6-c9f1802f9f1e",
         "title": "Embedded Security Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1791499216,
         "date_posted": 1791417600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-800--1151-E-Hermans-Rd--BLDG-800/Embedded-Security-Software-Engineer-I--Onsite-_01881370",
@@ -364537,7 +364537,7 @@
         "company_name": "Phoenix Software",
         "id": "7cc64135-819c-4a5e-8a53-5c84fcf35b06",
         "title": "Data and Support Analyst - ITAM/FinOps",
-        "active": false,
+        "active": true,
         "date_updated": 1795793042,
         "date_posted": 1795792881,
         "url": "https://apply.workable.com/phoenix-software/j/61ACB83711/apply",
@@ -366346,7 +366346,7 @@
         "company_name": "Northrop Grumman",
         "id": "ef67a8c9-7a72-458d-8a8b-e029ce395e1b",
         "title": "Associate Digital Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795827818,
         "date_posted": 1795478400,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Associate-Digital-Engineer---Digital-Engineer---Manhattan-Beach-CA_R10262054",
@@ -366388,7 +366388,7 @@
         "company_name": "Northrop Grumman",
         "id": "826fda6f-a8b5-43c8-bcd8-329b84e250a1",
         "title": "Associate Electronics Engineer / Electronics Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795827819,
         "date_posted": 1795478400,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Associate-Electronics-Engineer---Electronics-Engineer---Manhattan-Beach-CA_R10262020",
@@ -369420,6 +369420,48 @@
             "Springfield, MO"
         ],
         "company_url": "https://simplify.jobs/c/Digital-Monitoring-Products",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Avis Budget Group",
+        "id": "f2213e90-12a6-4852-a696-33241d6d460a",
+        "title": "Commercial Data Analyst",
+        "active": true,
+        "date_updated": 1796124964,
+        "date_posted": 1796083200,
+        "url": "https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/Avis-Budget-House-HQ/Commercial-Data-Analyst_R0192098",
+        "locations": [
+            "Bracknell, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Avis-Budget-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Booz Allen",
+        "id": "eea2a930-68d2-47fe-bef6-9e44ebdb2976",
+        "title": "Artificial Intelligence Solutions Architect",
+        "active": true,
+        "date_updated": 1796126048,
+        "date_posted": 1788825600,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Artificial-Intelligence-Solutions-Architect_R0248949",
+        "locations": [
+            "Chantilly, VA",
+            "McLean, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
