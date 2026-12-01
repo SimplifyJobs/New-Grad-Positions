@@ -219729,7 +219729,7 @@
         "company_name": "TikTok",
         "id": "f3bdb586-bbfb-45b8-95e7-a64529d56300",
         "title": "Machine Learning Engineer Graduate - E-Commerce Supply Chain & Logistics - LLM/Agent",
-        "active": false,
+        "active": true,
         "date_updated": 1787190481,
         "date_posted": 1787190346,
         "url": "https://lifeattiktok.com/search/7675842865566222597",
@@ -369192,6 +369192,26 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "2a4fc5cd-3165-402d-a00e-640f1d8031f4",
+        "title": "Data Scientist Graduate - Product",
+        "active": true,
+        "date_updated": 1796112546,
+        "date_posted": 1796112510,
+        "url": "https://lifeattiktok.com/search/7714180602812221701",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
