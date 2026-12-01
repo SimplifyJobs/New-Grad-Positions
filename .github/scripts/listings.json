@@ -3488,7 +3488,7 @@
         "company_name": "ByteDance",
         "id": "8504f060-41c8-4446-8045-00c37e039e6d",
         "title": "Research Scientist Graduate - Security Flow",
-        "active": true,
+        "active": false,
         "date_updated": 1775629261,
         "date_posted": 1775628548,
         "url": "https://jobs.bytedance.com/en/position/7582010220022106421/detail",
@@ -4676,7 +4676,7 @@
         "company_name": "ByteDance",
         "id": "89ccf335-da8f-40af-b51d-6a73182f3f67",
         "title": "Graduate Research Scientist - AI Agent Memory Infrastructure - PhD",
-        "active": true,
+        "active": false,
         "date_updated": 1775689974,
         "date_posted": 1775686176,
         "url": "https://jobs.bytedance.com/en/position/7626145948402010421/detail",
@@ -82311,7 +82311,7 @@
         "company_name": "ByteDance",
         "id": "a1a30dee-6250-44f1-b64a-eeb2521b66e0",
         "title": "AI Vision Research Engineer Graduate - PhD",
-        "active": true,
+        "active": false,
         "date_updated": 1780611664,
         "date_posted": 1780610912,
         "url": "https://jobs.bytedance.com/en/position/7534943709490989319/detail",
@@ -104579,7 +104579,7 @@
         "company_name": "Texas Instruments",
         "id": "f2af9d1e-3614-4c95-bdd0-d3441623bfec",
         "title": "Career Accelerator Program - Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1781831341,
         "date_posted": 1781831169,
         "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25011161",
@@ -108933,7 +108933,7 @@
         "company_name": "TikTok",
         "id": "8b0f0a57-c19a-494c-9a6e-02dbae9af63b",
         "title": "Research Scientist in Generative AI - Intelligent Creation",
-        "active": true,
+        "active": false,
         "date_updated": 1781505062,
         "date_posted": 1781503926,
         "url": "https://lifeattiktok.com/search/7517442299329300754",
@@ -123911,7 +123911,7 @@
         "company_name": "ByteDance",
         "id": "9f197d2d-9e2c-4c85-96a0-2d38644a115e",
         "title": "Graduate Research Scientist - 3D/4D Reconstruction/Generation/Relighting",
-        "active": true,
+        "active": false,
         "date_updated": 1780621946,
         "date_posted": 1780621815,
         "url": "https://jobs.bytedance.com/en/position/7564547210038380853/detail",
@@ -160404,7 +160404,7 @@
         "company_name": "Theodo",
         "id": "c790faa5-8f9d-4f89-89ec-44ddff30a6db",
         "title": "Graduate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1784816822,
         "date_posted": 1784815611,
         "url": "https://jobs.lever.co/theodo/50719697-c4ea-4936-afad-aa887da576d0/apply",
@@ -179930,7 +179930,7 @@
         "company_name": "ByteDance",
         "id": "093acc82-ac5e-463e-8739-43de0fe8a38d",
         "title": "Graduate Software Development Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1785662101,
         "date_posted": 1780466900,
         "url": "https://jobs.bytedance.com/en/position/7509266973236152583/detail",
@@ -195707,7 +195707,7 @@
         "company_name": "Susquehanna International Group (SIG)",
         "id": "9176ab13-a88c-4083-a4e2-72bf78318423",
         "title": "Power Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1785580922,
         "date_posted": 1779113165,
         "url": "https://careers-sig.icims.com/jobs/10365/job?mobile=true&needsRedirect=false",
@@ -198596,7 +198596,7 @@
         "company_name": "Meyer Distributing",
         "id": "be884771-8768-4d4e-8fe8-545efc9a2cb0",
         "title": "Junior Full Stack Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1786429081,
         "date_posted": 1777349715,
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4121413",
@@ -219729,7 +219729,7 @@
         "company_name": "TikTok",
         "id": "f3bdb586-bbfb-45b8-95e7-a64529d56300",
         "title": "Machine Learning Engineer Graduate - E-Commerce Supply Chain & Logistics - LLM/Agent",
-        "active": true,
+        "active": false,
         "date_updated": 1787190481,
         "date_posted": 1787190346,
         "url": "https://lifeattiktok.com/search/7675842865566222597",
@@ -244577,7 +244577,7 @@
         "company_name": "Anduril",
         "id": "551ab6e9-715d-4111-9de9-e888a5dd2718",
         "title": "Early Career Flight Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1788420065,
         "date_posted": 1788402460,
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007",
@@ -297990,7 +297990,7 @@
         "company_name": "Teserac",
         "id": "5b1dcb48-f2c5-4a0e-b2cf-be4285c160f0",
         "title": "AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1791296641,
         "date_posted": 1791296563,
         "url": "https://apply.workable.com/teserac-inc/j/01F1C3E218/apply",
@@ -303619,7 +303619,7 @@
         "company_name": "RTX",
         "id": "abf307ea-f290-4086-8c5b-8986750b9083",
         "title": "Full Stack Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1791560442,
         "date_posted": 1791504000,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-SAN-DIEGO-SD1--8650-Balboa-Ave--SAN-ANTONIO-BLDG/Full-Stack-Software-Engineer-I--Onsite-_01881492",
@@ -347774,7 +347774,7 @@
         "company_name": "L3Harris Technologies",
         "id": "76f4334a-7747-4154-9af4-0c93f144f962",
         "title": "Associate Electrical Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794352340,
         "date_posted": 1794352170,
         "url": "https://jobs.l3harris.com/job/Palm-Bay-Associate,-Electrical-Engineering-FL-32905/1415118300/?ats=successfactors",
@@ -351762,7 +351762,7 @@
         "company_name": "Systems Planning and Analysis",
         "id": "36c15fa3-cc9d-4914-b48a-a518e6a2ca04",
         "title": "Associate Systems Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794524762,
         "date_posted": 1794518700,
         "url": "https://spa.jibeapply.com/jobs/23906?icims=1&lang=en-us",
@@ -359337,7 +359337,7 @@
         "company_name": "MDA Space",
         "id": "7e76fcb4-2d83-4047-93f1-2d6e8e648dd3",
         "title": "Junior Test Engineer - Digital",
-        "active": true,
+        "active": false,
         "date_updated": 1795217044,
         "date_posted": 1795216942,
         "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=77c61b78-cecd-4dc2-a80b-b08230ab91da",
@@ -367642,7 +367642,7 @@
         "company_name": "MSCI",
         "id": "e6cacc81-542e-4bda-8cb8-94e57cda058b",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796025265,
         "date_posted": 1795996800,
         "url": "https://globalcareers-msci.icims.com/jobs/6079/job?mobile=true&needsRedirect=false",
@@ -369212,6 +369212,178 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Accenture",
+        "id": "c89eb3ca-bd92-42a4-b24b-5ffe309b0502",
+        "title": "Technology Apprentice",
+        "active": true,
+        "date_updated": 1796122300,
+        "date_posted": 1795519726,
+        "url": "https://accenture.pinpointhq.com/en/postings/ba12d56d-e651-4a3c-8b47-06a2cdc5bff2?ats=pinpointhq",
+        "locations": [
+            "Leeds, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Accenture-FS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Appen",
+        "id": "44f1d36d-6d11-4dfc-a6ef-c05f74def001",
+        "title": "Data Collection Moderator - AI Projects",
+        "active": true,
+        "date_updated": 1796117765,
+        "date_posted": 1795666229,
+        "url": "https://job-boards.anz.greenhouse.io/appen/jobs/4010025201",
+        "locations": [
+            "Kirkland, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Appen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Fin",
+        "id": "cd438b20-1f82-424e-b419-2c12d5feeec6",
+        "title": "Senior Forward Deployed Product Manager",
+        "active": true,
+        "date_updated": 1796121544,
+        "date_posted": 1795623338,
+        "url": "https://job-boards.greenhouse.io/intercom/jobs/8417303",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Fin-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IGD",
+        "id": "79aed89a-42fa-4e0d-b996-33b39fb8fcc2",
+        "title": "CRM Data Executive",
+        "active": true,
+        "date_updated": 1796119804,
+        "date_posted": 1795140831,
+        "url": "https://igd.bamboohr.com/careers/150/",
+        "locations": [
+            "Watford, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/IGD",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "08ab0db2-942d-4338-9211-f579a7c1a473",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1796116186,
+        "date_posted": 1792793087,
+        "url": "https://jobs.l3harris.com/job/Rochester-Senior-Associate,-Electrical-Engineering-NY-14623/1443237600/?ats=successfactors",
+        "locations": [
+            "Rochester, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "By Light Professional IT Services",
+        "id": "28c23990-5576-48b3-8c77-3248c60c758b",
+        "title": "Test Engineer - Hardware",
+        "active": true,
+        "date_updated": 1796117053,
+        "date_posted": 1793864538,
+        "url": "https://jobs-bylight.icims.com/jobs/11801/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Orlando, FL",
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/By-Light-Professional-IT-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Simpson Strong-Tie",
+        "id": "9e84f761-6292-42d7-8f8b-3b951eca76b9",
+        "title": "Associate Equipment Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1796122282,
+        "date_posted": 1791417600,
+        "url": "https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127",
+        "locations": [
+            "Fulton, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Simpson-Strong-Tie",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Anduril",
+        "id": "f29e9f1e-9047-4500-8401-c556e752dcc0",
+        "title": "Field Reliability Engineer - Undersea Reconnaissance & Strike",
+        "active": true,
+        "date_updated": 1796122445,
+        "date_posted": 1787682232,
+        "url": "https://boards.greenhouse.io/andurilindustries/jobs/5221278007",
+        "locations": [
+            "Quincy, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Anduril",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "DRW",
+        "id": "bb039756-9a06-40b8-96bd-2f611358a143",
+        "title": "Software Engineer - Commodities Data Team",
+        "active": true,
+        "date_updated": 1796121019,
+        "date_posted": 1786699265,
+        "url": "https://job-boards.greenhouse.io/drweng/jobs/8124601",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/DRW",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
