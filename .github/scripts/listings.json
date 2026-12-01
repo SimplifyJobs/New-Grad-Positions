@@ -71243,7 +71243,7 @@
         "company_name": "Virtu Financial",
         "id": "174ec6ae-1312-4e6d-8c50-ef4ea9fd0ecd",
         "title": "Automation Analyst - Python",
-        "active": false,
+        "active": true,
         "date_updated": 1779930734,
         "date_posted": 1779228393,
         "url": "https://job-boards.greenhouse.io/virtu/jobs/5065990002",
@@ -267328,7 +267328,7 @@
         "company_name": "L3Harris Technologies",
         "id": "dd0688f9-05e3-4697-a05f-37a7688d8daf",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1789079920,
         "date_posted": 1789078505,
         "url": "https://jobs.l3harris.com/job/Clifton-Associate,-Software-Engineering-NJ-07014/1428597700/?ats=successfactors",
@@ -302598,7 +302598,7 @@
         "company_name": "RTX",
         "id": "9199e425-2144-4178-bac6-c9f1802f9f1e",
         "title": "Embedded Security Software Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1791499216,
         "date_posted": 1791417600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-800--1151-E-Hermans-Rd--BLDG-800/Embedded-Security-Software-Engineer-I--Onsite-_01881370",
@@ -302998,7 +302998,7 @@
         "company_name": "AeroVironment",
         "id": "d2f4c18d-c287-4a3d-bfdd-f8fa7dfe7c6f",
         "title": "Software Engineer 1 - Apps",
-        "active": true,
+        "active": false,
         "date_updated": 1791508320,
         "date_posted": 1791417600,
         "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/7540-Metropolitan-Dr-San-Diego-CA/Software-Engineer--Apps---I_8655",
@@ -305692,7 +305692,7 @@
         "company_name": "Northrop Grumman",
         "id": "9a5fdf00-5b5d-45a1-aeaa-9ed432c3ccc6",
         "title": "Associate Digital Engineer - Pathways Program",
-        "active": false,
+        "active": true,
         "date_updated": 1791844936,
         "date_posted": 1791763200,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Associate-Digital-Engineer---Pathways-Program---Baltimore-MD_R10255661",
@@ -344731,7 +344731,7 @@
         "company_name": "Microchip Technology",
         "id": "07603023-45cb-43c3-9c3a-9276d9e90221",
         "title": "Reliability Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1794008395,
         "date_posted": 1793923200,
         "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I--Reliability_R4708-26",
@@ -354658,7 +354658,7 @@
         "company_name": "Axon",
         "id": "e7c5babf-f308-4d76-9e86-5e8063b5f0ad",
         "title": "Hardware Validation Automation Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1794872223,
         "date_posted": 1794866178,
         "url": "https://job-boards.greenhouse.io/axon/jobs/8201576003",
@@ -362626,7 +362626,7 @@
         "company_name": "Schneider Electric",
         "id": "20ddf038-1fb9-4dd1-8fea-ff90c3309e1c",
         "title": "Engineer I - Software",
-        "active": false,
+        "active": true,
         "date_updated": 1795507212,
         "date_posted": 1795028820,
         "url": "https://se.jibeapply.com/jobs/141336?icims=1&lang=en-us",
@@ -369614,7 +369614,7 @@
         "company_name": "Dell Technologies",
         "id": "ca70f099-10ff-48b7-92cc-da8683a8c6d3",
         "title": "AI Performance Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796140262,
         "date_posted": 1796140236,
         "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300879",
@@ -369869,6 +369869,343 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "df9beb09-ab6c-4c17-a0c0-654ff761dbe4",
+        "title": "ECAD Librarian - PCB Designer - ECAD Technician",
+        "active": true,
+        "date_updated": 1796167623,
+        "date_posted": 1796083200,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/ECAD-Librarian--PCB-Designer---ECAD-Technician-_2644063",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CAE",
+        "id": "5591163d-22d3-4936-ab41-19da99ac1c1a",
+        "title": "Avionics Software Engineer",
+        "active": true,
+        "date_updated": 1796167623,
+        "date_posted": 1796083200,
+        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124677",
+        "locations": [
+            "Arlington, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CAE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ASML",
+        "id": "331abcbc-91c5-4eec-aa64-0d91647cd726",
+        "title": "Software Design Engineer",
+        "active": true,
+        "date_updated": 1796167087,
+        "date_posted": 1796083200,
+        "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Software-Design-Engineer_J-00357114",
+        "locations": [
+            "Wilton, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/ASML",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kin Insurance",
+        "id": "aeeb698c-e49a-476a-a34d-f31ec404ff42",
+        "title": "Pricing & Risk Analyst",
+        "active": true,
+        "date_updated": 1796166902,
+        "date_posted": 1796166885,
+        "url": "https://jobs.ashbyhq.com/kin/99967c4f-e3cc-42b3-90d0-0f4499140c22/application?embed=true",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Kin-Insurance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Toyota",
+        "id": "8e9609eb-7fd2-4363-8d9b-729e5f9d3542",
+        "title": "Engineer \u2013 Software Development Engineering",
+        "active": true,
+        "date_updated": 1796166732,
+        "date_posted": 1796083200,
+        "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Engineer---Software-Development-Engineering_10340953",
+        "locations": [
+            "Plano, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Toyota",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Cone Health",
+        "id": "e3f7090b-9f2f-4c66-9d27-3f153e2f353f",
+        "title": "Data Analyst HeartCare",
+        "active": true,
+        "date_updated": 1796166756,
+        "date_posted": 1796083200,
+        "url": "https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Professional-Fee-Billing/Cone-Health-HeartCare-Data-Analyst_JR157595-1",
+        "locations": [
+            "Greensboro, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Cone-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cummins",
+        "id": "44c7f437-76ca-470d-a921-bdbd991e6d69",
+        "title": "Electronic Systems Product Engineer",
+        "active": true,
+        "date_updated": 1796166732,
+        "date_posted": 1796166669,
+        "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443487",
+        "locations": [
+            "Columbus, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Cummins",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Relativity",
+        "id": "72fab0a8-114e-4990-8287-969e18eca449",
+        "title": "Advanced AI Engineer",
+        "active": true,
+        "date_updated": 1796166732,
+        "date_posted": 1796083200,
+        "url": "https://kcura.wd1.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois/Advanced-AI-Engineer_26-0536",
+        "locations": [
+            "Illinois"
+        ],
+        "company_url": "https://simplify.jobs/c/Relativity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Texas Instruments",
+        "id": "4498d440-7c35-47fe-b383-0f8d5e1ec40e",
+        "title": "Digital Design Verification Engineer",
+        "active": true,
+        "date_updated": 1796166586,
+        "date_posted": 1796166417,
+        "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020590",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Texas-Instruments",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "TSC",
+        "id": "32ff0e61-691a-4ae2-82e4-3e1e5dc7900f",
+        "title": "Electronics Design Engineer",
+        "active": true,
+        "date_updated": 1796166542,
+        "date_posted": 1796083200,
+        "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Huntsville-AL-Discovery/Electronics-Design-Engineer_JR2982",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/TSC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Avnet",
+        "id": "be118235-4a01-48da-8ddb-1bf4c1a32773",
+        "title": "Computer Technician 1",
+        "active": true,
+        "date_updated": 1796166536,
+        "date_posted": 1796083200,
+        "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025109",
+        "locations": [
+            "Chandler, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Avnet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Avnet",
+        "id": "cf45e050-d44c-426f-9a49-e42f94e1a2c3",
+        "title": "Computer Technician 1",
+        "active": true,
+        "date_updated": 1796166518,
+        "date_posted": 1796083200,
+        "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025141",
+        "locations": [
+            "Chandler, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Avnet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Avnet",
+        "id": "aa8366d2-0d8d-4fbf-bd5f-73df7af19577",
+        "title": "Computer Technician 1",
+        "active": true,
+        "date_updated": 1796166536,
+        "date_posted": 1796083200,
+        "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025140",
+        "locations": [
+            "Chandler, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Avnet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Avnet",
+        "id": "84b6f040-038a-4e74-87cc-01ec1cbd7531",
+        "title": "Computer Technician 1",
+        "active": true,
+        "date_updated": 1796166536,
+        "date_posted": 1796083200,
+        "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Chandler-Arizona-United-States-Of-America/Computer-Technician-I_JR-025139",
+        "locations": [
+            "Chandler, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Avnet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intuit",
+        "id": "5acd81a7-bc9a-4a98-b40b-15e9079f0c29",
+        "title": "Software Engineer 1 Mobile Developer - Native iOS",
+        "active": true,
+        "date_updated": 1796166487,
+        "date_posted": 1796166229,
+        "url": "https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuit",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Applied Materials",
+        "id": "97f4161b-dff0-4cd6-928f-2c92d9bf71bf",
+        "title": "Optical Test Engineer",
+        "active": true,
+        "date_updated": 1796166376,
+        "date_posted": 1796083200,
+        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Optical-Test-Engineer_R2634579",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Applied-Materials",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Northrop Grumman",
+        "id": "46da53f0-e7f5-42d0-b227-e9d64ddd36cb",
+        "title": "Associate Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1796166418,
+        "date_posted": 1796166356,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Beavercreek/XMLNAME-2027-Associate-Embedded-Software-Engineer-Beavercreek-Ohio_R10256623",
+        "locations": [
+            "Beavercreek, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
