@@ -185566,7 +185566,7 @@
         "company_name": "TikTok",
         "id": "83ab4fcc-d246-4d39-999f-5bb6fbee8953",
         "title": "AI Engineer Graduate - Client Architecture - 2027 Start",
-        "active": true,
+        "active": false,
         "date_updated": 1785835263,
         "date_posted": 1785835214,
         "url": "https://lifeattiktok.com/search/7664978367107713333",
@@ -242162,7 +242162,7 @@
         "company_name": "Bluehawk",
         "id": "7aaac49e-1f3e-4bf1-bc5d-ab96593a7294",
         "title": "Exploitation Specialist - Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1788330061,
         "date_posted": 1788329938,
         "url": "https://careers-bluehawk.icims.com/jobs/2898/job?mobile=true&needsRedirect=false",
@@ -315592,7 +315592,7 @@
         "company_name": "Amentum",
         "id": "7a4c4359-4bc9-45ad-bf3d-a530294be35a",
         "title": "Programmer Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1792534505,
         "date_posted": 1792454400,
         "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Programmer-Analyst_R0172394",
@@ -316218,7 +316218,7 @@
         "company_name": "RTX",
         "id": "52e4a192-992e-4fcd-b89f-be956098e06b",
         "title": "FPGA/Digital Design Engineer 2",
-        "active": true,
+        "active": false,
         "date_updated": 1792580097,
         "date_posted": 1791158400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/FPGA--Digital-Design-Engineer-II---Onsite_01879327",
@@ -352140,7 +352140,7 @@
         "company_name": "Natuvion",
         "id": "731706ec-a376-4475-9c04-ca9812810191",
         "title": "AI Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1794536102,
         "date_posted": 1792506202,
         "url": "https://natuvion.recruitee.com/o/ai-developer-on-site",
@@ -360188,7 +360188,7 @@
         "company_name": "Meso Scale Diagnostics",
         "id": "74e33dd0-8efa-4031-85f9-1c1245d2b16a",
         "title": "Systems Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795217788,
         "date_posted": 1795217619,
         "url": "https://recruiting.ultipro.com/mes1002messd/JobBoard/888390fa-f9e8-4b6f-9977-7e3a214369f0/OpportunityDetail?opportunityId=4afe2054-c4ea-4476-bdf0-2f322aa52b6d",
@@ -367235,7 +367235,7 @@
         "company_name": "Marvell",
         "id": "b2559e32-0254-4afa-92a4-b739e3addfed",
         "title": "Software/Firmware Engineer Early Career",
-        "active": false,
+        "active": true,
         "date_updated": 1795829804,
         "date_posted": 1795737600,
         "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933",
@@ -368939,6 +368939,133 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ITC Federal",
+        "id": "ef97a765-1fbc-480b-ba36-77cd4ce26007",
+        "title": "Data Scientist",
+        "active": true,
+        "date_updated": 1796092030,
+        "date_posted": 1796083200,
+        "url": "https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Springfield, VA",
+            "Redmond, WA",
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/ITC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ITC Federal",
+        "id": "89764a12-d80e-4998-8eee-f43f08cf328b",
+        "title": "Data Scientist",
+        "active": true,
+        "date_updated": 1796092030,
+        "date_posted": 1796083200,
+        "url": "https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Springfield, VA",
+            "Redmond, WA",
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/ITC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ITC Federal",
+        "id": "68944e03-2d64-4a2a-ab34-984a4ce0d535",
+        "title": "Data Scientist",
+        "active": true,
+        "date_updated": 1796092030,
+        "date_posted": 1796083200,
+        "url": "https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Springfield, VA",
+            "Redmond, WA",
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/ITC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Home Depot",
+        "id": "af5e4287-c8ea-4afa-8bfb-ae0b8790b7ba",
+        "title": "Senior Data Engineer",
+        "active": true,
+        "date_updated": 1796091125,
+        "date_posted": 1795996800,
+        "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Senior-Data-Engineer--Remote-_Req200364",
+        "locations": [
+            "Georgia"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Home-Depot",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Home Depot",
+        "id": "3b272b1f-b74a-4f84-a04c-1beb318cb081",
+        "title": "Data Engineer 2",
+        "active": true,
+        "date_updated": 1796091143,
+        "date_posted": 1795996800,
+        "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Data-Engineer-II--Remote-_Req200367",
+        "locations": [
+            "Georgia"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Home-Depot",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "ViaSat",
+        "id": "bcff5c92-90b4-4172-aef3-b62b98d2417a",
+        "title": "Programmable Logic Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1796090761,
+        "date_posted": 1796082660,
+        "url": "https://careers.viasat.com/jobs/9158?icims=1&lang=en-us",
+        "locations": [
+            "Carlsbad, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ViaSat",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
