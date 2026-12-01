@@ -369770,5 +369770,105 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CTDI",
+        "id": "6a0d30a0-0f51-47f2-b6db-0c0d461a394d",
+        "title": "2nd Shift System Test Engineer",
+        "active": true,
+        "date_updated": 1796141061,
+        "date_posted": 1796140997,
+        "url": "https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=c4fe2e76-0f6c-4380-9828-4db0f4e15e32",
+        "locations": [
+            "Charlestown, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/CTDI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Radius Telematics",
+        "id": "914182f4-1418-444c-9e67-0455af65293c",
+        "title": "Graduate C# Developer",
+        "active": true,
+        "date_updated": 1796141061,
+        "date_posted": 1796123874,
+        "url": "https://jobs.smartrecruiters.com/RadiusLimited/744000164532465",
+        "locations": [
+            "Crewe, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Radius-Limited",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "a3ca37b1-3dec-4461-92d6-2abaa6495af8",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796140820,
+        "date_posted": 1796083200,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077483",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "016a9bb7-d20f-4e69-a98d-739589c7cc7b",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796140820,
+        "date_posted": 1796083200,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077433",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Data Intellect",
+        "id": "4b575e51-38fb-42cd-896f-0936d47e7d46",
+        "title": "Graduate STEM Developer",
+        "active": true,
+        "date_updated": 1796140820,
+        "date_posted": 1796138973,
+        "url": "https://jobs.smartrecruiters.com/DataIntellect/744000164585440",
+        "locations": [
+            "Belfast, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Data-Intellect",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
