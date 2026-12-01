@@ -27438,7 +27438,7 @@
         "company_name": "TikTok",
         "id": "dbc1b4ce-18c5-46c3-a223-dde10ddb51f0",
         "title": "Research Scientist Graduate - Compute Platform - Database Acceleration",
-        "active": true,
+        "active": false,
         "date_updated": 1776906721,
         "date_posted": 1776906613,
         "url": "https://lifeattiktok.com/search/7631070662808160565",
@@ -96767,7 +96767,7 @@
         "company_name": "TikTok",
         "id": "e1f9f14d-1ffd-4469-b6ad-b476b4d55152",
         "title": "Graduate Research Scientist - Tiktok Recommendation-Agentic AI",
-        "active": true,
+        "active": false,
         "date_updated": 1781504974,
         "date_posted": 1781503891,
         "url": "https://lifeattiktok.com/search/7523144222812408071",
@@ -109074,7 +109074,7 @@
         "company_name": "TikTok",
         "id": "c89cddfc-ea4d-453c-91cd-3f9293e56a32",
         "title": "Software Engineer - Data Arch - Data Ecosystem",
-        "active": true,
+        "active": false,
         "date_updated": 1781504989,
         "date_posted": 1781503952,
         "url": "https://lifeattiktok.com/search/7527441329384147208",
@@ -272831,7 +272831,7 @@
         "company_name": "Cerebras",
         "id": "d4c19c36-ef9a-4709-85c2-e54045c626b7",
         "title": "Software Engineer - Kernel Reliability",
-        "active": true,
+        "active": false,
         "date_updated": 1789512661,
         "date_posted": 1789511063,
         "url": "https://jobs.ashbyhq.com/cerebras/8cb78937-ac30-4ab2-98d0-680228ea5e6f/application?embed=true",
@@ -275329,7 +275329,7 @@
         "company_name": "TD Bank",
         "id": "1de667fa-952d-4928-b99f-a5098dca9028",
         "title": "Associate Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1789607430,
         "date_posted": 1789516800,
         "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer-15_R_1502648",
@@ -321531,7 +321531,7 @@
         "company_name": "Barclays",
         "id": "1be31250-7c2e-4be6-8e3d-c3c5b791655a",
         "title": "Technology Developer Apprentice",
-        "active": false,
+        "active": true,
         "date_updated": 1792759402,
         "date_posted": 1788912000,
         "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/XMLNAME-2027-Technology-Developer-Degree-Apprenticeship-Programme-Knutsford_JR-0000129443",
@@ -352675,7 +352675,7 @@
         "company_name": "TextNow",
         "id": "7b85c271-3456-481c-8484-0221d6cce6cf",
         "title": "Software Developer - Backend",
-        "active": true,
+        "active": false,
         "date_updated": 1794611949,
         "date_posted": 1794584245,
         "url": "https://job-boards.greenhouse.io/textnowinc/jobs/4504529009",
@@ -364116,7 +364116,7 @@
         "company_name": "TikTok",
         "id": "714f26ab-28dd-4f39-8b84-f3869099f68f",
         "title": "Research Scientist - Trust and Safety - Vision Language Models",
-        "active": true,
+        "active": false,
         "date_updated": 1792746182,
         "date_posted": 1781503889,
         "url": "https://lifeattiktok.com/search/7594895259798325557",
@@ -369466,6 +369466,85 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "The University of Edinburgh",
+        "id": "6b0049f5-c750-436c-953f-92ac1769e52b",
+        "title": "Junior Web Developer",
+        "active": true,
+        "date_updated": 1796138828,
+        "date_posted": 1796138826,
+        "url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15173",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/The-University-Of-Edinburgh",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Informed Solutions",
+        "id": "b5ae03cc-4c58-4ad9-a945-108b615bc5da",
+        "title": "Graduate Associate - Technical Consultant",
+        "active": true,
+        "date_updated": 1796138828,
+        "date_posted": 1796138702,
+        "url": "https://apply.workable.com/informed-solutions/j/EB80CA1791/apply",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Informed-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Infleqtion",
+        "id": "65d86bd7-e770-49a6-87dc-1cb755367f1f",
+        "title": "Associate Machine Learning Engineer",
+        "active": true,
+        "date_updated": 1796137743,
+        "date_posted": 1796137690,
+        "url": "https://apply.workable.com/coldquanta/j/F1497F18F3/apply",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Booz Allen",
+        "id": "3647bae3-c200-4a53-b1c7-95950bfb5d06",
+        "title": "Data Scientist Junior",
+        "active": true,
+        "date_updated": 1796138037,
+        "date_posted": 1796137568,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560",
+        "locations": [
+            "Quantico, VA",
+            "Stafford, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
         ]
     }
 ]
