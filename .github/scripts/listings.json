@@ -133693,7 +133693,7 @@
         "company_name": "CACI",
         "id": "1a605e3c-724b-47d8-8424-56b412aec324",
         "title": "AI Prompt Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1783721524,
         "date_posted": 1783641600,
         "url": "https://caci.wd1.myworkdayjobs.com/external/job/Ashburn-VA-US/AI-Prompt-Engineer_328834",
@@ -245607,7 +245607,7 @@
         "company_name": "Cisco",
         "id": "6fc52e99-15ec-474d-badb-f26015b0d0bb",
         "title": "Electrical Engineer 2",
-        "active": false,
+        "active": true,
         "date_updated": 1788207672,
         "date_posted": 1786492800,
         "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Electrical-Engineer_2020283",
@@ -251472,7 +251472,7 @@
         "company_name": "Cisco",
         "id": "9a88516a-75d8-4bc7-92fe-82826eff3fab",
         "title": "Electrical Engineer 2",
-        "active": false,
+        "active": true,
         "date_updated": 1788436204,
         "date_posted": 1786602573,
         "url": "https://careers.cisco.com/global/en/job/2020283",
@@ -287049,7 +287049,7 @@
         "company_name": "Fidelity Investments",
         "id": "be220962-337b-458d-9bf5-631a762cc07b",
         "title": "Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1790766206,
         "date_posted": 1790640000,
         "url": "https://fmr.wd1.myworkdayjobs.com/fidelitycareers/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870-1",
@@ -302618,7 +302618,7 @@
         "company_name": "RTX",
         "id": "9199e425-2144-4178-bac6-c9f1802f9f1e",
         "title": "Embedded Security Software Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1791499216,
         "date_posted": 1791417600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-800--1151-E-Hermans-Rd--BLDG-800/Embedded-Security-Software-Engineer-I--Onsite-_01881370",
@@ -307182,7 +307182,7 @@
         "company_name": "Boeing",
         "id": "650bf717-a770-4d9e-b59c-ffefc6f1e007",
         "title": "Entry-Level Software Engineer Developer",
-        "active": false,
+        "active": true,
         "date_updated": 1791930082,
         "date_posted": 1791849600,
         "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382",
@@ -346146,7 +346146,7 @@
         "company_name": "MFS",
         "id": "9b3e35b3-eed8-4d2f-8223-e7f08312d1f5",
         "title": "Data Management Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1794267725,
         "date_posted": 1794182400,
         "url": "https://mfs.wd1.myworkdayjobs.com/en-US/MFS-Careers/job/Boston/Data-Management-Analyst_MFS-232021",
@@ -367255,7 +367255,7 @@
         "company_name": "Marvell",
         "id": "b2559e32-0254-4afa-92a4-b739e3addfed",
         "title": "Software/Firmware Engineer Early Career",
-        "active": true,
+        "active": false,
         "date_updated": 1795829804,
         "date_posted": 1795737600,
         "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933",
@@ -368339,5 +368339,487 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Chewy",
+        "id": "fcb78aff-16af-409a-bb10-832d15efe21e",
+        "title": "Software Engineer 2",
+        "active": true,
+        "date_updated": 1796083055,
+        "date_posted": 1795996800,
+        "url": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-II_R31648-1",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Chewy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Frontier Economics",
+        "id": "7bdf2b05-35ba-4646-b668-39999d052325",
+        "title": "Junior Data Scientist",
+        "active": true,
+        "date_updated": 1796082917,
+        "date_posted": 1795996800,
+        "url": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/XMLNAME-2027-Junior-Data-Scientist---London_JR10258",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Frontier-Economics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Bissell",
+        "id": "e1a1d148-1885-4c03-9b84-554982aa62b1",
+        "title": "Test Technician 1 - Electronics Integration and Testing",
+        "active": true,
+        "date_updated": 1796082873,
+        "date_posted": 1796063520,
+        "url": "https://careers.bissell.com/jobs/10655?icims=1&lang=en-us",
+        "locations": [
+            "Grand Rapids, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Bissell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "91b0c870-2252-465d-a7eb-3b7f97ede07d",
+        "title": "Digital Electronics Engineer 1",
+        "active": true,
+        "date_updated": 1796082727,
+        "date_posted": 1795996800,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB4--836-North-St--INNOVATION-BLDG/Digital-Electronics-Engineer-I---Onsite_01890401",
+        "locations": [
+            "Tewksbury, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "1f797ffd-8336-48e7-8026-850273eb89f2",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796082745,
+        "date_posted": 1795996800,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CAE",
+        "id": "c8afb14d-3e7e-4f6e-ac28-74b7a1abdb95",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796082488,
+        "date_posted": 1795996800,
+        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1",
+        "locations": [
+            "Dayton, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/CAE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Veradigm",
+        "id": "b3f9a6f8-30fd-40f3-8980-0d58e1596b88",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796082488,
+        "date_posted": 1795996800,
+        "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Veradigm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Applied Materials",
+        "id": "28c9d6ac-521d-4567-8028-517a9fdd717a",
+        "title": "Systems Engineer 3",
+        "active": true,
+        "date_updated": 1796082512,
+        "date_posted": 1795996800,
+        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-III---E2-_R2634886",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Applied-Materials",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Apple",
+        "id": "f40b30d4-bec6-411a-88e9-7307cfbd07f8",
+        "title": "Systems Software Engineer",
+        "active": true,
+        "date_updated": 1796082304,
+        "date_posted": 1796082140,
+        "url": "https://jobs.apple.com/en-us/details/200695350",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "a3321771-c117-46e0-b384-21c6ad7421ab",
+        "title": "Engineering Technician - Sensors",
+        "active": true,
+        "date_updated": 1796082304,
+        "date_posted": 1796082295,
+        "url": "https://www.tesla.com/careers/search/job/291301",
+        "locations": [
+            "Palo Alto, CA",
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BRG",
+        "id": "1ee5b10d-0a1b-4e00-a0c3-9d6cc11182bf",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1796082304,
+        "date_posted": 1795996800,
+        "url": "https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Chicago-IL/Junior-Software-Engineer_JR101279",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/BRG",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Total Quality Logistics",
+        "id": "8e9da5b6-9746-4b8c-b22f-29ab6a8c1364",
+        "title": "Data Quality Engineer",
+        "active": true,
+        "date_updated": 1796082132,
+        "date_posted": 1796082090,
+        "url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19862",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Total-Quality-Logistics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Varsity Brands",
+        "id": "f2f72f52-8cb1-435f-8aaf-e674750e8315",
+        "title": "Full Stack Developer",
+        "active": true,
+        "date_updated": 1796082132,
+        "date_posted": 1796082098,
+        "url": "https://careers.varsitybrands.com/global/en/job/JR114516",
+        "locations": [
+            "Farmers Branch, TX",
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Varsity-Brands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Space Dynamics Laboratory",
+        "id": "d655e220-2c54-4d17-b1da-cc41ccb6d6f7",
+        "title": "Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1796082132,
+        "date_posted": 1796082074,
+        "url": "https://spacedynamicslaboratory.applytojob.com/apply/17AuKTkHt6/Embedded-Software-Engineer",
+        "locations": [
+            "North Logan, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Space-Dynamics-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hastings Direct",
+        "id": "a1600a0c-a776-4d1e-b33c-49739c49c015",
+        "title": "Data Engineering Graduate",
+        "active": true,
+        "date_updated": 1796081948,
+        "date_posted": 1795996800,
+        "url": "https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Bexhill/Data-Engineering-Graduate_60014335",
+        "locations": [
+            "Leicester, UK",
+            "Bexhill, Bexhill-on-Sea, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Hastings-Direct",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hastings Direct",
+        "id": "a94cc762-6923-4f0b-bb9a-f86b5a1f484c",
+        "title": "Data Science Graduate",
+        "active": true,
+        "date_updated": 1796081948,
+        "date_posted": 1795996800,
+        "url": "https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Leicester/Data-Science-Graduate_60014334",
+        "locations": [
+            "Leicester, UK",
+            "Bexhill, Bexhill-on-Sea, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Hastings-Direct",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tenaska",
+        "id": "926eb7dd-2e96-43cb-ba4e-8098af3f4cc6",
+        "title": "Settlement Reporting Analyst",
+        "active": true,
+        "date_updated": 1796081948,
+        "date_posted": 1796081842,
+        "url": "https://recruiting.ultipro.com/TEN1001TEINC/JobBoard/52989607-07f5-4be5-b6f7-1878fa879db5/OpportunityDetail?opportunityId=24d0c5e7-1915-4583-a00f-18ff44456330",
+        "locations": [
+            "Irving, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Tenaska",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hastings Direct",
+        "id": "d4acd048-f252-408a-bebc-bc2b0cf621bc",
+        "title": "Graduate Data Engineer",
+        "active": true,
+        "date_updated": 1796081975,
+        "date_posted": 1795996800,
+        "url": "https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Leicester/Data-Engineering-Graduate_60014336",
+        "locations": [
+            "Leicester, UK",
+            "Bexhill, Bexhill-on-Sea, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Hastings-Direct",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Texas Instruments",
+        "id": "14ef9c2a-7f12-4c9f-9924-b79c196abfcf",
+        "title": "Digital Design Development Program",
+        "active": true,
+        "date_updated": 1796081948,
+        "date_posted": 1796081783,
+        "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020440",
+        "locations": [
+            "Tucson, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Texas-Instruments",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Ernst & Young",
+        "id": "a1958686-55ae-4702-8a0d-fc4fb65280f7",
+        "title": "Staff Consultant - Multiple Teams",
+        "active": true,
+        "date_updated": 1796081768,
+        "date_posted": 1796081623,
+        "url": "https://careers.ey.com/ey/job/Montr%C3%A9al-Staff-Consultant-Quantitative-Modeling%2C-Risk-&-Finance-Enterprise-Risk-Quantification-%28ERQ%29-Queb-H3A-0A8/1461955933/",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Ernst-And-Young",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Ernst & Young",
+        "id": "732bf480-6714-4351-8f2e-5bdd18c7b058",
+        "title": "Junior Consultant - Enterprise Risk Quantification",
+        "active": true,
+        "date_updated": 1796081794,
+        "date_posted": 1796081625,
+        "url": "https://careers.ey.com/ey/job/Montr%C3%A9al-Consultant%28e%29-junior-Mod%C3%A9lisation-quantitative%2C-Risque-et-Finance-Enterprise-Risk-Quantification-Qu%C3%A9b-H3A-0A8/1461955833/",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Ernst-And-Young",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rocket Lab Corporation",
+        "id": "79089c9e-ffdb-4464-84c5-7f4429d7d67a",
+        "title": "HITL Engineer 1",
+        "active": true,
+        "date_updated": 1796081659,
+        "date_posted": 1796064195,
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8219680003",
+        "locations": [
+            "Long Beach, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocket-Lab-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CoServ",
+        "id": "1aaf26eb-69b4-4af0-aba1-439696221c18",
+        "title": "Engineering GIS Technician 1",
+        "active": true,
+        "date_updated": 1796081593,
+        "date_posted": 1796081418,
+        "url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=80ae42d6-68d2-4137-bfe9-6b7103e8a99a",
+        "locations": [
+            "Corinth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CoServ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "DriveTime",
+        "id": "6d646e4b-9917-4551-bf05-f896c5d8a73e",
+        "title": "Data Scientist",
+        "active": true,
+        "date_updated": 1796081403,
+        "date_posted": 1795996800,
+        "url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Scientist_R16755-1",
+        "locations": [
+            "Tempe, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Drivetime",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
