@@ -333491,7 +333491,7 @@
         "company_name": "Zoom",
         "id": "12588026-4145-4a34-9255-a9c38358cc20",
         "title": "AI Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1793314263,
         "date_posted": 1793232000,
         "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1",
@@ -368821,5 +368821,144 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Broadcom",
+        "id": "e768c451-45d4-4404-b3aa-4e55d145d79c",
+        "title": "Test Engineer - Ate",
+        "active": true,
+        "date_updated": 1796083563,
+        "date_posted": 1795996800,
+        "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Test-Engineer--ATE-_R027896",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Broadcom-Limited",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Investure",
+        "id": "b4349e33-b12e-4057-8473-34b53b9b10d3",
+        "title": "Software Engineer - Generalist",
+        "active": true,
+        "date_updated": 1796083385,
+        "date_posted": 1796083381,
+        "url": "https://investure.bamboohr.com/careers/85/",
+        "locations": [
+            "Charlottesville, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Investure",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "VAST Data",
+        "id": "b24ae350-19d2-40e9-82a6-4f0c89767c2d",
+        "title": "Top Graduate Software Engineer - V-Force",
+        "active": true,
+        "date_updated": 1796083385,
+        "date_posted": 1796083326,
+        "url": "https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer---v-force---new-york/B7.765",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/VAST-Data",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Occidental Petroleum",
+        "id": "e6388b37-34b1-427b-824e-c7432eab6355",
+        "title": "Maintenance Planning Technician 1",
+        "active": true,
+        "date_updated": 1796083428,
+        "date_posted": 1795996800,
+        "url": "https://oxy.wd5.myworkdayjobs.com/Corporate/job/Denver-City-Texas/Maintenance-Planning-Tech-I_JR111377-1",
+        "locations": [
+            "Denver City, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Occidental-Petroleum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Torch Technologies",
+        "id": "b7cf746b-1eb2-4105-96fa-de77e9308d55",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1796083385,
+        "date_posted": 1795996800,
+        "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Entry-Level-Software-Engineer_R2232",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Torch-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "VAST Data",
+        "id": "a5b0c457-adcc-42d8-8b16-785d591a20d3",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1796083430,
+        "date_posted": 1796083326,
+        "url": "https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/VAST-Data",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lawrence Livermore National Laboratory (LLNL)",
+        "id": "7fa39698-f53d-4303-b46f-17b978ada881",
+        "title": "Geophysicist - Postdoctoral Researcher",
+        "active": true,
+        "date_updated": 1796083211,
+        "date_posted": 1796057856,
+        "url": "https://jobs.smartrecruiters.com/LLNL/3743990017130539",
+        "locations": [
+            "Livermore, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/LLNL",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
