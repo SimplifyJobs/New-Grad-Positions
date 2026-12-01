@@ -211618,7 +211618,7 @@
         "company_name": "ByteDance",
         "id": "f121cdaf-1082-4aa8-af8c-0e27a5d067bf",
         "title": "Camera and Machine Vision Engineer Graduate - Pico - PhD",
-        "active": true,
+        "active": false,
         "date_updated": 1786797556,
         "date_posted": 1784671956,
         "url": "https://jobs.bytedance.com/en/position/7537439865178523911/detail",
@@ -346526,7 +346526,7 @@
         "company_name": "L3Harris Technologies",
         "id": "ded112bd-4f5e-4d89-b639-f9d2c4bb02f8",
         "title": "Senior Associate, Integration / Test Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794276914,
         "date_posted": 1794276836,
         "url": "https://jobs.l3harris.com/job/Colorado-Springs-Sr_-Associate,-Integration-Test-Engineer-CO-80916/1423113700/?ats=successfactors",
@@ -369124,6 +369124,48 @@
             "Indianapolis, IN"
         ],
         "company_url": "https://simplify.jobs/c/Meyer-Distributing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "By Light Professional IT Services",
+        "id": "e9869a93-4834-4e91-b013-df86b06f299c",
+        "title": "Test Engineer - Hardware",
+        "active": true,
+        "date_updated": 1796110023,
+        "date_posted": 1791504000,
+        "url": "https://jobs-vincir.icims.com/jobs/11801/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Orlando, FL",
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/By-Light-Professional-IT-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "UMB",
+        "id": "e703d9b9-a3de-4b3b-a0b2-f8bf811c4cf9",
+        "title": "Fraud Data Strategy Analyst",
+        "active": true,
+        "date_updated": 1796109124,
+        "date_posted": 1795996800,
+        "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760",
+        "locations": [
+            "Remote in USA",
+            "Kansas City, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/UMB",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
