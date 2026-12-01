@@ -347713,7 +347713,7 @@
         "company_name": "L3Harris Technologies",
         "id": "92709ceb-0f24-4961-b990-6603273c982e",
         "title": "Associate Systems Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1794352346,
         "date_posted": 1794352165,
         "url": "https://jobs.l3harris.com/job/Palm-Bay-Associate,-Systems-Engineering-FL-32905/1419016700/?ats=successfactors",
@@ -351960,7 +351960,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "ac060089-6968-4345-9dd1-0b0c579c9ba8",
         "title": "Systems/Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1794526792,
         "date_posted": 1794441600,
         "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821",
@@ -360309,7 +360309,7 @@
         "company_name": "Applied Research Associates",
         "id": "bef19ba6-9123-4bff-bece-00cc943cd954",
         "title": "Junior Software Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1795217581,
         "date_posted": 1795217533,
         "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=4a45b594-2e7f-4042-9976-8a3b808265ca",
@@ -364593,7 +364593,7 @@
         "company_name": "xAI",
         "id": "a1090125-5984-4a8a-9e90-a82f10f7491d",
         "title": "AI Tutor \u2013 Chinese",
-        "active": true,
+        "active": false,
         "date_updated": 1794440702,
         "date_posted": 1794440636,
         "url": "https://job-boards.greenhouse.io/xai/jobs/5090180007",
@@ -369066,6 +369066,68 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NVIDIA",
+        "id": "bd8218bc-d8fc-4228-9db2-0e017f743011",
+        "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+        "active": true,
+        "date_updated": 1796093871,
+        "date_posted": 1795996800,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+        "locations": [
+            "Remote in USA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Marvell",
+        "id": "c5a4ed14-cbb8-4d09-8009-7a66ec6a1400",
+        "title": "Software/Firmware Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1796093282,
+        "date_posted": 1795996800,
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Marvell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Meyer Distributing",
+        "id": "13259da7-f6c2-464e-8a37-950bc47ad4d3",
+        "title": "Junior Full Stack Developer",
+        "active": true,
+        "date_updated": 1796092381,
+        "date_posted": 1796092240,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Meyer-Distributing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
