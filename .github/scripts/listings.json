@@ -171168,7 +171168,7 @@
         "company_name": "Arlo Technologies",
         "id": "f2b46eae-3215-4cf6-a9a3-5cf2af55fae5",
         "title": "Hardware Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1785332341,
         "date_posted": 1780012800,
         "url": "https://arlo.wd12.myworkdayjobs.com/External_Careers/job/Carlsbad-CA/Hardware-Engineer_JR100358",
@@ -292050,7 +292050,7 @@
         "company_name": "Microsoft",
         "id": "b4e7a187-9537-4e72-8b27-c8d54faf0118",
         "title": "Software Engineering - Commercial Engineering & AI - Ceai",
-        "active": false,
+        "active": true,
         "date_updated": 1791108236,
         "date_posted": 1789425238,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556914839",
@@ -298406,7 +298406,7 @@
         "company_name": "impact.com",
         "id": "b28c693d-dc9a-4021-9f62-fd2020e5f18f",
         "title": "Associate Product Manager - Contracting/Action Processing",
-        "active": false,
+        "active": true,
         "date_updated": 1791324541,
         "date_posted": 1791324402,
         "url": "https://job-boards.greenhouse.io/impact/jobs/8871230002",
@@ -310358,7 +310358,7 @@
         "company_name": "Goldman Sachs",
         "id": "61b65123-f2ca-4671-894e-b9ad4f79013c",
         "title": "Asset & Wealth Management - Multiple Teams",
-        "active": false,
+        "active": true,
         "date_updated": 1792103221,
         "date_posted": 1792102654,
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/186421",
@@ -329375,24 +329375,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Within",
-        "id": "e47bf085-c0e2-4a78-9f45-f4e09752f5f9",
-        "title": "AI Frontend Engineer",
-        "active": true,
-        "date_updated": 1793167742,
-        "date_posted": 1775433600,
-        "url": "https://jobs.ashbyhq.com/within.ai/fc094114-4d6e-4bf5-977f-c5b37d7e33e1/application?embed=true",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Within-Ai",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Boeing",
         "id": "2ab1121c-3c48-4d77-a953-91550eb41c3c",
         "title": "Entry-Level Software Engineer",
@@ -338180,7 +338162,7 @@
         "company_name": "Draper",
         "id": "aa4ccb0b-1b6c-46f1-a0ac-bb75c4298b6d",
         "title": "System Integration and Test Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1793662414,
         "date_posted": 1793577600,
         "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Integration-and-Test-Engineer_JR003104",
@@ -341772,7 +341754,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "df205fc7-2157-4a1a-9eca-2a3688e11b2a",
         "title": "Entry Level Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793868841,
         "date_posted": 1792454400,
         "url": "https://careers-gdms.icims.com/jobs/75608/job?mobile=true&needsRedirect=false",
@@ -364178,7 +364160,7 @@
         "company_name": "Ameren",
         "id": "b2b33833-35be-4be9-bfdf-ca8c663b18e3",
         "title": "Data Analyst - Business Analytics",
-        "active": false,
+        "active": true,
         "date_updated": 1795664701,
         "date_posted": 1795564800,
         "url": "https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Data-Analyst---Missouri-Business-Analytics-_034518",
@@ -366245,7 +366227,7 @@
         "company_name": "Generac",
         "id": "4e5ec8a6-9bca-4247-8e24-b6b98cd48d51",
         "title": "Associate Product Manager",
-        "active": false,
+        "active": true,
         "date_updated": 1795827972,
         "date_posted": 1795046400,
         "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Sussex-WI---USA/Associate-Product-Manager_JR18376",
@@ -370206,6 +370188,375 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Resultant",
+        "id": "99312d72-e6a8-48e6-945a-007e91e2cd37",
+        "title": "Junior Data Engineer - Databricks",
+        "active": true,
+        "date_updated": 1796169427,
+        "date_posted": 1796156858,
+        "url": "https://jobs.smartrecruiters.com/Resultant/744000164646320",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Resultant",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "S&P Global",
+        "id": "3ac0f242-1a70-4682-a859-ea80773f772d",
+        "title": "OTC Derivatives Analyst",
+        "active": true,
+        "date_updated": 1796169242,
+        "date_posted": 1791244800,
+        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Toronto-CAN/OTC-Derivatives-Analyst_331925-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/SP-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Beamery",
+        "id": "24548b28-12f5-40b4-835b-33620773536d",
+        "title": "Data Scientist",
+        "active": true,
+        "date_updated": 1796169242,
+        "date_posted": 1796083200,
+        "url": "https://jobs.ashbyhq.com/beamery/5ce07b84-9eff-40a1-98c9-19bec35dd95e/application?embed=true",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Beamery",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intuitive Research and Technology Corporation",
+        "id": "c8c50165-d35f-4602-80f2-503f352ecf92",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1796169064,
+        "date_posted": 1796083200,
+        "url": "https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuitive-Research-And-Technology-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Citi",
+        "id": "984b817e-b27f-4390-bc71-76ec217304aa",
+        "title": "Product Manager - Responsible AI",
+        "active": true,
+        "date_updated": 1796169064,
+        "date_posted": 1796083200,
+        "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Product-Manager--Responsible-AI_261011134",
+        "locations": [
+            "Irving, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Citigroup",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "PowerSchool Group",
+        "id": "d062290a-e9c2-4f17-86d9-cb19e959476e",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796168882,
+        "date_posted": 1796083200,
+        "url": "https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Plano, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/PowerSchool-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Vertiv",
+        "id": "4d6821e6-f1e3-4c60-9a99-216ec978a295",
+        "title": "Sales Data Science & AI Enablement Analyst",
+        "active": true,
+        "date_updated": 1796168882,
+        "date_posted": 1796168722,
+        "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284970",
+        "locations": [
+            "Westerville, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Vertiv",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "FullStory",
+        "id": "d126c677-6bdb-4285-aaf3-901a7dec35e7",
+        "title": "Data Engineer",
+        "active": true,
+        "date_updated": 1796168708,
+        "date_posted": 1796083200,
+        "url": "https://jobs.ashbyhq.com/fullstory/90e5e445-c726-4a0a-95eb-6787ca809ce0/application?embed=true",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/FullStory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rolls-Royce",
+        "id": "036c9a8a-3088-4aec-8309-89e16965cebc",
+        "title": "Test and Measurement Software Engineer",
+        "active": true,
+        "date_updated": 1796168708,
+        "date_posted": 1796083200,
+        "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Indianapolis/Test-and-Measurement-Software-Engineer_JR6163350",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Rolls-Royce",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD",
+            "JD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Walmart",
+        "id": "e8431963-ac88-448e-bbf2-58f3530dbbd4",
+        "title": "Senior Data Analyst",
+        "active": true,
+        "date_updated": 1796168587,
+        "date_posted": 1796083200,
+        "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Maverick-Building-AR-Bentonville-Home-Office/Senior--Data-Analyst_R-2706683",
+        "locations": [
+            "Bentonville, AR"
+        ],
+        "company_url": "https://simplify.jobs/c/Walmart",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Fidelity National Information Services",
+        "id": "767220be-24ed-405b-8e32-d10963671dc7",
+        "title": "Analyst 1 \u2013 Client Services",
+        "active": true,
+        "date_updated": 1796168405,
+        "date_posted": 1796083200,
+        "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-CMH-ONE-RIVERFRONT/Analyst-I--Client-Services_JR0310641",
+        "locations": [
+            "Georgia"
+        ],
+        "company_url": "https://simplify.jobs/c/Fidelity-National-Information-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of Miami",
+        "id": "c72986f8-81bc-41a1-b876-a1fc23102146",
+        "title": "Medical Intelligence Analyst 1",
+        "active": true,
+        "date_updated": 1796168403,
+        "date_posted": 1796083200,
+        "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Medical-Intelligence-Analyst-I_R100103704",
+        "locations": [
+            "Miami, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Miami",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Verkada",
+        "id": "fc06ed0b-a996-451e-9d6c-887960b7e1c7",
+        "title": "Embedded Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1796168197,
+        "date_posted": 1796148256,
+        "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Verkada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Pfizer",
+        "id": "6a06c74b-b7f7-46f4-b5ef-c11389c4d855",
+        "title": "Data Science Associate - Global Commercial Analytics",
+        "active": true,
+        "date_updated": 1796168161,
+        "date_posted": 1796083200,
+        "url": "https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Pfizer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "36762815-f10a-4ac9-bcec-d51eea0cdf94",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796168161,
+        "date_posted": 1796083200,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077484",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Scout AI",
+        "id": "469edce5-b7e8-4d3c-87d9-cd86cb5977c2",
+        "title": "Software Engineer New Grad - Agent Harnessing",
+        "active": true,
+        "date_updated": 1796168189,
+        "date_posted": 1796083200,
+        "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Scout-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Federal Reserve System",
+        "id": "9c9c24c2-1b00-46c6-8081-7ba3143e8f09",
+        "title": "Associate Data and Information Specialist",
+        "active": true,
+        "date_updated": 1796168016,
+        "date_posted": 1796083200,
+        "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/Associate-Data-and-Information-Specialist_R-0000034216-1",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Federal-Reserve-System",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Transamerica",
+        "id": "4f1b9c06-0457-42ec-82c1-caff52aa8226",
+        "title": "Software Engineer - AI Assisted Engineering",
+        "active": true,
+        "date_updated": 1796167810,
+        "date_posted": 1796083200,
+        "url": "https://transamerica.wd5.myworkdayjobs.com/US/job/Denver-Colorado/Software-Engineer---AI-Assisted-Engineering_R20063381",
+        "locations": [
+            "Philadelphia, PA",
+            "Denver, CO",
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Transamerica",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
