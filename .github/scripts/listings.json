@@ -322820,7 +322820,7 @@
         "company_name": "Zurich Insurance",
         "id": "9d24638b-f231-499f-8fe9-a3fab5242bd1",
         "title": "Machine Learning Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1792774263,
         "date_posted": 1792536005,
         "url": "https://www.careers.zurich.com/job/Waterloo-Machine-Learning-Engineer-ON/1375404257/?ats=successfactors",
@@ -329049,7 +329049,7 @@
         "company_name": "Fiserv",
         "id": "ef389837-a436-4e61-ad27-7f8a5a2e414f",
         "title": "Android Application Framework Developer - Device Engineering",
-        "active": false,
+        "active": true,
         "date_updated": 1793190062,
         "date_posted": 1791849600,
         "url": "https://fiserv.wd5.myworkdayjobs.com/ext/job/Sunnyvale-California/Android-AOSP-Device-Software-Engineer_R-10403880",
@@ -331884,7 +331884,7 @@
         "company_name": "BarkleyOKRP",
         "id": "98265b8a-b1d8-4e72-8fb3-ea7d40f6341c",
         "title": "Analyst \u2013 Reporting",
-        "active": true,
+        "active": false,
         "date_updated": 1793285102,
         "date_posted": 1788798937,
         "url": "https://job-boards.greenhouse.io/barkleyokrp/jobs/6184401004",
@@ -358060,7 +358060,7 @@
         "company_name": "Honeywell Aerospace",
         "id": "f0885220-6817-4024-8e1b-6c94e820f385",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795159883,
         "date_posted": 1795159688,
         "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99125642",
@@ -367232,7 +367232,7 @@
         "company_name": "Third Bridge Group",
         "id": "9c824eef-2746-4843-b787-2ab255baba5c",
         "title": "Associate/Junior Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796051485,
         "date_posted": 1796042105,
         "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5054904101?gh_jid=5054904101",
@@ -368554,7 +368554,7 @@
         "company_name": "UMB",
         "id": "e703d9b9-a3de-4b3b-a0b2-f8bf811c4cf9",
         "title": "Fraud Data Strategy Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796109124,
         "date_posted": 1795996800,
         "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760",
@@ -370568,6 +370568,107 @@
             "NYC"
         ],
         "company_url": "https://simplify.jobs/c/Citigroup",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Riverside Research",
+        "id": "b1a19e54-e96c-4e29-95ee-dc7e81fe9592",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1796227042,
+        "date_posted": 1796169600,
+        "url": "https://careers-riversideresearch.icims.com/jobs/4727/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Beavercreek, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Riverside-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amentum",
+        "id": "fa3e87bf-7592-4f04-87e1-a5571d846540",
+        "title": "Electrical Component Test Lab Technician",
+        "active": true,
+        "date_updated": 1796226662,
+        "date_posted": 1796169600,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Electrical-Component-Test-Lab-Technician_R0176601-1",
+        "locations": [
+            "Crane, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "4ae35b24-2f67-4222-bf16-857111aa6e61",
+        "title": "Software Engineer Entry Level",
+        "active": true,
+        "date_updated": 1796226688,
+        "date_posted": 1796169600,
+        "url": "https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Gruve",
+        "id": "c0be07df-e6cd-4ab4-a518-fafa0fc71025",
+        "title": "AI Vibe Coder",
+        "active": true,
+        "date_updated": 1796225596,
+        "date_posted": 1796224272,
+        "url": "https://gruve.ai/careers/?gh_jid=5496454008",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Gruve",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Parsons",
+        "id": "816c2d4b-4db1-473f-8d8a-daf8f22e13aa",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1796225596,
+        "date_posted": 1796169600,
+        "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210",
+        "locations": [
+            "Fort Meade, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Parsons",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
