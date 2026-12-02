@@ -126052,7 +126052,7 @@
         "company_name": "Veeva Systems",
         "id": "764bcca1-f24d-47b6-9d87-721c572c58dc",
         "title": "Associate Product Manager - Network MDM",
-        "active": true,
+        "active": false,
         "date_updated": 1783417321,
         "date_posted": 1779919615,
         "url": "https://jobs.lever.co/veeva/f93df5c6-7b1f-4aa5-9f16-96a904302c3b/apply",
@@ -153348,7 +153348,7 @@
         "company_name": "L3Harris Technologies",
         "id": "b22c5f54-5cdc-437a-8dbc-1fcd052c0318",
         "title": "Software Engineering Associate",
-        "active": false,
+        "active": true,
         "date_updated": 1784672500,
         "date_posted": 1784613879,
         "url": "https://jobs.l3harris.com/job/Melbourne-Associate,-Software-Engineering-FL-32904/1410865700/?ats=successfactors",
@@ -315942,7 +315942,7 @@
         "company_name": "Brain Co.",
         "id": "a012a300-cb95-495b-9875-a2f2d0a8a1f0",
         "title": "Machine Learning Engineer New Grad",
-        "active": false,
+        "active": true,
         "date_updated": 1792545156,
         "date_posted": 1792544959,
         "url": "https://jobs.ashbyhq.com/brainco/4c9f8f00-0caf-4927-80da-02a3e53cb0cd/application?embed=true",
@@ -354910,7 +354910,7 @@
         "company_name": "Barracuda Networks",
         "id": "89e5e67c-49e5-443f-b6a4-fc60ce1120e1",
         "title": "Quality Assurance Technician 1",
-        "active": true,
+        "active": false,
         "date_updated": 1794883143,
         "date_posted": 1794883101,
         "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/oa3ZAfww?nl=1&nl=1&fr=false",
@@ -361679,7 +361679,7 @@
         "company_name": "Aon",
         "id": "773f9ad4-5385-43a7-9d8a-0d7589beeeab",
         "title": "Early Careers Health Analytics Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1795418306,
         "date_posted": 1795399080,
         "url": "https://jobs.aon.com/jobs/113794?icims=1&lang=en-us",
@@ -370701,6 +370701,69 @@
             "Lakeville, MN"
         ],
         "company_url": "https://simplify.jobs/c/Post-Holdings",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "d92ade5b-88f7-47df-9f1f-ba50026faa6b",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796178078,
+        "date_posted": 1796177903,
+        "url": "https://jobs.l3harris.com/job/Palm-Bay-Associate,-Software-Engineer-FL-32905/1455029600/?ats=successfactors",
+        "locations": [
+            "Palm Bay, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Johnson & Johnson",
+        "id": "310c51fa-201c-49ea-9d78-4fce390ca781",
+        "title": "Postdoctoral Scientist - Multimodal Representation Learning for Predictive Biology",
+        "active": true,
+        "date_updated": 1796177709,
+        "date_posted": 1796177639,
+        "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cambridge-Massachusetts-United-States-of-America/Postdoctoral-Scientist---Multimodal-Representation-Learning-for-Predictive-Biology_R-094412-2",
+        "locations": [
+            "Cambridge, MA",
+            "Spring House, PA",
+            "Madrid, Spain",
+            "Beerse, Belgium"
+        ],
+        "company_url": "https://simplify.jobs/c/Johnson-Johnson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Affirm",
+        "id": "8ff01746-c1e3-4a0d-9864-652fd913adc7",
+        "title": "Software Engineer 1 - Fullstack - Disputes Platform",
+        "active": true,
+        "date_updated": 1796177259,
+        "date_posted": 1796176413,
+        "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Affirm",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
