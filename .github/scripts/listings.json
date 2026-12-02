@@ -125663,7 +125663,7 @@
         "company_name": "Quantcast",
         "id": "2bff8dfb-25b3-496f-8102-aa8b7129f953",
         "title": "Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1783415702,
         "date_posted": 1783415417,
         "url": "https://jobs.ashbyhq.com/quantcast/9dff7e55-ebac-4af5-a57c-e3c9892fc5ee/application",
@@ -257445,7 +257445,7 @@
         "company_name": "Cadence Design Systems",
         "id": "744bd093-3680-4a50-a5b9-ded493ae37f6",
         "title": "Software Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1788491482,
         "date_posted": 1788393600,
         "url": "https://cadence.wd1.myworkdayjobs.com/University_Talent_NCG/job/SAN-JOSE/Software-Engineer---new-college-grad-Dec-2026-_R55738",
@@ -326416,7 +326416,7 @@
         "company_name": "Astranis",
         "id": "c52cc7c0-a4c3-4e69-9a96-3d56b8ddc27a",
         "title": "Software Defined Radio Hardware Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1793092501,
         "date_posted": 1790212088,
         "url": "https://job-boards.greenhouse.io/astranis/jobs/4715985006",
@@ -352869,7 +352869,7 @@
         "company_name": "H2O.ai",
         "id": "b2c16e55-dd3b-43dd-9b19-da69aff7bfb9",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794613325,
         "date_posted": 1794613148,
         "url": "https://h2oai.applytojob.com/apply/8EzSCyZJDw/Software-Engineer",
@@ -368874,7 +368874,7 @@
         "company_name": "By Light Professional IT Services",
         "id": "e9869a93-4834-4e91-b013-df86b06f299c",
         "title": "Test Engineer - Hardware",
-        "active": true,
+        "active": false,
         "date_updated": 1796110023,
         "date_posted": 1791504000,
         "url": "https://jobs-vincir.icims.com/jobs/11801/job?mobile=true&needsRedirect=false",
@@ -370756,5 +370756,43 @@
         "degrees": [
             "Associate's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rivet Industries",
+        "id": "a7b05a2a-e297-4f96-b0b4-86bf9b864570",
+        "title": "Software Engineer New Grad - XR Team",
+        "active": true,
+        "date_updated": 1796207971,
+        "date_posted": 1795910400,
+        "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rivet-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Mendix",
+        "id": "b8cadc1a-cb85-4ed0-ade2-88bb9969ffb7",
+        "title": "Enterprise AI Engineer - Americas - Intelligence Center X",
+        "active": true,
+        "date_updated": 1796207581,
+        "date_posted": 1792488317,
+        "url": "https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Mendix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
