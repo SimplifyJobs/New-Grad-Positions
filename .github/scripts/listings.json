@@ -297528,7 +297528,7 @@
         "company_name": "Accenture",
         "id": "e059f96a-4ae6-48b4-81ba-832e5ebb5247",
         "title": "Data & AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1791298261,
         "date_posted": 1791244800,
         "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bristol/Data---AI-Engineer_R00355282",
@@ -369093,7 +369093,7 @@
         "company_name": "Mass General Brigham",
         "id": "8a377377-f313-4957-9d56-7d10873f3c42",
         "title": "Data Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796139210,
         "date_posted": 1796083200,
         "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Data-Analyst-I_RQ4088077",
@@ -370512,6 +370512,67 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "M&T Bank",
+        "id": "39033a40-2d54-4236-9b13-4ebed43f43c2",
+        "title": "Technology Development Program - Enterprise Resilience Services",
+        "active": true,
+        "date_updated": 1796225091,
+        "date_posted": 1796169600,
+        "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Enterprise-Resilience-Services_R92529",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/M-And-T-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cotiviti",
+        "id": "55c81698-7c96-4416-a407-d50dd5bc93fb",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796224861,
+        "date_posted": 1796169600,
+        "url": "https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Cotiviti",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Citi",
+        "id": "6b207657-76ee-4a7b-aa19-553a773d7f58",
+        "title": "Global Strategy & Macro Group Analyst New Grad",
+        "active": true,
+        "date_updated": 1796224341,
+        "date_posted": 1796224323,
+        "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Client---Global-Strategy---Macro-Group--Full-Time-Analyst--New-York-City---US--2027_26985336",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Citigroup",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
