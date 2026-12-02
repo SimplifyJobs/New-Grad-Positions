@@ -223870,7 +223870,7 @@
         "company_name": "Micron Technology",
         "id": "158354ff-729f-4923-845b-d4f59eea424f",
         "title": "Design for Test Engineer New Grad - HBM",
-        "active": false,
+        "active": true,
         "date_updated": 1787352680,
         "date_posted": 1787270400,
         "url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Engineer---HBM-Design-for-Test--DFT-_JR109696",
@@ -370553,6 +370553,172 @@
             "Cedar Rapids, IA"
         ],
         "company_url": "https://simplify.jobs/c/Transamerica",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Amazon",
+        "id": "cff3ff4e-4715-480b-b754-520ffd3968d5",
+        "title": "Member of Technical Staff - Frontier AI & Robotics",
+        "active": true,
+        "date_updated": 1796169962,
+        "date_posted": 1796169856,
+        "url": "https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Cone Health",
+        "id": "ac8d0a22-724a-4cca-a602-2a2406d5db92",
+        "title": "Data Analyst - Heartcare",
+        "active": true,
+        "date_updated": 1796170005,
+        "date_posted": 1796169946,
+        "url": "https://careers.conehealth.com/us/en/job/JR157595",
+        "locations": [
+            "Greensboro, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Cone-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TD Bank",
+        "id": "f2f0bbe9-a064-49e6-8d3a-7a1b7e108cb1",
+        "title": "Data Strategy Enablement Analyst",
+        "active": true,
+        "date_updated": 1796169797,
+        "date_posted": 1796083200,
+        "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Montral-Qubec/Data-Strategy-Enablement-Analyst_R_1523922",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/TD-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Corsair",
+        "id": "e92e712b-2dc6-4c98-b814-bde6ace403b2",
+        "title": "Product Quality Tech - Computers & Computer Hardware",
+        "active": true,
+        "date_updated": 1796169618,
+        "date_posted": 1796169562,
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9010",
+        "locations": [
+            "Duluth, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Corsair",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Pfizer",
+        "id": "aae1bc48-365c-4b2f-a12b-a8fa91d540ee",
+        "title": "Data Science Associate - Global Commercial Analytics",
+        "active": true,
+        "date_updated": 1796169618,
+        "date_posted": 1796083200,
+        "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708-1",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Pfizer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NewsBreak",
+        "id": "30d421c1-f252-4d69-9998-3be162101161",
+        "title": "Data Infrastructure Engineer New Grad",
+        "active": true,
+        "date_updated": 1796169688,
+        "date_posted": 1796169190,
+        "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/NewsBreak",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ATA Engineering",
+        "id": "c5e70d7d-27e5-4a31-8461-7071143a1fad",
+        "title": "Engineering Software Programmer",
+        "active": true,
+        "date_updated": 1796169618,
+        "date_posted": 1796169449,
+        "url": "https://ataengineering.applytojob.com/apply/EvvzVh9qKF/Engineering-Software-Programmer",
+        "locations": [
+            "Lakewood, CO",
+            "Huntsville, AL",
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ATA-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Post Holdings",
+        "id": "e0a54868-af9b-4c9c-aeea-8f6c4cc4e2b0",
+        "title": "Business Intelligence Analyst",
+        "active": true,
+        "date_updated": 1796169618,
+        "date_posted": 1796148360,
+        "url": "https://jobs.postholdings.com/jobs/34729?icims=1&lang=en-us",
+        "locations": [
+            "Lakeville, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Post-Holdings",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
