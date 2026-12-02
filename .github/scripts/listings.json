@@ -1,325 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "4a32a61a-a044-4951-a2de-2f89fc440c6c",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484463,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056290",
-        "locations": [
-            "Leeds, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "fe931891-fc8d-488d-8b1b-d89b2d83d9f6",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484453,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056277",
-        "locations": [
-            "Dartford District, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "NRG Energy",
-        "id": "f5e8a02d-5299-495c-b90a-36aa5482ef1e",
-        "title": "Graduate Rotational Analyst - Business Sales and Power Trading",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484471,
-        "url": "https://careers.nrgenergy.com/nrg/job/Houston-Graduate-Rotational-Analyst-Business-Sales-and-Power-Trading-TX-77010/1379656800/?ats=successfactors",
-        "locations": [
-            "Houston, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/NRG-Energy",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "UT Southwestern Medical Center",
-        "id": "ad3dc613-30ab-487d-9e28-1d771f14e62e",
-        "title": "Data Scientist 1 - School Public Health",
-        "active": false,
-        "date_updated": 1775485876,
-        "date_posted": 1775484606,
-        "url": "https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=935979",
-        "locations": [
-            "Dallas, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/UT-Southwestern-Medical-Center",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "abc6198f-cd0b-4487-8544-b9d3d9cae5f4",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484453,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056315",
-        "locations": [
-            "Cambridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "94eaed29-2b9d-43ae-beff-b11d53e29fb7",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484453,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056314",
-        "locations": [
-            "Manchester, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "8cada4eb-aa75-46ca-9569-27eeaef71879",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484455,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056292",
-        "locations": [
-            "Leeds, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "72100abf-cf3e-4227-9bb7-92e6e55d23c9",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484454,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056303",
-        "locations": [
-            "United Kingdom"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Pennsylvania State University",
-        "id": "5355a9a6-812f-4219-8124-c7cdf97e6907",
-        "title": "Full Stack Software Developer",
-        "active": false,
-        "date_updated": 1775485916,
-        "date_posted": 1775484546,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Full-Stack-Software-Developer_REQ_0000076455-2",
-        "locations": [
-            "State College, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "1229199d-2e69-4a38-9f8a-893fa8804aad",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484452,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056295",
-        "locations": [
-            "Leeds, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Viridien",
-        "id": "78f1914c-bbbb-430e-b2b3-5607e1d9a024",
-        "title": "Seismic Imaging Analyst",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484551,
-        "url": "https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Seismic-Imaging-Analyst_JR101220-2",
-        "locations": [
-            "Houston, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Viridien",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "17bb2efd-98de-4f85-b705-66bedbf7605f",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484453,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056317",
-        "locations": [
-            "United Kingdom"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Raymond James Financial",
-        "id": "c358f3f1-1ca6-4b3d-a4dc-51f29ef50d9d",
-        "title": "Senior Operations Support Associate - Mutual Fund Trading Dept",
-        "active": false,
-        "date_updated": 1775485830,
-        "date_posted": 1775484443,
-        "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Southfield-Michigan---United-States/Sr-Operations-Support-Associate--Mutual-Fund-Trading-Dept_R-0010437",
-        "locations": [
-            "Southfield, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/Raymond-James-Financial",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "909fe32f-0346-4716-881f-2c755b3a2204",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484454,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056306",
-        "locations": [
-            "Dartford District, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "8fc493ac-0d45-474b-94cf-a96af5ff874d",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484453,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056297",
-        "locations": [
-            "United Kingdom"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Mirage",
-        "id": "7d404833-230f-4eab-b649-0378393e02e3",
-        "title": "Software Engineer \u2013 Early Career",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484610,
-        "url": "https://jobs.ashbyhq.com/mirage/ff388d40-ab91-4383-977b-4caa18e85160/application",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Mirage",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "42b861bd-eba9-4597-9f96-45ddcaf3f0ee",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775485441,
-        "date_posted": 1775484453,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056272",
-        "locations": [
-            "Dartford District, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Micron Technology",
         "id": "6b7462f2-1e74-4922-b021-d307a0165127",
@@ -1406,28 +1087,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Handshake",
-        "id": "594e3770-fcd1-4bc5-ac62-ed97804b6051",
-        "title": "Machine Learning Engineer 1",
-        "active": false,
-        "date_updated": 1775555061,
-        "date_posted": 1775484598,
-        "url": "https://jobs.ashbyhq.com/handshake/dd1fd4fc-6f6d-4a3d-8c54-dd91ed48dd70/application",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Handshake",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
     },
     {
         "source": "Simplify",
@@ -275370,7 +275029,7 @@
         "company_name": "Quantum",
         "id": "8f661c59-262d-4efa-a0f0-fa1477eeb966",
         "title": "Graduate Business Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1789637583,
         "date_posted": 1789637428,
         "url": "https://jobs.ashbyhq.com/quantum/75dae293-00ca-4cb4-a546-680d78d3b022/application?embed=true",
@@ -353960,7 +353619,7 @@
         "company_name": "Edwards Health Care Services",
         "id": "64a7d794-0649-4452-b5a6-a8339cd35893",
         "title": "Programmer Analyst 3",
-        "active": true,
+        "active": false,
         "date_updated": 1794814578,
         "date_posted": 1793738172,
         "url": "https://gemcorehealth.recruitee.com/o/programmer-analyst-iii-hybridonsite-position",
@@ -356716,7 +356375,7 @@
         "company_name": "Ocado Group",
         "id": "62d93e6f-71a3-48d6-b3e2-5ac426543920",
         "title": "Hardware Engineering Graduate - Robotics & Automation",
-        "active": true,
+        "active": false,
         "date_updated": 1794999819,
         "date_posted": 1794992954,
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5036245101&gh_jid=5036245101",
@@ -368084,7 +367743,7 @@
         "company_name": "Frontier Economics",
         "id": "7bdf2b05-35ba-4646-b668-39999d052325",
         "title": "Junior Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1796082917,
         "date_posted": 1795996800,
         "url": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/XMLNAME-2027-Junior-Data-Scientist---London_JR10258",
