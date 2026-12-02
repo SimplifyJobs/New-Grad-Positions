@@ -1,170 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Uber",
-        "id": "679879b8-462e-4810-b391-25b5e93ef7e7",
-        "title": "Graduate Software Engineer 1 - Mobile - Android",
-        "active": false,
-        "date_updated": 1775471324,
-        "date_posted": 1775466406,
-        "url": "https://university-uber.icims.com/jobs/158037/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Seattle, WA",
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Uber",
-        "id": "8893a6c1-4994-455f-b5af-d3d07d9b4f3c",
-        "title": "Graduate Software Engineer 1",
-        "active": false,
-        "date_updated": 1775471354,
-        "date_posted": 1775466404,
-        "url": "https://university-uber.icims.com/jobs/158009/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Invisible Technologies AI",
-        "id": "e7e01b06-d38f-4456-9d3d-5d178800dd9c",
-        "title": "English Language Specialist - Language Specialist - Freelance AI Trainer Project",
-        "active": false,
-        "date_updated": 1775471328,
-        "date_posted": 1775466734,
-        "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4832490101",
-        "locations": [
-            "Remote in UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Invisible-TechnologiesAI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Uber",
-        "id": "8c31e59b-3bb4-458e-af42-2509d858ffd0",
-        "title": "Graduate Software Engineer 1",
-        "active": false,
-        "date_updated": 1775471331,
-        "date_posted": 1775466404,
-        "url": "https://university-uber.icims.com/jobs/158014/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Amazon",
-        "id": "60fe0cd6-ae9a-46b5-9648-4bc577753ed3",
-        "title": "AI Data Associate - Artificial General Intelligence",
-        "active": false,
-        "date_updated": 1775470501,
-        "date_posted": 1775466187,
-        "url": "https://amazon.jobs/en/jobs/3190137/ai-data-associate-french-artificial-general-intelligence",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Amazon",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Uber",
-        "id": "750526d3-f783-4c66-8d9b-aa4e6d10e4de",
-        "title": "Graduate Software Engineer 1 - Mobile - iOS",
-        "active": false,
-        "date_updated": 1775471429,
-        "date_posted": 1775466409,
-        "url": "https://university-uber.icims.com/jobs/158011/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Amentum",
-        "id": "599f97cc-04c3-4877-aada-a1a6bbfdf8a6",
-        "title": "Systems Engineering Simulator - Integrated Studies Team Member - Software Developer",
-        "active": false,
-        "date_updated": 1775470501,
-        "date_posted": 1775466446,
-        "url": "https://jacobs.taleo.net/careersection/ex3/jobdetail.ftl?job=ADV000CLW",
-        "locations": [
-            "United States"
-        ],
-        "company_url": "https://simplify.jobs/c/Amentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Amazon",
-        "id": "88845f33-458d-453b-8be2-07d74ab1ec8a",
-        "title": "AI Data Associate - Portuguese - Artificial General Intelligence",
-        "active": false,
-        "date_updated": 1775472121,
-        "date_posted": 1775466189,
-        "url": "https://amazon.jobs/en/jobs/10378500/ai-data-associate-portuguese-artificial-general-intelligence",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Amazon",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "4a32a61a-a044-4951-a2de-2f89fc440c6c",
@@ -353012,7 +352848,7 @@
         "company_name": "H2O.ai",
         "id": "17655aa4-584e-4622-b4b0-8b989c753d72",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794613325,
         "date_posted": 1794613149,
         "url": "https://h2oai.applytojob.com/apply/QwA3SV58KB/Software-Engineer",
@@ -353054,7 +352890,7 @@
         "company_name": "H2O.ai",
         "id": "0d41ec5f-e4c9-4c01-bcd4-da2918bbbc8e",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794613325,
         "date_posted": 1794613148,
         "url": "https://h2oai.applytojob.com/apply/E5OHXf0U55/Software-Engineer",
@@ -364317,7 +364153,7 @@
         "company_name": "Toyota",
         "id": "0c96f624-8843-4aa7-818e-5d2f023f18fd",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795753261,
         "date_posted": 1795564800,
         "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Software-Engineer_10325070",
@@ -369214,7 +369050,7 @@
         "company_name": "By Light Professional IT Services",
         "id": "28c23990-5576-48b3-8c77-3248c60c758b",
         "title": "Test Engineer - Hardware",
-        "active": true,
+        "active": false,
         "date_updated": 1796117053,
         "date_posted": 1793864538,
         "url": "https://jobs-bylight.icims.com/jobs/11801/job?mobile=true&needsRedirect=false",
@@ -370899,6 +370735,26 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Garmin",
+        "id": "041edcf7-e73c-47c8-b5e3-7a232fb1367f",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1796202541,
+        "date_posted": 1795193400,
+        "url": "https://careers.garmin.com/jobs/22586?icims=1&lang=en-us",
+        "locations": [
+            "Olathe, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Garmin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
         ]
     }
 ]
