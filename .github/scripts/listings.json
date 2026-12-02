@@ -370834,5 +370834,25 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ollama",
+        "id": "fd73ec70-fa63-48f7-a53b-5a109caf7582",
+        "title": "Software Engineer - Customer Success",
+        "active": true,
+        "date_updated": 1796211005,
+        "date_posted": 1789636876,
+        "url": "https://jobs.ashbyhq.com/ollama/ccc3a04f-e173-41e3-9d31-29789ece0c68/application?embed=true",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Ollama",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
