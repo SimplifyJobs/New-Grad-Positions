@@ -370789,5 +370789,116 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "8e0d5348-1daa-4067-bb02-d5f4da33e06a",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796198049,
+        "date_posted": 1796197963,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SpaceX",
+        "id": "bb6c04ed-c749-4feb-bf74-91a22ec3c3a1",
+        "title": "AI Tutor",
+        "active": true,
+        "date_updated": 1796197897,
+        "date_posted": 1796190662,
+        "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002",
+        "locations": [
+            "Remote in USA",
+            "Remote in UK",
+            "Remote in Australia",
+            "Remote in Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SpaceX",
+        "id": "a7a8e5e9-179b-4bd7-9f99-c9cbac907ece",
+        "title": "AI Tutor \u2013 Math",
+        "active": true,
+        "date_updated": 1796197861,
+        "date_posted": 1796191082,
+        "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002",
+        "locations": [
+            "Remote in India",
+            "Remote in USA",
+            "Remote in UK",
+            "Remote in Australia",
+            "Remote in Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Emerson Electric",
+        "id": "4f4da8e1-5a8f-471d-a330-b79488dcccad",
+        "title": "Firmware Engineer",
+        "active": true,
+        "date_updated": 1796196961,
+        "date_posted": 1796196896,
+        "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014383",
+        "locations": [
+            "Shakopee, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Emerson-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NVIDIA",
+        "id": "3e625a79-20e6-43f4-82af-a18f807f2dcb",
+        "title": "Verification and Validation Engineer",
+        "active": true,
+        "date_updated": 1796196627,
+        "date_posted": 1796083200,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
