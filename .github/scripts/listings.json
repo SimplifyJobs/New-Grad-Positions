@@ -143479,7 +143479,7 @@
         "company_name": "Nidec",
         "id": "336ac40e-a929-4b32-a181-9ae9e271cc4e",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1784326753,
         "date_posted": 1784246400,
         "url": "https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMissouriSt-Louis---WPE-MO/Software-Engineer-I_R0016664",
@@ -284266,7 +284266,7 @@
         "company_name": "SpaceX",
         "id": "23dfd8e4-f91c-43b3-87fc-4ea57c85e129",
         "title": "Software Engineer New Grad - Software - Starfall",
-        "active": true,
+        "active": false,
         "date_updated": 1790645435,
         "date_posted": 1790645193,
         "url": "https://boards.greenhouse.io/spacex/jobs/8854394002",
@@ -324121,7 +324121,7 @@
         "company_name": "Carvana",
         "id": "2d745317-fa1f-439d-8164-15f67400c02b",
         "title": "Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1792803836,
         "date_posted": 1792803736,
         "url": "https://www.carvana.com/careers/apply?gh_jid=7543098",
@@ -344028,7 +344028,7 @@
         "company_name": "Capgemini",
         "id": "34dac878-8890-4141-8a51-4f3b76dc7bee",
         "title": "Associate Application Consultant",
-        "active": true,
+        "active": false,
         "date_updated": 1794008463,
         "date_posted": 1794008328,
         "url": "https://careers.capgemini.com/job/Berwyn,-PA-Campus-C&CA-Associate-Application-Consultant-PA/1455309233/?ats=successfactors",
@@ -351639,7 +351639,7 @@
         "company_name": "Empowerly",
         "id": "48575bc5-b3c7-42b6-b136-7df9d7bd0791",
         "title": "Full Stack Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794555630,
         "date_posted": 1794555523,
         "url": "https://ats.rippling.com/empowerly/jobs/bf9b3e41-e94a-409e-8dc6-620f2cc0171b",
@@ -352126,7 +352126,7 @@
         "company_name": "Cambridge Mobile Telematics",
         "id": "4dc93ea5-f9ac-40cb-af35-d168b68a2f4e",
         "title": "Software Engineer 1, Cloud",
-        "active": true,
+        "active": false,
         "date_updated": 1794611585,
         "date_posted": 1794589884,
         "url": "https://job-boards.greenhouse.io/cmt/jobs/8385978",
@@ -364893,7 +364893,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "3cb57587-6165-46e6-a74b-7f7c4db8c584",
         "title": "Embedded Software Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1795826342,
         "date_posted": 1795305600,
         "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679",
@@ -364954,7 +364954,7 @@
         "company_name": "ICF International",
         "id": "4420e94c-e4bd-4f4a-a149-8a281e1fd009",
         "title": "GIS Analyst Entry Level",
-        "active": true,
+        "active": false,
         "date_updated": 1795826078,
         "date_posted": 1795046400,
         "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Austin-TX-TX18/GIS-Analyst--Entry-Level--Hybrid---Austin-_R2603901",
@@ -370734,5 +370734,48 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "DataVisor",
+        "id": "62b6b873-068e-44b6-921e-9dd33d5125e1",
+        "title": "Data Scientist Entry Level - LLMs for Fraud Detection",
+        "active": true,
+        "date_updated": 1796247667,
+        "date_posted": 1796244705,
+        "url": "https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/DataVisor",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Diversified Services Network",
+        "id": "d4fc479d-429a-43f5-9b4f-368648f3dcf8",
+        "title": "Generative AI Engineer",
+        "active": true,
+        "date_updated": 1796247546,
+        "date_posted": 1796244098,
+        "url": "https://apply.workable.com/dsn/j/3DCC791FCE/apply",
+        "locations": [
+            "Chillicothe, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Diversified-Services-Network",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "Associate's"
+        ]
     }
 ]
