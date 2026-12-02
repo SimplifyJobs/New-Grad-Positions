@@ -292706,7 +292706,7 @@
         "company_name": "Panasonic Holdings",
         "id": "e1cd4fc3-d728-405c-a0f7-58d0fe6e36f8",
         "title": "Software Engineer - Full Stack",
-        "active": true,
+        "active": false,
         "date_updated": 1791109441,
         "date_posted": 1785575119,
         "url": "https://careers.na.panasonic.com/jobs/49874?icims=1",
@@ -308218,7 +308218,7 @@
         "company_name": "Collectors",
         "id": "ef913f60-7fb2-4a28-90b3-2aeb1155097e",
         "title": "Data Annotation Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1791959586,
         "date_posted": 1791849600,
         "url": "https://collectorsuniverse.wd1.myworkdayjobs.com/collectors/job/Santa-Ana-CA/Data-Annotation-Specialist--PSA_JR107013",
@@ -362398,7 +362398,7 @@
         "company_name": "European Tour Group",
         "id": "dfcc5ea8-76c9-4959-80a2-ddf7f9807586",
         "title": "Partnerships Insights Executive",
-        "active": true,
+        "active": false,
         "date_updated": 1795477682,
         "date_posted": 1794960000,
         "url": "https://europeantour.wd3.myworkdayjobs.com/europeantour/job/GBR-Wentworth-Office/Partnerships-Insights-Executive_JR-816",
@@ -370808,6 +370808,27 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "ecdb2abc-72be-4afd-ad58-cf5d9596cf5c",
+        "title": "Software Engineer - Software Engineering",
+        "active": true,
+        "date_updated": 1796180797,
+        "date_posted": 1796180614,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722449905",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
