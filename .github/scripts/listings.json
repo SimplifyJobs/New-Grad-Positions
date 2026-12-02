@@ -258051,7 +258051,7 @@
         "company_name": "Westinghouse Electric Company",
         "id": "525b14e3-dbd2-4712-af62-63511a8dc9d5",
         "title": "Nuclear Analysis Technician C / Civil Engineering Technicians",
-        "active": true,
+        "active": false,
         "date_updated": 1788499081,
         "date_posted": 1778922277,
         "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Nuclear-Analysis-Tech-C-Civil-Engineering-Techs-NC/1328985200/?ats=successfactors",
@@ -370768,5 +370768,26 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SpaceX",
+        "id": "a52e6679-e22f-450d-842a-134d6b0ca05d",
+        "title": "AI Tutor - Oromo",
+        "active": true,
+        "date_updated": 1796195389,
+        "date_posted": 1796189412,
+        "url": "https://boards.greenhouse.io/spacex/jobs/8946176002",
+        "locations": [
+            "Remote in USA",
+            "Remote in UK",
+            "Remote in Australia",
+            "Remote in Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
