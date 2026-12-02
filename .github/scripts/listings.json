@@ -343199,7 +343199,7 @@
         "company_name": "Charles Schwab",
         "id": "3894dc6f-4a40-46a7-a802-6df2df2be783",
         "title": "Associate Software Development & Engineering",
-        "active": false,
+        "active": true,
         "date_updated": 1793979037,
         "date_posted": 1793923200,
         "url": "https://career-schwab.icims.com/jobs/129593/job?mobile=true&needsRedirect=false",
@@ -370674,6 +370674,47 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SHI International",
+        "id": "47b68e8e-c224-44ed-b374-9b3eb8b952ad",
+        "title": "IDCS Build Specialist",
+        "active": true,
+        "date_updated": 1796227428,
+        "date_posted": 1796169600,
+        "url": "https://shi.wd12.myworkdayjobs.com/shicareers/job/Piscataway-NJ-USA/IDCS-Build-Specialist_JR4134",
+        "locations": [
+            "Piscataway, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/SHI-International",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Garmin",
+        "id": "c740cafc-135c-4638-b293-c5d3b36b7a61",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1796227213,
+        "date_posted": 1796225940,
+        "url": "https://careers.garmin.com/jobs/22576?icims=1&lang=en-us",
+        "locations": [
+            "Olathe, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Garmin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's",
+            "Bachelor's"
         ]
     }
 ]
