@@ -1,46 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Abbott",
-        "id": "bf2954ae-9537-4ee8-9894-97d9f1e3a399",
-        "title": "System Engineer 1",
-        "active": false,
-        "date_updated": 1775457008,
-        "date_posted": 1775455691,
-        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---California---Pleasanton/System-Engineer-I_31146545",
-        "locations": [
-            "Pleasanton, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Abbott",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "45ff5ec4-6f07-4ac9-b79b-b61864eabd6d",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1775456641,
-        "date_posted": 1775455632,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056258",
-        "locations": [
-            "Ashford District, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Uber",
         "id": "679879b8-462e-4810-b391-25b5e93ef7e7",
@@ -65707,28 +65667,6 @@
         "degrees": [
             "Master's",
             "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Sigma Computing",
-        "id": "f0c09f25-6461-4b5e-8bce-950aa917c086",
-        "title": "Software Engineer New Grad",
-        "active": true,
-        "date_updated": 1779862975,
-        "date_posted": 1775456189,
-        "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003",
-        "locations": [
-            "SF",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Sigma-Computing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -357578,7 +357516,7 @@
         "company_name": "E.ON Next",
         "id": "8894cd4e-a3f7-4c90-a0ae-9e561bec531d",
         "title": "Technical Development Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1795074306,
         "date_posted": 1794960000,
         "url": "https://eonnext.wd3.myworkdayjobs.com/EON_Next_Careers/job/Wednesbury-Depot/Technical-Development-Technician_JR104291-2",
