@@ -155418,7 +155418,7 @@
         "company_name": "NVIDIA",
         "id": "bcb96d36-65d0-4114-b61b-1a07e176a443",
         "title": "RTL Power Optimization Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1784686835,
         "date_posted": 1784592000,
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/RTL-Power-Optimization-Engineer---New-College-Grad-2026_JR2021841",
@@ -338455,7 +338455,7 @@
         "company_name": "Lloyds Bank",
         "id": "9b46a2b8-ed52-44d4-98c8-1869132cd397",
         "title": "Data & AI Apprentice",
-        "active": true,
+        "active": false,
         "date_updated": 1793706324,
         "date_posted": 1793664000,
         "url": "https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Leeds-Wellington-Place/Data---AI-Apprenticeship---Leeds_164878",
@@ -370764,6 +370764,46 @@
             "Remote in USA"
         ],
         "company_url": "https://simplify.jobs/c/Affirm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "ae7d83cb-7b82-4066-b422-ac5c2fde515e",
+        "title": "Systems Engineer 1 - Air Combat Test & Training",
+        "active": true,
+        "date_updated": 1796180246,
+        "date_posted": 1796083200,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineer-I---Air-Combat-Test---Training--ONSITE-_01892479",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ByteDance",
+        "id": "4c7913ef-eae2-41a0-99be-27f42e791a56",
+        "title": "Software Engineer Graduate - Infrastructure Distributed Storage",
+        "active": true,
+        "date_updated": 1796179146,
+        "date_posted": 1796179016,
+        "url": "https://jobs.bytedance.com/en/position/7714132455716948277/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
