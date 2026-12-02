@@ -370794,5 +370794,45 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "RTX",
+        "id": "951e1892-3924-4967-9aa6-17606da384fb",
+        "title": "Graduate Software Engineer",
+        "active": true,
+        "date_updated": 1796209579,
+        "date_posted": 1796169600,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Malvern-Worcestershire/Graduate-Software-Engineer_01889729",
+        "locations": [
+            "Malvern, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nooks",
+        "id": "cfd26574-5efc-4bbd-b6de-4bb2f99e75dd",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "date_updated": 1796209412,
+        "date_posted": 1793836800,
+        "url": "https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb/application?embed=true",
+        "locations": [
+            "Seattle, WA",
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Nooks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
