@@ -224282,7 +224282,7 @@
         "company_name": "Garmin",
         "id": "775ea63a-d9c1-4fc9-a001-25d679330b41",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1787608463,
         "date_posted": 1787608315,
         "url": "https://careers.garmin.com/jobs/19695?icims=1",
@@ -326904,7 +326904,7 @@
         "company_name": "Abbott",
         "id": "8407387d-20ee-459b-aba3-7ce70613492d",
         "title": "Associate Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1793149561,
         "date_posted": 1793059200,
         "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/Associate-Product-Manager_31165697-1",
@@ -364127,7 +364127,7 @@
         "company_name": "Applied Materials",
         "id": "88bd2ae1-e9c5-4a97-ba88-caa1b47e82a9",
         "title": "Software Engineer 2 New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1795828950,
         "date_posted": 1795478400,
         "url": "https://amat.wd1.myworkdayjobs.com/External/job/ChandlerAZ/Software-Engineer-II-New-College-Grad--Master-s--Chandler--AZ-_R2627909",
@@ -365831,7 +365831,7 @@
         "company_name": "Intel",
         "id": "816e0657-aabb-4a23-84f2-81c6f329f951",
         "title": "Foundry Device Infrastructure Development Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795839785,
         "date_posted": 1795564800,
         "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Intel-Foundry-Device-Infrastructure-Development-Engineer_JR0289598",
@@ -370420,7 +370420,7 @@
         "company_name": "Rady Children's Health",
         "id": "78353ce5-79e9-4f8a-a093-8bc399b3f30d",
         "title": "BI Data Analyst - Information Systems",
-        "active": true,
+        "active": false,
         "date_updated": 1796255282,
         "date_posted": 1796169600,
         "url": "https://rch.wd108.myworkdayjobs.com/Careers/job/Main-Campus---Orange/BI-Data-Analyst--Information-Systems_R-33822",
@@ -370770,6 +370770,66 @@
             "Huntsville, AL"
         ],
         "company_url": "https://simplify.jobs/c/Boeing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SpaceX",
+        "id": "8656f790-3742-42b3-ba00-76545c435400",
+        "title": "Software Engineer - Starlink Aviation",
+        "active": true,
+        "date_updated": 1796264462,
+        "date_posted": 1796260288,
+        "url": "https://boards.greenhouse.io/spacex/jobs/8968043002",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SpaceX",
+        "id": "5beed142-6aba-4bb3-9148-5a32514d4eb4",
+        "title": "Software Engineer - Starlink Enterprise Products",
+        "active": true,
+        "date_updated": 1796264462,
+        "date_posted": 1796260292,
+        "url": "https://boards.greenhouse.io/spacex/jobs/8968037002",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Monarch Quantum",
+        "id": "f2b2cde1-b298-41ff-9e65-1d49be171918",
+        "title": "Robotics Software Engineer",
+        "active": true,
+        "date_updated": 1796263573,
+        "date_posted": 1796263536,
+        "url": "https://apply.workable.com/monarch-quantum/j/A4277C493D/apply",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Monarch-Quantum",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
