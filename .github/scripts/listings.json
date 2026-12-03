@@ -310950,7 +310950,7 @@
         "company_name": "Expedia Group",
         "id": "22d264c1-a7cc-4340-a28d-c5cdad8ca6bd",
         "title": "Data Scientist 1 - Competitive Intelligence",
-        "active": false,
+        "active": true,
         "date_updated": 1792405143,
         "date_posted": 1792368000,
         "url": "https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Data-Scientist-I--Competitive-Intelligence_R-110175-1",
@@ -311221,7 +311221,7 @@
         "company_name": "Porsche",
         "id": "fb375314-d4b3-4782-ae9a-bfb535164144",
         "title": "Advisor \u2013 Business Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1792420381,
         "date_posted": 1792420240,
         "url": "https://apply.workable.com/porsche-retail-group/j/554165A1E9/apply",
@@ -363254,7 +363254,7 @@
         "company_name": "Northwestern Mutual",
         "id": "fd648041-8487-410e-92e0-0bd40514590b",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795826190,
         "date_posted": 1794960000,
         "url": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Software-Engineer-I_JR-46395-1",
@@ -370584,6 +370584,142 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "KSB",
+        "id": "fd7af9b8-7a66-4877-91c8-66b0efd8b418",
+        "title": "Digital Transformation Strategist",
+        "active": true,
+        "date_updated": 1796313253,
+        "date_posted": 1796256000,
+        "url": "https://ksb.wd3.myworkdayjobs.com/KSB_ExternalCareerSite/job/Grovetown-GA/Digital-Transformation-Startegist_JR_31401",
+        "locations": [
+            "Grovetown, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/KSB",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Medtronic",
+        "id": "24cfa7c4-b0c8-4f6a-97cb-b770c8fcc68e",
+        "title": "Data Annotator",
+        "active": true,
+        "date_updated": 1796313069,
+        "date_posted": 1796256000,
+        "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/London-London-United-Kingdom/Data-Annotator_R81394",
+        "locations": [
+            "Remote in UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Medtronic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Medtronic",
+        "id": "022aac3b-4b8d-45b2-a1eb-ff430047163e",
+        "title": "Data Annotator",
+        "active": true,
+        "date_updated": 1796312886,
+        "date_posted": 1796256000,
+        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/London-London-United-Kingdom/Data-Annotator_R81394-1",
+        "locations": [
+            "Remote in UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Medtronic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Anton Paar",
+        "id": "22512e07-285d-4405-b2a0-8a08385b5324",
+        "title": "Hardware Test Engineer",
+        "active": true,
+        "date_updated": 1796312886,
+        "date_posted": 1796309259,
+        "url": "https://jobs.smartrecruiters.com/AntonPaar1/744000165061080",
+        "locations": [
+            "Ashland, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Anton-Paar",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "4ec42602-67df-4158-a8a0-3f2e00d8e02f",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796312527,
+        "date_posted": 1796256000,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077485",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Select Medical",
+        "id": "c811d7ff-7c90-4b1c-9188-04267d2273a4",
+        "title": "Application Engineer 1",
+        "active": true,
+        "date_updated": 1796312183,
+        "date_posted": 1796256000,
+        "url": "https://jobs-selectmedicalcorp.icims.com/jobs/393484/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Mechanicsburg, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Select-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Zebra Technologies",
+        "id": "8aa7dd06-264b-484b-87c0-eb991d91ad60",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1796312209,
+        "date_posted": 1796256000,
+        "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Zebra-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
