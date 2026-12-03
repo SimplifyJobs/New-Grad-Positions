@@ -292791,7 +292791,7 @@
         "company_name": "ElevenLabs",
         "id": "32cdce62-6a21-42ca-84ec-34847bb88240",
         "title": "Forward Deployed Engineer - Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1791152281,
         "date_posted": 1791152117,
         "url": "https://jobs.ashbyhq.com/elevenlabs/2d0016e0-3cc2-4ec7-b164-bc2b83990fb6/application?embed=true",
@@ -296641,7 +296641,7 @@
         "company_name": "AeroVironment",
         "id": "1398d74c-5a13-49bd-a0e8-fd772d6bfdd4",
         "title": "Software Engineer - Embedded",
-        "active": true,
+        "active": false,
         "date_updated": 1791324541,
         "date_posted": 1791244800,
         "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineer--EMB---I_9055",
@@ -335372,7 +335372,7 @@
         "company_name": "THG Ingenuity",
         "id": "4e85d37b-ff0e-4de1-b619-cf8ea6ac1e74",
         "title": "Graduate / Junior Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1793633042,
         "date_posted": 1789391564,
         "url": "https://job-boards.eu.greenhouse.io/thgingenuity/jobs/4975587101",
@@ -370767,6 +370767,26 @@
         "degrees": [
             "Bachelor's",
             "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Groundswell",
+        "id": "1a4de84a-ada5-4b22-a5b9-b0884a60d8c7",
+        "title": "Technical Consultant Entry Level",
+        "active": true,
+        "date_updated": 1796290819,
+        "date_posted": 1791158400,
+        "url": "https://groundswell.wd12.myworkdayjobs.com/groundswell/job/McLean-VA/Technical-Consultant--Campus-Recruiting---Entry-Level-_JR101106",
+        "locations": [
+            "McLean, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Groundswell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
