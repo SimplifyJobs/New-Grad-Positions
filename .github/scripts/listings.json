@@ -370485,5 +370485,105 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hottinger Br\u00fcel & Kjaer",
+        "id": "4512d5e3-bf78-429e-9dd8-c87e45317f19",
+        "title": "Real-Time Software Engineer",
+        "active": true,
+        "date_updated": 1796311657,
+        "date_posted": 1796256000,
+        "url": "https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Pompano-Beach/RedHawk-Software-Engineer_19123",
+        "locations": [
+            "Pompano Beach, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/HBK",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Honeywell Aerospace",
+        "id": "4f13e3c5-88eb-496e-8d71-800f7f0053c7",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796311284,
+        "date_posted": 1796311097,
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130219",
+        "locations": [
+            "Tewkesbury, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Honeywell-Aerospace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "BCBST",
+        "id": "01d6f284-838b-4e6b-9d48-1049f46ba65b",
+        "title": "Associate Data Engineer 1",
+        "active": true,
+        "date_updated": 1796310959,
+        "date_posted": 1796256000,
+        "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/BCBST",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Booz Allen",
+        "id": "73c5a513-1062-4456-8664-4d0f14323ec9",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1796310740,
+        "date_posted": 1796256000,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/California-MD/Engineering-Technician_R0254667",
+        "locations": [
+            "California, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Parsons",
+        "id": "dd089ee3-a1d5-4c0f-9b14-80499c98b571",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1796310542,
+        "date_posted": 1796256000,
+        "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189257",
+        "locations": [
+            "Fort Meade, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Parsons",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
