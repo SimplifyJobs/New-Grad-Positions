@@ -290224,7 +290224,7 @@
         "company_name": "Microsoft",
         "id": "b4e7a187-9537-4e72-8b27-c8d54faf0118",
         "title": "Software Engineering - Commercial Engineering & AI - Ceai",
-        "active": true,
+        "active": false,
         "date_updated": 1791108236,
         "date_posted": 1789425238,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556914839",
@@ -357493,7 +357493,7 @@
         "company_name": "MDA Space",
         "id": "7e76fcb4-2d83-4047-93f1-2d6e8e648dd3",
         "title": "Junior Test Engineer - Digital",
-        "active": false,
+        "active": true,
         "date_updated": 1795217044,
         "date_posted": 1795216942,
         "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=77c61b78-cecd-4dc2-a80b-b08230ab91da",
@@ -362415,7 +362415,7 @@
         "company_name": "Framework",
         "id": "8b6ac4f4-1ce1-463c-aaab-1cb87af4798e",
         "title": "Senior Hardware Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1795688320,
         "date_posted": 1795532689,
         "url": "https://ats.rippling.com/framework/jobs/3902e646-7d7e-416b-bf96-3f231b65791d",
@@ -370783,6 +370783,66 @@
             "McLean, VA"
         ],
         "company_url": "https://simplify.jobs/c/Groundswell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "AECOM",
+        "id": "bb3fe220-cb19-46a2-8074-ec81b25c9f67",
+        "title": "Assistant Project Information Specialist",
+        "active": true,
+        "date_updated": 1796293623,
+        "date_posted": 1796289236,
+        "url": "https://jobs.smartrecruiters.com/AECOM2/744000164980573",
+        "locations": [
+            "Bristol, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/AECOM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "AECOM",
+        "id": "2b921c8d-5e0c-45b8-88c6-86837e0ca995",
+        "title": "Assistant Project Information Specialist",
+        "active": true,
+        "date_updated": 1796293623,
+        "date_posted": 1796289285,
+        "url": "https://jobs.smartrecruiters.com/AECOM2/744000164985004",
+        "locations": [
+            "Leeds, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/AECOM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "AECOM",
+        "id": "0cba1b6e-42ee-49c0-923d-3d0dc21a5f33",
+        "title": "Assistant Project Information Specialist",
+        "active": true,
+        "date_updated": 1796293623,
+        "date_posted": 1796289265,
+        "url": "https://jobs.smartrecruiters.com/AECOM2/744000164982974",
+        "locations": [
+            "Birmingham, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/AECOM",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
