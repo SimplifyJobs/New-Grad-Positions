@@ -80936,7 +80936,7 @@
         "company_name": "Axos Bank",
         "id": "998a54fe-92c3-4ebe-8776-219fd437d1a7",
         "title": "AI Automation Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1780622045,
         "date_posted": 1780621775,
         "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/JBATA---AI-Automation-Developer_JR4837",
@@ -353843,7 +353843,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "a7a6f270-cb5a-49a2-b84f-581a17205d38",
         "title": "Electronic Components Failure Analysis Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794913390,
         "date_posted": 1793577600,
         "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/Electronic-Components-Failure-Analysis-Engineer--AMTS-MTS-_R017092",
@@ -370830,6 +370830,26 @@
             "San Diego, CA"
         ],
         "company_url": "https://simplify.jobs/c/Monarch-Quantum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de",
+        "title": "Software Engineer - Red Team",
+        "active": true,
+        "date_updated": 1796265739,
+        "date_posted": 1796265600,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
