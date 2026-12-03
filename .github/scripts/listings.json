@@ -370742,5 +370742,25 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "neurohire.ai",
+        "id": "7d129901-669c-47f8-bef9-b772926f4811",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1796330162,
+        "date_posted": 1796325622,
+        "url": "https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Neurohire-Ai",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
     }
 ]
