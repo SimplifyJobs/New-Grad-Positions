@@ -1,96 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "73060319-ef4d-48d6-b5ef-fe3b6366d4d6",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775555821,
-        "date_posted": 1775552691,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056367",
-        "locations": [
-            "Edinburgh, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "971f7dc7-033f-423c-bb56-260378670612",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1775555821,
-        "date_posted": 1775552690,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056357",
-        "locations": [
-            "Oxford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "7c8cc608-637e-4a03-bf5a-826bbc6a17c4",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1775555821,
-        "date_posted": 1775552691,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056358",
-        "locations": [
-            "Oxford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "JP Morgan Chase",
-        "id": "51c17f2e-c111-4655-a8ce-8739142d53a7",
-        "title": "Data Management Associate - Markets Chief Data Office",
-        "active": false,
-        "date_updated": 1775555821,
-        "date_posted": 1775552807,
-        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210729896",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/JP-Morgan-Chase",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "44259f3e-4c25-498a-b65f-e1de11faabcd",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775555821,
-        "date_posted": 1775552691,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056359",
-        "locations": [
-            "Bristol, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Stryker",
         "id": "09f9e0dd-9f7b-4e94-a83f-7e1ab9d63374",
@@ -369572,7 +369482,7 @@
         "company_name": "Euromonitor",
         "id": "1e668ff1-0c75-4281-b243-8d4fa46c42d9",
         "title": "Freelance Market Researcher",
-        "active": true,
+        "active": false,
         "date_updated": 1796233239,
         "date_posted": 1796230431,
         "url": "https://apply.workable.com/euromonitor/j/BE2C1A4C98/apply",
@@ -370836,6 +370746,27 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cummins",
+        "id": "2d41eb04-6a76-42c3-be3c-304eab6195a3",
+        "title": "Instrumentation Engineering Technician - Technical",
+        "active": true,
+        "date_updated": 1796290025,
+        "date_posted": 1794612800,
+        "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441434",
+        "locations": [
+            "Columbus, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Cummins",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
         ]
     }
 ]
