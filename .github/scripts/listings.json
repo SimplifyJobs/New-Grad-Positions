@@ -352874,7 +352874,7 @@
         "company_name": "CrossCountry Consulting",
         "id": "240c8b54-b581-4a55-8ff5-c992035db71d",
         "title": "Junior Forward Deployed Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1794872032,
         "date_posted": 1794871977,
         "url": "https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe/apply",
@@ -363353,7 +363353,7 @@
         "company_name": "NCR Voyix",
         "id": "801a0fec-7d1e-45f3-a931-4662054b8039",
         "title": "Edge Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795827066,
         "date_posted": 1795392000,
         "url": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Edge-Software-Engineer_R0159213",
@@ -370883,6 +370883,24 @@
             "NYC"
         ],
         "company_url": "https://simplify.jobs/c/Success-Academy-Charter-School",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Computershare",
+        "id": "3ac54557-d559-44ee-b3df-0994a8c5f5ca",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796297223,
+        "date_posted": 1796297076,
+        "url": "https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13619",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Computershare",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
