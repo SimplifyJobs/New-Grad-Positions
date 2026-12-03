@@ -370752,5 +370752,70 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Scout AI",
+        "id": "9c413c23-bc2d-4dc4-8d58-3e4a42f4bd84",
+        "title": "Research Engineer - Simulation",
+        "active": true,
+        "date_updated": 1796284636,
+        "date_posted": 1796256000,
+        "url": "https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac/application?embed=true",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Scout-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Apple",
+        "id": "d92bed33-2868-41cd-a018-e3dd9215c93b",
+        "title": "Engineering Lab Technician",
+        "active": true,
+        "date_updated": 1796284262,
+        "date_posted": 1796284118,
+        "url": "https://jobs.apple.com/en-us/details/200697586",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SpaceX",
+        "id": "b1f05a26-62f8-493c-8cc4-8433602891be",
+        "title": "AI Tutor \u2013 Applied Math",
+        "active": true,
+        "date_updated": 1796283908,
+        "date_posted": 1796280802,
+        "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002",
+        "locations": [
+            "Remote in India",
+            "Remote in USA",
+            "Remote in UK",
+            "Remote in Australia",
+            "Remote in Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
