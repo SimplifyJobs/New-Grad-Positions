@@ -361838,7 +361838,7 @@
         "company_name": "Meta",
         "id": "142a2f4c-3de4-4789-b4df-46f7d23f7ad5",
         "title": "ASIC Engineer - Performance Architecture and Modeling",
-        "active": false,
+        "active": true,
         "date_updated": 1795574897,
         "date_posted": 1795574808,
         "url": "https://www.metacareers.com/jobs/1451659813754708",
@@ -370897,5 +370897,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Boeing",
+        "id": "cbe76b2a-b643-4191-a028-64074cff69be",
+        "title": "Entry-Level Electrical Engineer",
+        "active": true,
+        "date_updated": 1796256022,
+        "date_posted": 1796169600,
+        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Entry-Level-Electrical-Engineer_JR2026527967-1",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Boeing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
