@@ -368739,7 +368739,7 @@
         "company_name": "Amazon",
         "id": "cff3ff4e-4715-480b-b754-520ffd3968d5",
         "title": "Member of Technical Staff - Frontier AI & Robotics",
-        "active": true,
+        "active": false,
         "date_updated": 1796169962,
         "date_posted": 1796169856,
         "url": "https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
@@ -370848,5 +370848,43 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Rail Safety and Standards Board",
+        "id": "7b4e9eb9-94a0-4251-9305-9550ed19c7bb",
+        "title": "Emissions Analyst",
+        "active": true,
+        "date_updated": 1796294527,
+        "date_posted": 1796256000,
+        "url": "https://careers-rssb.icims.com/jobs/1855/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Rail-Safety-And-Standards-Board",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Success Academy Charter School",
+        "id": "bfa8be6b-7cff-45fa-95eb-baf5421dbbe3",
+        "title": "Solutions Specialist",
+        "active": true,
+        "date_updated": 1796293982,
+        "date_posted": 1790633950,
+        "url": "https://job-boards.greenhouse.io/successacademycharterschool/jobs/5360743008",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Success-Academy-Charter-School",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
