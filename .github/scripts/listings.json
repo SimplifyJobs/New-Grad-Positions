@@ -275800,7 +275800,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "e52513e2-804f-43b4-ae87-411d4c56ff26",
         "title": "Electrical/Hardware Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1790144371,
         "date_posted": 1790035200,
         "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Electrical-Hardware-Engineer-I_1213860",
@@ -291990,7 +291990,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "d95895c3-934b-48d5-bdcf-18b5c322274a",
         "title": "Electrical/Hardware Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1791268438,
         "date_posted": 1790035200,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Electrical-Hardware-Engineer-I_1213860-2",
@@ -357099,7 +357099,7 @@
         "company_name": "Microsoft",
         "id": "0b03f09e-f8ed-4344-8984-f9e750cc2440",
         "title": "Software Engineer-Securing AI",
-        "active": false,
+        "active": true,
         "date_updated": 1795488879,
         "date_posted": 1795488684,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
@@ -361535,7 +361535,7 @@
         "company_name": "University of Pennsylvania",
         "id": "d0296c92-71d4-47ba-a00c-6fad0d01184e",
         "title": "Data Technician",
-        "active": false,
+        "active": true,
         "date_updated": 1795830123,
         "date_posted": 1795478400,
         "url": "https://upenn.wd1.myworkdayjobs.com/PSOM/job/3535-Market/Data-Technician_JR00127159",
@@ -368789,6 +368789,339 @@
             "Columbus, OH"
         ],
         "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Global Lending Services",
+        "id": "d1770926-9ba9-4784-ae99-9765ea1edbb4",
+        "title": "Data Developer",
+        "active": true,
+        "date_updated": 1796426824,
+        "date_posted": 1796426797,
+        "url": "https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply",
+        "locations": [
+            "Greenville, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Global-Lending-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Abbott",
+        "id": "cb1246d1-18ec-4d2c-a6e8-5c117fc3b8d9",
+        "title": "Electrical Engineer 1 - Neuromodulation",
+        "active": true,
+        "date_updated": 1796426874,
+        "date_posted": 1796342400,
+        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127",
+        "locations": [
+            "Plano, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Abbott",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "6ffa1b67-1310-4d22-ac83-ad835ddadd12",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796426679,
+        "date_posted": 1796426477,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+        "locations": [
+            "Annapolis Junction, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cybernetic Labs",
+        "id": "52c5b8e5-5f35-4d91-bf04-c472eb14263f",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796426463,
+        "date_posted": 1796342400,
+        "url": "https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9/application?embed=true",
+        "locations": [
+            "SF",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Cybernetic-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Empower",
+        "id": "d0d82c68-e111-48d3-829f-247ca0d39e9e",
+        "title": "Product Manager - Mobile Digital Experience & Integration",
+        "active": true,
+        "date_updated": 1796426282,
+        "date_posted": 1796342400,
+        "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Product-Manager--Mobile-Digital-Experience---Integration_R0063890",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Empower-Advisory-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Empower",
+        "id": "e407b1eb-edd9-4dcf-8994-67f3b04da6e7",
+        "title": "Product Manager - Web Digital Experience & Integration",
+        "active": true,
+        "date_updated": 1796426282,
+        "date_posted": 1796342400,
+        "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Product-Manager--Web-Digital-Experience---Integration_R0063891",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Empower-Advisory-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Booz Allen",
+        "id": "04a4f0d1-c8c7-4288-90dc-3f6d303f44bc",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1796426282,
+        "date_posted": 1796342400,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/Software-Developer_R0254804",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "H-E-B",
+        "id": "7154abf7-9403-4b4f-b702-044e3be867da",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796426327,
+        "date_posted": 1796364000,
+        "url": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Austin, TX",
+            "San Antonio, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/H-E-B",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Abbott",
+        "id": "858126f9-d591-4df6-adc0-a13492b1c3e5",
+        "title": "Electrical Engineer 1 - Neuromodulation",
+        "active": true,
+        "date_updated": 1796426324,
+        "date_posted": 1796342400,
+        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127-1",
+        "locations": [
+            "Plano, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Abbott",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CACI",
+        "id": "8c1e487e-6864-42e4-bc7e-31354ddd43a4",
+        "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+        "active": true,
+        "date_updated": 1796426108,
+        "date_posted": 1796342400,
+        "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CACI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CACI",
+        "id": "d7b5011c-3918-4460-a79e-e9a7d83d949a",
+        "title": "Systems/Software Engineer - Interface Development",
+        "active": true,
+        "date_updated": 1796426108,
+        "date_posted": 1796342400,
+        "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/CACI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Etched",
+        "id": "661ee616-a38a-44c8-806e-6b93abbc7f6e",
+        "title": "Lab Operations",
+        "active": true,
+        "date_updated": 1796426108,
+        "date_posted": 1796342400,
+        "url": "https://jobs.ashbyhq.com/etched/0cae576f-00aa-4e16-8838-d5b18382b2e8/application?embed=true",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Etched",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "4ddd3857-d361-49d5-8681-942b34a1fbb4",
+        "title": "Software Development Engineer - AWS Neuron Graph Compiler",
+        "active": true,
+        "date_updated": 1796425924,
+        "date_posted": 1796425818,
+        "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NielsenIQ",
+        "id": "c466bfe1-5389-40bb-8640-cd08fac8b29a",
+        "title": "Brand Insights Analyst",
+        "active": true,
+        "date_updated": 1796425924,
+        "date_posted": 1796408620,
+        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165308629",
+        "locations": [
+            "Georgia"
+        ],
+        "company_url": "https://simplify.jobs/c/NielsenIQ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "PricewaterhouseCoopers (PwC)",
+        "id": "303b7f43-e549-46a1-a44a-d481a3920c70",
+        "title": "Contract Data & Analytics Associate",
+        "active": true,
+        "date_updated": 1796425812,
+        "date_posted": 1796342400,
+        "url": "https://pwc.wd3.myworkdayjobs.com/crm_experienced_careers_site/job/Belfast/Contract-Data---Analytics---Associate_778372WD",
+        "locations": [
+            "Belfast, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/PwC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "id": "1a6786b0-124e-4cef-8339-bfc1223a65e7",
+        "title": "AI Engineer",
+        "active": true,
+        "date_updated": 1796425752,
+        "date_posted": 1796424420,
+        "url": "https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Evio",
+        "id": "b6d5e0ac-8ad7-4fe2-8aa4-925ed75a9557",
+        "title": "Product Operations Analyst - Digital Health",
+        "active": true,
+        "date_updated": 1796425565,
+        "date_posted": 1796408121,
+        "url": "https://job-boards.greenhouse.io/evio/jobs/4760465005",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Evio",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
