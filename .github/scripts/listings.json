@@ -137439,7 +137439,7 @@
         "company_name": "Microsoft",
         "id": "3aa50c82-9381-4d06-bbd0-5f063ed38312",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1784190873,
         "date_posted": 1784106196,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
@@ -177768,7 +177768,7 @@
         "company_name": "TikTok",
         "id": "74e63cee-7e63-4b47-9dcd-f6b3b72a68f7",
         "title": "Machine Learning Engineer Graduate - Ads Delivery",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737700,
         "url": "https://lifeattiktok.com/search/7668660365135808821",
@@ -177830,7 +177830,7 @@
         "company_name": "TikTok",
         "id": "7656aad8-a423-4e16-bb7e-5b487532457f",
         "title": "Software Engineer New Grad - Ads Signal & Measurement",
-        "active": true,
+        "active": false,
         "date_updated": 1785739129,
         "date_posted": 1785737698,
         "url": "https://lifeattiktok.com/search/7668724383120804149",
@@ -199313,7 +199313,7 @@
         "company_name": "TikTok",
         "id": "6eee6f4b-bc6f-4aab-87e5-c10dbbfed41a",
         "title": "Software Engineer Graduate - Video-on-Demand Algorithm",
-        "active": true,
+        "active": false,
         "date_updated": 1786572543,
         "date_posted": 1786572509,
         "url": "https://lifeattiktok.com/search/7670282906426476853",
@@ -206446,7 +206446,7 @@
         "company_name": "TikTok",
         "id": "7378026f-0707-48bb-8570-ac926d5ca53f",
         "title": "Software Engineer Graduate - Ads Infra",
-        "active": true,
+        "active": false,
         "date_updated": 1786745341,
         "date_posted": 1786745320,
         "url": "https://lifeattiktok.com/search/7673409179353139461",
@@ -339963,7 +339963,7 @@
         "company_name": "Charles Schwab",
         "id": "3894dc6f-4a40-46a7-a802-6df2df2be783",
         "title": "Associate Software Development & Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1793979037,
         "date_posted": 1793923200,
         "url": "https://career-schwab.icims.com/jobs/129593/job?mobile=true&needsRedirect=false",
@@ -364626,7 +364626,7 @@
         "company_name": "Applied Materials",
         "id": "28c9d6ac-521d-4567-8028-517a9fdd717a",
         "title": "Systems Engineer 3",
-        "active": true,
+        "active": false,
         "date_updated": 1796082512,
         "date_posted": 1795996800,
         "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-III---E2-_R2634886",
@@ -369949,5 +369949,23 @@
         "degrees": [
             "Associate's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Coveo",
+        "id": "529279da-d4b4-45c3-b165-062914b02d5a",
+        "title": "Demo Solution Engineer",
+        "active": true,
+        "date_updated": 1796377332,
+        "date_posted": 1796074065,
+        "url": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8941015002",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Coveo",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
