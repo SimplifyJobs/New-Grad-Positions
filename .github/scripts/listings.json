@@ -247827,7 +247827,7 @@
         "company_name": "Anduril",
         "id": "eae3b99e-8a7e-4960-9ce5-b8afaa1e5fce",
         "title": "Early Career Electrical Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1787649398,
         "date_posted": 1777587051,
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/4802172007",
@@ -264852,7 +264852,7 @@
         "company_name": "Motorola",
         "id": "6c48d7cb-d59c-4c94-99b5-5a897366072a",
         "title": "Android Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1789165441,
         "date_posted": 1789084800,
         "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Software-Engineer_R62561",
@@ -274563,7 +274563,7 @@
         "company_name": "DXC Technology",
         "id": "9313778e-db15-4858-9adb-e94f968f55c6",
         "title": "Analyst 1 Software Engineering",
-        "active": false,
+        "active": true,
         "date_updated": 1789771129,
         "date_posted": 1789689600,
         "url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/USA---CT---ANY-CITY/Analyst-I-Software-Engineering_51586934",
@@ -369828,6 +369828,379 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Relativity Space",
+        "id": "41454576-899e-4f9d-8130-c14409ffbc21",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796342262,
+        "date_posted": 1796338709,
+        "url": "https://boards.greenhouse.io/relativity/jobs/8969954002",
+        "locations": [
+            "Long Beach, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Relativity-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Microsoft",
+        "id": "8ef5194a-03e1-4410-baae-4fe0f23c4c6e",
+        "title": "Physical Design Engineer - CAD",
+        "active": true,
+        "date_updated": 1796342101,
+        "date_posted": 1796341985,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076429",
+        "locations": [
+            "Raleigh, NC",
+            "Hillsboro, OR",
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Oshkosh",
+        "id": "0ddd7d15-1004-4311-baad-8f4ee9e53f37",
+        "title": "Engineer Data Science",
+        "active": true,
+        "date_updated": 1796341931,
+        "date_posted": 1796256000,
+        "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Engineer---Data-Science_R50362",
+        "locations": [
+            "Hagerstown, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Oshkosh",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "b0da95e1-f90b-43bb-8bdf-f43f70ab09ca",
+        "title": "Equipment Technician - Assembly & Debug",
+        "active": true,
+        "date_updated": 1796341863,
+        "date_posted": 1796341723,
+        "url": "https://www.tesla.com/careers/search/job/289234",
+        "locations": [
+            "St. Petersburg, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Aurora Innovation",
+        "id": "9d565854-e38d-4ddd-aca0-b1bebd056765",
+        "title": "Software Engineer - Customer Experience",
+        "active": true,
+        "date_updated": 1796341863,
+        "date_posted": 1796256000,
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Aurora-Innovation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "FedEx Freight",
+        "id": "c9a6fbf4-53e7-4d5b-afd2-752aec093105",
+        "title": "Full Stack Developer 1",
+        "active": true,
+        "date_updated": 1796341732,
+        "date_posted": 1796256000,
+        "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/FedEx-Freight",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Visionist",
+        "id": "7b6e2944-fc68-4914-b5b5-040f83650899",
+        "title": "Applied AI Engineer",
+        "active": true,
+        "date_updated": 1796341688,
+        "date_posted": 1796341624,
+        "url": "https://jobs.jobvite.com/visionist/job/ozWbBfw1?nl=1&nl=1&fr=false",
+        "locations": [
+            "Columbia, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Visionist",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "7297c7fe-dce7-42f6-b6cc-031318d78737",
+        "title": "Radiation Effects Engineer 2",
+        "active": true,
+        "date_updated": 1796341612,
+        "date_posted": 1796256000,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Radiation-Effects-Engineering-II--onsite-_01893016",
+        "locations": [
+            "El Segundo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Loblaw Companies",
+        "id": "777a170a-785a-4475-9b9f-5b6c5605c6fc",
+        "title": "Data Engineer 1",
+        "active": true,
+        "date_updated": 1796341587,
+        "date_posted": 1796256000,
+        "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1-Presidents-Choice-Circle-Brampton-ON/Data-Engineer-I_R2000738179",
+        "locations": [
+            "Brampton, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Loblaw-Companies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Grasshopper Bank",
+        "id": "676966ec-6a83-4556-8d1d-192a150374cb",
+        "title": "Product Manager - Business Banking and Lending",
+        "active": true,
+        "date_updated": 1796341147,
+        "date_posted": 1796327711,
+        "url": "https://grasshopper.pinpointhq.com/en/postings/f54d39f7-12e5-4d92-9600-509e5adc8f5c?ats=pinpointhq",
+        "locations": [
+            "Remote in USA",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Grasshopper-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "c8fc2d1a-18ec-4b86-84fc-f1078f138fc9",
+        "title": "VLSI ASIC Logic Design Engineer",
+        "active": true,
+        "date_updated": 1796340963,
+        "date_posted": 1796256000,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/VLSI-ASIC-Logic-Design-Engineer_1218732-2",
+        "locations": [
+            "Bloomington, MN",
+            "Chippewa Falls, WI",
+            "Fort Collins, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "State Street",
+        "id": "90fe1abd-ec3f-4c0f-ad3b-0ab247c71e1d",
+        "title": "Assistant Vice President Credit Risk Modeler",
+        "active": true,
+        "date_updated": 1796340991,
+        "date_posted": 1796256000,
+        "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Credit-Risk-Modeler--Assistant-Vice-President_R-801750",
+        "locations": [
+            "Boston, MA",
+            "Stamford, CT",
+            "Clifton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Street",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "PayPal",
+        "id": "921178da-4750-4d50-8492-736815e603bf",
+        "title": "Machine Learning Engineer - Machine Learning Engineering",
+        "active": true,
+        "date_updated": 1796340791,
+        "date_posted": 1796340660,
+        "url": "https://paypal.eightfold.ai/careers/job/274923791064",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/PayPal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "OVH",
+        "id": "a8a88aa4-c31d-4de6-a6d8-7961808164b2",
+        "title": "Data Center Upgrade Technician",
+        "active": true,
+        "date_updated": 1796340602,
+        "date_posted": 1796340525,
+        "url": "https://ovhus.applytojob.com/apply/pX5v9d8vof/Data-Center-Upgrade-Technician",
+        "locations": [
+            "Warrenton, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/OVH",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "6a0251b0-09ad-4bd1-8f2a-4c8944ce8d51",
+        "title": "Software Engineer New Grad Intern - Undergrad - Full-Time",
+        "active": true,
+        "date_updated": 1796340622,
+        "date_posted": 1796340470,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NVIDIA",
+        "id": "90df4d1e-e693-439a-b982-e7feab918993",
+        "title": "Applied AI Engineer New Grad - Hardware Infrastructure",
+        "active": true,
+        "date_updated": 1796340619,
+        "date_posted": 1796256000,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NVIDIA",
+        "id": "268ed9d8-f151-4032-84d8-a484bce71f78",
+        "title": "C++ Software Engineer New Grad - Chip Design Tools",
+        "active": true,
+        "date_updated": 1796340617,
+        "date_posted": 1796256000,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NVIDIA",
+        "id": "2c0f820f-97a7-45ec-a07f-bd36b10cb00b",
+        "title": "AI and Quant Devtech Engineer New Grad",
+        "active": true,
+        "date_updated": 1796340619,
+        "date_posted": 1796256000,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894",
+        "locations": [
+            "California",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
