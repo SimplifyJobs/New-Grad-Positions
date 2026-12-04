@@ -370006,5 +370006,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CrowdStrike",
+        "id": "b6727774-371f-44d5-bc4e-314ab5defaa4",
+        "title": "Engineer 3 - OverWatch Labs",
+        "active": true,
+        "date_updated": 1796386881,
+        "date_posted": 1793664000,
+        "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III--OverWatch-Labs--Remote-_R30760",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Crowdstrike",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
