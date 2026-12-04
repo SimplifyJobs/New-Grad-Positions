@@ -303227,7 +303227,7 @@
         "company_name": "Boeing",
         "id": "6fdafa9b-5cfa-42af-a06c-8507c8b2f10b",
         "title": "Entry-Level Software Engineer Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1791930087,
         "date_posted": 1791849600,
         "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1",
@@ -359981,7 +359981,7 @@
         "company_name": "United Airlines",
         "id": "a0de80ad-4719-4c2a-90bf-e6fd089a57e9",
         "title": "Associate Analyst - Operations Performance & Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1795650846,
         "date_posted": 1795650739,
         "url": "https://careers.united.com/us/en/job/WHQ00027108",
@@ -368654,7 +368654,7 @@
         "company_name": "Microsoft",
         "id": "dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de",
         "title": "Software Engineer - Red Team",
-        "active": true,
+        "active": false,
         "date_updated": 1796265739,
         "date_posted": 1796265600,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
@@ -369964,6 +369964,45 @@
             "Montreal, QC, Canada"
         ],
         "company_url": "https://simplify.jobs/c/Coveo",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "d9d1b0d7-c811-4daf-a2e6-4e2dde75657c",
+        "title": "Entry-Level Electrical Hardware Engineer - FPGA - Networking & Cybersecurity",
+        "active": true,
+        "date_updated": 1796381101,
+        "date_posted": 1793864887,
+        "url": "https://careers-gdms.icims.com/jobs/74925/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Pittsfield, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Etched",
+        "id": "a514620e-895d-4d1e-82ac-dc7b3541f517",
+        "title": "Lab Technician",
+        "active": true,
+        "date_updated": 1796380562,
+        "date_posted": 1785979133,
+        "url": "https://jobs.ashbyhq.com/etched/7349bab7-ab3a-4943-8e78-645148304b0e/application?embed=true",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Etched",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
