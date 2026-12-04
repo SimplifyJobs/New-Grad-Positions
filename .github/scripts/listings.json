@@ -55103,7 +55103,7 @@
         "company_name": "Viridien",
         "id": "27d62306-3b52-4374-a800-705bb429b036",
         "title": "Graphical Software Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1779403861,
         "date_posted": 1779401384,
         "url": "https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1",
@@ -370021,6 +370021,26 @@
             "Remote in USA"
         ],
         "company_url": "https://simplify.jobs/c/Crowdstrike",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Boeing",
+        "id": "52dbfcb4-0b69-4de9-8d9a-0bf8104a224a",
+        "title": "Simulation Software Engineer",
+        "active": true,
+        "date_updated": 1796389590,
+        "date_posted": 1796342400,
+        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---Crawley-UK/Simulation-Software-Engineer--Entry-level-_JR2026531140-3",
+        "locations": [
+            "Crawley, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Boeing",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
