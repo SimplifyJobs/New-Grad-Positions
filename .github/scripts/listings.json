@@ -267688,7 +267688,7 @@
         "company_name": "Johnson Controls",
         "id": "bf1928a2-9144-4cef-9ed5-718038b70397",
         "title": "Software Engineer - Nextgen",
-        "active": true,
+        "active": false,
         "date_updated": 1789424636,
         "date_posted": 1789344000,
         "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30279369",
@@ -322031,7 +322031,7 @@
         "company_name": "Applied Materials",
         "id": "271af062-e13a-4e09-b18e-3bb2024f339d",
         "title": "Algorithm Developer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1793052466,
         "date_posted": 1792972800,
         "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Algorithm-Developer-II---New-College-Grad--Masters---Santa-Clara--CA-_R2631924",
@@ -345551,7 +345551,7 @@
         "company_name": "Northrop Grumman",
         "id": "42f44307-aff3-43e3-a668-7c1e8f770572",
         "title": "Associate Software Engineer - Pathways",
-        "active": true,
+        "active": false,
         "date_updated": 1794411759,
         "date_posted": 1794355200,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Boulder/XMLNAME-2027-Associate-Software-Engineer---Pathways---Boulder-CO_R10260171",
@@ -350401,7 +350401,7 @@
         "company_name": "Instil Software Ltd",
         "id": "37c952a4-d32a-4e2e-9508-0533dcc6735f",
         "title": "Graduate Agentic Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794824643,
         "date_posted": 1794787200,
         "url": "https://jobs.ashbyhq.com/instil/5d2b8cc5-1276-4993-a407-ed502cd79fc8/application?embed=true",
@@ -369643,7 +369643,7 @@
         "company_name": "State Street",
         "id": "90fe1abd-ec3f-4c0f-ad3b-0ab247c71e1d",
         "title": "Assistant Vice President Credit Risk Modeler",
-        "active": true,
+        "active": false,
         "date_updated": 1796340991,
         "date_posted": 1796256000,
         "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Credit-Risk-Modeler--Assistant-Vice-President_R-801750",
@@ -370037,6 +370037,26 @@
         "date_updated": 1796389590,
         "date_posted": 1796342400,
         "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---Crawley-UK/Simulation-Software-Engineer--Entry-level-_JR2026531140-3",
+        "locations": [
+            "Crawley, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Boeing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Boeing",
+        "id": "f3dc355a-2f64-4c5b-8deb-ce60d9776073",
+        "title": "Simulation Software Engineer",
+        "active": true,
+        "date_updated": 1796391934,
+        "date_posted": 1796342400,
+        "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/GBR---Crawley-UK/Simulation-Software-Engineer--Entry-level-_JR2026531140-2",
         "locations": [
             "Crawley, UK"
         ],
