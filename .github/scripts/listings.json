@@ -1,145 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Cisco",
-        "id": "fbf5a24d-a457-49f8-8d8e-4c06fbd47dd1",
-        "title": "Software Engineer Front-End 2",
-        "active": false,
-        "date_updated": 1775612215,
-        "date_posted": 1775610602,
-        "url": "https://careers.cisco.com/global/en/job/2010725",
-        "locations": [
-            "Research Triangle, Durham, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/Cisco",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Cisco",
-        "id": "af0aadbd-4b9a-4760-bd39-ee2a6cca61d9",
-        "title": "Software Engineer Front-End 1",
-        "active": false,
-        "date_updated": 1775612236,
-        "date_posted": 1775610602,
-        "url": "https://careers.cisco.com/global/en/job/2010724",
-        "locations": [
-            "Research Triangle, Durham, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/Cisco",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Waystar",
-        "id": "8ab72203-d72f-4c39-a18e-5275ce06b64a",
-        "title": "Software Engineer 1",
-        "active": false,
-        "date_updated": 1775612521,
-        "date_posted": 1775610440,
-        "url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/Software-Engineer-I_R3123",
-        "locations": [
-            "Atlanta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Waystar",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "37296114-80b5-493a-bff9-2f9a9b78c1e5",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1775611801,
-        "date_posted": 1775610443,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056484",
-        "locations": [
-            "Crawley, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Centric Brands",
-        "id": "141ad5cf-2956-4064-bd71-77455bb59802",
-        "title": "Product Development Assistant",
-        "active": false,
-        "date_updated": 1775611801,
-        "date_posted": 1775610554,
-        "url": "https://careers-centricbrands.icims.com/jobs/22973/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Centric-Brands",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "First American",
-        "id": "0403de42-2e0a-41b3-bc13-7c756ff470a1",
-        "title": "GIS - Geo Spatial Analyst",
-        "active": false,
-        "date_updated": 1775612061,
-        "date_posted": 1775610384,
-        "url": "https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/USA-Oregon-Salem/Remote-GIS---Geo-Spatial-Analyst_R055778",
-        "locations": [
-            "Salem, OR"
-        ],
-        "company_url": "https://simplify.jobs/c/First-American",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "012b840a-18f9-4f72-b917-291ff7ba2bb9",
-        "title": "Fulltime-Optical Engineer 1",
-        "active": false,
-        "date_updated": 1775612069,
-        "date_posted": 1775610521,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/XMLNAME-2026-Fulltime--Optical-Engineer-I---Onsite-_01836195",
-        "locations": [
-            "Tucson, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Micron Technology",
         "id": "ddf0ceda-355c-4758-b8d3-bbaaa289a641",
@@ -68922,28 +68783,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "JP Morgan Chase",
-        "id": "8a0bb292-c899-4d22-9f56-18c57402a57e",
-        "title": "AI Agents Applied Engineer Senior Associate",
-        "active": false,
-        "date_updated": 1779959534,
-        "date_posted": 1775610554,
-        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210733723",
-        "locations": [
-            "Palo Alto, CA",
-            "Brooklyn, NY"
-        ],
-        "company_url": "https://simplify.jobs/c/JP-Morgan-Chase",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Integer Holdings Corporation",
         "id": "384d9167-9b17-415c-8688-f23c28147653",
@@ -105663,27 +105502,6 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "TikTok",
-        "id": "1ada89a0-c765-47f9-8ed0-e353250a765d",
-        "title": "Software Engineer Graduate",
-        "active": false,
-        "date_updated": 1775611801,
-        "date_posted": 1775610739,
-        "url": "https://lifeattiktok.com/search/7532009150009755911",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -253302,7 +253120,7 @@
         "company_name": "GlobalFoundries",
         "id": "13cec194-ac74-4dc7-97bf-d335bf29135f",
         "title": "Packaging Design Integration Engineer - Advanced Packaging and Silicon Photonics",
-        "active": true,
+        "active": false,
         "date_updated": 1788483801,
         "date_posted": 1786060800,
         "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/Essex-Junction/Packaging-Design-Integration-Engineer--2026-New-College-Graduate-_JR-2603919",
@@ -369493,7 +369311,7 @@
         "company_name": "Medtronic",
         "id": "022aac3b-4b8d-45b2-a1eb-ff430047163e",
         "title": "Data Annotator",
-        "active": true,
+        "active": false,
         "date_updated": 1796312886,
         "date_posted": 1796256000,
         "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/London-London-United-Kingdom/Data-Annotator_R81394-1",
