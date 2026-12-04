@@ -293779,7 +293779,7 @@
         "company_name": "Accenture",
         "id": "8113e7ea-e9cc-43a3-954a-fc16e84b2b59",
         "title": "Finance Data Platform Consultant",
-        "active": true,
+        "active": false,
         "date_updated": 1791298261,
         "date_posted": 1791244800,
         "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London/Finance-Data-Platform-Consultant_R00361082",
@@ -351419,7 +351419,7 @@
         "company_name": "Waste Management",
         "id": "ea459d56-dfe3-4724-b223-3585d6921435",
         "title": "Analyst 1 \u2013 Business Intelligence",
-        "active": true,
+        "active": false,
         "date_updated": 1794957151,
         "date_posted": 1794957069,
         "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355959",
@@ -369572,6 +369572,123 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of Chicago",
+        "id": "8dc49e0e-92de-4be9-ac1e-b4eb1cf51112",
+        "title": "Data Science Associate",
+        "active": true,
+        "date_updated": 1796398026,
+        "date_posted": 1796342400,
+        "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Chicago",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SimVentions",
+        "id": "d48c43d0-bb2a-488e-981e-b4850f5087fe",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1796397909,
+        "date_posted": 1796392260,
+        "url": "https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us",
+        "locations": [
+            "Dahlgren, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/SimVentions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Axcelis Technologies",
+        "id": "3556821a-b0f1-42cb-827e-d9cad0f71f40",
+        "title": "Business Analyst",
+        "active": true,
+        "date_updated": 1796397859,
+        "date_posted": 1796342400,
+        "url": "https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Business-Analyst_12204",
+        "locations": [
+            "Beverly, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Axcelis-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Marsh & McLennan",
+        "id": "89b33546-d347-4f12-ad37-ae7b1038820a",
+        "title": "Entry-level Data Analyst - Excel - Powerbi",
+        "active": true,
+        "date_updated": 1796397205,
+        "date_posted": 1796342400,
+        "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Norwich---Willow/Entry-level-Data-Analyst--Excel--PowerBI-_R_370451",
+        "locations": [
+            "Norwich, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Marsh-McLennan",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Oritain",
+        "id": "bb77118f-ae49-4f1f-8f2b-2fd89ab8b70d",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1796396945,
+        "date_posted": 1795171528,
+        "url": "https://oritain-careers.pinpointhq.com/en/postings/b2ef2f5c-438b-48a8-a0f9-8ac5457bd3db?ats=pinpointhq",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Oritain",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SimVentions",
+        "id": "8ceb6dc2-349d-4498-97eb-022150ca754e",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1796397163,
+        "date_posted": 1796342400,
+        "url": "https://careers-simventions.icims.com/jobs/1769/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Dahlgren, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/SimVentions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
             "Bachelor's"
         ]
     }
