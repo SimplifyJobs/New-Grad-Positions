@@ -2,122 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Proofpoint",
-        "id": "d84555f2-4cfe-4a2b-954a-616f5409a34b",
-        "title": "Product Support Engineer",
-        "active": false,
-        "date_updated": 1775640241,
-        "date_posted": 1775639208,
-        "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Belfast-Northern-Ireland/Product-Support-Engineer--1-10pm-_R14026",
-        "locations": [
-            "Belfast, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Proofpoint",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "a383c193-13e6-49df-8cd9-7f55d468717c",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775640241,
-        "date_posted": 1775639156,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056495",
-        "locations": [
-            "Sheffield, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "NVIDIA",
-        "id": "413d117f-632b-4098-b066-0b8de0e920ad",
-        "title": "ASIC Design Engineer \u2013 New College Grad",
-        "active": false,
-        "date_updated": 1775640570,
-        "date_posted": 1775639253,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Design-Engineer---New-College-Grad-2026_JR2016023",
-        "locations": [
-            "Canada",
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/NVIDIA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Leonardo",
-        "id": "380138cf-0530-454c-a92f-c3404b7bc626",
-        "title": "Analytics Engineer",
-        "active": false,
-        "date_updated": 1775640241,
-        "date_posted": 1775639117,
-        "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---London---Whitehall/Analytics-Engineer_R0028015",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Leonardo",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "The University of Edinburgh",
-        "id": "8b2929dc-adf7-47b9-aede-5d2d87089190",
-        "title": "Postdoctoral Research Associate in Solar Radiation Management",
-        "active": false,
-        "date_updated": 1775640241,
-        "date_posted": 1775639201,
-        "url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14012",
-        "locations": [
-            "Edinburgh, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/The-University-Of-Edinburgh",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "31f2ea96-08bf-4092-ac4b-e84f50970fda",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1775640241,
-        "date_posted": 1775639164,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056498",
-        "locations": [
-            "Glasgow, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Morgan Stanley",
         "id": "b1c91d6b-c124-4dbf-8d2e-22fad51d150f",
         "title": "Full Stack Engineer - Associate",
@@ -370044,6 +369928,26 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CTDI",
+        "id": "0d3e7eef-8b5f-48e1-9c24-167fa5a080a0",
+        "title": "Repair Technician - Tech B",
+        "active": true,
+        "date_updated": 1796375526,
+        "date_posted": 1795219055,
+        "url": "https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=b93ed80d-9705-4067-b38a-b4623511c60c",
+        "locations": [
+            "West Chester, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/CTDI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
         ]
     }
 ]
