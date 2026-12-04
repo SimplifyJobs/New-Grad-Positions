@@ -301578,7 +301578,7 @@
         "company_name": "Datacor",
         "id": "db15cdd6-f533-4bb9-a03f-e98157fb9df0",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1791843481,
         "date_posted": 1791843451,
         "url": "https://job-boards.greenhouse.io/datacor/jobs/5257433007",
@@ -360206,7 +360206,7 @@
         "company_name": "Phoenix Software",
         "id": "7cc64135-819c-4a5e-8a53-5c84fcf35b06",
         "title": "Data and Support Analyst - ITAM/FinOps",
-        "active": false,
+        "active": true,
         "date_updated": 1795793042,
         "date_posted": 1795792881,
         "url": "https://apply.workable.com/phoenix-software/j/61ACB83711/apply",
@@ -369690,6 +369690,84 @@
         "degrees": [
             "Bachelor's",
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WPP Media",
+        "id": "b69dc0d1-6239-43f8-8ebc-9c290f37cbc3",
+        "title": "Data Engineer - Global Client Solutions",
+        "active": true,
+        "date_updated": 1796399865,
+        "date_posted": 1796395143,
+        "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5498864008",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/WPP-Media",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "American Express Global Business Travel",
+        "id": "ac451b44-a525-4da1-8ec5-ea458ba48cbe",
+        "title": "MI Support",
+        "active": true,
+        "date_updated": 1796399292,
+        "date_posted": 1796342400,
+        "url": "https://travelhrportal.wd1.myworkdayjobs.com/jobs/job/United-Kingdom/MI-Support_J-85899",
+        "locations": [
+            "Remote in UK"
+        ],
+        "company_url": "https://simplify.jobs/c/American-Express-Global-Business-Travel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Eyebot",
+        "id": "069a1391-030d-413e-89d3-b446297502a3",
+        "title": "Junior Vision Engineer",
+        "active": true,
+        "date_updated": 1796398746,
+        "date_posted": 1796342400,
+        "url": "https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?embed=true",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Eyebot",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Woods Hole Oceanographic Institution",
+        "id": "b2aa1ccc-a274-493e-8f88-b250249ca0f9",
+        "title": "Scientific Instrumentation Engineer",
+        "active": true,
+        "date_updated": 1796398384,
+        "date_posted": 1796342400,
+        "url": "https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Onsite--Woods-Hole-MA/Scientific-Instrumentation-Engineer_JR100693",
+        "locations": [
+            "Woods Hole, Falmouth, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Woods-Hole-Oceanographic-Institution",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
