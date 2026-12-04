@@ -308294,7 +308294,7 @@
         "company_name": "Dexcom",
         "id": "1bc634d6-9cdf-426b-bcd4-73ff0d7389a7",
         "title": "Software Development Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1792190622,
         "date_posted": 1792108800,
         "url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-Oregon/SW-Development-Engineer-1_JR121399",
@@ -370201,6 +370201,48 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "b5197636-230e-4401-a9c4-da1a9113829f",
+        "title": "Engineer \u2013 Reliability - Reliability Development Engineering",
+        "active": true,
+        "date_updated": 1796342414,
+        "date_posted": 1796342254,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722315862",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NV5 Global",
+        "id": "4d2ad69b-9491-4cfa-be56-72c58d385ba2",
+        "title": "GIS Technician",
+        "active": true,
+        "date_updated": 1796342414,
+        "date_posted": 1796256000,
+        "url": "https://uscareers-nv5jobs.icims.com/jobs/26660/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "St. Petersburg, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/NV5-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
         ]
     }
 ]
