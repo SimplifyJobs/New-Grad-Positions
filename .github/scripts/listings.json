@@ -369503,5 +369503,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Booz Allen",
+        "id": "892c38fe-a6cc-4f92-b1cb-c81c56239481",
+        "title": "AI DevOps Analyst",
+        "active": true,
+        "date_updated": 1796473452,
+        "date_posted": 1787875200,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/AI-DevOps-Analyst_R0248174",
+        "locations": [
+            "McLean, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
