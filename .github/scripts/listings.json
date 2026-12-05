@@ -1,88 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "NVIDIA",
-        "id": "7bf1d03e-91b8-43f3-a25e-50ed65754b48",
-        "title": "Systems Software Engineer - Workstation Performance",
-        "active": false,
-        "date_updated": 1775698017,
-        "date_posted": 1775696957,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Systems-Software-Engineer--Workstation-Performance---New-College-Grad-2026_JR2015952",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/NVIDIA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Eurofins",
-        "id": "5b4e21d5-c4c6-4015-bf44-4a85c4144eac",
-        "title": "Application Engineer - Semiconductor Devices Testing",
-        "active": false,
-        "date_updated": 1775697670,
-        "date_posted": 1775696660,
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000119479208",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Eurofins",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Google",
-        "id": "2a29fd32-df63-4e6d-bd2c-03f8d0a8e8bd",
-        "title": "Product Manager 1 - XR Apps",
-        "active": false,
-        "date_updated": 1775698155,
-        "date_posted": 1775696968,
-        "url": "https://www.google.com/about/careers/applications/jobs/results/138689101367780038",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Google",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "RTX",
-        "id": "1c805bec-f75c-4223-a130-0a8976de8121",
-        "title": "Software Engineer 1",
-        "active": false,
-        "date_updated": 1775698114,
-        "date_posted": 1775696912,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/XMLNAME-2026-Software-Engineer-I---Onsite_01833632",
-        "locations": [
-            "Tucson, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "City of Oklahoma City",
         "id": "85f0f4ab-23a0-4a48-b194-ff302d56fe4e",
@@ -176,27 +94,6 @@
         "degrees": [
             "Associate's",
             "Certificate"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "bcf47f6e-7b7e-4f04-a1ad-bc9432cb1bc9",
-        "title": "Field Service Engineer 1",
-        "active": false,
-        "date_updated": 1775729467,
-        "date_posted": 1775696855,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Service-Engineer-I---CT--MR_R4038740-1",
-        "locations": [
-            "Dallas, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
         ]
     },
     {
@@ -293138,7 +293035,7 @@
         "company_name": "VTG",
         "id": "079c49ad-86ee-4d90-80de-5d7ec4d99c4a",
         "title": "Intelligence Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1791324728,
         "date_posted": 1786680249,
         "url": "https://careers.vtgdefense.com/jobs/9223?icims=1",
@@ -361849,7 +361746,7 @@
         "company_name": "Nationwide",
         "id": "041afb84-f081-4dcf-9678-2ce391f86a0c",
         "title": "Engineer \u2013 Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795829588,
         "date_posted": 1795564800,
         "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa---Des-Moines-1100-Locust-Street/Engineer--Software-Engineer_101372-1",
