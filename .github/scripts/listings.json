@@ -369445,5 +369445,43 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Spade",
+        "id": "87edc6d3-fb9e-4a43-a841-07c12a18b721",
+        "title": "Data QA Specialist",
+        "active": true,
+        "date_updated": 1796466063,
+        "date_posted": 1796256000,
+        "url": "https://jobs.ashbyhq.com/spade/e8b20c19-e6c5-458f-a6a7-1d40878768cf/application?embed=true",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Spade",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Intercontinental Exchange",
+        "id": "820a36bc-a4b9-4755-9d3b-32bf83d00c95",
+        "title": "Analyst \u2013 Market Data",
+        "active": true,
+        "date_updated": 1796465527,
+        "date_posted": 1794268800,
+        "url": "https://careers-ice.icims.com/jobs/13944/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/ICEMarkets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
