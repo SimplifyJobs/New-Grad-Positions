@@ -118579,7 +118579,7 @@
         "company_name": "Citadel Securities",
         "id": "d498b59e-e50f-4ab3-a746-669a040d136c",
         "title": "Quantitative Trader \u2013 University Graduate",
-        "active": false,
+        "active": true,
         "date_updated": 1783318501,
         "date_posted": 1783318263,
         "url": "https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-new-york/",
@@ -118601,7 +118601,7 @@
         "company_name": "Citadel Securities",
         "id": "6b49a320-d5f3-402e-a29a-de15758b90d4",
         "title": "Quantitative Trader \u2013 University Graduate",
-        "active": false,
+        "active": true,
         "date_updated": 1783318501,
         "date_posted": 1783318265,
         "url": "https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-miami/",
@@ -118725,7 +118725,7 @@
         "company_name": "Citadel Securities",
         "id": "495929ef-4f6f-4cdb-9c26-6156e4966b6b",
         "title": "Graduate Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1783329416,
         "date_posted": 1783328994,
         "url": "https://www.citadelsecurities.com/careers/details/software-engineer-university-graduate-us/",
@@ -286417,7 +286417,7 @@
         "company_name": "Garmin",
         "id": "7ad6a534-75c5-473e-8d00-eaff8e564860",
         "title": "Software Engineer 1 - Aviation Database",
-        "active": true,
+        "active": false,
         "date_updated": 1791107641,
         "date_posted": 1785579906,
         "url": "https://careers.garmin.com/jobs/17162?icims=1",
@@ -355657,7 +355657,7 @@
         "company_name": "Welocalize",
         "id": "71a95f5f-3d72-4966-a93b-85a96d82d818",
         "title": "Robotics Teleoperator",
-        "active": false,
+        "active": true,
         "date_updated": 1795276121,
         "date_posted": 1794960000,
         "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008071",
@@ -365614,7 +365614,7 @@
         "company_name": "Cotiviti",
         "id": "55c81698-7c96-4416-a407-d50dd5bc93fb",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796224861,
         "date_posted": 1796169600,
         "url": "https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false",
@@ -369341,5 +369341,87 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Snap",
+        "id": "2d87d735-d33b-4a2f-9a1c-24a9656869f9",
+        "title": "Embedded Software Engineer - Camera - Level 3",
+        "active": true,
+        "date_updated": 1796437622,
+        "date_posted": 1796342400,
+        "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Snap",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Abaka AI",
+        "id": "5bfc3421-735c-42d1-9c2c-94e55f019107",
+        "title": "Researcher - AI for Science",
+        "active": true,
+        "date_updated": 1796437622,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5/application?embed=true",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Abaka-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Abaka AI",
+        "id": "54aef459-d701-4023-bc0e-76ae00aee635",
+        "title": "Researcher - Coding and Agents",
+        "active": true,
+        "date_updated": 1796437622,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/abaka.ai/c14c69bb-f460-48fe-aeae-e30795059ec1/application?embed=true",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Abaka-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "University of Chicago",
+        "id": "e24698e8-7510-4734-b159-bad8f9881e63",
+        "title": "Staff Engineer",
+        "active": true,
+        "date_updated": 1796436726,
+        "date_posted": 1796342400,
+        "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Staff-Engineer_JR35851",
+        "locations": [
+            "Chicago, IL",
+            "Lemont, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Chicago",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
