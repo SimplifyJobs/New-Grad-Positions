@@ -1,24 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "ac4fcabd-1425-4ccf-a254-aeb025b53a19",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775728989,
-        "date_posted": 1775725802,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056585",
-        "locations": [
-            "Croydon, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "City of Austin",
         "id": "f9ca433c-dc93-467b-a6b0-429d53b1ec4f",
