@@ -369404,5 +369404,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Abaka AI",
+        "id": "1a04f47b-5a75-4605-b380-2b6bd83744b5",
+        "title": "Researcher - Multimodal",
+        "active": true,
+        "date_updated": 1796457973,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df/application?embed=true",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Abaka-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
