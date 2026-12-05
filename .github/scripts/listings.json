@@ -369386,5 +369386,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Dallas Behavioral Healthcare Hospital",
+        "id": "ea02a8f4-bc75-4d64-b26d-eb36800bfa2d",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1796456342,
+        "date_posted": 1787848689,
+        "url": "https://apply.workable.com/dbhh/j/BD9C6B5A6A/apply",
+        "locations": [
+            "Texas"
+        ],
+        "company_url": "https://simplify.jobs/c/Dallas-Behavioral-Healthcare-Hospital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
