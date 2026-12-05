@@ -340522,7 +340522,7 @@
         "company_name": "Microsoft",
         "id": "f8dff735-83eb-4c12-bafc-e9568cf30001",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794267618,
         "date_posted": 1794267495,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053863",
@@ -361257,7 +361257,7 @@
         "company_name": "American Electric Power",
         "id": "b5881b7f-63b6-488f-8bb1-6cfae1654c3f",
         "title": "Distribution Modeling & Analysis Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795830302,
         "date_posted": 1795830166,
         "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Distribution-Modeling---Analysis-Engineer-Senior_R18947",
@@ -369478,6 +369478,26 @@
             "Atlanta, GA"
         ],
         "company_url": "https://simplify.jobs/c/ICEMarkets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amentum",
+        "id": "d3b1b57b-fec7-4885-88e4-b966925bde6e",
+        "title": "C/C++ GUI Developer",
+        "active": true,
+        "date_updated": 1796469349,
+        "date_posted": 1796428800,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
