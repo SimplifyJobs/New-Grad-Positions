@@ -353360,7 +353360,7 @@
         "company_name": "Welocalize",
         "id": "71a95f5f-3d72-4966-a93b-85a96d82d818",
         "title": "Robotics Teleoperator",
-        "active": true,
+        "active": false,
         "date_updated": 1795276121,
         "date_posted": 1794960000,
         "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008071",
@@ -367339,5 +367339,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "TE Connectivity",
+        "id": "b8393c34-e7fc-4c3f-a0f0-6f56ffb220ba",
+        "title": "R&D/Product DVL Engineer 1 New Grad",
+        "active": true,
+        "date_updated": 1796553051,
+        "date_posted": 1796167356,
+        "url": "https://careers.te.com/job/CARPINTERIA-R&DPRODUCT-DVL-ENGINEER-I-CA-93013/1454972500/?ats=successfactors",
+        "locations": [
+            "Carpinteria, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TE-Connectivity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
