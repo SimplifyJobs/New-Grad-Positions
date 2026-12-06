@@ -21,116 +21,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Red Bull Advanced Technologies",
-        "id": "5829fc3b-9967-4196-b587-672384d0e35f",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1775814311,
-        "date_posted": 1775812386,
-        "url": "https://redbulltechnology.wd3.myworkdayjobs.com/RB_Racing/job/Milton-Keynes/Software-Engineer_R0007410",
-        "locations": [
-            "Milton Keynes, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Red-Bull-Advanced-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "7212c56f-9106-46b6-b1f0-499a65f72fdf",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775814311,
-        "date_posted": 1775811894,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056727",
-        "locations": [
-            "Guildford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "40096f7d-a02f-4e19-beef-47a7aed6efa2",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775814311,
-        "date_posted": 1775811895,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056725",
-        "locations": [
-            "York, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "b68f44fd-c334-4480-9683-b78a9380296f",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775814311,
-        "date_posted": 1775811895,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056724",
-        "locations": [
-            "York, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Caterpillar Inc.",
-        "id": "193ed030-b390-4b6f-9723-38179349083c",
-        "title": "Product Quality Technician",
-        "active": false,
-        "date_updated": 1775814983,
-        "date_posted": 1775812379,
-        "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Stockton-United-Kingdom/Quality-Technician_R0000360572",
-        "locations": [
-            "Durham, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Caterpillar-Inc",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "85feaae4-4f84-4228-b026-4a9f95cefc8c",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775814311,
-        "date_posted": 1775811894,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056723",
-        "locations": [
-            "York, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "L3Harris Technologies",
         "id": "87ec1fd4-2c88-4310-a038-06095c2fa7e6",
@@ -354829,7 +354719,7 @@
         "company_name": "Microsoft",
         "id": "0b03f09e-f8ed-4344-8984-f9e750cc2440",
         "title": "Software Engineer-Securing AI",
-        "active": true,
+        "active": false,
         "date_updated": 1795488879,
         "date_posted": 1795488684,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
