@@ -2,45 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "RTX",
-        "id": "25ac2b37-a149-4b03-b823-b3655e741ece",
-        "title": "Raytheon Full Time",
-        "active": false,
-        "date_updated": 1775802886,
-        "date_posted": 1775801197,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/XMLNAME-2026-Raytheon-Full-Time---Software-Effectors-Engineer-I---Tucson--AZ--Onsite-_01835713-1",
-        "locations": [
-            "Tucson, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Uplifter",
-        "id": "6b56e690-dbcc-487f-8e75-d04ccec4fb1f",
-        "title": "Product Specialist",
-        "active": false,
-        "date_updated": 1775803035,
-        "date_posted": 1775802223,
-        "url": "https://job-boards.greenhouse.io/uplifter/jobs/4215254009",
-        "locations": [
-            "Toronto, ON, Canada",
-            "Mississauga, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Uplifter",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Amentum",
         "id": "a501f5de-b3ef-422a-a5c2-95bb932c0b73",
         "title": "Instrumentation Operator Repairer - Communications - Data",
