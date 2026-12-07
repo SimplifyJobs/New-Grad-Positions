@@ -200588,7 +200588,7 @@
         "company_name": "Applied Intuition",
         "id": "e5f41de9-f6f5-454c-b80a-c5df9b9e417a",
         "title": "Research Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1786754733,
         "date_posted": 1786754505,
         "url": "https://jobs.ashbyhq.com/applied/45fc41cd-8280-4010-ba1f-def6114b3e39/application?embed=true",
@@ -212831,7 +212831,7 @@
         "company_name": "General Motors",
         "id": "53ce3bb2-f715-4b48-a55a-31dcb2506112",
         "title": "Software Engineer - AV Data Collection",
-        "active": false,
+        "active": true,
         "date_updated": 1787341613,
         "date_posted": 1787270400,
         "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529",
@@ -255224,7 +255224,7 @@
         "company_name": "General Motors",
         "id": "5e2d9124-8197-4d17-9026-14c8fc221406",
         "title": "Machine Learning Systems Engineer - Data Labeling Engineering",
-        "active": false,
+        "active": true,
         "date_updated": 1788994038,
         "date_posted": 1788912000,
         "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939",
@@ -291379,7 +291379,7 @@
         "company_name": "Systems Planning and Analysis",
         "id": "d2a243f7-5ac3-48d5-8f20-94a3e4cd5a9c",
         "title": "Associate Operations Research Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1791468903,
         "date_posted": 1791468391,
         "url": "https://spa.jibeapply.com/jobs/23601?icims=1",
@@ -310356,7 +310356,7 @@
         "company_name": "Apple",
         "id": "e5efd84d-ee5e-47b6-8b5c-f101e7094c9f",
         "title": "Software Engineer - Infrastructure Services - Cloud Network Fault Tolerance",
-        "active": true,
+        "active": false,
         "date_updated": 1792754643,
         "date_posted": 1787626810,
         "url": "https://jobs.apple.com/en-us/details/200679765",
@@ -328595,7 +328595,7 @@
         "company_name": "Amentum",
         "id": "dcd4aea5-912b-47a6-8904-50f6557b6d6a",
         "title": "Software Tools Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1793747294,
         "date_posted": 1793664000,
         "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software-Tools-Developer--Entry-Level_R0174727",
@@ -330550,7 +330550,7 @@
         "company_name": "DriveTime",
         "id": "c763166c-2212-4438-9ae6-e1b6c8f07794",
         "title": "Analyst \u2013 Risk Forecasting",
-        "active": true,
+        "active": false,
         "date_updated": 1793845982,
         "date_posted": 1793750400,
         "url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Analyst--Risk-Forecasting_R16111",
@@ -346844,7 +346844,7 @@
         "company_name": "Keysight Technologies",
         "id": "cae2bac1-48ca-4ed4-81e5-98fa2587e13f",
         "title": "AI Productivity Specialist - Corporate Communications",
-        "active": false,
+        "active": true,
         "date_updated": 1795043342,
         "date_posted": 1795032600,
         "url": "https://jobs.keysight.com/jobs/58059?icims=1&lang=en-us",
@@ -350301,7 +350301,7 @@
         "company_name": "Tesla",
         "id": "8a87ec30-d332-4788-beaf-d8fe3b0ef037",
         "title": "Data Collection Operator - Optimus",
-        "active": false,
+        "active": true,
         "date_updated": 1795228743,
         "date_posted": 1795228676,
         "url": "https://www.tesla.com/careers/search/job/266837",
@@ -364301,7 +364301,7 @@
         "company_name": "Dexcom",
         "id": "b563ac98-24c2-4f6d-b815-032c2d78ba6e",
         "title": "Software Development Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1796427405,
         "date_posted": 1796342400,
         "url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-California/SW-Development-Engineer-1_JR122210",
@@ -365196,6 +365196,428 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "b5fdc0e5-279d-4f4c-a8c9-a6f67e50ca90",
+        "title": "Early Career ASIC Design Verification Engineer",
+        "active": true,
+        "date_updated": 1796686107,
+        "date_posted": 1796601600,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Early-Carrer-ASIC-Design-Verfication-Engineer_1218741-3",
+        "locations": [
+            "Bloomington, MN",
+            "Chippewa Falls, WI",
+            "Fort Collins, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "7220608c-eedb-40b9-a70d-b17591a65f3d",
+        "title": "Business and Process Analyst New Grad",
+        "active": true,
+        "date_updated": 1796686089,
+        "date_posted": 1796601600,
+        "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "60d5f286-ce5e-48b4-8a20-32785b42824c",
+        "title": "Data Analyst New Grad",
+        "active": true,
+        "date_updated": 1796686089,
+        "date_posted": 1796601600,
+        "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "34d5c352-970c-4ddc-8a7d-0983156250b0",
+        "title": "Business and Process Analyst New Grad",
+        "active": true,
+        "date_updated": 1796686082,
+        "date_posted": 1796601600,
+        "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032810",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MassMutual Ascend",
+        "id": "9b386e16-749c-4876-a27c-d34a2e909395",
+        "title": "AI Engineer",
+        "active": true,
+        "date_updated": 1796686034,
+        "date_posted": 1796685933,
+        "url": "https://massmutual.wd1.myworkdayjobs.com/MMCareers/job/Springfield-MA/AI-Engineer-Associate_R20724",
+        "locations": [
+            "Boston, MA",
+            "Springfield, MA",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/MassMutual-Ascend",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Motors",
+        "id": "162dc4f9-1a33-43d2-b587-000b4a9499eb",
+        "title": "Software Engineer - AV Data Collection",
+        "active": true,
+        "date_updated": 1796685853,
+        "date_posted": 1796601600,
+        "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Motors",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intel",
+        "id": "b37682f7-fa9c-46c1-ac2e-eb8700829560",
+        "title": "Silicon Packaging Design Engineer",
+        "active": true,
+        "date_updated": 1796685691,
+        "date_posted": 1796601600,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Engineer_JR0289142",
+        "locations": [
+            "Hillsboro, OR",
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "McKesson",
+        "id": "2628fc10-2621-4fa5-81bd-7907359b951a",
+        "title": "Associate ServiceNow AI Developer",
+        "active": true,
+        "date_updated": 1796685688,
+        "date_posted": 1796601600,
+        "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157779",
+        "locations": [
+            "Mississauga, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/McKesson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "McKesson",
+        "id": "4d84aeb5-87f2-4753-b799-0251e9cb9c65",
+        "title": "Associate ServiceNow AI Developer",
+        "active": true,
+        "date_updated": 1796685687,
+        "date_posted": 1796601600,
+        "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157778",
+        "locations": [
+            "Mississauga, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/McKesson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WSP",
+        "id": "1e72c1b6-1419-4ad3-b833-d58a13322474",
+        "title": "Data Scientist - Data Science",
+        "active": true,
+        "date_updated": 1796685547,
+        "date_posted": 1796685475,
+        "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100692",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/WSP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Centene",
+        "id": "b27dfd4c-725e-4607-9cc2-103bc159c627",
+        "title": "Context Data Analyst 1",
+        "active": true,
+        "date_updated": 1796685539,
+        "date_posted": 1796601600,
+        "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Context-Data-Analyst-I---Wisdom-AI_1679085-1",
+        "locations": [
+            "Pennsylvania",
+            "Iowa",
+            "California",
+            "Texas",
+            "Florida",
+            "South Carolina",
+            "Georgia",
+            "Arizona",
+            "Tennessee",
+            "Colorado",
+            "NYC",
+            "Massachusetts",
+            "North Carolina",
+            "Missouri",
+            "Ohio",
+            "Indiana",
+            "Michigan",
+            "Illinois"
+        ],
+        "company_url": "https://simplify.jobs/c/Centene",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "744ddb41-e27f-4961-a054-a2894ffeffd6",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796685302,
+        "date_posted": 1796601600,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077438",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Renesas Electronics",
+        "id": "78a5be57-e633-491c-881c-bf8512a14917",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1796685125,
+        "date_posted": 1796670510,
+        "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000165823222",
+        "locations": [
+            "Duluth, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Renesas-Electronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "State of Montana",
+        "id": "4b3c6758-4e4f-445e-b36a-3708176b147a",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1796684945,
+        "date_posted": 1796684925,
+        "url": "https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142998",
+        "locations": [
+            "Helena, MT"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Montana",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "286fbf36-adc1-4693-8f1b-4fe176a15d23",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796685110,
+        "date_posted": 1796684925,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393556999060",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cell Tech",
+        "id": "85bf731c-26ad-46ea-84a2-e9cfc96f90da",
+        "title": "Technician",
+        "active": true,
+        "date_updated": 1796684945,
+        "date_posted": 1796684822,
+        "url": "https://celltech.bamboohr.com/careers/344/",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Cell-Tech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trilon Group",
+        "id": "94ed775c-f572-456b-8953-c3039d0989c3",
+        "title": "Data Specialist",
+        "active": true,
+        "date_updated": 1796684945,
+        "date_posted": 1796670674,
+        "url": "https://trilongroup.pinpointhq.com/en/postings/44a74917-03ed-4a47-9c40-8b8a41b4f83b?ats=pinpointhq",
+        "locations": [
+            "Baton Rouge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Trilon-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Everfox",
+        "id": "e4c9afac-dcb1-4148-a536-45c045b8ed97",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796684805,
+        "date_posted": 1796601600,
+        "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Everfox",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Western Governors University",
+        "id": "b69645b8-135a-4630-b46d-745c12a13e1d",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796684764,
+        "date_posted": 1796601600,
+        "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Western-Governors-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Adobe",
+        "id": "4a88a9f7-ee23-4b1d-a2d1-6a617ad1d074",
+        "title": "Research Scientist New Grad",
+        "active": true,
+        "date_updated": 1796684816,
+        "date_posted": 1796601600,
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Adobe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
