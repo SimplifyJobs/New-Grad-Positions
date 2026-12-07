@@ -335091,7 +335091,7 @@
         "company_name": "Microchip Technology",
         "id": "07603023-45cb-43c3-9c3a-9276d9e90221",
         "title": "Reliability Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1794008395,
         "date_posted": 1793923200,
         "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I--Reliability_R4708-26",
@@ -365671,6 +365671,26 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "WOOD Consulting Services",
+        "id": "01be2107-628e-452c-8aaa-2e2adf5e2556",
+        "title": "Software Engineer 0",
+        "active": true,
+        "date_updated": 1796634596,
+        "date_posted": 1796342400,
+        "url": "https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Fort Meade, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/WOOD-Consulting-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
