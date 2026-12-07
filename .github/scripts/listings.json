@@ -352408,7 +352408,7 @@
         "company_name": "DMC Engineering",
         "id": "554f65c8-7189-448f-98c8-ddc4539f0066",
         "title": "Entry Level Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795516021,
         "date_posted": 1794501635,
         "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008",
@@ -361168,7 +361168,7 @@
         "company_name": "Moog",
         "id": "5405b2f2-e477-4d9d-92b8-9068c4aad351",
         "title": "Associate Electrical Engineer / Electronic Design Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796253850,
         "date_posted": 1796169600,
         "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Phoenix-AZ/Associate-Electrical-Engineer---Electronic-Design-Engineer_R-26-21783",
@@ -365332,6 +365332,26 @@
             "Syracuse, NY"
         ],
         "company_url": "https://simplify.jobs/c/TTM-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Third Wave Systems",
+        "id": "2f81c247-0b75-4cad-993d-2d21a5e6eec6",
+        "title": "Software Development Engineer",
+        "active": true,
+        "date_updated": 1796666413,
+        "date_posted": 1796659568,
+        "url": "https://apply.workable.com/third-wave-systems/j/CA3B53B825/apply",
+        "locations": [
+            "Eden Prairie, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Third-Wave-Systems",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
