@@ -176138,7 +176138,7 @@
         "company_name": "Northrop Grumman",
         "id": "46504bbd-e596-43d0-82db-833dcc5b6e16",
         "title": "Embedded Software Engineer - Mission and Displays",
-        "active": false,
+        "active": true,
         "date_updated": 1785854332,
         "date_posted": 1785801600,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/Associate-Embedded---Embedded-Software-Engineer---Mission-and-Displays_R10243614-1",
@@ -296920,7 +296920,7 @@
         "company_name": "Boeing",
         "id": "650bf717-a770-4d9e-b59c-ffefc6f1e007",
         "title": "Entry-Level Software Engineer Developer",
-        "active": false,
+        "active": true,
         "date_updated": 1791930082,
         "date_posted": 1791849600,
         "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382",
@@ -365252,5 +365252,90 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Northrop Grumman",
+        "id": "524e5078-ab78-42c8-b2a8-5f305bb03cd0",
+        "title": "Associate Simulation Software Engineer / Simulation Software Engineer",
+        "active": true,
+        "date_updated": 1796659567,
+        "date_posted": 1796601600,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10263121",
+        "locations": [
+            "Dulles, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Fiskars Group",
+        "id": "1332af85-c2e4-4da6-acae-d725ad35e07d",
+        "title": "R&D Early Career Program New Grad Trainee",
+        "active": true,
+        "date_updated": 1796659579,
+        "date_posted": 1794528000,
+        "url": "https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Espoo/Fiskars-FORGE---R-D-Early-Career-Program--Graduate-Trainee-_JR-009578-1",
+        "locations": [
+            "Middleton, WI",
+            "Espoo, Finland",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Fiskars-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CACI",
+        "id": "3bb51d88-83db-4713-9144-9c6a62d6d226",
+        "title": "Early Career Spacecraft Data Services Web Software Developer",
+        "active": true,
+        "date_updated": 1796659491,
+        "date_posted": 1796601600,
+        "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CACI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "TTM Technologies",
+        "id": "09fd1df0-fdbc-4720-b4e5-c994000379f3",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1796659246,
+        "date_posted": 1796601600,
+        "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Electrical-Engineer-I_R19469",
+        "locations": [
+            "Syracuse, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/TTM-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
