@@ -105,46 +105,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Oshkosh",
-        "id": "1ae7533c-60f9-4ed1-9527-3e2049d1b5aa",
-        "title": "Simulator Engineer 1",
-        "active": false,
-        "date_updated": 1775902348,
-        "date_posted": 1775901406,
-        "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Huntersville-North-Carolina-United-States/Simulator-Engineer-I_R43317",
-        "locations": [
-            "Huntersville, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/Oshkosh",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "CAE",
-        "id": "b3302ee4-ed5d-4bb3-b09b-6a7e70607a9a",
-        "title": "Flight Simulator Technician / Electronics Technician",
-        "active": false,
-        "date_updated": 1775902129,
-        "date_posted": 1775900895,
-        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Flight-Simulator-Technician-II-Electronics-Technician_115800",
-        "locations": [
-            "Montreal, QC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/CAE",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "a0499443-db3f-4d03-b183-fb2e26c9a0d1",
@@ -271,28 +231,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "KLA",
-        "id": "b55c1aa5-0f89-4a8c-8412-6cf0015ee0c0",
-        "title": "Staff Optical Engineer - E",
-        "active": false,
-        "date_updated": 1775918038,
-        "date_posted": 1775901059,
-        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Staff-Optical-Engineer_2217727",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
     },
     {
         "source": "Simplify",
@@ -796,26 +734,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "American University",
-        "id": "f17dac7a-b558-49f1-be6c-2aafd1251eb8",
-        "title": "Computer Science Postdoctoral Fellow",
-        "active": false,
-        "date_updated": 1775900714,
-        "date_posted": 1775900665,
-        "url": "https://american.wd1.myworkdayjobs.com/au/job/East-Campus-Washington-DC/Computer-Science-Postdoctoral-Fellow_R1839",
-        "locations": [
-            "Washington, DC"
-        ],
-        "company_url": "https://simplify.jobs/c/American-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Southwest Airlines",
         "id": "534ed7fe-6398-41a2-be71-63407c531361",
         "title": "Associate Technical Data Manager",
@@ -1250,27 +1168,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "f830d1a6-1f54-406a-a400-61ea2ef00bf2",
-        "title": "Field Service Engineer 1",
-        "active": false,
-        "date_updated": 1776080458,
-        "date_posted": 1775901481,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Service-Engineer-1---Roanoke--VA_R4039147-1",
-        "locations": [
-            "Roanoke, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "fd36cad7-e259-4959-a2f5-de6ad2bf1c29",
@@ -1522,26 +1419,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "b24bebb4-6d3f-48ef-8cf7-8fd966a130f2",
-        "title": "Field Service Engineer 1 - Multiple Teams",
-        "active": false,
-        "date_updated": 1776080587,
-        "date_posted": 1775901475,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Chicago/Field-Service-Engineer-1---Chicago_R4039293-1",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Pfizer",
         "id": "f68cdf8b-7f87-4fd1-b33b-63ba2281dd84",
@@ -1578,48 +1455,6 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Bird Construction",
-        "id": "eb924fbd-f05a-47f0-8bd5-d6351f818086",
-        "title": "Radiation Protection Technician",
-        "active": false,
-        "date_updated": 1776078798,
-        "date_posted": 1775900669,
-        "url": "https://bird.wd3.myworkdayjobs.com/BirdConstructionCareers/job/Port-Hope-ON/Radiation-Protection-Technician_JR-8544",
-        "locations": [
-            "Courtice, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Bird-Construction",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "144bc659-0043-4330-bdd5-c42ff033ac45",
-        "title": "Field Service Engineer 1",
-        "active": false,
-        "date_updated": 1776077112,
-        "date_posted": 1775901593,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Service-Engineer-1_R4037226-1",
-        "locations": [
-            "Jackson Township, NJ",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
         ]
     },
     {
@@ -3483,27 +3318,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Parsons",
-        "id": "07092134-b8e1-4e50-b6d9-feb62a757412",
-        "title": "Junior Full Stack Developer",
-        "active": false,
-        "date_updated": 1776162069,
-        "date_posted": 1775901382,
-        "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---IL-Schaumburg/Junior-Full-Stack-Developer_R179262-2",
-        "locations": [
-            "Hoffman Estates, IL",
-            "Atlanta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Parsons",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
