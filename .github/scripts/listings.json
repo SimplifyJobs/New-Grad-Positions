@@ -21,90 +21,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Walmart",
-        "id": "cc0f7077-77ff-4da5-91dd-93f7503525bc",
-        "title": "Software Engineer 3 - .NET/C#",
-        "active": false,
-        "date_updated": 1775904065,
-        "date_posted": 1775903190,
-        "url": "https://walmart.wd5.myworkdayjobs.com/WalmartExternal/job/USA-J-STREET-OFFICE-SPACE-AR-BENTONVILLE-Home-Office/Software-Engineer-III_R-2400192",
-        "locations": [
-            "Bentonville, AR"
-        ],
-        "company_url": "https://simplify.jobs/c/Walmart",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Abbott",
-        "id": "b94a960c-cd5e-445e-8b57-ecea6b6bcda7",
-        "title": "System Engineer 1",
-        "active": false,
-        "date_updated": 1775904909,
-        "date_posted": 1775902993,
-        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Pleasanton/System-Engineer-I_31146545-1",
-        "locations": [
-            "Pleasanton, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Abbott",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "RTX",
-        "id": "174e4303-85ae-4d6d-9d6e-42cf5b9922eb",
-        "title": "Cyberspace Research Developer",
-        "active": false,
-        "date_updated": 1775903769,
-        "date_posted": 1775903462,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-COLUMBIA-720--9861-Broken-Land-Pkwy--BBN-COLUMBIA-Ste-400/Cyberspace-Research-Developer--Onsite-_01835932",
-        "locations": [
-            "Cambridge, MA",
-            "Columbia, MD"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "9a9c1ada-2ccb-4067-8da6-024ae713745a",
-        "title": "Power & Analog Design Engineer 2",
-        "active": false,
-        "date_updated": 1775905226,
-        "date_posted": 1775902921,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Raytheon-Full-Time-2026---Power---Analog-Design-Engineer-II_01836163",
-        "locations": [
-            "McKinney, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "a0499443-db3f-4d03-b183-fb2e26c9a0d1",
@@ -231,44 +147,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Prysmian Cables & Systems",
-        "id": "3548117c-3493-4742-a821-d181e7a525f9",
-        "title": "Jointing Technician",
-        "active": false,
-        "date_updated": 1775901969,
-        "date_posted": 1775901934,
-        "url": "https://prysmiangroup.wd3.myworkdayjobs.com/careers/job/Bishopstoke/Jointing-Technician_R-26709",
-        "locations": [
-            "Southampton, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/de2a7df6-c0fa-4813-9fba-f1d7a2fb0149",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "a746eb83-8e31-4a4f-a517-af8a2c4a1804",
-        "title": "Flight Test Program Integration - AWACS Portfolio - TPI Engineer",
-        "active": false,
-        "date_updated": 1775904488,
-        "date_posted": 1775902126,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Oklahoma-City-OK/Flight-Test-Program-Integration--TPI--Engineer--AWACS-Portfolio---Associate-or-Experienced-_JR2026500408-1",
-        "locations": [
-            "Oklahoma City, OK"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -1419,46 +1297,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Pfizer",
-        "id": "f68cdf8b-7f87-4fd1-b33b-63ba2281dd84",
-        "title": "Postdoctoral Fellow - AI/ML for Drug Metabolite Identification",
-        "active": false,
-        "date_updated": 1776080522,
-        "date_posted": 1775901903,
-        "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Connecticut---Groton/Postdoctoral-Fellow---AI-ML-for-Drug-Metabolite-Identification_4954896",
-        "locations": [
-            "Groton, CT"
-        ],
-        "company_url": "https://simplify.jobs/c/Pfizer",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Pfizer",
-        "id": "c6fdaed1-71e0-4592-8d06-379861de6722",
-        "title": "Postdoctoral Fellow - AI/ML for Drug Metabolite Identification",
-        "active": false,
-        "date_updated": 1776080556,
-        "date_posted": 1775901811,
-        "url": "https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---Connecticut---Groton/Postdoctoral-Fellow---AI-ML-for-Drug-Metabolite-Identification_4954896-2",
-        "locations": [
-            "Groton, CT"
-        ],
-        "company_url": "https://simplify.jobs/c/Pfizer",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "52e4f4fc-d57b-4481-8fcc-e5d2d2ac159f",
@@ -1666,27 +1504,6 @@
             "Master's",
             "PhD",
             "Certificate"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Intel",
-        "id": "4e416b1a-8f8a-4710-a6e4-aad6c403a4ef",
-        "title": "Silicon Packaging Design Engineer",
-        "active": false,
-        "date_updated": 1776079125,
-        "date_posted": 1775903486,
-        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Engineer_JR0282355",
-        "locations": [
-            "Hillsboro, OR",
-            "Phoenix, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/Intel",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -3265,26 +3082,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Varian",
-        "id": "e79eb342-408f-410b-9044-b4f38f0fa32e",
-        "title": "Service Engineer",
-        "active": false,
-        "date_updated": 1776159397,
-        "date_posted": 1775901787,
-        "url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/CEY-BO/Service-Engineer---Hardware-Velindre-NHS-Trust_R-22320-1",
-        "locations": [
-            "Cardiff, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/670da3c5-bce0-4621-b519-da7ce7d528e6",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "e31ec248-f0b2-4254-9a42-418a614ad15f",
@@ -3318,27 +3115,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Rockwell Automation",
-        "id": "16adba7b-c5fe-4737-bb4a-628a86ba3e19",
-        "title": "Firmware Engineer",
-        "active": false,
-        "date_updated": 1776161889,
-        "date_posted": 1775901836,
-        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Firmware-Engineer_R26-720",
-        "locations": [
-            "Mequon, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Rockwell-Automation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
     },
     {
         "source": "Simplify",
@@ -359081,7 +358857,7 @@
         "company_name": "VAST Data",
         "id": "a5b0c457-adcc-42d8-8b16-785d591a20d3",
         "title": "Software Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1796083430,
         "date_posted": 1796083326,
         "url": "https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261",
@@ -361047,7 +360823,7 @@
         "company_name": "SpaceX",
         "id": "a52e6679-e22f-450d-842a-134d6b0ca05d",
         "title": "AI Tutor - Oromo",
-        "active": true,
+        "active": false,
         "date_updated": 1796195389,
         "date_posted": 1796189412,
         "url": "https://boards.greenhouse.io/spacex/jobs/8946176002",
@@ -361113,7 +360889,7 @@
         "company_name": "SpaceX",
         "id": "a7a8e5e9-179b-4bd7-9f99-c9cbac907ece",
         "title": "AI Tutor \u2013 Math",
-        "active": true,
+        "active": false,
         "date_updated": 1796197861,
         "date_posted": 1796191082,
         "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002",
@@ -364754,7 +364530,7 @@
         "company_name": "RTX",
         "id": "2ad8e8d9-8de6-4304-87f8-6e1013b68c0b",
         "title": "Electrical Engineer 1 - Production Hardware",
-        "active": true,
+        "active": false,
         "date_updated": 1796428514,
         "date_posted": 1796342400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Electrical-Engineer-I---Production-Hardware_01893207",
@@ -365501,6 +365277,47 @@
             "Fort Meade, MD"
         ],
         "company_url": "https://simplify.jobs/c/WOOD-Consulting-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "a205b1c1-7868-488e-a537-af133025b629",
+        "title": "Software Engineering - CoreAI",
+        "active": true,
+        "date_updated": 1796638713,
+        "date_posted": 1796638609,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Microsoft",
+        "id": "4a6b1e5b-371e-4f5a-949e-53b8d1be68f7",
+        "title": "Product Manager",
+        "active": true,
+        "date_updated": 1796638712,
+        "date_posted": 1796638610,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557027389",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
