@@ -317536,7 +317536,7 @@
         "company_name": "RTX",
         "id": "459640c9-5c1f-4230-970e-3acd1ff8a147",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1793140984,
         "date_posted": 1793059200,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I----Onsite-_01884645",
@@ -361209,7 +361209,7 @@
         "company_name": "American Bureau of Shipping",
         "id": "21f8170a-4827-455a-adc2-63d5abc8f4b1",
         "title": "Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1796253850,
         "date_posted": 1796253760,
         "url": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091",
@@ -365352,6 +365352,26 @@
             "Eden Prairie, MN"
         ],
         "company_url": "https://simplify.jobs/c/Third-Wave-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Elevate Semiconductor",
+        "id": "5fef64d6-275c-416b-a532-48a0785c64f7",
+        "title": "Product Engineer",
+        "active": true,
+        "date_updated": 1796679183,
+        "date_posted": 1796674554,
+        "url": "https://apply.workable.com/elevate-semiconductor/j/B3BB5C4982/apply",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Elevate-Semiconductor",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
