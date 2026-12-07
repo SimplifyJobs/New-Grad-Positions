@@ -109,46 +109,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "CACI",
-        "id": "0f3b790a-634a-4eba-a572-1fea40919832",
-        "title": "System Engineer with Software Experience-TS/SCI with Poly",
-        "active": false,
-        "date_updated": 1775907009,
-        "date_posted": 1775905487,
-        "url": "https://caci.wd1.myworkdayjobs.com/external/job/US-MD-Fort-Meade/System-Engineer-with-Software-Experience-TS-SCI-with-Poly_320082",
-        "locations": [
-            "Odenton, MD"
-        ],
-        "company_url": "https://simplify.jobs/c/CACI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Morningstar",
-        "id": "5bceb202-8949-4a17-83b3-be8d35cbe5b6",
-        "title": "Associate Product Manager - Climate & Nature Solutions",
-        "active": false,
-        "date_updated": 1775906472,
-        "date_posted": 1775905495,
-        "url": "https://morningstar.wd5.myworkdayjobs.com/Americas/job/London/Associate-Product-Manager--Climate---Nature-Solutions_REQ-056124",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Morningstar",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "75fa6d5c-d26f-480e-8aae-4aa230d0542e",
@@ -259655,7 +259615,7 @@
         "company_name": "LSEG",
         "id": "cf068b34-e6f4-476f-b1bb-d855b35190e3",
         "title": "Full-Stack Developer Graduate - Fullstack",
-        "active": true,
+        "active": false,
         "date_updated": 1789395332,
         "date_posted": 1789344000,
         "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-London-5-Canada-Square/Engineering-Graduate-Programme--Fullstack-_R0123395",
@@ -337621,7 +337581,7 @@
         "company_name": "KLA Corporation",
         "id": "a98b2036-54da-4dd7-8d4e-cc56138087a7",
         "title": "Business Intelligence Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1794352330,
         "date_posted": 1794268800,
         "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Business-Intelligence-Analyst_2642995",
@@ -345720,7 +345680,7 @@
         "company_name": "ARRISE",
         "id": "c899d2eb-d856-48b7-a3a9-a04c7935c5e7",
         "title": "Senior Business Insights Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1794956941,
         "date_posted": 1794956762,
         "url": "https://jobs.jobvite.com/pragmaticplay/job/oxQ1AfwI?nl=1&nl=1&fr=false",
@@ -364907,7 +364867,7 @@
         "company_name": "Dallas Behavioral Healthcare Hospital",
         "id": "ea02a8f4-bc75-4d64-b26d-eb36800bfa2d",
         "title": "Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796456342,
         "date_posted": 1787848689,
         "url": "https://apply.workable.com/dbhh/j/BD9C6B5A6A/apply",
