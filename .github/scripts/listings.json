@@ -1,26 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Blue Origin",
-        "id": "d95f4c1c-2465-4123-a222-1829ee0f3946",
-        "title": "Developer \u2013 Vision Based Navigation Associate Software Engineer",
-        "active": false,
-        "date_updated": 1775904673,
-        "date_posted": 1775903639,
-        "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Denver-CO/Developer---Vision-Based-Navigation-Associate-Software-Engineer_R61150",
-        "locations": [
-            "Denver, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/Blue-Origin",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "a0499443-db3f-4d03-b183-fb2e26c9a0d1",
@@ -93,27 +73,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Northrop Grumman",
-        "id": "8776dda3-65b9-4449-b4cc-5cd221cf8d7a",
-        "title": "Associate Manufacturing Analyst",
-        "active": false,
-        "date_updated": 1775904673,
-        "date_posted": 1775903828,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Georgia-Warner-Robins/Associate-Manufacturing-Analyst_R10225178",
-        "locations": [
-            "Warner Robins, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "46aa45b5-4701-4ccb-8ba1-e6df6c3758b6",
@@ -182,27 +141,6 @@
             "London, UK"
         ],
         "company_url": "https://simplify.jobs/c/Morningstar",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "AeroVironment",
-        "id": "a7339fe0-9084-42da-b2e4-677a510b1a28",
-        "title": "Machine Learning Engineer",
-        "active": false,
-        "date_updated": 1775906291,
-        "date_posted": 1775905290,
-        "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/5870-Trinity-Parkway-Centreville-VA/Machine-Learning-Engineer-II_6701",
-        "locations": [
-            "Centreville, VA",
-            "Minneapolis, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/AeroVironment",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -334435,7 +334373,7 @@
         "company_name": "Amazon",
         "id": "e7b2cc70-862f-4045-bc00-627e408d80b1",
         "title": "Systems Development Engineer - AWS Commerce Platform-ADC",
-        "active": false,
+        "active": true,
         "date_updated": 1794008702,
         "date_posted": 1794008658,
         "url": "https://amazon.jobs/en/jobs/10598815/systems-development-engineer-aws-commerce-platform-adc",
@@ -359442,7 +359380,7 @@
         "company_name": "Informed Solutions",
         "id": "b5ae03cc-4c58-4ad9-a945-108b615bc5da",
         "title": "Graduate Associate - Technical Consultant",
-        "active": true,
+        "active": false,
         "date_updated": 1796138828,
         "date_posted": 1796138702,
         "url": "https://apply.workable.com/informed-solutions/j/EB80CA1791/apply",
@@ -362503,7 +362441,7 @@
         "company_name": "SpaceX",
         "id": "b1f05a26-62f8-493c-8cc4-8433602891be",
         "title": "AI Tutor \u2013 Applied Math",
-        "active": true,
+        "active": false,
         "date_updated": 1796283908,
         "date_posted": 1796280802,
         "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002",
