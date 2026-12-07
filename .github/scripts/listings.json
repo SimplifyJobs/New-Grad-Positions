@@ -358316,7 +358316,7 @@
         "company_name": "Northrop Grumman",
         "id": "fac17344-892e-416b-9858-51667e4d1936",
         "title": "Associate Embedded Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796081100,
         "date_posted": 1795996800,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1",
@@ -362070,7 +362070,7 @@
         "company_name": "RTX",
         "id": "b822ce2a-8262-4046-8ad3-28b3e0d6f89b",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796253324,
         "date_posted": 1796169600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376",
@@ -365650,6 +365650,27 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "U.S. Bank",
+        "id": "87ff985c-6e87-4bc7-b8f0-37cd8fe33cff",
+        "title": "Mainframe Software Engineer Apprentice",
+        "active": true,
+        "date_updated": 1796629683,
+        "date_posted": 1796601600,
+        "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168",
+        "locations": [
+            "Hopkins, MN",
+            "St Paul, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/US-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
         ]
     }
 ]
