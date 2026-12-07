@@ -313551,7 +313551,7 @@
         "company_name": "Ciena",
         "id": "bda35247-de83-4b03-a831-470ac7c198e1",
         "title": "Hardware Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1792794285,
         "date_posted": 1792713600,
         "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Engineer---New-Grad_R031914",
@@ -330352,7 +330352,7 @@
         "company_name": "GE Healthcare",
         "id": "f7494021-8e78-4270-a29a-e20fc8f3edbe",
         "title": "Firmware Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793844367,
         "date_posted": 1793750400,
         "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Waukesha/Firmware-Engineer_R4049027-1",
@@ -349548,7 +349548,7 @@
         "company_name": "Zscaler",
         "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
         "title": "Software Development Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1795218665,
         "date_posted": 1795196320,
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
@@ -359232,7 +359232,7 @@
         "company_name": "Informed Solutions",
         "id": "b5ae03cc-4c58-4ad9-a945-108b615bc5da",
         "title": "Graduate Associate - Technical Consultant",
-        "active": false,
+        "active": true,
         "date_updated": 1796138828,
         "date_posted": 1796138702,
         "url": "https://apply.workable.com/informed-solutions/j/EB80CA1791/apply",
@@ -365153,5 +365153,104 @@
         "degrees": [
             "Associate's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "c6a64e0a-0d1c-4810-994c-906df8dedef5",
+        "title": "Associate Integration & Test Engineer",
+        "active": true,
+        "date_updated": 1796658715,
+        "date_posted": 1796658665,
+        "url": "https://jobs.l3harris.com/job/Wilmington-Associate,-Integration-&-Test-Engineering-MA-01887/1456311600/?ats=successfactors",
+        "locations": [
+            "Wilmington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Merck",
+        "id": "f0382436-0267-450a-acc3-09c6a7127964",
+        "title": "Software Engineering Specialist",
+        "active": true,
+        "date_updated": 1796657998,
+        "date_posted": 1796601600,
+        "url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/Specialist--Software-Engineering_R428515-1",
+        "locations": [
+            "West Point, PA",
+            "Rahway, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Merck",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "a8e38e7b-c8c9-405e-9dbb-f7d1e708a65f",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796657954,
+        "date_posted": 1796601600,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077432",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "21f76679-87b7-432e-ac8d-3306603e1810",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796657954,
+        "date_posted": 1796601600,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077813",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Nidec",
+        "id": "cf6213fc-d473-4ebf-ad4e-22e016c817ef",
+        "title": "Associate Technician",
+        "active": true,
+        "date_updated": 1796657591,
+        "date_posted": 1796601600,
+        "url": "https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAIllinoisSt-Charles-IL/Associate-Technician_R0018864",
+        "locations": [
+            "St. Charles, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Nidec",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
