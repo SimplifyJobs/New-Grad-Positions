@@ -366274,5 +366274,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SiTime",
+        "id": "d19ce8ea-9484-4ac4-9778-9416c945351b",
+        "title": "Analog / Mixed Signal Verification Engineer",
+        "active": true,
+        "date_updated": 1796714282,
+        "date_posted": 1796710126,
+        "url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4538884009",
+        "locations": [
+            "Arizona"
+        ],
+        "company_url": "https://simplify.jobs/c/SiTime",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
