@@ -172597,7 +172597,7 @@
         "company_name": "PureFacts Financial Solutions",
         "id": "44f16e23-7fb5-499d-9635-1f61b6ef7662",
         "title": "Lead Data Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1785749642,
         "date_posted": 1785277253,
         "url": "https://ats.rippling.com/purefacts_jobs/jobs/139cf84b-50cd-48b6-8202-bc2a6a55abe2",
@@ -366055,6 +366055,181 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Torch Technologies",
+        "id": "41de896c-2e0f-436c-80fa-0276ad489408",
+        "title": "Systems Engineer/Analyst - Air & Missile Defense",
+        "active": true,
+        "date_updated": 1796688198,
+        "date_posted": 1794873600,
+        "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Systems-Engineer-Analyst--Air---Missile-Defense-_R2208-1",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Torch-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Pure Storage",
+        "id": "890dcdde-3935-4128-b529-55d5c5bec77f",
+        "title": "Software Engineer - Hyperscale CI and Testfleet Support",
+        "active": true,
+        "date_updated": 1796688198,
+        "date_posted": 1796679257,
+        "url": "https://job-boards.greenhouse.io/purestorage/jobs/8442717",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Pure-Storage",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Deluxe",
+        "id": "c36a93cb-1d62-4d09-8c75-624edc803b38",
+        "title": "Associate Data Engineer",
+        "active": true,
+        "date_updated": 1796688060,
+        "date_posted": 1796601600,
+        "url": "https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Deluxe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "59a886ad-4c32-4aba-aa35-9019241016e9",
+        "title": "Data Analyst New Grad",
+        "active": true,
+        "date_updated": 1796688022,
+        "date_posted": 1796601600,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083-1",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ascension",
+        "id": "1fbefab0-42a8-4019-8a10-94be501f7c98",
+        "title": "Data Quality Analyst",
+        "active": true,
+        "date_updated": 1796688001,
+        "date_posted": 1796687839,
+        "url": "https://jobs.ascension.org/us/en/job/34021",
+        "locations": [
+            "Wichita, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Ascension",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Apple",
+        "id": "09b85c76-5ea9-4efa-a54a-fe5548e6c474",
+        "title": "Home Energy Software Engineer",
+        "active": true,
+        "date_updated": 1796688001,
+        "date_posted": 1796687871,
+        "url": "https://jobs.apple.com/en-us/details/200693245",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "dc58ecd6-e024-4669-9fec-a535ada6354c",
+        "title": "Business and Process Analyst New Grad",
+        "active": true,
+        "date_updated": 1796688022,
+        "date_posted": 1796601600,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032810-1",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "a9d66eae-1508-468a-90ea-7988fdee3dae",
+        "title": "Business and Process Analyst New Grad",
+        "active": true,
+        "date_updated": 1796688022,
+        "date_posted": 1796601600,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809-1",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Diraq",
+        "id": "823a7be9-cb88-4730-9ad3-398c9d28363c",
+        "title": "Cryo-Lab Engineer",
+        "active": true,
+        "date_updated": 1796688034,
+        "date_posted": 1796679640,
+        "url": "https://diraq-2022.careers.hibob.com/jobs/49e94227-6f4f-4d61-9156-08c97771eb29",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Diraq",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
