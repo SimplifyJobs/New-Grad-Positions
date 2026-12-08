@@ -1,62 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "e11763b4-d003-467c-b5da-bef9cfc6edb2",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776032474,
-        "date_posted": 1776031646,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056986",
-        "locations": [
-            "Manchester, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "c772d55f-8c61-4c57-ac30-15c772ed0555",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776032474,
-        "date_posted": 1776031646,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056969",
-        "locations": [
-            "York, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Cotiviti",
-        "id": "12a3073d-84e3-4183-b08b-112783afb6e2",
-        "title": "Data Analyst 1",
-        "active": false,
-        "date_updated": 1776032830,
-        "date_posted": 1776031743,
-        "url": "https://careers-cotiviti.icims.com/jobs/18853/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Cotiviti",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Southwest Airlines",
         "id": "534ed7fe-6398-41a2-be71-63407c531361",
@@ -99847,24 +99791,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "GRVTY",
-        "id": "ece4e830-0167-4f19-a330-763c58d7d099",
-        "title": "Chinese Multi-Disciplined Language Analyst",
-        "active": false,
-        "date_updated": 1782772021,
-        "date_posted": 1776031973,
-        "url": "https://job-boards.greenhouse.io/grvty/jobs/4217625009",
-        "locations": [
-            "O\u2018ahu, Hawaii"
-        ],
-        "company_url": "https://simplify.jobs/c/GRVTY",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "The Nuclear Company",
         "id": "ddd63964-2ce6-45fd-b602-f286b19e23f9",
@@ -103629,24 +103555,6 @@
         "degrees": [
             "Master's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "GRVTY",
-        "id": "890554eb-3072-4070-8882-f9e5473057d8",
-        "title": "Chinese Multi-Disciplined Language Analyst",
-        "active": false,
-        "date_updated": 1782771302,
-        "date_posted": 1776031973,
-        "url": "https://job-boards.greenhouse.io/grvty/jobs/4217622009",
-        "locations": [
-            "Odenton, MD"
-        ],
-        "company_url": "https://simplify.jobs/c/GRVTY",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -212205,7 +212113,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "5ccced66-9142-4b34-b707-ac2de7ec911c",
         "title": "Systems Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1787334876,
         "date_posted": 1787334524,
         "url": "https://careers-gdms.icims.com/jobs/74470/job?mobile=true&needsRedirect=false",
@@ -283068,7 +282976,7 @@
         "company_name": "Fortell",
         "id": "6beaa42f-5647-4dfb-9167-9f08ad867fd3",
         "title": "Engineering Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1791117901,
         "date_posted": 1789597459,
         "url": "https://jobs.ashbyhq.com/fortell/6c815b26-8815-47bc-8514-38bb8406f4b1/application?embed=true",
@@ -283330,7 +283238,7 @@
         "company_name": "Semtech",
         "id": "71c0dc3d-3ff3-4e28-ad29-2334e689b91d",
         "title": "Hardware Applications Engineer - Sensing Solutions",
-        "active": true,
+        "active": false,
         "date_updated": 1791121501,
         "date_posted": 1781359889,
         "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/USA---San-Jose-CA/Senior-Electronic-Engineer_REQ3262",
@@ -309360,7 +309268,7 @@
         "company_name": "OpenAI",
         "id": "75869a3a-67da-4d1d-9680-0f11335f37df",
         "title": "Performance Modeling Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792746182,
         "date_posted": 1776723692,
         "url": "https://jobs.ashbyhq.com/openai/4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb/application?embed=true",
@@ -341295,7 +341203,7 @@
         "company_name": "Affirm",
         "id": "6aeeb00d-88c5-4ee8-871e-ff119dee63bb",
         "title": "Software Engineer 1 - Backend - Continuous Delivery",
-        "active": true,
+        "active": false,
         "date_updated": 1794527311,
         "date_posted": 1794525354,
         "url": "https://job-boards.greenhouse.io/affirm/jobs/8181183003",
@@ -352064,7 +351972,7 @@
         "company_name": "DMC Engineering",
         "id": "554f65c8-7189-448f-98c8-ddc4539f0066",
         "title": "Entry Level Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795516021,
         "date_posted": 1794501635,
         "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008",
@@ -365081,7 +364989,7 @@
         "company_name": "Bank of Montreal",
         "id": "60d5f286-ce5e-48b4-8a20-32785b42824c",
         "title": "Data Analyst New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1796686089,
         "date_posted": 1796601600,
         "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083",
@@ -365957,7 +365865,7 @@
         "company_name": "Bank of Montreal",
         "id": "59a886ad-4c32-4aba-aa35-9019241016e9",
         "title": "Data Analyst New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1796688022,
         "date_posted": 1796601600,
         "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083-1",
