@@ -285564,7 +285564,7 @@
         "company_name": "RTX",
         "id": "6584bc88-6ac4-454b-a776-bd454c927ac6",
         "title": "Software Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1791240285,
         "date_posted": 1791158400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I--Onsite-_01879432",
@@ -289053,7 +289053,7 @@
         "company_name": "RTX",
         "id": "7f50a040-f4bf-40c8-b72f-7b76bb01c7f9",
         "title": "Software Engineer 2",
-        "active": false,
+        "active": true,
         "date_updated": 1791335983,
         "date_posted": 1791244800,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-II--Onsite-_01879435",
@@ -320220,7 +320220,7 @@
         "company_name": "Elevate Semiconductor",
         "id": "f3d95d93-89c1-4208-b944-ad2616ef0caf",
         "title": "Product Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793227501,
         "date_posted": 1793227413,
         "url": "https://apply.workable.com/elevate-semiconductor/j/8372407BCE/apply",
@@ -328906,7 +328906,7 @@
         "company_name": "Ferrovial",
         "id": "ca451b92-46d4-4926-98d3-a17667ff0f49",
         "title": "Toll Operations Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1793749141,
         "date_posted": 1793664000,
         "url": "https://ferrovial.wd3.myworkdayjobs.com/ferrovial_career_site/job/Charlotte/Toll-Operations-Analyst_JR20260",
@@ -330391,7 +330391,7 @@
         "company_name": "Rolls-Royce",
         "id": "866c8c5a-7b30-481c-bf0d-698990614b64",
         "title": "Integrated Control Systems Engineer - Software",
-        "active": false,
+        "active": true,
         "date_updated": 1793846702,
         "date_posted": 1793750400,
         "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Integrated-Control-Systems-Engineer--Software-_JR6162819",
@@ -343587,7 +343587,7 @@
         "company_name": "Tyson Foods",
         "id": "f8943ccb-35d7-4b9e-8888-2cf71a4ff72c",
         "title": "IT Product Owner 1",
-        "active": true,
+        "active": false,
         "date_updated": 1794726915,
         "date_posted": 1791158400,
         "url": "https://tysonfoods.wd5.myworkdayjobs.com/TYIT/job/Tyson-Emma---Springdale-Arkansas/IT-Product-Owner-I_R0482203-3",
@@ -346518,7 +346518,7 @@
         "company_name": "Clean Harbors",
         "id": "ff2baa06-7c73-4bb0-8f5d-6c093d2fcf28",
         "title": "Associate Data & Analytics Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1794999084,
         "date_posted": 1789078924,
         "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/165185",
@@ -349368,7 +349368,7 @@
         "company_name": "Zscaler",
         "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
         "title": "Software Development Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795218665,
         "date_posted": 1795196320,
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
@@ -354339,7 +354339,7 @@
         "company_name": "Trinzic",
         "id": "fbd34f50-e7a5-4f63-91e8-478e4cb83a0c",
         "title": "Junior Computer Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795825266,
         "date_posted": 1794268800,
         "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Computer-Engineer_R3001401",
@@ -359855,7 +359855,7 @@
         "company_name": "Citi",
         "id": "984b817e-b27f-4390-bc71-76ec217304aa",
         "title": "Product Manager - Responsible AI",
-        "active": false,
+        "active": true,
         "date_updated": 1796169064,
         "date_posted": 1796083200,
         "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Product-Manager--Responsible-AI_261011134",
@@ -361270,7 +361270,7 @@
         "company_name": "RTX",
         "id": "b822ce2a-8262-4046-8ad3-28b3e0d6f89b",
         "title": "Software Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1796253324,
         "date_posted": 1796169600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376",
@@ -365618,6 +365618,443 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Nokia",
+        "id": "318b379f-2a94-41bc-9ae2-e51ff6d3a7e1",
+        "title": "R&D Lab Technician",
+        "active": true,
+        "date_updated": 1796687821,
+        "date_posted": 1796687733,
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42197",
+        "locations": [
+            "Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Nokia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Electrosonic",
+        "id": "fb76b95b-74d5-4772-8a7d-f5e1b6f547bd",
+        "title": "AV Lab Technician",
+        "active": true,
+        "date_updated": 1796687685,
+        "date_posted": 1796687631,
+        "url": "https://ats.rippling.com/electrosonic-careers/jobs/13c480e9-b9fb-4179-890c-748125e70601",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Electrosonic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Armstrong World Industries",
+        "id": "ca6c372a-665f-4497-8811-22b6e10fc63c",
+        "title": "Junior Data Analyst",
+        "active": true,
+        "date_updated": 1796687657,
+        "date_posted": 1796687463,
+        "url": "https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors",
+        "locations": [
+            "Lancaster, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Armstrong-World-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Built Technologies",
+        "id": "c971f7e2-523e-4c8e-96ed-62a278fda3fe",
+        "title": "Software Engineer 1 - Internal Tooling",
+        "active": true,
+        "date_updated": 1796687675,
+        "date_posted": 1796672384,
+        "url": "https://job-boards.greenhouse.io/getbuilt/jobs/4761399005",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Built-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "48ace126-e84a-4bed-a52f-dd63e80f0ab4",
+        "title": "Early Career ASIC Design Verification Engineer",
+        "active": true,
+        "date_updated": 1796687651,
+        "date_posted": 1796601600,
+        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Chippewa-Falls-Wisconsin-United-States-of-America/Early-Carrer-ASIC-Design-Verfication-Engineer_1218741-1",
+        "locations": [
+            "Bloomington, MN",
+            "Chippewa Falls, WI",
+            "Fort Collins, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Spear AI",
+        "id": "32e6d43c-c969-41a3-962e-033f5dc58898",
+        "title": "Junior Technician",
+        "active": true,
+        "date_updated": 1796687486,
+        "date_posted": 1796601600,
+        "url": "https://jobs.ashbyhq.com/spear-ai/ff031229-baad-4c65-b733-3f49096ca7e4/application?embed=true",
+        "locations": [
+            "Duluth, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Spear-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Spear AI",
+        "id": "4728b4d5-290d-4c2c-a0df-c888a238ac20",
+        "title": "Junior Technician",
+        "active": true,
+        "date_updated": 1796687484,
+        "date_posted": 1796601600,
+        "url": "https://jobs.ashbyhq.com/spear-ai/1fd4f649-e61a-4207-b8f7-086698f5b76b/application?embed=true",
+        "locations": [
+            "Falmouth, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Spear-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Northmarq",
+        "id": "5ede38ee-0027-448f-a3a6-c0b304f44731",
+        "title": "Junior Full Stack Engineer",
+        "active": true,
+        "date_updated": 1796687281,
+        "date_posted": 1796670571,
+        "url": "https://job-boards.greenhouse.io/northmarq/jobs/5504138008",
+        "locations": [
+            "Bloomington, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Northmarq",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "AstraZeneca",
+        "id": "4c2462fa-dc88-42b7-be7c-6c50a604e632",
+        "title": "Research and Development Graduate Programme - R&D - Data Sciences & AI",
+        "active": true,
+        "date_updated": 1796687336,
+        "date_posted": 1796601600,
+        "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/AstraZeneca",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Micron Technology",
+        "id": "a8981a87-98d7-4e59-8941-427eb3572242",
+        "title": "Product Architecture Engineer New Grad",
+        "active": true,
+        "date_updated": 1796687136,
+        "date_posted": 1796601600,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Engineer--Product-Architecture_JR117939",
+        "locations": [
+            "San Jose, CA",
+            "Boise, ID"
+        ],
+        "company_url": "https://simplify.jobs/c/Micron-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Machina Cognita Technologies",
+        "id": "ad9c7528-b54b-4d87-ab01-f1e0927d49ce",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1796686921,
+        "date_posted": 1796601600,
+        "url": "https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true",
+        "locations": [
+            "Carlsbad, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Machina-Cognita-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Affirm",
+        "id": "d035f031-de18-4ded-a961-d262f70c022e",
+        "title": "Software Engineer 1 - Backend - Edge Traffic",
+        "active": true,
+        "date_updated": 1796686946,
+        "date_posted": 1796683398,
+        "url": "https://job-boards.greenhouse.io/affirm/jobs/8208526003",
+        "locations": [
+            "Remote in Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Affirm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Machina Cognita Technologies",
+        "id": "cf4cba73-7c46-4e33-b2b5-577a767b16c3",
+        "title": "Junior Machine Learning Engineer",
+        "active": true,
+        "date_updated": 1796686921,
+        "date_posted": 1796601600,
+        "url": "https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true",
+        "locations": [
+            "Carlsbad, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Machina-Cognita-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Machina Cognita Technologies",
+        "id": "9565d2f5-9254-47c9-a8f3-2cd649d64097",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1796686921,
+        "date_posted": 1796601600,
+        "url": "https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true",
+        "locations": [
+            "Northern Virginia, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Machina-Cognita-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Machina Cognita Technologies",
+        "id": "5ec9284f-4b9b-4f01-b29a-def23e687837",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1796686921,
+        "date_posted": 1796601600,
+        "url": "https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true",
+        "locations": [
+            "Lafayette, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Machina-Cognita-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SpaceX",
+        "id": "ae63a861-b77f-4acb-8b9f-c6bc2249bd2b",
+        "title": "Electrical Engineer New Grad - Starlink - Starmind",
+        "active": true,
+        "date_updated": 1796686766,
+        "date_posted": 1796660836,
+        "url": "https://boards.greenhouse.io/spacex/jobs/8930370002",
+        "locations": [
+            "Bastrop, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SpaceX",
+        "id": "03a80ed0-5e6f-4cef-becc-c4f0bf456077",
+        "title": "Full Stack Software Engineer - Components - Software Tools",
+        "active": true,
+        "date_updated": 1796686743,
+        "date_posted": 1796673381,
+        "url": "https://boards.greenhouse.io/spacex/jobs/8974631002",
+        "locations": [
+            "Hawthorne, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nebo",
+        "id": "7ce665b0-c735-431b-934f-3eea56cb22cd",
+        "title": "Entry-Level Full Stack Engineering",
+        "active": true,
+        "date_updated": 1796686743,
+        "date_posted": 1796686713,
+        "url": "https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Nebo",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Ordnance Survey",
+        "id": "8757acdf-f8bc-4ddb-9c5b-ab7a1e1b73ad",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1796686743,
+        "date_posted": 1796601600,
+        "url": "https://ordnancesurvey.wd3.myworkdayjobs.com/OS_Careers/job/Southampton-United-Kingdom/Associate-Product-Manager_JR003120",
+        "locations": [
+            "Southampton, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Ordnance-Survey",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Manulife Financial",
+        "id": "fb68e60b-ef5e-4a02-af32-293e1a5fbefc",
+        "title": "Marketing & Strategy",
+        "active": true,
+        "date_updated": 1796686232,
+        "date_posted": 1796601600,
+        "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/GRO---Marketing---Strategy_JR26101807",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Manulife-Financial",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "105ffe38-1a8e-4f2b-aeb8-0c75834781bd",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1796686202,
+        "date_posted": 1796686070,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722544428",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "University of Wisconsin System",
+        "id": "13ecf526-e71f-4d9e-bc84-596c7881a357",
+        "title": "AI Automation Specialist",
+        "active": true,
+        "date_updated": 1796686202,
+        "date_posted": 1796601600,
+        "url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Menomonie-WI/AI-Automation-Specialist_JR10017257",
+        "locations": [
+            "Menomonie, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Wisconsin-System",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
         ]
     }
 ]
