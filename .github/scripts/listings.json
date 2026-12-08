@@ -228168,7 +228168,7 @@
         "company_name": "Stripe",
         "id": "4185d322-e92e-48f6-8b8c-373eaf711a48",
         "title": "Software Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1788254249,
         "date_posted": 1788254086,
         "url": "https://stripe.com/jobs/search?gh_jid=8130930",
@@ -354793,7 +354793,7 @@
         "company_name": "DS Smith",
         "id": "2dbc8bbd-3cac-4345-8cfa-26226d12125e",
         "title": "Master Data Administrator",
-        "active": true,
+        "active": false,
         "date_updated": 1795826528,
         "date_posted": 1795564800,
         "url": "https://dssmith.wd3.myworkdayjobs.com/careers/job/Caerphilly/Master-Data-Administrator_R-15401-1",
@@ -363615,7 +363615,7 @@
         "company_name": "Huntington Bancshares",
         "id": "33f77292-ee70-440f-a39e-2db6f82d2352",
         "title": "Technology Delivery Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796400241,
         "date_posted": 1796342400,
         "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077439",
@@ -366416,5 +366416,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Weekday AI",
+        "id": "1c479c8e-9cf4-4390-9d05-181cacd5bc01",
+        "title": "Generalist",
+        "active": true,
+        "date_updated": 1796737141,
+        "date_posted": 1796736982,
+        "url": "https://apply.workable.com/weekday-1/j/47790038EA/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Weekday-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
