@@ -351397,7 +351397,7 @@
         "company_name": "National Centre for Social Research",
         "id": "8fdddced-ab2f-44cd-bf1d-4ea9fa6cacc6",
         "title": "Data Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1795446902,
         "date_posted": 1787738225,
         "url": "https://natcen.pinpointhq.com/en/postings/2b62fea5-7b5e-4389-bd88-dc48686b7c23?ats=pinpointhq",
@@ -362897,7 +362897,7 @@
         "company_name": "Aurora Innovation",
         "id": "9d565854-e38d-4ddd-aca0-b1bebd056765",
         "title": "Software Engineer - Customer Experience",
-        "active": true,
+        "active": false,
         "date_updated": 1796341863,
         "date_posted": 1796256000,
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true",
@@ -366310,5 +366310,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Grant PUD",
+        "id": "4c89f10a-860e-47f2-9a1f-251053e69bc4",
+        "title": "Software Developer Engineer 1",
+        "active": true,
+        "date_updated": 1796699175,
+        "date_posted": 1796699031,
+        "url": "https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338",
+        "locations": [
+            "Ephrata, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/GrantPUD",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
