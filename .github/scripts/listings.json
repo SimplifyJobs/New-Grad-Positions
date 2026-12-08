@@ -221313,7 +221313,7 @@
         "company_name": "Tesla",
         "id": "cc1bf924-5d1c-465d-873d-d2e803f566d2",
         "title": "Data Collection Operator - Optimus - Afternoon Shift",
-        "active": false,
+        "active": true,
         "date_updated": 1787826425,
         "date_posted": 1784078607,
         "url": "https://www.tesla.com/careers/search/job/276807",
@@ -346403,7 +346403,7 @@
         "company_name": "Bloom Ads",
         "id": "52842b72-580a-4029-af03-19bd23fbd290",
         "title": "Data Analytics Coordinator",
-        "active": true,
+        "active": false,
         "date_updated": 1794987185,
         "date_posted": 1794987049,
         "url": "https://bloomadsglobalmedia.bamboohr.com/careers/141/",
@@ -361090,7 +361090,7 @@
         "company_name": "Western Digital",
         "id": "bb028e33-c0f5-4435-a960-6816afc15436",
         "title": "Senior Design & Failure Analysis Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796253662,
         "date_posted": 1796252440,
         "url": "https://jobs.smartrecruiters.com/WesternDigital/744000164911129",
@@ -366230,6 +366230,65 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bloom Ads",
+        "id": "f77a1d59-a0ef-4f2c-b544-e506d7857ef7",
+        "title": "Data Analytics Coordinator",
+        "active": true,
+        "date_updated": 1796696821,
+        "date_posted": 1796696727,
+        "url": "https://bloomadsglobalmedia.bamboohr.com/careers/142/",
+        "locations": [
+            "Woodland Hills, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bloom-Ads",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Baba",
+        "id": "27eb28eb-b1d7-4950-b120-4bcd348d7f04",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796696821,
+        "date_posted": 1796601600,
+        "url": "https://jobs.ashbyhq.com/baba/a9fb1a9c-88c6-4c39-903f-37dc19696018/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Baba",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Adobe",
+        "id": "ac19db3e-3d64-4efc-a30b-c416959ae317",
+        "title": "Research Scientist/Engineer",
+        "active": true,
+        "date_updated": 1796696299,
+        "date_posted": 1796601600,
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Adobe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
