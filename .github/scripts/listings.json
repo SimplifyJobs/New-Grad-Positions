@@ -344402,7 +344402,7 @@
         "company_name": "Joy Baking Group",
         "id": "f3ce5b57-c912-400a-9320-e837fda505df",
         "title": "Data Analytics Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1794900246,
         "date_posted": 1790553600,
         "url": "https://careers-joybakinggroup.icims.com/jobs/1472/job?mobile=true&needsRedirect=false",
@@ -352064,7 +352064,7 @@
         "company_name": "DMC Engineering",
         "id": "554f65c8-7189-448f-98c8-ddc4539f0066",
         "title": "Entry Level Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1795516021,
         "date_posted": 1794501635,
         "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008",
@@ -358888,7 +358888,7 @@
         "company_name": "Informed Solutions",
         "id": "b5ae03cc-4c58-4ad9-a945-108b615bc5da",
         "title": "Graduate Associate - Technical Consultant",
-        "active": true,
+        "active": false,
         "date_updated": 1796138828,
         "date_posted": 1796138702,
         "url": "https://apply.workable.com/informed-solutions/j/EB80CA1791/apply",
@@ -366473,6 +366473,127 @@
             "Columbus, OH"
         ],
         "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Harvard University",
+        "id": "38419c13-dd3d-40ef-805a-fcf465f90867",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1796745430,
+        "date_posted": 1796741573,
+        "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017306026",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Harvard-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Chubb",
+        "id": "13fb5e80-f22c-4b62-952c-4b89814f72dd",
+        "title": "Business Data Scientist",
+        "active": true,
+        "date_updated": 1796745066,
+        "date_posted": 1796745044,
+        "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39199",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Chubb",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "PNC Financial Services",
+        "id": "2b485fda-24ff-4937-8490-b1731b830d27",
+        "title": "Data Modeling and Analytics Development Program Analyst/Associate",
+        "active": true,
+        "date_updated": 1796744906,
+        "date_posted": 1796688000,
+        "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Development-Program-Analyst-Associate_R243874",
+        "locations": [
+            "Tysons, VA",
+            "Pittsburgh, PA",
+            "East Brunswick, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/PNC-Financial-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "57f48db6-2a88-4819-a0bc-f9b3155bf926",
+        "title": "Operations Analyst",
+        "active": true,
+        "date_updated": 1796744527,
+        "date_posted": 1796688000,
+        "url": "https://careers-gdms.icims.com/jobs/87050/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amdocs",
+        "id": "81e3208a-53b3-40e8-9c1e-19946d5d773a",
+        "title": "Graduate Software Engineer - Java - Linux",
+        "active": true,
+        "date_updated": 1796743998,
+        "date_posted": 1796743851,
+        "url": "https://amdocs.eightfold.ai/careers/job/563431015330968",
+        "locations": [
+            "Brampton, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Amdocs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "8419dea0-3722-40aa-b291-ea948ff7ecdc",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796743824,
+        "date_posted": 1796688000,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01874693",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
