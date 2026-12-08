@@ -315441,7 +315441,7 @@
         "company_name": "Microsoft",
         "id": "add2af69-d211-451e-87a2-8feb56317943",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793054576,
         "date_posted": 1793054508,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557025694",
@@ -366338,6 +366338,27 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ION Group",
+        "id": "546b6462-6dbf-4660-9844-f0e047196d87",
+        "title": "Software Developer - 2027 Leadership Development Program",
+        "active": true,
+        "date_updated": 1796724549,
+        "date_posted": 1796724472,
+        "url": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ION-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
