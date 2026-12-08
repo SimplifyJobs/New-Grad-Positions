@@ -264782,7 +264782,7 @@
         "company_name": "TD Bank",
         "id": "1de667fa-952d-4928-b99f-a5098dca9028",
         "title": "Associate Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1789607430,
         "date_posted": 1789516800,
         "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer-15_R_1502648",
@@ -354573,7 +354573,7 @@
         "company_name": "GSK",
         "id": "b1d2c06a-2fa2-4019-9a10-0f5175045ea4",
         "title": "AI/ML Engineer - AI for Portfolio Strategy",
-        "active": false,
+        "active": true,
         "date_updated": 1795827066,
         "date_posted": 1795046400,
         "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/London-The-Stanley-Building/AI-ML-Engineer---AI-for-Portfolio-Strategy_451935",
@@ -366594,6 +366594,87 @@
             "Cedar Rapids, IA"
         ],
         "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intel",
+        "id": "7fc53080-1634-49c1-a965-271946f618fd",
+        "title": "Design Verification Engineer",
+        "active": true,
+        "date_updated": 1796746006,
+        "date_posted": 1796688000,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Iowa State University",
+        "id": "b71331ac-4c71-40e0-937d-5f6f23d358c1",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1796745829,
+        "date_posted": 1796688000,
+        "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20304",
+        "locations": [
+            "Ames, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Iowa-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Finastra",
+        "id": "1f5d85a5-73a4-4681-a032-d86420cf4482",
+        "title": "Associate AI Engineer",
+        "active": true,
+        "date_updated": 1796745798,
+        "date_posted": 1796688000,
+        "url": "https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Finastra",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nike",
+        "id": "3ed8f7f6-65d3-4b64-bc65-8563f8e61060",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796745670,
+        "date_posted": 1796688000,
+        "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294",
+        "locations": [
+            "Beaverton, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Nike",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
