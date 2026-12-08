@@ -264731,7 +264731,7 @@
         "company_name": "Collaborative Robotics",
         "id": "cc8d3673-4565-4ffd-a5c0-93d99f5efcab",
         "title": "Robotics Data Collection Operator",
-        "active": true,
+        "active": false,
         "date_updated": 1789608061,
         "date_posted": 1789607966,
         "url": "https://jobs.ashbyhq.com/cobot/9a96442e-d4bc-4482-9aac-8622d96fa7df/application?embed=true",
@@ -343126,7 +343126,7 @@
         "company_name": "Shield AI",
         "id": "c8035f9a-6e11-496d-9a68-71471e6d4515",
         "title": "Staff Technician - Hardware Test",
-        "active": false,
+        "active": true,
         "date_updated": 1794652561,
         "date_posted": 1793577600,
         "url": "https://jobs.ashbyhq.com/shield/c2edad52-02ed-4e70-9aea-a56b18a8452f/application?embed=true",
@@ -366360,5 +366360,23 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Sports Info Solutions",
+        "id": "e849a33b-4e7d-4418-91c8-43a45657c03a",
+        "title": "College Basketball Scout",
+        "active": true,
+        "date_updated": 1796726551,
+        "date_posted": 1794959813,
+        "url": "https://sportsinfosolutions1.applytojob.com/apply/Gsf3kwCVKy/20262027-College-Basketball-Scout-Oklahoma-StateOklahoma",
+        "locations": [
+            "Stillwater, OK"
+        ],
+        "company_url": "https://simplify.jobs/c/Sports-Info-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
