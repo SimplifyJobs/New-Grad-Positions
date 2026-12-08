@@ -57978,7 +57978,7 @@
         "company_name": "General Dynamics",
         "id": "f218d273-59f9-4865-affe-3adc3738156f",
         "title": "Emulation Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1779836224,
         "date_posted": 1779833285,
         "url": "https://careers-gdeb.icims.com/jobs/18621/job?mobile=true&needsRedirect=false",
@@ -121223,7 +121223,7 @@
         "company_name": "iTradeNetwork",
         "id": "f9065db1-f62d-48a6-a8e4-54339556813e",
         "title": "AI/ML Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1783636022,
         "date_posted": 1783635078,
         "url": "https://www.itradenetwork.com/jobs/5290252008?gh_jid=5290252008",
@@ -347988,7 +347988,7 @@
         "company_name": "Honeywell Aerospace",
         "id": "e3c785ce-b794-49bf-ba72-a27d6352a5ce",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795159871,
         "date_posted": 1795159676,
         "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127431",
@@ -349112,7 +349112,7 @@
         "company_name": "Zscaler",
         "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
         "title": "Software Development Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795218665,
         "date_posted": 1795196320,
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
@@ -360669,7 +360669,7 @@
         "company_name": "Diversified Services Network",
         "id": "d4fc479d-429a-43f5-9b4f-368648f3dcf8",
         "title": "Generative AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796247546,
         "date_posted": 1796244098,
         "url": "https://apply.workable.com/dsn/j/3DCC791FCE/apply",
@@ -366608,6 +366608,431 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Honeywell Aerospace",
+        "id": "b896e697-15c0-4bc7-af36-5f73f952eb4e",
+        "title": "Hardware EEE Component Engineer 1",
+        "active": true,
+        "date_updated": 1796772480,
+        "date_posted": 1796772383,
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130754",
+        "locations": [
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Honeywell-Aerospace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Iowa State University",
+        "id": "f93ea1b6-d63f-4659-ab0e-a15aeabb6ed8",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1796772458,
+        "date_posted": 1796688000,
+        "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20356",
+        "locations": [
+            "Ames, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Iowa-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "50571b14-97c1-4258-884d-ca8bb857f37e",
+        "title": "Associate Test Engineer",
+        "active": true,
+        "date_updated": 1796772241,
+        "date_posted": 1796688000,
+        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Associate-Test-Engineer_2644180",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NextEra Energy",
+        "id": "bbc03bbb-2a83-4010-a2ea-2910c3618c69",
+        "title": "Associate Data Scientist",
+        "active": true,
+        "date_updated": 1796772241,
+        "date_posted": 1796772094,
+        "url": "https://jobs.nexteraenergy.com/job/Plantation-Associate-Data-Scientist-FL-33317/1456892200/?ats=successfactors",
+        "locations": [
+            "Plantation, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/NextEra-Energy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Quantum Space",
+        "id": "59ab30d4-aa03-4792-91e7-fae29394a4ed",
+        "title": "Flight Software Engineer 1",
+        "active": true,
+        "date_updated": 1796772268,
+        "date_posted": 1796762922,
+        "url": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009",
+        "locations": [
+            "Rockville, MD",
+            "Hawthorne, CA",
+            "Tulsa, OK"
+        ],
+        "company_url": "https://simplify.jobs/c/Quantum-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intuit",
+        "id": "a21e3a2e-d864-4af3-b91d-fdc9d345dec3",
+        "title": "Software Engineer 1 - Distributed Tracing Platform",
+        "active": true,
+        "date_updated": 1796772090,
+        "date_posted": 1796771970,
+        "url": "https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuit",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Microsoft",
+        "id": "7cb70af3-aa78-46ff-984d-5d2dd7be92c8",
+        "title": "Data Center Technician",
+        "active": true,
+        "date_updated": 1796772105,
+        "date_posted": 1796772020,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557115427",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "aefd4461-4a5e-4662-b8ec-244ffd308dbd",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796772100,
+        "date_posted": 1796772006,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113820",
+        "locations": [
+            "Annapolis Junction, MD",
+            "Redmond, WA",
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Canal Barge",
+        "id": "d957a857-79b7-40df-9e36-1c9953383b07",
+        "title": "Financial Management Analyst",
+        "active": true,
+        "date_updated": 1796771701,
+        "date_posted": 1796688000,
+        "url": "https://canalbarge.wd5.myworkdayjobs.com/cbc/job/New-Orleans-LA/Financial-Managment-Analyst_R835",
+        "locations": [
+            "New Orleans, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Canal-Barge",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "T-Mobile",
+        "id": "4545316d-c4da-4630-863b-999b376cf6dd",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796771753,
+        "date_posted": 1796688000,
+        "url": "https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432",
+        "locations": [
+            "Frisco, TX",
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/T-Mobile",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Motorola Solutions",
+        "id": "0a855998-684d-45b9-b758-0d97699ddf03",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1796771754,
+        "date_posted": 1796688000,
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668",
+        "locations": [
+            "Chicago, IL",
+            "Schaumburg, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Little Caesars Enterprises",
+        "id": "c155346a-4780-446f-a1bc-c204beac9127",
+        "title": "Applied AI Engineer 1",
+        "active": true,
+        "date_updated": 1796771745,
+        "date_posted": 1796688000,
+        "url": "https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639",
+        "locations": [
+            "Detroit, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Little-Caesars",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "35f28f35-98dc-4518-8b83-408625e3a83b",
+        "title": "Engineer Support Specialist",
+        "active": true,
+        "date_updated": 1796771756,
+        "date_posted": 1796688000,
+        "url": "https://careers-gdms.icims.com/jobs/86719/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Manassas, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Motorola Solutions",
+        "id": "3397a96a-855b-4cee-b89a-03ab0f006888",
+        "title": "Electrical Designer",
+        "active": true,
+        "date_updated": 1796771701,
+        "date_posted": 1796688000,
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Electrical-Designer_R71491",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Peraton",
+        "id": "1c2c0fd1-4c1b-4a1b-a756-0b7d56e7aea3",
+        "title": "Software Engineer Associate",
+        "active": true,
+        "date_updated": 1796771552,
+        "date_posted": 1796688000,
+        "url": "https://careers-peraton.icims.com/jobs/182597/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Herndon, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Peraton",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Datalab USA",
+        "id": "9daebe02-494a-48af-8105-da2c180a812c",
+        "title": "Programmer Analyst - Marketing Analytics - Entry-level data scientist",
+        "active": true,
+        "date_updated": 1796771523,
+        "date_posted": 1796771462,
+        "url": "https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3/apply",
+        "locations": [
+            "Germantown, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Datalab-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "3c6c1ec8-9abe-4cb7-a35a-619a2b537a36",
+        "title": "Hardware Development Engineer LEO \u2013 Early Career",
+        "active": true,
+        "date_updated": 1796771419,
+        "date_posted": 1796771194,
+        "url": "https://amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027",
+        "locations": [
+            "Seattle, WA",
+            "SF",
+            "Austin, TX",
+            "Redmond, WA",
+            "Santa Clara, CA",
+            "Arlington County, Arlington, VA",
+            "NYC",
+            "Minneapolis, MN",
+            "Bellevue, WA",
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "6cf32fea-74ab-44dc-bc21-88bce86cfc11",
+        "title": "ASIC Engineer",
+        "active": true,
+        "date_updated": 1796771342,
+        "date_posted": 1796771218,
+        "url": "https://amazon.jobs/en/jobs/10613806/asic-engineer",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Booz Allen",
+        "id": "f7d4b545-61c3-41d5-85a3-2bdf22a7a34e",
+        "title": "Systems Engineer",
+        "active": true,
+        "date_updated": 1796771338,
+        "date_posted": 1796688000,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--Systems-Engineer_R0252176",
+        "locations": [
+            "Honolulu, HI",
+            "Annapolis Junction, MD",
+            "Colorado Springs, CO",
+            "McLean, VA",
+            "Rome, NY",
+            "Panama City, FL",
+            "Charleston, SC",
+            "Atlanta, GA",
+            "Huntsville, AL",
+            "San Diego, CA",
+            "El Segundo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Leidos",
+        "id": "a0d4d00b-a055-4b49-947b-a6bc88ab8875",
+        "title": "Early Career Electrical Design Engineer",
+        "active": true,
+        "date_updated": 1796771345,
+        "date_posted": 1796688000,
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Electrical-Design-Engineer_R-00198679",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Leidos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
