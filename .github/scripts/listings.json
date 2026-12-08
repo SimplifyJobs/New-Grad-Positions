@@ -359220,7 +359220,7 @@
         "company_name": "Clemson University",
         "id": "fe97e7cd-edbb-4fdc-a64c-57c2059045c2",
         "title": "Laboratory Aide",
-        "active": true,
+        "active": false,
         "date_updated": 1796139007,
         "date_posted": 1796083200,
         "url": "https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/CLEMSON-SC/Laboratory-Aide_JR-11134",
@@ -366294,6 +366294,66 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ocado Group",
+        "id": "75ce3bd7-eca2-4474-ae65-5f54e102d8cb",
+        "title": "Software Engineering Graduate",
+        "active": true,
+        "date_updated": 1796716465,
+        "date_posted": 1793699553,
+        "url": "https://job-boards.eu.greenhouse.io/ocadograduate/jobs/5025637101",
+        "locations": [
+            "London, UK",
+            "Hatfield, UK",
+            "Welwyn Garden City, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Ocado-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Ocado Group",
+        "id": "3055c7fa-7a8b-4fbf-ba20-17c179af60a1",
+        "title": "Hardware Engineering Graduate - Robotics & Automation",
+        "active": true,
+        "date_updated": 1796716465,
+        "date_posted": 1794992958,
+        "url": "https://job-boards.eu.greenhouse.io/ocadograduate/jobs/5040997101",
+        "locations": [
+            "Hatfield, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Ocado-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Dell Technologies",
+        "id": "151e40b2-9133-4372-aaaf-9abf682abc11",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796715398,
+        "date_posted": 1796715288,
+        "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772",
+        "locations": [
+            "Hopkinton, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Dell-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
