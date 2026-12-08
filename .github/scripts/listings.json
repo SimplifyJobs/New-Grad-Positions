@@ -366378,5 +366378,23 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MBDA",
+        "id": "98a16543-08de-4d79-bbab-5858ca7a3b9f",
+        "title": "Software Engineering Degree Apprentice",
+        "active": true,
+        "date_updated": 1796728732,
+        "date_posted": 1796688000,
+        "url": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Bolton/Software-Engineering-Level-6-Degree-Apprenticeship-2027_R41169",
+        "locations": [
+            "Bolton, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/MBDA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
