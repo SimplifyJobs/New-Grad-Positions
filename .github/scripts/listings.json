@@ -260390,7 +260390,7 @@
         "company_name": "Rolls-Royce",
         "id": "16d72e19-4fbb-4539-842e-ab1c221c3562",
         "title": "Junior Machine Learning Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1789416944,
         "date_posted": 1789344000,
         "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Junior-Machine-Learning-Engineering_JR6160142",
@@ -363425,7 +363425,7 @@
         "company_name": "WPP Media",
         "id": "b69dc0d1-6239-43f8-8ebc-9c290f37cbc3",
         "title": "Data Engineer - Global Client Solutions",
-        "active": true,
+        "active": false,
         "date_updated": 1796399865,
         "date_posted": 1796395143,
         "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5498864008",
@@ -365282,7 +365282,7 @@
         "company_name": "Huntington Bancshares",
         "id": "744ddb41-e27f-4961-a054-a2894ffeffd6",
         "title": "Technology Delivery Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796685302,
         "date_posted": 1796601600,
         "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077438",
@@ -366362,5 +366362,121 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bally's Intralot",
+        "id": "9f3a5103-cdea-40ae-b096-c78790d33b32",
+        "title": "Graduate Insight Analyst",
+        "active": true,
+        "date_updated": 1796742370,
+        "date_posted": 1796732766,
+        "url": "https://ballysintralotsa.recruitee.com/o/graduate-insight-analyst",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Ballys-Intralot",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "fdfbcdec-7396-4905-9734-3ed212eb7ac1",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796742370,
+        "date_posted": 1796688000,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077472",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "eb0c7b54-bd80-4bc8-b35a-23a48d1834dc",
+        "title": "Senior Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796742663,
+        "date_posted": 1796742245,
+        "url": "https://jobs.l3harris.com/job/Cape-Canaveral-AF-Station-Senior-Associate,-Software-Engineer-FL-32920/1456717700/?ats=successfactors",
+        "locations": [
+            "Cape Canaveral, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Silna Health",
+        "id": "cef21a03-a5d0-4f38-9956-a0132356089d",
+        "title": "AI Deployment Analyst",
+        "active": true,
+        "date_updated": 1796742370,
+        "date_posted": 1796688000,
+        "url": "https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Silna-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "a55e4844-4169-43c8-9491-237fc3cf74f5",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796742370,
+        "date_posted": 1796688000,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077468",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "4c3f5874-5063-466a-ba6e-e11767023839",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796742370,
+        "date_posted": 1796688000,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077463",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
