@@ -349368,7 +349368,7 @@
         "company_name": "Zscaler",
         "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
         "title": "Software Development Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1795218665,
         "date_posted": 1795196320,
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
@@ -366290,5 +366290,25 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DHI Group",
+        "id": "c04ecdf1-d5a2-4f0b-93ef-10b07851120b",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796697001,
+        "date_posted": 1796687065,
+        "url": "https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003",
+        "locations": [
+            "Des Moines, IA",
+            "Remote in USA",
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/DHI-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
