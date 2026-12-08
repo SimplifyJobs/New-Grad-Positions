@@ -136029,7 +136029,7 @@
         "company_name": "PMG",
         "id": "406216d1-8d7b-4186-adb1-325d7c89ccfb",
         "title": "Graduate Leadership Program - Data Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1784587141,
         "date_posted": 1784586267,
         "url": "https://job-boards.greenhouse.io/pmg/jobs/8587053002",
@@ -136050,7 +136050,7 @@
         "company_name": "PMG",
         "id": "34b4bba8-0ba5-4b42-a122-3a31a62260b9",
         "title": "Graduate Leadership Program - AI & Software Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1784587141,
         "date_posted": 1784586265,
         "url": "https://job-boards.greenhouse.io/pmg/jobs/8587050002",
@@ -283879,7 +283879,7 @@
         "company_name": "Crowe",
         "id": "3df6994b-faea-4585-a01c-50090660e390",
         "title": "Machine Learning Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1791124568,
         "date_posted": 1786665600,
         "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Machine-Learning-Software-Engineer-1_R-71006",
@@ -366675,6 +366675,27 @@
             "Beaverton, OR"
         ],
         "company_url": "https://simplify.jobs/c/Nike",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Thorlabs",
+        "id": "44d70b0a-7b5a-4640-94eb-d96e7d3a7769",
+        "title": "Analytics Engineer 1",
+        "active": true,
+        "date_updated": 1796751292,
+        "date_posted": 1796751161,
+        "url": "https://apply.workable.com/thorlabs/j/40BC2A67B2/apply",
+        "locations": [
+            "Lafayette, CO",
+            "Newton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Thorlabs",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
