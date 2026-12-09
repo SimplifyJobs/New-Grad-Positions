@@ -436,27 +436,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Hyundai Motor Company",
-        "id": "ef8631ab-b59b-4a90-9ce3-c3d823049ddd",
-        "title": "OTA Software Engineer",
-        "active": false,
-        "date_updated": 1776080169,
-        "date_posted": 1776070901,
-        "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-OTA-Software-Engineer-MI-48198/1367623900/?ats=successfactors",
-        "locations": [
-            "Ann Arbor, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/b5474c30-ac69-40c8-8387-51dcf3675b12",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "c008165c-65e0-4bb1-8d05-96273f4e69e1",
@@ -493,48 +472,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Hyundai Motor Company",
-        "id": "7f6bd1bb-512b-41f4-b125-ef2f45ea9a92",
-        "title": "OTA Software Engineer",
-        "active": false,
-        "date_updated": 1776080169,
-        "date_posted": 1776070900,
-        "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-OTA-Software-Engineer-MI-48198/1367618800/?ats=successfactors",
-        "locations": [
-            "Ann Arbor, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/b5474c30-ac69-40c8-8387-51dcf3675b12",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Hyundai Motor Company",
-        "id": "6a15cae4-1550-4132-b530-779bf97e6ab2",
-        "title": "Data Analyst",
-        "active": false,
-        "date_updated": 1776080169,
-        "date_posted": 1776070905,
-        "url": "https://careers-americas.hyundai.com/hatci/job/Irvine-Data-Analyst-(North-American-Quality-Center-NAQC)-CA-92618/1368297900/?ats=successfactors",
-        "locations": [
-            "Irvine, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/b5474c30-ac69-40c8-8387-51dcf3675b12",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "U.S. Bank",
         "id": "52a55594-9f51-4bf8-bc25-530bde48f44d",
@@ -547,26 +484,6 @@
             "Hopkins, MN"
         ],
         "company_url": "https://simplify.jobs/c/US-Bank",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Hyundai Motor Company",
-        "id": "24a7734e-e6e9-45f4-ac02-8010c4ebc15f",
-        "title": "Total Vehicle Evaluation Engineer 1",
-        "active": false,
-        "date_updated": 1776080759,
-        "date_posted": 1776070906,
-        "url": "https://careers-americas.hyundai.com/hatci/job/Irvine-Total-Vehicle-Evaluation-Engineer-I-CA-92618/1365341000/?ats=successfactors",
-        "locations": [
-            "Irvine, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/b5474c30-ac69-40c8-8387-51dcf3675b12",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -628,26 +545,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Hyundai Motor Company",
-        "id": "0fd6c3b9-1d71-4994-b610-05c38471a333",
-        "title": "Brake Test and Development Engineer 1",
-        "active": false,
-        "date_updated": 1776080646,
-        "date_posted": 1776070906,
-        "url": "https://careers-americas.hyundai.com/hatci/job/California-City-Brake-Test-&-Development-Engineer-I-CA-93505/1369583600/?ats=successfactors",
-        "locations": [
-            "Palmdale, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/b5474c30-ac69-40c8-8387-51dcf3675b12",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
