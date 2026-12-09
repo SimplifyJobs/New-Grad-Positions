@@ -315987,7 +315987,7 @@
         "company_name": "Expedock",
         "id": "f91a0d47-23a3-425d-936c-c7bd159b2053",
         "title": "Data Annotator",
-        "active": true,
+        "active": false,
         "date_updated": 1793094661,
         "date_posted": 1793094526,
         "url": "https://expedock.bamboohr.com/careers/220/",
@@ -362833,7 +362833,7 @@
         "company_name": "NVIDIA",
         "id": "90df4d1e-e693-439a-b982-e7feab918993",
         "title": "Applied AI Engineer New Grad - Hardware Infrastructure",
-        "active": true,
+        "active": false,
         "date_updated": 1796340619,
         "date_posted": 1796256000,
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766",
@@ -367886,6 +367886,26 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ByteDance",
+        "id": "966cc1c0-ecc9-404e-8599-652f546489b8",
+        "title": "Software Engineer Graduate - GPU Resource Efficiency",
+        "active": true,
+        "date_updated": 1796802663,
+        "date_posted": 1796802550,
+        "url": "https://jobs.bytedance.com/en/position/7717152533458979125/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
