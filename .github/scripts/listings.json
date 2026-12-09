@@ -367357,5 +367357,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BlackLine",
+        "id": "9e87bfc9-9f0d-47f9-9c0f-7f0b51313fb8",
+        "title": "Associate AI Developer - FinOps Platform",
+        "active": true,
+        "date_updated": 1796819231,
+        "date_posted": 1791158400,
+        "url": "https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Pleasanton/FinOps-Engineer--Cost-Analytics---Platform_001579",
+        "locations": [
+            "Pleasanton, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/BlackLine",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
