@@ -305466,7 +305466,7 @@
         "company_name": "Storable",
         "id": "b066e806-d56d-4915-a26e-bd7c3461144f",
         "title": "Software Development Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1792563304,
         "date_posted": 1792563304,
         "url": "https://www.storable.com/about-us/culture/careers/?gh_jid=6230578004",
@@ -310142,7 +310142,7 @@
         "company_name": "Datalab USA",
         "id": "78322ed4-24c0-4260-b2dd-a704d220ee08",
         "title": "Programmer Analyst - Marketing Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1792753924,
         "date_posted": 1787193515,
         "url": "https://jobs.lever.co/datalabusa/4163de7b-bcdf-40e5-8df2-13d79461cda7/apply",
@@ -327101,7 +327101,7 @@
         "company_name": "ASML",
         "id": "735fbe28-a657-4970-95f1-59c263a1687a",
         "title": "System Integration and Test Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793660762,
         "date_posted": 1793577600,
         "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/System-Integration-and-Test-Engineer_J-00356216",
@@ -350406,7 +350406,7 @@
         "company_name": "Cadence Design Systems",
         "id": "7da54211-7443-4a5b-86bd-e49ac0409028",
         "title": "Software Engineer Recent Grad - Verification IP Team",
-        "active": true,
+        "active": false,
         "date_updated": 1795274661,
         "date_posted": 1795046400,
         "url": "https://cadence.wd1.myworkdayjobs.com/University_Talent_NCG/job/SAN-JOSE/Software-Engineering--Verification-IP-Team--Recent-Grad-2026-_R55884",
@@ -356456,7 +356456,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "5c352266-e6af-44a1-953e-796a7198b064",
         "title": "AI Automation Engineer Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1795829764,
         "date_posted": 1795305600,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068-1",
@@ -365289,7 +365289,7 @@
         "company_name": "Trilon Group",
         "id": "94ed775c-f572-456b-8953-c3039d0989c3",
         "title": "Data Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1796684945,
         "date_posted": 1796670674,
         "url": "https://trilongroup.pinpointhq.com/en/postings/44a74917-03ed-4a47-9c40-8b8a41b4f83b?ats=pinpointhq",
@@ -366474,7 +366474,7 @@
         "company_name": "Amdocs",
         "id": "81e3208a-53b3-40e8-9c1e-19946d5d773a",
         "title": "Graduate Software Engineer - Java - Linux",
-        "active": true,
+        "active": false,
         "date_updated": 1796743998,
         "date_posted": 1796743851,
         "url": "https://amdocs.eightfold.ai/careers/job/563431015330968",
@@ -367758,6 +367758,27 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Northrop Grumman",
+        "id": "a2334b32-8060-43bc-b08d-f10e102b6e3f",
+        "title": "Associate Electronics Engineer / Electronics Engineer",
+        "active": true,
+        "date_updated": 1796782383,
+        "date_posted": 1796688000,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Electronics-Engineer-Electronics-Engineer_R10263444",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
