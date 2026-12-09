@@ -348596,7 +348596,7 @@
         "company_name": "Aon",
         "id": "773f9ad4-5385-43a7-9d8a-0d7589beeeab",
         "title": "Early Careers Health Analytics Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1795418306,
         "date_posted": 1795399080,
         "url": "https://jobs.aon.com/jobs/113794?icims=1&lang=en-us",
@@ -356839,7 +356839,7 @@
         "company_name": "Toyota",
         "id": "8e9609eb-7fd2-4363-8d9b-729e5f9d3542",
         "title": "Engineer \u2013 Software Development Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1796166732,
         "date_posted": 1796083200,
         "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Engineer---Software-Development-Engineering_10340953",
@@ -365940,5 +365940,44 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ReliaQuest",
+        "id": "58e21683-9b4c-4bda-9bba-b8a3f07a0562",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1788459329,
+        "date_posted": 1782003933,
+        "url": "https://reliaquest.wd5.myworkdayjobs.com/en-US/ReliaQuest_Careers/job/Tampa-FL/Associate-Software-Engineer_R15047",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/ReliaQuest",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ascensus",
+        "id": "c66fca3e-27e8-42e5-a6c7-38a60f39230b",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1792755731,
+        "date_posted": 1783168951,
+        "url": "https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers/job/Dresher-PA/Associate-Software-Engineer_R0021231",
+        "locations": [
+            "Philadelphia, PA",
+            "Dresher, Upper Dublin Township, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Ascensus",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
