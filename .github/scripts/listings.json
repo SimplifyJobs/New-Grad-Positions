@@ -358682,7 +358682,7 @@
         "company_name": "Intuitive Research and Technology Corporation",
         "id": "c8c50165-d35f-4602-80f2-503f352ecf92",
         "title": "Entry Level Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796169064,
         "date_posted": 1796083200,
         "url": "https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168",
@@ -365398,7 +365398,7 @@
         "company_name": "Huntington Bancshares",
         "id": "fdfbcdec-7396-4905-9734-3ed212eb7ac1",
         "title": "Technology Delivery Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796742370,
         "date_posted": 1796688000,
         "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077472",
@@ -367161,6 +367161,26 @@
             "Pleasanton, CA"
         ],
         "company_url": "https://simplify.jobs/c/BlackLine",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Microchip Technology",
+        "id": "2ab2c6e8-8b37-4fe8-bdd1-54f4e0f8e34e",
+        "title": "Junior Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1796827153,
+        "date_posted": 1796774400,
+        "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Junior-Embedded-Software-Engineer_R5160-26-1",
+        "locations": [
+            "Whiteley, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Microchip-Technology",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
