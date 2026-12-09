@@ -1,132 +1,5 @@
 [
     {
-        "date_updated": 1776439711,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": false,
-        "degrees": [],
-        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-Software-Engineer_R0158659",
-        "company_name": "Amentum",
-        "title": "Junior Software Engineer",
-        "locations": [
-            "Dahlgren, VA"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "94a18cc9-5c2d-4b4a-b9d9-a807fb73d9cd",
-        "date_posted": 1776072978,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776073041,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
-        "degrees": [],
-        "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/US-MD-Bethesda/Junior-C--Software-Engineer_324627",
-        "company_name": "CACI",
-        "title": "Junior C# Software Engineer",
-        "locations": [
-            "Bethesda, MD"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "4d3b608b-7d50-4226-ab3c-d8e8033c794c",
-        "date_posted": 1776073041,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1779698908,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [],
-        "url": "https://cai.wd5.myworkdayjobs.com/en-US/computer_aid/job/FL-CLIENT-STATE/Junior-Data-Engineer_R7496",
-        "company_name": "CAI",
-        "title": "Junior Data Engineer",
-        "locations": [
-            "FL"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "223d8c61-11bd-4c7e-8e62-4a1ac9d9046a",
-        "date_posted": 1776073191,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776941773,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://unum.wd1.myworkdayjobs.com/en-US/external/job/Chattanooga-Tennessee-USA/IT-Associate---Software-Engineer_835051",
-        "company_name": "Unum",
-        "title": "IT Associate - Software Engineer",
-        "locations": [
-            "Chattanooga, TN"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "1c346a84-7f42-4309-b3a0-f10343f2a64b",
-        "date_posted": 1776073545,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777633365,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://niagarawater.wd5.myworkdayjobs.com/en-US/niagara/job/Corp-Main---Diamond-Bar-CA/Systems-Development-Engineer-I--Advanced-Robotics---AI-Systems-_R53865",
-        "company_name": "Niagara Bottling",
-        "title": "Systems Development Engineer I (Advanced Robotics & AI Systems)",
-        "locations": [
-            "Diamond Bar, CA"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "af4f24fe-2065-4031-88d5-9e56c7e387ab",
-        "date_posted": 1776073772,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776158504,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://jobs.lever.co/inductiveautomation/9d6b7b24-4329-4e13-a29a-2b847ce2b1f9",
-        "company_name": "Inductive Automation",
-        "title": "Software Quality Assurance Engineer I",
-        "locations": [
-            "Folsom, CA"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "4ed49606-fe5d-465d-9685-ec99eb610937",
-        "date_posted": 1776074136,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776439711,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://finning.wd3.myworkdayjobs.com/en-US/external/job/Calgary-AB-CA/AI---Analytics-Engineer-I_R-2026-1255",
-        "company_name": "Finning",
-        "title": "AI & Analytics Engineer I",
-        "locations": [
-            "Calgary, AB, CAN",
-            "Edmonton, AB, CAN"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "0732e475-12f5-4db0-93fa-213bdaea368c",
-        "date_posted": 1776074378,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "date_updated": 1776076731,
         "sponsorship": "U.S. Citizenship is Required",
         "active": true,
@@ -224367,7 +224240,7 @@
         "company_name": "Lendable",
         "id": "41d74667-6411-41d5-a208-d0d96a443a61",
         "title": "Graduate Analyst - Share Options",
-        "active": true,
+        "active": false,
         "date_updated": 1787964481,
         "date_posted": 1787964322,
         "url": "https://jobs.ashbyhq.com/lendable/a0ed2d2c-1c24-4d53-8ab4-af7e7ac06e20/application?embed=true",
@@ -308589,7 +308462,7 @@
         "company_name": "TikTok",
         "id": "5d7ae207-e8c4-4562-9e0d-5df316223461",
         "title": "Research Scientist New Grad - TikTok Recommendation",
-        "active": false,
+        "active": true,
         "date_updated": 1792746112,
         "date_posted": 1785979110,
         "url": "https://lifeattiktok.com/search/7663389956951918853",
@@ -356694,7 +356567,7 @@
         "company_name": "Change Grow Live",
         "id": "34375d46-6a72-45a0-a975-3324114aaf77",
         "title": "Data Administrator - Maternity Cover",
-        "active": true,
+        "active": false,
         "date_updated": 1796052813,
         "date_posted": 1795996800,
         "url": "https://careers-changegrowlive.icims.com/jobs/21999/job?mobile=true&needsRedirect=false",
@@ -367433,6 +367306,47 @@
             "San Jose, CA"
         ],
         "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SAM",
+        "id": "393a134f-35a4-4689-aab9-2e838da57608",
+        "title": "GIS Technician",
+        "active": true,
+        "date_updated": 1796808965,
+        "date_posted": 1796741820,
+        "url": "https://careers.sam.biz/jobs/8782?icims=1&lang=en-us",
+        "locations": [
+            "Merriam, KS",
+            "Maryville, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/SAM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Southern Company",
+        "id": "558aa931-d633-457c-bddd-a5f45a520afd",
+        "title": "Data Analyst - Transmission Data Analytics",
+        "active": true,
+        "date_updated": 1796809682,
+        "date_posted": 1796687564,
+        "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23087",
+        "locations": [
+            "Birmingham, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Southern-Company",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
