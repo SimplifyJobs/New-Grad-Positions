@@ -169900,7 +169900,7 @@
         "company_name": "TikTok",
         "id": "79b491ab-bce0-4dfc-8c6b-bf158961339b",
         "title": "Design Engineering Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737705,
         "url": "https://lifeattiktok.com/search/7667837906192877829",
@@ -331468,7 +331468,7 @@
         "company_name": "PA Consulting",
         "id": "9db3ebf6-29f4-4a67-be0d-5ec98aa98a72",
         "title": "Software Development Apprentice - Digital",
-        "active": true,
+        "active": false,
         "date_updated": 1793892876,
         "date_posted": 1793892584,
         "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159900154",
@@ -339835,7 +339835,7 @@
         "company_name": "SAM",
         "id": "8ad1e981-504a-45ed-8dfc-562b7c72e137",
         "title": "GIS Field Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1794498302,
         "date_posted": 1794497280,
         "url": "https://careers.sam.biz/jobs/8219?icims=1&lang=en-us",
@@ -346917,7 +346917,7 @@
         "company_name": "Amazon",
         "id": "8658b7cb-20ca-47b1-aa57-d59b562d9f3e",
         "title": "Post-Silicon Systems Validation Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795131935,
         "date_posted": 1795131840,
         "url": "https://amazon.jobs/en/jobs/10502826/post-silicon-systems-validation-engineer-i-annapurna-labs",
@@ -351361,7 +351361,7 @@
         "company_name": "Harvard University",
         "id": "a9f6cff3-f5a6-47e8-87a3-fde3c84e0d88",
         "title": "Predoctoral Research Associate in Finance - Division of Research and Faculty Development",
-        "active": true,
+        "active": false,
         "date_updated": 1795515841,
         "date_posted": 1794236561,
         "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017045721",
@@ -353286,7 +353286,7 @@
         "company_name": "Speechmatics",
         "id": "793b09fb-9c1b-4d66-989e-e7432d05e30f",
         "title": "Machine Learning Graduate - Futurevoices",
-        "active": true,
+        "active": false,
         "date_updated": 1795821482,
         "date_posted": 1795737600,
         "url": "https://jobs.ashbyhq.com/speechmatics/dbc687b2-16f8-4c00-83f4-1f71fdac2238/application?embed=true",
@@ -361027,7 +361027,7 @@
         "company_name": "TikTok",
         "id": "86b0406b-d6a9-463d-91b1-26f51cfb8bf9",
         "title": "AI Data Strategy Program Manager Graduate - AI Data Service and Operations",
-        "active": true,
+        "active": false,
         "date_updated": 1796254416,
         "date_posted": 1796254216,
         "url": "https://lifeattiktok.com/search/7714311398222809397",
@@ -365645,7 +365645,7 @@
         "company_name": "Bally's Intralot",
         "id": "9f3a5103-cdea-40ae-b096-c78790d33b32",
         "title": "Graduate Insight Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796742370,
         "date_posted": 1796732766,
         "url": "https://ballysintralotsa.recruitee.com/o/graduate-insight-analyst",
@@ -367351,6 +367351,27 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Aechelon Technology",
+        "id": "a33fe4d9-f088-4e7d-8125-de5be53e3ba3",
+        "title": "Associate Platform Engineer",
+        "active": true,
+        "date_updated": 1796811852,
+        "date_posted": 1788560572,
+        "url": "https://job-boards.greenhouse.io/aechelontechnology/jobs/5407414008",
+        "locations": [
+            "South SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Aechelon-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
         ]
     }
 ]
