@@ -293069,7 +293069,7 @@
         "company_name": "America's Tire",
         "id": "db08028f-5d73-4d13-9a01-9133489eacc4",
         "title": "Data Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1791585089,
         "date_posted": 1791584375,
         "url": "https://discounttire.jibeapply.com/jobs/19242?icims=1",
@@ -367405,5 +367405,66 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Salesforce",
+        "id": "f06165a6-0474-4f13-b3f9-55e9cb0225a3",
+        "title": "AI Builder New Grad - Emerging Talent",
+        "active": true,
+        "date_updated": 1796832587,
+        "date_posted": 1796774400,
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1",
+        "locations": [
+            "SF",
+            "Chicago, IL",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Salesforce",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TD Bank",
+        "id": "977152bd-cbee-49b7-a443-15f847629765",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796832185,
+        "date_posted": 1796774400,
+        "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1526649",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/TD-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Life Fitness",
+        "id": "8a05a2a2-8257-405e-b7d8-99b6b13eb75c",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796832035,
+        "date_posted": 1796774400,
+        "url": "https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Software-Engineer-I_JR-025378",
+        "locations": [
+            "Schaumburg, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Life-Fitness",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
