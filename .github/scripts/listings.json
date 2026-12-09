@@ -1,41 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Southwest Airlines",
-        "id": "534ed7fe-6398-41a2-be71-63407c531361",
-        "title": "Associate Technical Data Manager",
-        "active": false,
-        "date_updated": 1776061456,
-        "date_posted": 1776060461,
-        "url": "https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/Associate-Technical-Data-Manager_R-2026-66885",
-        "locations": [
-            "Dallas, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Southwest-Airlines",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "e77cc972-b2a7-4fb5-9de9-a1181efc08f5",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776061456,
-        "date_posted": 1776060416,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056984",
-        "locations": [
-            "Oxford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
         "date_updated": 1776439711,
         "sponsorship": "U.S. Citizenship is Required",
         "active": false,
@@ -354145,7 +354109,7 @@
         "company_name": "Trinzic",
         "id": "8a465eb9-1128-4113-a5cb-04c08382b371",
         "title": "Junior Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795825266,
         "date_posted": 1791504000,
         "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3000437",
@@ -359784,7 +359748,7 @@
         "company_name": "Pfizer",
         "id": "6a06c74b-b7f7-46f4-b5ef-c11389c4d855",
         "title": "Data Science Associate - Global Commercial Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1796168161,
         "date_posted": 1796083200,
         "url": "https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708",
