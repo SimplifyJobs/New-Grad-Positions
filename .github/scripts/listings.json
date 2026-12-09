@@ -1,59 +1,5 @@
 [
     {
-        "date_updated": 1776076731,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
-        "degrees": [],
-        "url": "https://jobs.ashbyhq.com/realmalliance/56d8b433-31ad-43a2-997e-b8538f5f2c9f",
-        "company_name": "Realm",
-        "title": "Software Engineer - New Grad",
-        "locations": [
-            "Remote in US"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "4463104a-5a74-418f-9f4a-2e821160e230",
-        "date_posted": 1776076731,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776439711,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Graduate_1204085",
-        "company_name": "Hewlett Packard Enterprise",
-        "title": "Cloud Developer Graduate",
-        "locations": [
-            "Sunnyvale, CA"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "f0346a69-8d8d-43f3-a2c3-d663714396ea",
-        "date_posted": 1776076860,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777381615,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://mecca.wd3.myworkdayjobs.com/en-US/careers/job/Richmond/Junior-to-Mid-level-Cloud-Engineer_R014479",
-        "company_name": "MECCA",
-        "title": "Junior Cloud Engineer",
-        "locations": [
-            "Richmond, VA"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "00619836-5020-42c7-baa4-da554d447cf7",
-        "date_posted": 1776076948,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
@@ -165137,7 +165083,7 @@
         "company_name": "Ema",
         "id": "a95d2993-b768-44d8-8bb1-bebd2b211638",
         "title": "AI Resident",
-        "active": false,
+        "active": true,
         "date_updated": 1785547441,
         "date_posted": 1785547391,
         "url": "https://jobs.ashbyhq.com/ema/0b289403-c2a2-4544-b244-5e9e042af883/application?embed=true",
@@ -199036,7 +198982,7 @@
         "company_name": "TikTok",
         "id": "d3390d67-7747-49e6-b8fd-35726e1b99a6",
         "title": "Product Solutions and Operations Graduate - Commerce Ads",
-        "active": true,
+        "active": false,
         "date_updated": 1786745341,
         "date_posted": 1786745318,
         "url": "https://lifeattiktok.com/search/7673200904214300933",
@@ -298089,7 +298035,7 @@
         "company_name": "TikTok",
         "id": "c440c071-0612-4db0-b149-50dcb1876b45",
         "title": "Software Engineer Graduate - Data Ecosystem - 2027 Start",
-        "active": true,
+        "active": false,
         "date_updated": 1792017732,
         "date_posted": 1792017648,
         "url": "https://lifeattiktok.com/search/7685769994391832837",
@@ -367373,5 +367319,43 @@
             "Bachelor's",
             "Associate's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Astera Labs",
+        "id": "cd3a08f8-9a0f-49a4-8294-6c0aaffcbe39",
+        "title": "Platform Software Diagnostics Engineer",
+        "active": true,
+        "date_updated": 1796812962,
+        "date_posted": 1796667020,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/AsteraLabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ema",
+        "id": "af7905d4-76b1-4b9f-91b8-1611bf999bd3",
+        "title": "Software Engineer - Machine Learning",
+        "active": true,
+        "date_updated": 1796812562,
+        "date_posted": 1790115637,
+        "url": "https://jobs.ashbyhq.com/ema/85fe8e2a-c480-4a3b-8f31-ef231ad21f8c/application?embed=true",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Ema",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
