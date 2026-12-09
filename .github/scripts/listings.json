@@ -285426,7 +285426,7 @@
         "company_name": "Datalab USA",
         "id": "bbb7549f-2f40-4164-999c-8bf435d11be5",
         "title": "Programmer Analyst - Marketing Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1791239622,
         "date_posted": 1791238995,
         "url": "https://jobs.lever.co/datalabusa/4bc04d86-bef3-40c8-a410-b0d0c41a683d/apply",
@@ -318876,7 +318876,7 @@
         "company_name": "RosaicLabs",
         "id": "7349b535-e74c-4eca-b0ec-668b3058e6ad",
         "title": "AI Accelerator RTL Microarchitecture/Design Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1793180345,
         "date_posted": 1793180295,
         "url": "https://jobs.lever.co/rosaiclabs/261df0f6-b4c6-4711-a5ee-a0bb67bcb840/apply",
@@ -353380,7 +353380,7 @@
         "company_name": "Dell Technologies",
         "id": "aa031ee1-e663-49f6-9e69-d617595a1032",
         "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-        "active": true,
+        "active": false,
         "date_updated": 1795651388,
         "date_posted": 1795651363,
         "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003",
@@ -366718,7 +366718,7 @@
         "company_name": "Intuit",
         "id": "a21e3a2e-d864-4af3-b91d-fdc9d345dec3",
         "title": "Software Engineer 1 - Distributed Tracing Platform",
-        "active": true,
+        "active": false,
         "date_updated": 1796772090,
         "date_posted": 1796771970,
         "url": "https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048",
@@ -367774,6 +367774,107 @@
             "San Diego, CA"
         ],
         "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "FS Studio",
+        "id": "ca598492-1a7f-4950-86ca-7943affc6046",
+        "title": "Robot Teleoperator",
+        "active": true,
+        "date_updated": 1796784848,
+        "date_posted": 1796774400,
+        "url": "https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/FS-Studio",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Allocator",
+        "id": "c6ec1f53-a029-421b-b1a2-9fce35666cfd",
+        "title": "Agentic AI Developer",
+        "active": true,
+        "date_updated": 1796784661,
+        "date_posted": 1796784532,
+        "url": "https://allocator.bamboohr.com/careers/67/",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Allocator",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Applied Materials",
+        "id": "9050bd6a-17b7-492a-bef8-481c71d33056",
+        "title": "Systems Engineer 2",
+        "active": true,
+        "date_updated": 1796784323,
+        "date_posted": 1796688000,
+        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-II_R2632499",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Applied-Materials",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NewsBreak",
+        "id": "6099ee69-a694-434b-a04f-3f75e2330bf6",
+        "title": "Data Infra Engineer New Grad",
+        "active": true,
+        "date_updated": 1796783953,
+        "date_posted": 1796780611,
+        "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/NewsBreak",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NewsBreak",
+        "id": "5b3eafec-a328-4448-a9bc-570c116fd430",
+        "title": "Data Infrastructure Engineer New Grad",
+        "active": true,
+        "date_updated": 1796783955,
+        "date_posted": 1796779926,
+        "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/NewsBreak",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
