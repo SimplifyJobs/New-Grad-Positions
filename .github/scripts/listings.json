@@ -262495,7 +262495,7 @@
         "company_name": "BNY",
         "id": "b13cc50b-9538-477b-a946-91b87f87d1c5",
         "title": "Data Science Analyst - Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1789568488,
         "date_posted": 1789568244,
         "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82246",
@@ -276731,7 +276731,7 @@
         "company_name": "RTX",
         "id": "6162982e-4ddb-4316-b2dc-5ab2cb383340",
         "title": "Software Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1790807737,
         "date_posted": 1790726400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214",
@@ -299045,7 +299045,7 @@
         "company_name": "Northrop Grumman",
         "id": "894104d6-66ef-4390-a36e-71f2891576fc",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792102225,
         "date_posted": 1792022400,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Software-Engineer-Dulles-VA_R10256306",
@@ -351892,7 +351892,7 @@
         "company_name": "Appodeal",
         "id": "ec63f9af-9d7b-4d83-859f-b199f9f3c0ac",
         "title": "Junior Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1795603692,
         "date_posted": 1794324366,
         "url": "https://job-boards.greenhouse.io/appodeal/jobs/4918549008",
@@ -364392,7 +364392,7 @@
         "company_name": "Trilon Group",
         "id": "94ed775c-f572-456b-8953-c3039d0989c3",
         "title": "Data Specialist",
-        "active": false,
+        "active": true,
         "date_updated": 1796684945,
         "date_posted": 1796670674,
         "url": "https://trilongroup.pinpointhq.com/en/postings/44a74917-03ed-4a47-9c40-8b8a41b4f83b?ats=pinpointhq",
@@ -365778,7 +365778,7 @@
         "company_name": "NextEra Energy",
         "id": "bbc03bbb-2a83-4010-a2ea-2910c3618c69",
         "title": "Associate Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1796772241,
         "date_posted": 1796772094,
         "url": "https://jobs.nexteraenergy.com/job/Plantation-Associate-Data-Scientist-FL-33317/1456892200/?ats=successfactors",
@@ -366164,7 +366164,7 @@
         "company_name": "Huntington Bancshares",
         "id": "fee94002-5daa-4757-9ef3-32f237e12a71",
         "title": "Technology Delivery Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796774041,
         "date_posted": 1796688000,
         "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077443",
@@ -367269,5 +367269,141 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "f4642dcd-168b-42c5-91d4-25ae3d7860df",
+        "title": "Project Delivery Analyst",
+        "active": true,
+        "date_updated": 1796831648,
+        "date_posted": 1796774400,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077517",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "19a99710-8c52-4225-872b-14715f178e05",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1796831693,
+        "date_posted": 1796831625,
+        "url": "https://jobs.l3harris.com/job/Salt-Lake-City-Engineering-Technician-A,-2nd-Shift-UT-84116/1457132300/?ats=successfactors",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Element Materials Technology",
+        "id": "eff1f168-9f38-4fd5-9e82-c9585b05d556",
+        "title": "Seasonal Specific Absorption Rate Technician",
+        "active": true,
+        "date_updated": 1796831139,
+        "date_posted": 1796774400,
+        "url": "https://element-ext-row.icims.com/jobs/20377/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Guildford, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Element-Materials-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Integrity",
+        "id": "187e7418-1067-4877-9352-030ba54dadda",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1796831107,
+        "date_posted": 1794268800,
+        "url": "https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/WAP---Scottsdale-AZ/Data-Analyst_JR5058",
+        "locations": [
+            "Scottsdale, AZ",
+            "Gilbert, AZ",
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Integrity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "AAA Club Alliance",
+        "id": "d49f97a2-9179-4197-a2b9-293cc3b92c92",
+        "title": "Entry Level Data Scientist",
+        "active": true,
+        "date_updated": 1796830928,
+        "date_posted": 1796774400,
+        "url": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Entry-Level-Data-Scientist_JR202640731",
+        "locations": [
+            "Costa Mesa, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/AAA-Club-Alliance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intelliguard",
+        "id": "6a1ef550-6898-4294-a2b6-4c513d35155c",
+        "title": "Full-Stack Software Engineer",
+        "active": true,
+        "date_updated": 1796830433,
+        "date_posted": 1796830306,
+        "url": "https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Intelliguard",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intelliguard",
+        "id": "146560a0-ab5f-40a4-b7b6-15892b8682f9",
+        "title": "Front-End Developer",
+        "active": true,
+        "date_updated": 1796830427,
+        "date_posted": 1796830306,
+        "url": "https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Intelliguard",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
