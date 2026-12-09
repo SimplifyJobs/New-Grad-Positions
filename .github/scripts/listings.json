@@ -264665,7 +264665,7 @@
         "company_name": "Advantage Solutions",
         "id": "c3d1b3a0-887a-48d2-a222-d55701f786d8",
         "title": "Client Dedicated Coordinator",
-        "active": true,
+        "active": false,
         "date_updated": 1789682765,
         "date_posted": 1789682734,
         "url": "https://uscareers2-asm.icims.com/jobs/441050/job?mobile=true&needsRedirect=false",
@@ -269674,7 +269674,7 @@
         "company_name": "Grayce",
         "id": "d1d59849-acaf-4fac-8763-72a6042a75f8",
         "title": "Graduate Software Engineer - Bridgend",
-        "active": true,
+        "active": false,
         "date_updated": 1790156162,
         "date_posted": 1790155943,
         "url": "https://apply.workable.com/grayce/j/1789116104/apply",
@@ -298061,7 +298061,7 @@
         "company_name": "BDO Canada",
         "id": "5c5fc62e-abf7-4944-a1ef-7941a70c803c",
         "title": "Data, Analytics & AI Consultant",
-        "active": false,
+        "active": true,
         "date_updated": 1792017034,
         "date_posted": 1791936000,
         "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Consultant--Data--Analytics---AI_JR7209",
@@ -348215,7 +348215,7 @@
         "company_name": "Zscaler",
         "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
         "title": "Software Development Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1795218665,
         "date_posted": 1795196320,
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
@@ -361764,7 +361764,7 @@
         "company_name": "FedEx Freight",
         "id": "c9a6fbf4-53e7-4d5b-afd2-752aec093105",
         "title": "Full Stack Developer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796341732,
         "date_posted": 1796256000,
         "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650",
@@ -362339,7 +362339,7 @@
         "company_name": "SimVentions",
         "id": "d48c43d0-bb2a-488e-981e-b4850f5087fe",
         "title": "Software Developer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796397909,
         "date_posted": 1796392260,
         "url": "https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us",
@@ -362832,7 +362832,7 @@
         "company_name": "CACI",
         "id": "d7b5011c-3918-4460-a79e-e9a7d83d949a",
         "title": "Systems/Software Engineer - Interface Development",
-        "active": true,
+        "active": false,
         "date_updated": 1796426108,
         "date_posted": 1796342400,
         "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775",
@@ -367185,6 +367185,89 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ManTech",
+        "id": "dabdeec7-dde4-4756-a9c7-09cb4fc1d3e2",
+        "title": "Junior Data Analyst",
+        "active": true,
+        "date_updated": 1796830027,
+        "date_posted": 1796829960,
+        "url": "https://mantech.avature.net/en_US/careers/JobDetail/67459",
+        "locations": [
+            "Sterling, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/ManTech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Salesforce",
+        "id": "38265a74-ad43-4468-bf8d-8186eac4190c",
+        "title": "AI Builder New Grad - Emerging Talent",
+        "active": true,
+        "date_updated": 1796829863,
+        "date_posted": 1796774400,
+        "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378",
+        "locations": [
+            "SF",
+            "Chicago, IL",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Salesforce",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WPP Media",
+        "id": "88138f03-2d63-40d6-90c4-292c2c875db6",
+        "title": "Associate Data Engineer - Data Engineering",
+        "active": true,
+        "date_updated": 1796829679,
+        "date_posted": 1796829548,
+        "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5482994008",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/WPP-Media",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Apple",
+        "id": "94e3c612-da76-4378-9c5b-dc307971494d",
+        "title": "Early Career CAD Automation Engineer - Design Verification",
+        "active": true,
+        "date_updated": 1796828941,
+        "date_posted": 1796828848,
+        "url": "https://jobs.apple.com/en-us/details/200698713",
+        "locations": [
+            "London, UK",
+            "Cambridge, UK",
+            "St Albans, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
