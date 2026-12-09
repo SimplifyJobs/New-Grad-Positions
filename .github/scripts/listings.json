@@ -141670,7 +141670,7 @@
         "company_name": "RTX",
         "id": "35a35482-5bd6-4b46-b19f-184707e7171b",
         "title": "Electrical Engineer 1 - ASIC/FPGA",
-        "active": false,
+        "active": true,
         "date_updated": 1784680771,
         "date_posted": 1784592000,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-166--855-35Th-St-NE--BLDG-166/Electrical-Engineer-I---ASIC-FPGA--Onsite-_01861017",
@@ -277534,7 +277534,7 @@
         "company_name": "Parasail",
         "id": "1b4b4857-a0e7-40ae-911b-03e1528c4c9f",
         "title": "Software Engineer New Grad - Forward Deploy",
-        "active": false,
+        "active": true,
         "date_updated": 1790990393,
         "date_posted": 1790990235,
         "url": "https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?embed=true",
@@ -282945,7 +282945,7 @@
         "company_name": "RTX",
         "id": "3658bda7-eb73-44db-acdb-5f9f63696fdb",
         "title": "FPGA/Digital Design Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1791240284,
         "date_posted": 1791158400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/FPGA--Digital-Design-Engineer-I---Onsite_01879340",
@@ -298983,7 +298983,7 @@
         "company_name": "Northrop Grumman",
         "id": "b5a395ae-42f1-46ba-a288-7d34298231bc",
         "title": "Associate Software Engineer - Pathways",
-        "active": false,
+        "active": true,
         "date_updated": 1792190280,
         "date_posted": 1792108800,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499",
@@ -309369,7 +309369,7 @@
         "company_name": "RTX",
         "id": "8c3db362-d08e-4a08-b8a0-33eac2cff22e",
         "title": "Systems Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1792764770,
         "date_posted": 1790553600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Systems-Engineer-I---AVI-MIL-FMS-DAS---Onsite_01872244",
@@ -323655,7 +323655,7 @@
         "company_name": "NVIDIA",
         "id": "b059b2c4-f2e1-4658-a9f6-bb084462f46f",
         "title": "ASIC Verification Engineer New Grad",
-        "active": false,
+        "active": true,
         "date_updated": 1793446936,
         "date_posted": 1790553600,
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/ASIC-Verification-Engineer---New-College-Grad-2027_JR2026343",
@@ -360096,7 +360096,7 @@
         "company_name": "PNC Financial Services",
         "id": "390c1887-35a6-4463-9898-0b865367349e",
         "title": "Product Innovation Development Program Analyst/Associate",
-        "active": false,
+        "active": true,
         "date_updated": 1796339351,
         "date_posted": 1796256000,
         "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Development-Program-Analyst-Associate_R243415-1",
@@ -365979,5 +365979,355 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Global Lending Services",
+        "id": "f0ceeb3b-405e-4ed9-8c7f-8e7c65012d2e",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1796858825,
+        "date_posted": 1796858764,
+        "url": "https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply",
+        "locations": [
+            "Greenville, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Global-Lending-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Elanco",
+        "id": "c53bbe46-fa57-4eb0-ba61-89d943546e78",
+        "title": "Graduate Engineer \u2013 AI Enablement & Platform Engineering",
+        "active": true,
+        "date_updated": 1796858875,
+        "date_posted": 1796774400,
+        "url": "https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Analyst-Business-Support-IT_R0028231-1",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Elanco",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "edb6c91f-a9bd-4c37-845b-ee36e97b561f",
+        "title": "Forward Deployed Engineer - AWS SDE Early Career",
+        "active": true,
+        "date_updated": 1796858716,
+        "date_posted": 1796858594,
+        "url": "https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027",
+        "locations": [
+            "Boston, MA",
+            "Seattle, WA",
+            "East Palo Alto, CA",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "9f14147b-5770-4e13-bb8a-1cb0477dbc57",
+        "title": "Forward Deployed Engineer \u2013 Software Engineer Early Career",
+        "active": true,
+        "date_updated": 1796858715,
+        "date_posted": 1796858594,
+        "url": "https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027",
+        "locations": [
+            "Seattle, WA",
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "09f03193-1984-4485-aea0-0dd51199785e",
+        "title": "Software Development Engineer Apprentice - Military Veterans",
+        "active": true,
+        "date_updated": 1796858648,
+        "date_posted": 1796858594,
+        "url": "https://amazon.jobs/en/jobs/10625023/software-development-engineer-apprentice-military-veterans",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Northrop Grumman",
+        "id": "e769df77-f78f-44e9-9366-58fc08c75905",
+        "title": "Associate Data Insight Analyst / Data Insight Analyst",
+        "active": true,
+        "date_updated": 1796858648,
+        "date_posted": 1796774400,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Remote/Associate-Data-Insight-Analyst---Data-Insight-Analyst_R10263452",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NVIDIA",
+        "id": "e001d78f-af90-4055-9336-f0e901f9fa52",
+        "title": "Deep Learning Computer Architect New Grad",
+        "active": true,
+        "date_updated": 1796858685,
+        "date_posted": 1796774400,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918",
+        "locations": [
+            "Redmond, WA",
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intel",
+        "id": "efee75cd-293e-41fa-ace8-8a948c284608",
+        "title": "Software Application Development Engineer",
+        "active": true,
+        "date_updated": 1796858485,
+        "date_posted": 1796774400,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887",
+        "locations": [
+            "Hillsboro, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cerebras",
+        "id": "f1c6ee4f-b2e4-4be0-bd2d-d5f3cfd6ac40",
+        "title": "Electrical Engineer New Grad",
+        "active": true,
+        "date_updated": 1796858288,
+        "date_posted": 1796774400,
+        "url": "https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676/application?embed=true",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Cerebras-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Koch Industries",
+        "id": "186138da-6bb7-462a-8bf7-ff7afa19f108",
+        "title": "Manufacturing Data Technician",
+        "active": true,
+        "date_updated": 1796858288,
+        "date_posted": 1794872565,
+        "url": "https://koch.avature.net/en_US/careers/JobDetail/197883",
+        "locations": [
+            "Camarillo, CA",
+            "Thousand Oaks, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Koch-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cerebras",
+        "id": "bf10e5cd-dcbb-4401-a342-a74dd4b473e8",
+        "title": "Power Validation Engineer New Grad",
+        "active": true,
+        "date_updated": 1796858288,
+        "date_posted": 1796774400,
+        "url": "https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490/application?embed=true",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Cerebras-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Qualcomm",
+        "id": "d7b313a9-3d43-43d9-80f7-e056826423db",
+        "title": "Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering",
+        "active": true,
+        "date_updated": 1796858122,
+        "date_posted": 1796857949,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446720702341",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Shield AI",
+        "id": "ceff1e49-bae5-46e1-b839-87dcbc85f0ab",
+        "title": "Electrical Engineer - Hardware Test",
+        "active": true,
+        "date_updated": 1796858103,
+        "date_posted": 1796774400,
+        "url": "https://jobs.ashbyhq.com/shield/3584f206-a5f4-43f9-a311-f9b832af6e2a/application?embed=true",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "GE Aerospace",
+        "id": "2fbe7ce6-4430-48b6-92b8-8c2a487a7474",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1796858012,
+        "date_posted": 1796774400,
+        "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Grand-Rapids/Engineering-Technician_R5042906-2",
+        "locations": [
+            "Grand Rapids, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/GE-Aerospace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Formlabs",
+        "id": "3d38af31-6e59-4a20-8520-b460fb63ce40",
+        "title": "R&D Reliability/Test Engineer \u2013 Entry Level",
+        "active": true,
+        "date_updated": 1796857916,
+        "date_posted": 1796670571,
+        "url": "https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136",
+        "locations": [
+            "Somerville, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Formlabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "eb2f77fc-cfd8-477c-85c3-f13531a5a56e",
+        "title": "Engineering Aide / Software Engineering",
+        "active": true,
+        "date_updated": 1796857756,
+        "date_posted": 1796857657,
+        "url": "https://jobs.l3harris.com/job/Orlando-Engineering-Aide-Software-Engineering-FL-32819/1457364600/?ats=successfactors",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ncino",
+        "id": "d6f611e6-1fd6-4275-b028-b75326134daf",
+        "title": "Associate Software Engineer - AWS Platform",
+        "active": true,
+        "date_updated": 1796857562,
+        "date_posted": 1796848873,
+        "url": "https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009",
+        "locations": [
+            "North Carolina"
+        ],
+        "company_url": "https://simplify.jobs/c/NCino",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
