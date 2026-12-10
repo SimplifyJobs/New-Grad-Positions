@@ -366598,5 +366598,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "AgentDynamics",
+        "id": "7a807123-bbcf-4525-8db3-a33cf5d241fc",
+        "title": "Forward Deployed Software Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1796901662,
+        "date_posted": 1796860800,
+        "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/AgentDynamics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
