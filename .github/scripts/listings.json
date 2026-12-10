@@ -366547,5 +366547,25 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "neurohire.ai",
+        "id": "47f38681-e718-4c7e-a914-a4a6672f8645",
+        "title": "AI Application Developer",
+        "active": true,
+        "date_updated": 1796934962,
+        "date_posted": 1796934829,
+        "url": "https://apply.workable.com/neurohire-dot-a-i/j/34AE2A6045/apply",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Neurohire-Ai",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
     }
 ]
