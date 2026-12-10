@@ -111739,7 +111739,7 @@
         "company_name": "Amentum",
         "id": "037965da-859d-4532-a3b3-45dc8fd6220f",
         "title": "Entry Level Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1783376641,
         "date_posted": 1783376017,
         "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259",
@@ -340521,7 +340521,7 @@
         "company_name": "Super Micro Computer",
         "id": "93219a1e-b155-44dd-b405-06d535ebab99",
         "title": "Engineering Technician",
-        "active": false,
+        "active": true,
         "date_updated": 1794653641,
         "date_posted": 1790039294,
         "url": "https://jobs.supermicro.com/job/San-Jose-Engineering-Technician-Cali/1432310700/?ats=successfactors",
@@ -366328,6 +366328,268 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amentum",
+        "id": "6c69721d-2f5e-4769-831d-d9080db8ac14",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1796860629,
+        "date_posted": 1796774400,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177513",
+        "locations": [
+            "Fredericksburg, VA",
+            "Dahlgren, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Amentum",
+        "id": "4c6b5b33-197b-4c24-ba96-fcb583f1da73",
+        "title": "Geophysical Analyst - Junior",
+        "active": true,
+        "date_updated": 1796860629,
+        "date_posted": 1796774400,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Geophysical-Analyst--Jr_R0177546",
+        "locations": [
+            "Dahlgren, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Navitus Health Solutions",
+        "id": "23d72561-8bd2-444a-a128-78592223d5bc",
+        "title": "Analyst, Claims Extract",
+        "active": true,
+        "date_updated": 1796860649,
+        "date_posted": 1796774400,
+        "url": "https://careers-navitus.icims.com/jobs/7352/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Navitus-Health-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Sinclair",
+        "id": "ef166231-ad4d-4eef-86bf-fcf90eefa4bb",
+        "title": "Associate Engineer - Software Development",
+        "active": true,
+        "date_updated": 1796860262,
+        "date_posted": 1796860171,
+        "url": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Sinclair",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tumelo",
+        "id": "bb42ec20-e727-49a3-813f-d343134a80c0",
+        "title": "Voting Data Analyst",
+        "active": true,
+        "date_updated": 1796860106,
+        "date_posted": 1796859923,
+        "url": "https://tumelo.bamboohr.com/careers/38/",
+        "locations": [
+            "Bristol, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Tumelo",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Urban Outfitters",
+        "id": "f4154602-2d56-40f5-bf16-8170607401f4",
+        "title": "Productivity Coordinator",
+        "active": true,
+        "date_updated": 1796859975,
+        "date_posted": 1796774400,
+        "url": "https://supplychain-na-urbn.icims.com/jobs/51565/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Reno, NV"
+        ],
+        "company_url": "https://simplify.jobs/c/Urban-Outfitters",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Caterpillar",
+        "id": "8b25ab20-fc85-453e-b3ed-b5d305db854d",
+        "title": "Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering",
+        "active": true,
+        "date_updated": 1796859722,
+        "date_posted": 1796774400,
+        "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026",
+        "locations": [
+            "Peoria, IL",
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Caterpillar-Inc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Aiimi",
+        "id": "1fb224be-ea07-435d-b6b1-c9466f2bdfd5",
+        "title": "Consultant \u2013 Graduate Data Scientist",
+        "active": true,
+        "date_updated": 1796859722,
+        "date_posted": 1796838922,
+        "url": "https://aiimi.careers.hibob.com/jobs/f82c0e52-ca3d-4754-b123-a66de72105ba",
+        "locations": [
+            "Milton Keynes, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Aiimi",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CTDI",
+        "id": "2d1238fb-2af9-4739-a593-36590b27419a",
+        "title": "Repair Technician",
+        "active": true,
+        "date_updated": 1796859543,
+        "date_posted": 1796859511,
+        "url": "https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=413b1374-764b-4646-9b7e-7433e57889f7",
+        "locations": [
+            "Haslet, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CTDI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Keysight Technologies",
+        "id": "70be8c12-1e31-40d4-b773-cfa2cb618468",
+        "title": "NPI Engineer - Hardware & SW Test",
+        "active": true,
+        "date_updated": 1796859543,
+        "date_posted": 1796833980,
+        "url": "https://jobs.keysight.com/jobs/61591?icims=1&lang=en-us",
+        "locations": [
+            "Colorado Springs, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Keysight-Technologies-Inc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Becton Dickinson",
+        "id": "eb098069-f902-4c0a-bf56-e99b00679cfb",
+        "title": "Distribution Optimization Analyst",
+        "active": true,
+        "date_updated": 1796859543,
+        "date_posted": 1796774400,
+        "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NC---Four-Oaks/Distribution-Optimization-Analyst_R-562033",
+        "locations": [
+            "Four Oaks, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Becton-Dickinson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Schneider Electric",
+        "id": "bf29ea51-eb40-4954-996c-97bc1e1fef98",
+        "title": "Hardware Design Engineer",
+        "active": true,
+        "date_updated": 1796859590,
+        "date_posted": 1796846400,
+        "url": "https://se.jibeapply.com/jobs/143284?icims=1&lang=en-us",
+        "locations": [
+            "Lyndhurst, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Schneider-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Argonne National Laboratory",
+        "id": "2092049b-461c-413a-b7ca-0c42e9835da3",
+        "title": "Experimental Electronics Engineer - Atlas",
+        "active": true,
+        "date_updated": 1796859015,
+        "date_posted": 1796774400,
+        "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Experimental-Electronics-Engineer---ATLAS_423779",
+        "locations": [
+            "Lemont, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Argonne-National-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
