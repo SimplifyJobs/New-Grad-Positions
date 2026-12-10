@@ -1,59 +1,5 @@
 [
     {
-        "date_updated": 1781274726,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": false,
-        "degrees": [],
-        "url": "https://careers-gdms.icims.com/jobs/71965/junior-rust-embedded-software-engineer-%28cleared%29/job",
-        "company_name": "General Dynamics Mission Systems",
-        "title": "Junior RUST Embedded Software Engineer (cleared)",
-        "locations": [
-            "Dedham, MA"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "a52b4099-20f1-41db-9dbd-1fe719629c8d",
-        "date_posted": 1776158287,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "e31ec248-f0b2-4254-9a42-418a614ad15f",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776162069,
-        "date_posted": 1776157450,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057088",
-        "locations": [
-            "Withernsea, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "810be529-d966-4d79-9059-433a82698651",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776162069,
-        "date_posted": 1776157450,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057093",
-        "locations": [
-            "Withernsea, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
         "source": "Simplify",
         "category": "Hardware",
         "company_name": "Western Digital",
@@ -9340,28 +9286,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Cisco",
-        "id": "6b1c62fa-8361-4ac7-9660-9d5f2e5aeb8e",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1776588919,
-        "date_posted": 1776157613,
-        "url": "https://careers.cisco.com/global/en/job/2011789",
-        "locations": [
-            "Research Triangle, Durham, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/Cisco",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
     },
     {
         "date_updated": 1776941773,
@@ -366593,6 +366517,26 @@
             "United States"
         ],
         "company_url": "https://simplify.jobs/c/Oracle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "02533ed2-4041-467d-87ec-346a310c6f98",
+        "title": "Associate Systems Integration and Test Engineering",
+        "active": true,
+        "date_updated": 1796893687,
+        "date_posted": 1794958446,
+        "url": "https://jobs.l3harris.com/job/Waco-Associate,-Systems-Integration-&-Test-Engineering-TX-76705/1451380100/?ats=successfactors",
+        "locations": [
+            "Waco, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
