@@ -225085,7 +225085,7 @@
         "company_name": "LexisNexis Risk Solutions",
         "id": "90b7dcd2-ef8d-4a60-891d-0978390afa8e",
         "title": "Software Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1788256197,
         "date_posted": 1788134400,
         "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program---Software-Engineer--Alpharetta---June-_R117626-1",
@@ -338487,7 +338487,7 @@
         "company_name": "RTX",
         "id": "3405de3a-e8dd-40b3-b91f-52185d82ebe8",
         "title": "Software Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1794556282,
         "date_posted": 1794441600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-I_01888972",
@@ -338834,7 +338834,7 @@
         "company_name": "Citi",
         "id": "b8e694b7-05bd-4a5e-acd1-8bf184c2ea48",
         "title": "AVP Quantitative Engineer - Exotic Equity Derivatives",
-        "active": false,
+        "active": true,
         "date_updated": 1794583988,
         "date_posted": 1794528000,
         "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/AVP-Quantitative-Engineer---Exotic-Equity-Derivatives_261009500",
@@ -366447,6 +366447,64 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cell Tech",
+        "id": "cb60c537-08f2-4b1d-9ee0-6aabd4c1de66",
+        "title": "Repair Technician",
+        "active": true,
+        "date_updated": 1796918086,
+        "date_posted": 1796917983,
+        "url": "https://celltech.bamboohr.com/careers/349/",
+        "locations": [
+            "Williamsburg, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Cell-Tech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "79595e18-e878-4da9-b5bb-9785904f26ad",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796917503,
+        "date_posted": 1796860800,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077458",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Visionist",
+        "id": "9c2337d8-a56b-4b2f-bc32-c2dd2f03d08a",
+        "title": "Applied AI Engineer",
+        "active": true,
+        "date_updated": 1796917144,
+        "date_posted": 1796917034,
+        "url": "https://jobs.jobvite.com/visionist/job/oGHbBfwT?nl=1&nl=1&fr=false",
+        "locations": [
+            "Columbia, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Visionist",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
