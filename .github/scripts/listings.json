@@ -247042,7 +247042,7 @@
         "company_name": "Arcfield",
         "id": "dbe70f02-b1aa-45be-b35e-f3c436a0c345",
         "title": "Data Scientist 1",
-        "active": true,
+        "active": false,
         "date_updated": 1788560338,
         "date_posted": 1788559659,
         "url": "https://careers.arcfield.com/jobs/8614?icims=1",
@@ -290985,7 +290985,7 @@
         "company_name": "America's Tire",
         "id": "db08028f-5d73-4d13-9a01-9133489eacc4",
         "title": "Data Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1791585089,
         "date_posted": 1791584375,
         "url": "https://discounttire.jibeapply.com/jobs/19242?icims=1",
@@ -343343,7 +343343,7 @@
         "company_name": "Element Materials Technology",
         "id": "c2c9c73e-4111-429b-bb3b-0e6c102de3e0",
         "title": "Seasonal SAR Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1795017423,
         "date_posted": 1794960000,
         "url": "https://element-ext-row.icims.com/jobs/20726/job?mobile=true&needsRedirect=false",
@@ -349151,7 +349151,7 @@
         "company_name": "JP Morgan Chase",
         "id": "d78eb9fa-a618-4d48-978e-3a1aa5ea275d",
         "title": "Software Engineer 1 - Multiple Teams",
-        "active": true,
+        "active": false,
         "date_updated": 1795535679,
         "date_posted": 1795535544,
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021",
@@ -360532,7 +360532,7 @@
         "company_name": "Abbott",
         "id": "cb1246d1-18ec-4d2c-a6e8-5c117fc3b8d9",
         "title": "Electrical Engineer 1 - Neuromodulation",
-        "active": true,
+        "active": false,
         "date_updated": 1796426874,
         "date_posted": 1796342400,
         "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127",
@@ -361725,7 +361725,7 @@
         "company_name": "Merck",
         "id": "f0382436-0267-450a-acc3-09c6a7127964",
         "title": "Software Engineering Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1796657998,
         "date_posted": 1796601600,
         "url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/Specialist--Software-Engineering_R428515-1",
@@ -366368,6 +366368,85 @@
         "degrees": [
             "Bachelor's",
             "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Kaluza",
+        "id": "8e37e26a-be7e-49c5-bf48-3b363ba97af3",
+        "title": "Software Engineer 1-2 - C2 Pipeline",
+        "active": true,
+        "date_updated": 1796915733,
+        "date_posted": 1796860800,
+        "url": "https://jobs.ashbyhq.com/kaluza/79cbd3bd-f8c5-42ba-9594-f9dca20c1934/application?embed=true",
+        "locations": [
+            "Bristol, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Kaluza",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Redly Games",
+        "id": "f0287e21-f042-4bf3-9116-1fa258442bea",
+        "title": "Unreal Gameplay Developer - Mobile Game",
+        "active": true,
+        "date_updated": 1796915524,
+        "date_posted": 1796860800,
+        "url": "https://jobs.ashbyhq.com/redlygames/c26d3b00-aabc-4d9b-a28a-50085ad303a9/application?embed=true",
+        "locations": [
+            "Remote in UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Redly-Games",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Novomorphic",
+        "id": "cd27be03-f6c6-4fe8-9856-74e495652d8e",
+        "title": "Graduate Engineer",
+        "active": true,
+        "date_updated": 1796915390,
+        "date_posted": 1796915203,
+        "url": "https://novomorphicltd.bamboohr.com/careers/25/",
+        "locations": [
+            "Cardiff, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Novomorphic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Oklahoma State Government",
+        "id": "1c3a216d-346b-4253-9524-89b0984f4343",
+        "title": "Population Health Analyst 1, 2, Or 3",
+        "active": true,
+        "date_updated": 1796915393,
+        "date_posted": 1796860800,
+        "url": "https://okgov.wd1.myworkdayjobs.com/okgovjobs/job/Oklahoma-County/Population-Health-Analyst-I--II--or-III_JR68867",
+        "locations": [
+            "Oklahoma City, OK"
+        ],
+        "company_url": "https://simplify.jobs/c/Oklahoma-State-Government",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
