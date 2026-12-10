@@ -1,79 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Vanderbilt Health",
-        "id": "b92b5ac0-bddc-4691-9f43-f1526dd72263",
-        "title": "Business Intelligence Analyst",
-        "active": false,
-        "date_updated": 1776148388,
-        "date_posted": 1776146816,
-        "url": "https://vumc.wd1.myworkdayjobs.com/en-US/vumccareers/job/Nashville-TN/Business-Intelligence-Analyst--Remote-_R-57595-1",
-        "locations": [
-            "Nashville, TN"
-        ],
-        "company_url": "https://simplify.jobs/c/Vanderbilt-Health",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "d532d179-4f73-47b2-be96-5dd6dd9ea12b",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776148388,
-        "date_posted": 1776146831,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057123",
-        "locations": [
-            "Oxford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Intertek",
-        "id": "8940c8be-aa35-4eaf-a11c-6042062216d6",
-        "title": "Electrical Safety Technician 1 - Entry Level",
-        "active": false,
-        "date_updated": 1776148640,
-        "date_posted": 1776146878,
-        "url": "https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13888",
-        "locations": [
-            "Plano, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Intertek",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "2e697bca-1beb-4623-ba0c-98eabf74428b",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776148388,
-        "date_posted": 1776146831,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057124",
-        "locations": [
-            "Oxford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
         "date_updated": 1781274726,
         "sponsorship": "U.S. Citizenship is Required",
         "active": false,
@@ -216097,7 +216023,7 @@
         "company_name": "Spry Methods",
         "id": "72a9c7ae-4f80-4a65-b2a0-b712fc89ee2f",
         "title": "Intelligence Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1787752442,
         "date_posted": 1787752271,
         "url": "https://jobs.lever.co/sprymethods/b29a3bda-aac6-4e45-83c5-089b5164a8fe/apply",
@@ -304444,24 +304370,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Sight Machine",
-        "id": "8e041bd2-6931-44d4-bceb-82bc73062c1f",
-        "title": "Platform Backend Engineer",
-        "active": true,
-        "date_updated": 1792659795,
-        "date_posted": 1776146977,
-        "url": "https://ats.rippling.com/sightmachine/jobs/a2b3026d-f155-488c-9345-d954537e8367",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Sight-Machine",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "RTX",
         "id": "29007636-36cc-4fa5-87d1-57f0e8ea834c",
@@ -309229,7 +309137,7 @@
         "company_name": "RTX",
         "id": "8c3db362-d08e-4a08-b8a0-33eac2cff22e",
         "title": "Systems Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1792764770,
         "date_posted": 1790553600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Systems-Engineer-I---AVI-MIL-FMS-DAS---Onsite_01872244",
@@ -360613,7 +360521,7 @@
         "company_name": "Boeing",
         "id": "52dbfcb4-0b69-4de9-8d9a-0bf8104a224a",
         "title": "Simulation Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796389590,
         "date_posted": 1796342400,
         "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---Crawley-UK/Simulation-Software-Engineer--Entry-level-_JR2026531140-3",
