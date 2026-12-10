@@ -236109,7 +236109,7 @@
         "company_name": "Baker Hughes",
         "id": "5f5d7b2b-5bc8-4c3e-9170-df0bc56d2312",
         "title": "Electronic Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1786021741,
         "date_posted": 1783519776,
         "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Electrical-Engineer_R165866",
@@ -282615,7 +282615,7 @@
         "company_name": "RTX",
         "id": "6584bc88-6ac4-454b-a776-bd454c927ac6",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1791240285,
         "date_posted": 1791158400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I--Onsite-_01879432",
@@ -357488,7 +357488,7 @@
         "company_name": "SpaceX",
         "id": "bb6c04ed-c749-4feb-bf74-91a22ec3c3a1",
         "title": "AI Tutor",
-        "active": true,
+        "active": false,
         "date_updated": 1796197897,
         "date_posted": 1796190662,
         "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002",
@@ -366537,6 +366537,26 @@
             "Waco, TX"
         ],
         "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Ciena",
+        "id": "36a73aef-d56a-4d1a-b007-1bc770a92e27",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1796896820,
+        "date_posted": 1782770659,
+        "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Ciena",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
