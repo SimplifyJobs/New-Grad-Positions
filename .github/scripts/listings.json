@@ -232361,7 +232361,7 @@
         "company_name": "Marvin",
         "id": "a77249c7-3d3f-4ba8-a6b9-96c8e46f4cd7",
         "title": "Electrical Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1788344390,
         "date_posted": 1787582331,
         "url": "https://talent-marvin.icims.com/jobs/10125/job?hub=7&mobile=true&needsRedirect=false",
@@ -329722,7 +329722,7 @@
         "company_name": "Connecticut State Community College",
         "id": "a81edb52-97d8-4e8f-a9e2-eb16d6d46179",
         "title": "Web Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1793921762,
         "date_posted": 1793921684,
         "url": "https://ctstatecommunitycollege.applytojob.com/apply/eZ3iKftuW4/Web-Developer",
@@ -329907,7 +329907,7 @@
         "company_name": "neurohire.ai",
         "id": "85aaae64-e026-46d9-aeab-35b8a7fc44f6",
         "title": "Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1793978466,
         "date_posted": 1793978431,
         "url": "https://apply.workable.com/neurohire-dot-a-i/j/FC707275E0/apply",
@@ -340667,7 +340667,7 @@
         "company_name": "Quanta Services",
         "id": "a694b265-26fe-4fce-bd73-fc51114ffeb2",
         "title": "Business Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1794843001,
         "date_posted": 1794787200,
         "url": "https://careers2-quanta.icims.com/jobs/20046/job?mobile=true&needsRedirect=false",
@@ -346815,7 +346815,7 @@
         "company_name": "Boomi",
         "id": "b1420411-70ed-41dd-8ab7-cc36058133d3",
         "title": "Data & AI Analyst - Talent Acquisition",
-        "active": true,
+        "active": false,
         "date_updated": 1795219221,
         "date_posted": 1795205314,
         "url": "https://job-boards.greenhouse.io/boomilp/jobs/6263422004",
@@ -360669,7 +360669,7 @@
         "company_name": "Abbott",
         "id": "858126f9-d591-4df6-adc0-a13492b1c3e5",
         "title": "Electrical Engineer 1 - Neuromodulation",
-        "active": true,
+        "active": false,
         "date_updated": 1796426324,
         "date_posted": 1796342400,
         "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127-1",
@@ -362270,7 +362270,7 @@
         "company_name": "Trilon Group",
         "id": "94ed775c-f572-456b-8953-c3039d0989c3",
         "title": "Data Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1796684945,
         "date_posted": 1796670674,
         "url": "https://trilongroup.pinpointhq.com/en/postings/44a74917-03ed-4a47-9c40-8b8a41b4f83b?ats=pinpointhq",
@@ -366526,6 +366526,26 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Vortexa",
+        "id": "135c6f71-a67c-4cb8-a4d2-30bb162cab9b",
+        "title": "Graduate Energy Market Analyst",
+        "active": true,
+        "date_updated": 1796927762,
+        "date_posted": 1796927648,
+        "url": "https://apply.workable.com/vortexa/j/DD82EA2D3B/apply",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Vortexa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
