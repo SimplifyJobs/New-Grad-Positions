@@ -364611,7 +364611,7 @@
         "company_name": "USAA",
         "id": "34b84bdf-7282-4bf5-8057-d6d74fb1b2c4",
         "title": "Data Scientist 3 Entry Level - Pricing & Product Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1796773543,
         "date_posted": 1796688000,
         "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982",
@@ -366618,5 +366618,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Chickasaw Nation Industries",
+        "id": "e7a3f232-0640-4569-ae99-c481577449e6",
+        "title": "Technical Specialist",
+        "active": true,
+        "date_updated": 1796903461,
+        "date_posted": 1796342400,
+        "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Egg-Harbor-Twp-NJ/Technical-Specialist_R9834",
+        "locations": [
+            "Egg Harbor Township, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Chickasaw-Nation-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
