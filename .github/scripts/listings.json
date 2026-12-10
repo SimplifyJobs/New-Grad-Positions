@@ -326958,7 +326958,7 @@
         "company_name": "Keysight Technologies",
         "id": "d956f4c5-a366-4e0e-800d-bef8b734b9f2",
         "title": "R&D Software Engineer - Sampling Oscilloscope Applications - DevOps",
-        "active": true,
+        "active": false,
         "date_updated": 1793844724,
         "date_posted": 1793809680,
         "url": "https://jobs.keysight.com/jobs/55298?icims=1",
@@ -366562,5 +366562,41 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "FanDuel",
+        "id": "4880bd59-f949-4d6a-b36a-1e08440024a2",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796899682,
+        "date_posted": 1796897958,
+        "url": "https://boards.greenhouse.io/embed/job_app?token=8468964",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/FanDuel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Superlinear",
+        "id": "b0977bc2-9886-48c4-91e2-4d78e477f243",
+        "title": "Student Research Assistant - Quantum Hardware",
+        "active": true,
+        "date_updated": 1796898783,
+        "date_posted": 1794355200,
+        "url": "https://jobs.ashbyhq.com/superlinear/a2277c69-4c9c-4786-bddc-b8f682473ffc/application?embed=true",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Superlinear",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
