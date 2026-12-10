@@ -366636,5 +366636,26 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "M&T Bank",
+        "id": "3e27fead-cd2f-4ad3-8004-193ed4f452a5",
+        "title": "Management Development Program - Consumer Credit Risk Management",
+        "active": true,
+        "date_updated": 1796904196,
+        "date_posted": 1795392000,
+        "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Consumer-Credit-Risk-Management--Buffalo--NY-_R92260",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/M-And-T-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "MBA"
+        ]
     }
 ]
