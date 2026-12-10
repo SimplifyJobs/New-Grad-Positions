@@ -124318,7 +124318,7 @@
         "company_name": "Amazon",
         "id": "de413639-c1d4-4d67-91c6-800f92bfe49b",
         "title": "Software Development Engineer - Military Veterans",
-        "active": true,
+        "active": false,
         "date_updated": 1784032382,
         "date_posted": 1784020125,
         "url": "https://amazon.jobs/en/jobs/3179205/software-development-engineer-military-veterans",
@@ -250260,7 +250260,7 @@
         "company_name": "Trace3",
         "id": "e566d725-aeae-48ef-8f28-53e7201d04b0",
         "title": "Systems Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1788908155,
         "date_posted": 1788907660,
         "url": "https://job-boards.greenhouse.io/trace3/jobs/8186113",
@@ -285409,7 +285409,7 @@
         "company_name": "Affirm",
         "id": "5c6be41f-80e3-44af-86bc-77aa2568dd4d",
         "title": "Software Engineer 1 New Grad",
-        "active": false,
+        "active": true,
         "date_updated": 1791327510,
         "date_posted": 1791325244,
         "url": "https://job-boards.greenhouse.io/affirm/jobs/8008649003",
@@ -285746,7 +285746,7 @@
         "company_name": "Affirm",
         "id": "0ca44806-3f27-4cf1-b462-145f7d506a3d",
         "title": "Software Engineer 1 New Grad",
-        "active": false,
+        "active": true,
         "date_updated": 1791327082,
         "date_posted": 1791325244,
         "url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003",
@@ -309453,7 +309453,7 @@
         "company_name": "Citco",
         "id": "e0399094-ed27-493f-9e45-697db407532b",
         "title": "Junior AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792766882,
         "date_posted": 1790979839,
         "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20545",
@@ -357140,7 +357140,7 @@
         "company_name": "Walmart",
         "id": "e8431963-ac88-448e-bbf2-58f3530dbbd4",
         "title": "Senior Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796168587,
         "date_posted": 1796083200,
         "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Maverick-Building-AR-Bentonville-Home-Office/Senior--Data-Analyst_R-2706683",
@@ -360633,7 +360633,7 @@
         "company_name": "Boeing",
         "id": "f3dc355a-2f64-4c5b-8deb-ce60d9776073",
         "title": "Simulation Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796391934,
         "date_posted": 1796342400,
         "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/GBR---Crawley-UK/Simulation-Software-Engineer--Entry-level-_JR2026531140-2",
@@ -365527,7 +365527,7 @@
         "company_name": "ManTech",
         "id": "dabdeec7-dde4-4756-a9c7-09cb4fc1d3e2",
         "title": "Junior Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796830027,
         "date_posted": 1796829960,
         "url": "https://mantech.avature.net/en_US/careers/JobDetail/67459",
@@ -366632,5 +366632,43 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tandem Diabetes Care",
+        "id": "7d6429af-92bb-4a89-9cf9-2eeb5f738474",
+        "title": "Analytics Engineer 1",
+        "active": true,
+        "date_updated": 1796870356,
+        "date_posted": 1796774400,
+        "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tandem-Diabetes-Care",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "cdd9af1a-0998-4a7c-8f77-65831955e0c9",
+        "title": "Senior Associate, Electrical Engineer",
+        "active": true,
+        "date_updated": 1796870178,
+        "date_posted": 1792113780,
+        "url": "https://jobs.l3harris.com/job/Enfield-Electrical-EngineerTechnologist-Nova-B2T-1K9/1440714100/?ats=successfactors",
+        "locations": [
+            "Enfield, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
