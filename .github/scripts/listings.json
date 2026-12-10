@@ -333453,7 +333453,7 @@
         "company_name": "The Home Depot",
         "id": "3f17b1a4-77d1-4546-a76d-4448dc49d163",
         "title": "Analyst \u2013 Fulfillment",
-        "active": false,
+        "active": true,
         "date_updated": 1794353582,
         "date_posted": 1794268800,
         "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Analyst--Fulfillment_Req198786-1",
@@ -364064,7 +364064,7 @@
         "company_name": "ManTech",
         "id": "dabdeec7-dde4-4756-a9c7-09cb4fc1d3e2",
         "title": "Junior Data Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1796830027,
         "date_posted": 1796829960,
         "url": "https://mantech.avature.net/en_US/careers/JobDetail/67459",
@@ -365558,6 +365558,204 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "35aabb64-74a5-4eb6-bad5-f21d3b6c529f",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796945222,
+        "date_posted": 1796860800,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077512",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CTDI",
+        "id": "64189c05-842a-4b13-b390-929f672d0ad2",
+        "title": "Assistant Tech",
+        "active": true,
+        "date_updated": 1796945065,
+        "date_posted": 1796944883,
+        "url": "https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=05ad4723-b59e-4911-aa4e-5ee21df8ef70",
+        "locations": [
+            "Flower Mound, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CTDI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "722f9898-d083-4d4f-9dd2-00b19a961cab",
+        "title": "Electrical Engineer - Test Hardware",
+        "active": true,
+        "date_updated": 1796944862,
+        "date_posted": 1796860800,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513PW--2501-W-University-Dr--PW-BLDG/Electrical-Engineer---Test-Hardware_01892728",
+        "locations": [
+            "McKinney, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "f8a25eaa-6202-4ae9-a3ca-a421e14a28f9",
+        "title": "Software Engineer Entry Level for Crypto and Cross Domain Solutions",
+        "active": true,
+        "date_updated": 1796944542,
+        "date_posted": 1796860800,
+        "url": "https://careers-gdms.icims.com/jobs/89328/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Encepta",
+        "id": "e1d42454-bdc2-4284-ae26-0ff21f0573ec",
+        "title": "Geomatics Data Technician",
+        "active": true,
+        "date_updated": 1796944502,
+        "date_posted": 1796944359,
+        "url": "https://encepta.bamboohr.com/careers/188/",
+        "locations": [
+            "Burnaby, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Encepta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "2a27d1d7-cee9-4c60-9d23-4967d5f933ad",
+        "title": "Undersea Systems Engineer",
+        "active": true,
+        "date_updated": 1796944502,
+        "date_posted": 1796860800,
+        "url": "https://careers-gdms.icims.com/jobs/87148/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Pittsfield, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "7e30f1f0-3f18-4694-9629-2b6b8df5ace9",
+        "title": "Systems Engineer",
+        "active": true,
+        "date_updated": 1796944541,
+        "date_posted": 1796860800,
+        "url": "https://careers-gdms.icims.com/jobs/89623/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Pittsfield, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Raptor Maps",
+        "id": "7f53e06e-dd5e-41df-b415-a48561d35c57",
+        "title": "Contract Data Technician",
+        "active": true,
+        "date_updated": 1796944541,
+        "date_posted": 1796944492,
+        "url": "https://ats.rippling.com/raptor-maps-inc/jobs/1a5df389-14c5-4c4e-abb5-2f5ec4b5083e",
+        "locations": [
+            "Boston, MA",
+            "Austin, TX",
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/RaptorMaps",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Entrust",
+        "id": "ef3033ff-c283-4c79-bfd0-d7e52d324f92",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1796944371,
+        "date_posted": 1796860800,
+        "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517",
+        "locations": [
+            "Shakopee, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Entrust",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "1848ff70-3e41-44c2-9070-8e9091a9c9c8",
+        "title": "Software Engineer - Engineering Operations",
+        "active": true,
+        "date_updated": 1796944368,
+        "date_posted": 1796944249,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113270",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
             "Master's"
         ]
     }
