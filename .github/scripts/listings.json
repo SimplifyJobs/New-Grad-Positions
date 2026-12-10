@@ -1,106 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "95410e70-09a8-4bd0-b3e7-ccd8eaf94094",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776129854,
-        "date_posted": 1776128826,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057117",
-        "locations": [
-            "Bristol, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "SpaceX",
-        "id": "1754d523-64ad-4dea-b74a-f246efa815db",
-        "title": "Full Stack Software Engineer",
-        "active": false,
-        "date_updated": 1776129854,
-        "date_posted": 1776129506,
-        "url": "https://boards.greenhouse.io/spacex/jobs/8501225002",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/SpaceX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Amazon",
-        "id": "0d043ceb-6733-44dc-9975-6f9643d3c27a",
-        "title": "Data Scientist 1 - Customer Delivery Excellence Science",
-        "active": false,
-        "date_updated": 1776130168,
-        "date_posted": 1776128918,
-        "url": "https://amazon.jobs/en/jobs/10390607/data-scientist-i-customer-delivery-excellence-science",
-        "locations": [
-            "Bellevue, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Amazon",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "MBA",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "fa49e4f0-a921-4e27-8a8b-c2e98bd4dde0",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776129854,
-        "date_posted": 1776128820,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057118",
-        "locations": [
-            "Cardiff, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Hershey",
-        "id": "bb0153d7-3a3c-4637-9e85-55a39b16d5c7",
-        "title": "Data Engineer",
-        "active": false,
-        "date_updated": 1776129854,
-        "date_posted": 1776128890,
-        "url": "https://careers.thehersheycompany.com/job/Dallas-Data-Engineer-TX-75201/1360718100/?ats=successfactors",
-        "locations": [
-            "Hershey, PA",
-            "Dallas, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Hershey",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Vanderbilt Health",
         "id": "b92b5ac0-bddc-4691-9f43-f1526dd72263",
@@ -23052,28 +22952,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Omada Health",
-        "id": "ea85b754-f3da-484e-ba3f-af39e092b2aa",
-        "title": "Associate Product Manager - Data Governance",
-        "active": false,
-        "date_updated": 1777587661,
-        "date_posted": 1776129182,
-        "url": "https://job-boards.greenhouse.io/omadahealth/jobs/7788457",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Omada-Health",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
         ]
     },
     {
@@ -163497,24 +163375,6 @@
         "degrees": [
             "PhD"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "MatX",
-        "id": "06710278-be3c-4322-8d77-9e54c5450777",
-        "title": "Rust Software-Silicon Co-verification Engineer",
-        "active": false,
-        "date_updated": 1785574032,
-        "date_posted": 1776129356,
-        "url": "https://job-boards.greenhouse.io/matx/jobs/5187495008",
-        "locations": [
-            "Mountain View, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/MatX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -366070,7 +365930,7 @@
         "company_name": "Amazon",
         "id": "09f03193-1984-4485-aea0-0dd51199785e",
         "title": "Software Development Engineer Apprentice - Military Veterans",
-        "active": true,
+        "active": false,
         "date_updated": 1796858648,
         "date_posted": 1796858594,
         "url": "https://amazon.jobs/en/jobs/10625023/software-development-engineer-apprentice-military-veterans",
