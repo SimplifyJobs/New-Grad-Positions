@@ -252479,7 +252479,7 @@
         "company_name": "AssetMark",
         "id": "3ee60348-39b1-4a67-b417-dfaf6fd38d00",
         "title": "Associate Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1789170481,
         "date_posted": 1789084800,
         "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Charlotte-NC/Associate-Engineer_Req-003966",
@@ -302633,7 +302633,7 @@
         "company_name": "Amazon",
         "id": "4c0abf87-95c1-4acf-87c2-b2791ec281a8",
         "title": "ASIC Formal Verification Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1792720118,
         "date_posted": 1792719955,
         "url": "https://amazon.jobs/en/jobs/10586351/asic-formal-verification-engineer-i-annapurna-labs",
@@ -313161,7 +313161,7 @@
         "company_name": "Amazon",
         "id": "4b410012-08f3-48f8-8a2a-d71ca89a4191",
         "title": "Software Developer Engineer - Product Knowledge Store",
-        "active": true,
+        "active": false,
         "date_updated": 1793226456,
         "date_posted": 1793226272,
         "url": "https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store",
@@ -349398,7 +349398,7 @@
         "company_name": "Generac",
         "id": "4e5ec8a6-9bca-4247-8e24-b6b98cd48d51",
         "title": "Associate Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1795827972,
         "date_posted": 1795046400,
         "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Sussex-WI---USA/Associate-Product-Manager_JR18376",
@@ -353192,7 +353192,7 @@
         "company_name": "Texas Instruments",
         "id": "4498d440-7c35-47fe-b383-0f8d5e1ec40e",
         "title": "Digital Design Verification Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796166586,
         "date_posted": 1796166417,
         "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020590",
@@ -353212,7 +353212,7 @@
         "company_name": "TSC",
         "id": "32ff0e61-691a-4ae2-82e4-3e1e5dc7900f",
         "title": "Electronics Design Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796166542,
         "date_posted": 1796083200,
         "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Huntsville-AL-Discovery/Electronics-Design-Engineer_JR2982",
@@ -363442,7 +363442,7 @@
         "company_name": "Huntington Bancshares",
         "id": "35aabb64-74a5-4eb6-bad5-f21d3b6c529f",
         "title": "Technology Delivery Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796945222,
         "date_posted": 1796860800,
         "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077512",
@@ -363823,7 +363823,7 @@
         "company_name": "Topline Pro",
         "id": "4c847c3f-a754-4499-abd1-a0c6ece8013a",
         "title": "Software Engineer - Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1796946302,
         "date_posted": 1796860800,
         "url": "https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b/application?embed=true",
@@ -364776,6 +364776,27 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NVIDIA",
+        "id": "88e5fa05-2756-4d18-92bc-c1834d619466",
+        "title": "ASIC Physical Design and Timing Engineer New Grad",
+        "active": true,
+        "date_updated": 1795865776,
+        "date_posted": 1784758590,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Timing-Engineer---New-College-Grad-2026_JR2013177",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
