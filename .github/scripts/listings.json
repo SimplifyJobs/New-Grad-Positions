@@ -366027,5 +366027,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "_nology",
+        "id": "0196bcaf-4539-41d6-92c3-0c55e7866133",
+        "title": "Java Software Engineer",
+        "active": true,
+        "date_updated": 1797006782,
+        "date_posted": 1797006708,
+        "url": "https://apply.workable.com/nology/j/9CD3F3714E/apply",
+        "locations": [
+            "London, UK",
+            "Edinburgh, UK",
+            "Newcastle upon Tyne, UK",
+            "Glasgow, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Nology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
