@@ -168518,7 +168518,7 @@
         "company_name": "TikTok",
         "id": "6877141a-26a2-42c6-affa-8795287920b8",
         "title": "Machine Learning Engineer New Grad - Recommendation",
-        "active": false,
+        "active": true,
         "date_updated": 1785767571,
         "date_posted": 1785766821,
         "url": "https://lifeattiktok.com/search/7663389745178757429",
@@ -186307,7 +186307,7 @@
         "company_name": "TikTok",
         "id": "408e20cf-c3dc-45af-b899-339fc8e2925a",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation",
-        "active": false,
+        "active": true,
         "date_updated": 1786498381,
         "date_posted": 1786498240,
         "url": "https://lifeattiktok.com/search/7672880386574338309",
@@ -187694,7 +187694,7 @@
         "company_name": "TikTok",
         "id": "2fcdc059-c4b2-417a-a22c-e3d03670e0b1",
         "title": "AI Product Manager Graduate - Content Ecosystem",
-        "active": false,
+        "active": true,
         "date_updated": 1786572543,
         "date_posted": 1786572524,
         "url": "https://lifeattiktok.com/search/7667472978298767621",
@@ -187839,7 +187839,7 @@
         "company_name": "TikTok",
         "id": "2841155f-a6b5-417e-850c-c1fc194c2d3c",
         "title": "Backend Software Engineer Graduate - Creation Platform",
-        "active": false,
+        "active": true,
         "date_updated": 1786572543,
         "date_posted": 1786572523,
         "url": "https://lifeattiktok.com/search/7670292836050422021",
@@ -248585,7 +248585,7 @@
         "company_name": "Newrez",
         "id": "2bc0f412-6c26-4576-9437-c70b0e34157c",
         "title": "Software Engineering TRAIL Operations Specialist",
-        "active": false,
+        "active": true,
         "date_updated": 1788907501,
         "date_posted": 1788825600,
         "url": "https://newrez.wd1.myworkdayjobs.com/NRZ/job/TX-Coppell/TRAIL-Rising-Leaders-Program---Software-Engineering_R10389",
@@ -347627,7 +347627,7 @@
         "company_name": "Dell Technologies",
         "id": "2565567e-75a7-4ed1-9ff8-0a0d63006997",
         "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-        "active": false,
+        "active": true,
         "date_updated": 1795567880,
         "date_posted": 1795567731,
         "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999",
@@ -348520,7 +348520,7 @@
         "company_name": "Dell Technologies",
         "id": "aa031ee1-e663-49f6-9e69-d617595a1032",
         "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-        "active": false,
+        "active": true,
         "date_updated": 1795651388,
         "date_posted": 1795651363,
         "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003",
@@ -365838,6 +365838,156 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Schneider Electric",
+        "id": "744ccc58-6bfd-4fbe-9e09-98ccb1262e04",
+        "title": "Engineer 1 / Senior Technician 1 - Electronics Hardware Tools and Methods",
+        "active": true,
+        "date_updated": 1797004661,
+        "date_posted": 1797003720,
+        "url": "https://se.jibeapply.com/jobs/159112?icims=1&lang=en-us",
+        "locations": [
+            "Lake Forest, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Schneider-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Medline",
+        "id": "5bf725cd-3194-4b95-b38d-bdce71a7cf23",
+        "title": "Associate Engineer Gross Margin Improvement",
+        "active": true,
+        "date_updated": 1797004095,
+        "date_posted": 1796947200,
+        "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/MFG---Alpharetta-GA/Associate-Engineer-Gross-Margin-Improvement_R2624464",
+        "locations": [
+            "Alpharetta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Medline",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Coghlin Companies",
+        "id": "fd40cc7e-154b-4a56-a82b-755aae361489",
+        "title": "Development Engineering Technician 1",
+        "active": true,
+        "date_updated": 1797003950,
+        "date_posted": 1797003733,
+        "url": "https://recruiting.ultipro.com/COL1040COLE/JobBoard/dbb519be-a096-4c70-b36f-437d4757b8e2/OpportunityDetail?opportunityId=b24828b7-2dd8-4480-8f56-52a08db44b7d",
+        "locations": [
+            "Westborough, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Coghlin-Companies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Zotec Partners",
+        "id": "57cd1391-688b-4573-80e7-d8644566e77f",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797003943,
+        "date_posted": 1797003743,
+        "url": "https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I",
+        "locations": [
+            "Carmel, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Zotec-Partners",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Emerson Electric",
+        "id": "bebdbd38-d7a0-4bd8-8716-60e4301087d8",
+        "title": "Electrical Design Engineer",
+        "active": true,
+        "date_updated": 1797003726,
+        "date_posted": 1797003660,
+        "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015088",
+        "locations": [
+            "Shakopee, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Emerson-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Medtronic",
+        "id": "efc40b13-84e1-4b49-85a4-aebe9ce63c8f",
+        "title": "Data Analyst Apprentice - Supply Chain Insights",
+        "active": true,
+        "date_updated": 1797003363,
+        "date_posted": 1796947200,
+        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Watford-Hertfordshire-United-Kingdom/Data-Analyst-Apprentice---Supply-Chain-Insights_R83329-1",
+        "locations": [
+            "Watford, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Medtronic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Medtronic",
+        "id": "b64040a5-9199-473d-b358-3e1d73c5074a",
+        "title": "Data Analyst Apprentice - Supply Chain Insights",
+        "active": true,
+        "date_updated": 1797003363,
+        "date_posted": 1796947200,
+        "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Watford-Hertfordshire-United-Kingdom/Data-Analyst-Apprentice---Supply-Chain-Insights_R83329",
+        "locations": [
+            "Watford, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Medtronic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Argonne National Laboratory",
+        "id": "96acdd45-7977-4350-a48d-2f45d986b9c5",
+        "title": "Predoctoral Appointee",
+        "active": true,
+        "date_updated": 1797003181,
+        "date_posted": 1796947200,
+        "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Predoctoral-Appointee---SI-Analytics-Services_423826",
+        "locations": [
+            "Lemont, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Argonne-National-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
         ]
     }
 ]
