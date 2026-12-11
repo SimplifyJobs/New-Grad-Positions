@@ -168729,7 +168729,7 @@
         "company_name": "TikTok",
         "id": "e8282411-d4f1-48ee-a297-221c7660b61d",
         "title": "Research Scientist New Grad - Trust and Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785767591,
         "date_posted": 1785766820,
         "url": "https://lifeattiktok.com/search/7665973724622342453",
@@ -334074,7 +334074,7 @@
         "company_name": "TikTok",
         "id": "e30ceec9-0aa2-49c0-a3d3-7740bea5fcaf",
         "title": "AI Data Operation Specialist New Grad - TikTok Live",
-        "active": true,
+        "active": false,
         "date_updated": 1794394291,
         "date_posted": 1794394208,
         "url": "https://lifeattiktok.com/search/7706554030788806965",
@@ -336847,7 +336847,7 @@
         "company_name": "L3Harris Technologies",
         "id": "f4ec82de-4ab6-4118-8c14-2c5068dbf3c2",
         "title": "Associate \u2013 Application Development",
-        "active": true,
+        "active": false,
         "date_updated": 1794527641,
         "date_posted": 1794527520,
         "url": "https://jobs.l3harris.com/job/Melbourne-Associate,-Application-Development-FL-32919/1450263800/?ats=successfactors",
@@ -339952,7 +339952,7 @@
         "company_name": "TikTok",
         "id": "f8f9da4a-dbe9-4d1e-8954-a6cd4fae6a8b",
         "title": "Logistics Product Strategy & Operations Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1794883143,
         "date_posted": 1794883048,
         "url": "https://lifeattiktok.com/search/7706618594172881205",
@@ -349421,7 +349421,7 @@
         "company_name": "Toyota",
         "id": "f5de8d35-3ebe-4a7b-9eac-bdc9b583dc88",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795753261,
         "date_posted": 1795564800,
         "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Software-Engineer_10332851",
@@ -366084,6 +366084,26 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CameraMatics",
+        "id": "b6d6a66c-0152-4244-b4a4-ffc6b89822ca",
+        "title": "AI Graduate",
+        "active": true,
+        "date_updated": 1796973127,
+        "date_posted": 1795692736,
+        "url": "https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CameraMatics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
