@@ -365989,5 +365989,43 @@
         "degrees": [
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "cb633a9a-0529-4bc7-8a75-d92997a048eb",
+        "title": "Software Development Engineer Apprentice",
+        "active": true,
+        "date_updated": 1797005067,
+        "date_posted": 1797005001,
+        "url": "https://amazon.jobs/en/jobs/10626785/software-development-engineer-apprentice-42-month-fixed-term-contract",
+        "locations": [
+            "Bristol, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Manulife Financial",
+        "id": "00e6ad32-f069-48b3-b151-c77a4d0ff52b",
+        "title": "Graduate Recruitment Opportunities - Technology",
+        "active": true,
+        "date_updated": 1797004812,
+        "date_posted": 1796947200,
+        "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Graduate-Recruitment-Opportunities--GRO----Technology_JR26120251",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Manulife-Financial",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
