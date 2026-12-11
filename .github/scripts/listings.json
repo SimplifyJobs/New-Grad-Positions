@@ -1,102 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "4f86685c-0c7a-4784-96d3-123eb592d823",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776216795,
-        "date_posted": 1776215203,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400053418",
-        "locations": [
-            "Weybridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "23a21cff-49c0-4099-8b96-f1af2f2100e3",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776216795,
-        "date_posted": 1776215204,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057116",
-        "locations": [
-            "Manchester, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "f6f93c70-242c-4186-a7d2-07dd6a45694b",
-        "title": "Machine Learning Engineer Graduate",
-        "active": false,
-        "date_updated": 1776216795,
-        "date_posted": 1776215468,
-        "url": "https://lifeattiktok.com/search/7534641634584185095",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "AvicenaTech",
-        "id": "608d3448-c9be-4dc7-9182-f64e1163df2c",
-        "title": "Entry Level Software Engineer",
-        "active": false,
-        "date_updated": 1776217324,
-        "date_posted": 1776215341,
-        "url": "https://ats.rippling.com/general/jobs/0e1746e5-cfb8-4020-9aef-b978f8b61957",
-        "locations": [
-            "Sunnyvale, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/AvicenaTech",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "d125b509-7258-4a04-9220-92198ed2d7e5",
-        "title": "Machine Learning Engineer Graduate - Multiple Teams",
-        "active": false,
-        "date_updated": 1776216795,
-        "date_posted": 1776215464,
-        "url": "https://lifeattiktok.com/search/7534641209890588946",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Marvell",
         "id": "94b7b55f-edd1-4611-a96d-e2e602c33ad5",
@@ -76617,26 +76521,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Nokia",
-        "id": "4ccce667-a183-4d73-9a53-0d5799b92ba3",
-        "title": "Manufacturing Technician",
-        "active": false,
-        "date_updated": 1781167501,
-        "date_posted": 1776215222,
-        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33838",
-        "locations": [
-            "Sunnyvale, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Nokia",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
     },
     {
         "source": "Simplify",
@@ -312542,7 +312426,7 @@
         "company_name": "Tesla",
         "id": "1dca2d55-0ffe-4943-b1b6-9911806d1614",
         "title": "Engineering Technician Trainee",
-        "active": true,
+        "active": false,
         "date_updated": 1793139692,
         "date_posted": 1793139529,
         "url": "https://www.tesla.com/careers/search/job/287928",
@@ -322773,7 +322657,7 @@
         "company_name": "Truveta",
         "id": "0a08202a-9ca0-4035-92b3-f5ad8cb3c2fc",
         "title": "Software Engineer - Data Fulfillment",
-        "active": true,
+        "active": false,
         "date_updated": 1793662077,
         "date_posted": 1793639851,
         "url": "https://job-boards.greenhouse.io/truveta/jobs/6240727004",
@@ -346078,7 +345962,7 @@
         "company_name": "Affirm",
         "id": "0a654eeb-ff73-4b76-839e-172219e789e4",
         "title": "Software Engineer 1 - Backend - Streaming Infra",
-        "active": true,
+        "active": false,
         "date_updated": 1795230079,
         "date_posted": 1795223351,
         "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
@@ -346096,7 +345980,7 @@
         "company_name": "Affirm",
         "id": "1dcb493b-6303-4588-bbca-137c506354f5",
         "title": "Software Engineer 1 - Backend - Streaming Infra",
-        "active": true,
+        "active": false,
         "date_updated": 1795230067,
         "date_posted": 1795223349,
         "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
@@ -364205,7 +364089,7 @@
         "company_name": "Integrity",
         "id": "187e7418-1067-4877-9352-030ba54dadda",
         "title": "Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796831107,
         "date_posted": 1794268800,
         "url": "https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/WAP---Scottsdale-AZ/Data-Analyst_JR5058",
