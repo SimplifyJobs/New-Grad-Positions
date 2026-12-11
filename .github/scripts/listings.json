@@ -208024,7 +208024,7 @@
         "company_name": "Analog Devices",
         "id": "9dd2d074-1b3b-40e8-8722-db75083e64d1",
         "title": "Associate Mixed Signal Design Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1787322241,
         "date_posted": 1787270400,
         "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Mixed-Signal-Design-Engineer_R265312",
@@ -272853,7 +272853,7 @@
         "company_name": "MUFG",
         "id": "071bc04c-3864-41c3-8c8c-7d69df018fce",
         "title": "Business Data Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1790806718,
         "date_posted": 1790726400,
         "url": "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/Jersey-City-NJ/Business-Data-Analyst_10079330-WD-1",
@@ -310360,7 +310360,7 @@
         "company_name": "TikTok",
         "id": "d6a611ad-6577-4727-bad6-a4aa05ad24ec",
         "title": "Product Manager New Grad - Platform Trust and Ecosystem",
-        "active": false,
+        "active": true,
         "date_updated": 1792995881,
         "date_posted": 1792995751,
         "url": "https://lifeattiktok.com/search/7680761598014015797",
@@ -314830,7 +314830,7 @@
         "company_name": "Draper",
         "id": "6262f2d0-20f0-4c4a-bff1-46d7949006f2",
         "title": "Analog Hardware Design Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1793179262,
         "date_posted": 1792540800,
         "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Power-Engineer-1_JR003062",
@@ -349374,7 +349374,7 @@
         "company_name": "Visa",
         "id": "eb6c7eef-df83-46b0-a229-541b0fc0f578",
         "title": "Software Engineer - Agentic Developer",
-        "active": false,
+        "active": true,
         "date_updated": 1795653207,
         "date_posted": 1795392000,
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W",
@@ -359525,7 +359525,7 @@
         "company_name": "Abbott",
         "id": "cb1246d1-18ec-4d2c-a6e8-5c117fc3b8d9",
         "title": "Electrical Engineer 1 - Neuromodulation",
-        "active": false,
+        "active": true,
         "date_updated": 1796426874,
         "date_posted": 1796342400,
         "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127",
@@ -359662,7 +359662,7 @@
         "company_name": "Abbott",
         "id": "858126f9-d591-4df6-adc0-a13492b1c3e5",
         "title": "Electrical Engineer 1 - Neuromodulation",
-        "active": false,
+        "active": true,
         "date_updated": 1796426324,
         "date_posted": 1796342400,
         "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127-1",
@@ -365758,5 +365758,354 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Liberty University",
+        "id": "5dfe46e6-7c04-4dc3-81a2-054b9973ed1e",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1796947045,
+        "date_posted": 1796860800,
+        "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Liberty-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intuit",
+        "id": "5bdb1d10-b4ca-450c-a362-ad120b83ef27",
+        "title": "Full-Stack Software Developer 1",
+        "active": true,
+        "date_updated": 1796947055,
+        "date_posted": 1796946981,
+        "url": "https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuit",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Internet Brands",
+        "id": "837f942e-61d6-40e0-82c6-fc70ed62102c",
+        "title": "Associate AI Software Engineer",
+        "active": true,
+        "date_updated": 1796946886,
+        "date_posted": 1796946765,
+        "url": "https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false",
+        "locations": [
+            "El Segundo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Internet-Brands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "FanDuel",
+        "id": "7d874436-67c5-40ed-8216-4b14737913b9",
+        "title": "Commercial Analyst",
+        "active": true,
+        "date_updated": 1796946843,
+        "date_posted": 1796946674,
+        "url": "https://boards.greenhouse.io/embed/job_app?token=8412171",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/FanDuel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "d895cec3-a750-46ae-bd14-bbbca4b5e74a",
+        "title": "Next-Gen High-Speed HBM - LPDDR Memory Controller ASIC Digital Design Engineer - ASIC Engineering",
+        "active": true,
+        "date_updated": 1796946697,
+        "date_posted": 1796946572,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722476244",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "18d8f89e-e14d-4ca4-9d11-07180ae6bd45",
+        "title": "IPS Hardware Support Engineering Technician",
+        "active": true,
+        "date_updated": 1796946662,
+        "date_posted": 1796946572,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722597237",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CIS Secure",
+        "id": "0f83b6e4-bb95-4ef8-a66c-7d8160b60226",
+        "title": "Modeling and Simulation Analyst",
+        "active": true,
+        "date_updated": 1796946533,
+        "date_posted": 1796860800,
+        "url": "https://careers-cis.icims.com/jobs/2617/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Aberdeen Proving Ground, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/CIS-Secure",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mayo Clinic",
+        "id": "e754d67f-4d8a-4fd5-854a-c19db8a64c0e",
+        "title": "Associate AI/ML Engineer",
+        "active": true,
+        "date_updated": 1796946302,
+        "date_posted": 1796946137,
+        "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863",
+        "locations": [
+            "Rochester, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Mayo-Clinic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amentum",
+        "id": "3f27b6f4-fca6-4ec8-8e0c-f93df48c3475",
+        "title": "Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer",
+        "active": true,
+        "date_updated": 1796946347,
+        "date_posted": 1796860800,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Topline Pro",
+        "id": "4c847c3f-a754-4499-abd1-a0c6ece8013a",
+        "title": "Software Engineer - Associate",
+        "active": true,
+        "date_updated": 1796946302,
+        "date_posted": 1796860800,
+        "url": "https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b/application?embed=true",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/ToplinePro",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Accenture",
+        "id": "914b6d4a-23a6-41f2-8bda-a1e7759a32e7",
+        "title": "Application Developer Springboot Java",
+        "active": true,
+        "date_updated": 1796946130,
+        "date_posted": 1796860800,
+        "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850",
+        "locations": [
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Accenture-FS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Ursa Major",
+        "id": "887b5d32-7883-461a-844a-4b75f0f4e88a",
+        "title": "Software Engineer - Additive Manufacturing",
+        "active": true,
+        "date_updated": 1796945945,
+        "date_posted": 1796940987,
+        "url": "https://ursamajor.com/careers/?gh_jid=4762627005",
+        "locations": [
+            "Youngstown, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/UrsaMajor",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Marvell",
+        "id": "907ad581-276d-4187-9876-b6f0e0f5bdb7",
+        "title": "Digital IC Design Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1796945945,
+        "date_posted": 1796860800,
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Digital-IC-Design-Engineer---Early-Career_2605497",
+        "locations": [
+            "Westborough, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Marvell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "3168621f-69ad-4b8c-a676-123c23423068",
+        "title": "Software Development Engineer - Robotics Manipulation and Automation",
+        "active": true,
+        "date_updated": 1796945945,
+        "date_posted": 1796945873,
+        "url": "https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027",
+        "locations": [
+            "Seattle, WA",
+            "North Reading, MA",
+            "Westborough, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CAE",
+        "id": "56f12fad-9c40-4eea-b840-facc0ff4d560",
+        "title": "Avionics Software Engineer",
+        "active": true,
+        "date_updated": 1796945771,
+        "date_posted": 1796860800,
+        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124857",
+        "locations": [
+            "Arlington, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CAE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Broadview Federal Credit Union",
+        "id": "9d3c2566-95a1-44aa-9ae4-bd0463fec14d",
+        "title": "AI Context Engineer",
+        "active": true,
+        "date_updated": 1796945771,
+        "date_posted": 1796860800,
+        "url": "https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1",
+        "locations": [
+            "Albany, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Broadview-FCU",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Gauntlet Networks",
+        "id": "743f4111-bf0c-4b97-bf1a-7ebd2e8fcc07",
+        "title": "Quant Developer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1796945583,
+        "date_posted": 1796945546,
+        "url": "https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply",
+        "locations": [
+            "SF",
+            "LA",
+            "Remote in USA",
+            "NYC",
+            "Remote in Canada",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Gauntlet-Networks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
