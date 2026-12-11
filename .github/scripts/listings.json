@@ -158031,7 +158031,7 @@
         "company_name": "Rollout",
         "id": "69aff88e-4f1d-437a-82b3-be6100ddd3ea",
         "title": "Founding Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1785406681,
         "date_posted": 1784596554,
         "url": "https://jobs.ashbyhq.com/rollout/ac255ccb-888f-46d9-8d57-5e7334a5ee46/application?embed=true",
@@ -304568,7 +304568,7 @@
         "company_name": "Internet Brands",
         "id": "852ad061-3275-418f-8c79-73af87ba089b",
         "title": "Associate AI Research & Operations Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1792719765,
         "date_posted": 1790634009,
         "url": "https://jobs.jobvite.com/internetbrands/job/onLOAfwg?nl=1&nl=1&fr=false",
@@ -361129,7 +361129,7 @@
         "company_name": "Cell Tech",
         "id": "85bf731c-26ad-46ea-84a2-e9cfc96f90da",
         "title": "Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796684945,
         "date_posted": 1796684822,
         "url": "https://celltech.bamboohr.com/careers/344/",
@@ -362311,7 +362311,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "57f48db6-2a88-4819-a0bc-f9b3155bf926",
         "title": "Operations Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796744527,
         "date_posted": 1796688000,
         "url": "https://careers-gdms.icims.com/jobs/87050/job?mobile=true&needsRedirect=false",
@@ -366105,5 +366105,44 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NVIDIA",
+        "id": "2db0eb41-5d9a-43b5-8813-5594f2c44ff6",
+        "title": "Research Scientist New Grad - Advanced Packaging",
+        "active": true,
+        "date_updated": 1796955505,
+        "date_posted": 1796860800,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378",
+        "locations": [
+            "Santa Clara, CA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "84140a54-f1a6-4385-b977-c1eb9a954794",
+        "title": "Camera Technician",
+        "active": true,
+        "date_updated": 1796955124,
+        "date_posted": 1796955057,
+        "url": "https://www.tesla.com/careers/search/job/292085",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
