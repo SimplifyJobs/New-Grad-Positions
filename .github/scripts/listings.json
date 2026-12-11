@@ -366194,5 +366194,61 @@
             "Bachelor's",
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Sword Group",
+        "id": "d06243b5-a909-4aaf-8bf0-a40d1ba2f001",
+        "title": "Junior Data Manager - Geoscience",
+        "active": true,
+        "date_updated": 1796992388,
+        "date_posted": 1796992341,
+        "url": "https://apply.workable.com/sword-group/j/6B715F44FE/apply",
+        "locations": [
+            "Aberdeen, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Sword-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Intetics",
+        "id": "8968d304-01c6-416c-88d0-482f24d4aec2",
+        "title": "Data Surveyor",
+        "active": true,
+        "date_updated": 1796992426,
+        "date_posted": 1796992353,
+        "url": "https://apply.workable.com/intetics-2/j/A9705ADC16/apply",
+        "locations": [
+            "Detroit, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Intetics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Intetics",
+        "id": "22b5c73e-f2b5-43f6-9a0c-e1256b24d637",
+        "title": "Field Data Researcher",
+        "active": true,
+        "date_updated": 1796992421,
+        "date_posted": 1796992354,
+        "url": "https://apply.workable.com/intetics-2/j/C438FAFDBA/apply",
+        "locations": [
+            "Detroit, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Intetics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
