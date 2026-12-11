@@ -207552,7 +207552,7 @@
         "company_name": "Northrop Grumman",
         "id": "f6b37c2b-7ce8-46be-9bd2-52ee453ee815",
         "title": "Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1787388047,
         "date_posted": 1787270400,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Resource-Control-Team-Software-Engineer--Level-1-or-2----AHT_R10247178",
@@ -207573,7 +207573,7 @@
         "company_name": "Northrop Grumman",
         "id": "ceae13eb-b924-4361-af4e-095b72005dd5",
         "title": "Software Engineer - COR",
-        "active": false,
+        "active": true,
         "date_updated": 1787388061,
         "date_posted": 1787270400,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Configurable-On-Board-Router--COR--Team---Software-Engineer--AHT-_R10247177",
@@ -341140,7 +341140,7 @@
         "company_name": "Koch Industries",
         "id": "503772a8-8c8b-473a-b256-7c19df4fd35f",
         "title": "Software Engineer - AI Agents",
-        "active": true,
+        "active": false,
         "date_updated": 1795130648,
         "date_posted": 1795130632,
         "url": "https://koch.avature.net/en_US/careers/JobDetail/197657",
@@ -357793,7 +357793,7 @@
         "company_name": "SLR Consulting",
         "id": "7a48b024-4931-4eb8-9179-c9e279415824",
         "title": "Early Career Environmental Data Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1796428082,
         "date_posted": 1796342400,
         "url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Vancouver-Canada/Early-Career-Environmental-Data-Manager_JR102890",
@@ -364797,6 +364797,342 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ITS Logistics",
+        "id": "5d175e3f-c96b-4b62-bbd0-e7869e75b521",
+        "title": "Associate Data Analyst",
+        "active": true,
+        "date_updated": 1797031623,
+        "date_posted": 1797031532,
+        "url": "https://job-boards.greenhouse.io/itslogisticsllc/jobs/4816589008",
+        "locations": [
+            "Reno, NV"
+        ],
+        "company_url": "https://simplify.jobs/c/ITS-Logistics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "St. Jude Children's Research Hospital",
+        "id": "adbb35fc-d4ab-48fb-b665-a286175fee8f",
+        "title": "AI Scientific Computing Engineer",
+        "active": true,
+        "date_updated": 1797031483,
+        "date_posted": 1796947200,
+        "url": "https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1",
+        "locations": [
+            "Memphis, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/St-Jude-Childrens-Research-Hospital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City Utilities of Springfield",
+        "id": "8321455c-a051-40c2-a144-f195490a8273",
+        "title": "GIS Specialist 1",
+        "active": true,
+        "date_updated": 1797031329,
+        "date_posted": 1796947200,
+        "url": "https://cityutilities.wd5.myworkdayjobs.com/Careers/job/Springfield-MO/GIS-Specialist-I_R26_476",
+        "locations": [
+            "Springfield, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/City-Utilities-Of-Springfield",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Atoms",
+        "id": "6f8164fb-e64d-4d4c-88f9-3057d9116be9",
+        "title": "AI Researcher New Grad",
+        "active": true,
+        "date_updated": 1797031097,
+        "date_posted": 1797026624,
+        "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980501002",
+        "locations": [
+            "SF",
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Atoms",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Atoms",
+        "id": "fa70cb0c-6452-4965-b5f4-b30ed1580ebf",
+        "title": "AI Researcher New Grad",
+        "active": true,
+        "date_updated": 1797031097,
+        "date_posted": 1797026958,
+        "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980549002",
+        "locations": [
+            "SF",
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Atoms",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CVS Health",
+        "id": "1c7a8903-5b69-4890-b31c-fc260228bd45",
+        "title": "Data Scientist",
+        "active": true,
+        "date_updated": 1797030904,
+        "date_posted": 1796947200,
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Data-Scientist_R1126578",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CVS-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Duly Health and Care",
+        "id": "b3098bc5-c83a-465b-adea-12b980083a88",
+        "title": "Data Scientist 1",
+        "active": true,
+        "date_updated": 1797030954,
+        "date_posted": 1796947200,
+        "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Scientist-I_JR119988",
+        "locations": [
+            "Downers Grove, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Duly-Health-And-Care",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Duly Health and Care",
+        "id": "6b33ec3f-1f86-487d-a036-9c0296dd5257",
+        "title": "Data Engineer 1",
+        "active": true,
+        "date_updated": 1797030944,
+        "date_posted": 1796947200,
+        "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990",
+        "locations": [
+            "Downers Grove, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Duly-Health-And-Care",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Duly Health and Care",
+        "id": "1108c000-13b4-4b4f-ab8a-90218e63f1c7",
+        "title": "Power BI Analyst 1",
+        "active": true,
+        "date_updated": 1797030944,
+        "date_posted": 1796947200,
+        "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Power-BI-Analyst-I_JR119991",
+        "locations": [
+            "Downers Grove, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Duly-Health-And-Care",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Duly Health and Care",
+        "id": "3ceba8df-98c5-46bd-add1-5cb574300f6f",
+        "title": "Data Architect 1",
+        "active": true,
+        "date_updated": 1797030954,
+        "date_posted": 1796947200,
+        "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Architect-I_JR119989",
+        "locations": [
+            "Downers Grove, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Duly-Health-And-Care",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "8a0f7c18-b2ab-4e24-8eb3-844775ac0046",
+        "title": "Vision Engineering Technician - Energy",
+        "active": true,
+        "date_updated": 1797030732,
+        "date_posted": 1797030649,
+        "url": "https://www.tesla.com/careers/search/job/292288",
+        "locations": [
+            "Brookshire, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tesla",
+        "id": "20da7626-fb21-4296-9403-2ab3cd9b0492",
+        "title": "Data Analyst - Production Control - Powerwall",
+        "active": true,
+        "date_updated": 1797030732,
+        "date_posted": 1797030638,
+        "url": "https://www.tesla.com/careers/search/job/292493",
+        "locations": [
+            "Sparks, NV"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "University of Chicago",
+        "id": "decaef0e-b6e5-4e3f-b3fb-a5aac4d1b57d",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797030545,
+        "date_posted": 1796947200,
+        "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Chicago",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Northrop Grumman",
+        "id": "f2c614f4-bff4-41d8-be2b-11737e7be62f",
+        "title": "Electronic Technician",
+        "active": true,
+        "date_updated": 1797030598,
+        "date_posted": 1796947200,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Ogden/Sentinel-Electronic-Technician-2-3---20650_R10263919",
+        "locations": [
+            "Ogden, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Publicis Groupe",
+        "id": "7a2567d3-0d0f-4066-800e-c0f7e03eb64a",
+        "title": "Martech & Data Intelligence Coordinator",
+        "active": true,
+        "date_updated": 1797030541,
+        "date_posted": 1796843400,
+        "url": "https://careers.publicisgroupe.com/jobs/194501?icims=1&lang=en-us",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Publicis-Groupe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intel",
+        "id": "7714962e-3c9a-49cb-985e-d9e26b926304",
+        "title": "Physical Design Engineer",
+        "active": true,
+        "date_updated": 1797030493,
+        "date_posted": 1796947200,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Physical-Design-Engineer_JR0289948",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Stoke Space",
+        "id": "1ecacb28-390c-4e94-8bff-2767af739d31",
+        "title": "Hardware Integration Engineer",
+        "active": true,
+        "date_updated": 1797030362,
+        "date_posted": 1797022794,
+        "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6290489004",
+        "locations": [
+            "Kent, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stoke-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
