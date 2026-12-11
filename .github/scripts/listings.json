@@ -1,142 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Marvell",
-        "id": "94b7b55f-edd1-4611-a96d-e2e602c33ad5",
-        "title": "Application Engineer \u2013 Early Career",
-        "active": false,
-        "date_updated": 1776234619,
-        "date_posted": 1776233245,
-        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Application-Engineer---Early-Career_2503703",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Marvell",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Allstate Insurance Company",
-        "id": "8f8cdb6b-41b7-40bb-8ac6-2c302fa343d6",
-        "title": "Entry Level - Full Stack Software Engineer - LLM application Development",
-        "active": false,
-        "date_updated": 1776235107,
-        "date_posted": 1776233200,
-        "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/XMLNAME--Entry-level--Full-Stack-Software-Engineer--LLM-application-Development-_R28486-1",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Allstate-Insurance-Company",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "537914b3-1792-43d6-963d-032c3d3703c4",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776234619,
-        "date_posted": 1776233204,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057247",
-        "locations": [
-            "Letchworth Garden City, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "512026f3-95cd-4fc7-9704-2d525c0fcacd",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776234619,
-        "date_posted": 1776233204,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057250",
-        "locations": [
-            "Letchworth Garden City, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Walmart",
-        "id": "e8ef8b5f-bbf5-4825-acc8-c8d44b56f95e",
-        "title": "Senior Data Scientist",
-        "active": false,
-        "date_updated": 1776235148,
-        "date_posted": 1776233315,
-        "url": "https://walmart.wd5.myworkdayjobs.com/WalmartExternal/job/USA-VIZIO-SERVICES-SEATTLE-WA-Seattle-Home-Office/Senior--Data-Scientist_R-2466357",
-        "locations": [
-            "Seattle, WA",
-            "Denver, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/Walmart",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "2eea2bdb-87b6-41a2-88cc-ebb307361e54",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776234619,
-        "date_posted": 1776233204,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056834",
-        "locations": [
-            "Bracknell, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Hewlett Packard Enterprise",
-        "id": "13ac2df9-04be-49ad-8a93-0ce1f3429274",
-        "title": "Systems/Software Engineer 1",
-        "active": false,
-        "date_updated": 1776235170,
-        "date_posted": 1776233282,
-        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1204732",
-        "locations": [
-            "Sunnyvale, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "6de239a3-a2bd-4b74-be79-aad87f8fd004",
@@ -166926,7 +166790,7 @@
         "company_name": "TikTok",
         "id": "74e63cee-7e63-4b47-9dcd-f6b3b72a68f7",
         "title": "Machine Learning Engineer Graduate - Ads Delivery",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737700,
         "url": "https://lifeattiktok.com/search/7668660365135808821",
@@ -168906,7 +168770,7 @@
         "company_name": "TikTok",
         "id": "80a6fe19-0d74-4dcf-82d0-0833ae58fd78",
         "title": "Machine Learning Engineer Graduate - Trust and Safety",
-        "active": true,
+        "active": false,
         "date_updated": 1785767221,
         "date_posted": 1785766818,
         "url": "https://lifeattiktok.com/search/7665994926854555909",
@@ -220938,7 +220802,7 @@
         "company_name": "TikTok",
         "id": "924a8e94-4f3a-475e-93ea-e8208d857766",
         "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph",
-        "active": true,
+        "active": false,
         "date_updated": 1787963581,
         "date_posted": 1787963507,
         "url": "https://lifeattiktok.com/search/7679156878833682693",
@@ -362352,7 +362216,7 @@
         "company_name": "RTX",
         "id": "8419dea0-3722-40aa-b291-ea948ff7ecdc",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796743824,
         "date_posted": 1796688000,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01874693",
