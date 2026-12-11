@@ -366107,5 +366107,119 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Alarm.com",
+        "id": "5da1d9d3-9f04-4379-a2a2-34f7d7c6f086",
+        "title": "RMA Hardware Technician",
+        "active": true,
+        "date_updated": 1796947593,
+        "date_posted": 1796934703,
+        "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8924333002",
+        "locations": [
+            "Liberty Lake, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Alarm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NielsenIQ",
+        "id": "18a16f7f-215f-471d-9c74-7a155de6bafe",
+        "title": "Insights Analyst",
+        "active": true,
+        "date_updated": 1796947562,
+        "date_posted": 1796923236,
+        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166501970",
+        "locations": [
+            "Ohio"
+        ],
+        "company_url": "https://simplify.jobs/c/NielsenIQ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Apple",
+        "id": "d2f92f7f-1bdf-4b3d-ae01-3875a040704d",
+        "title": "AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software",
+        "active": true,
+        "date_updated": 1796947388,
+        "date_posted": 1796947311,
+        "url": "https://jobs.apple.com/en-us/details/200698930",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Magna",
+        "id": "8110891a-ddc7-48d1-bcb1-732037d2c5d4",
+        "title": "Engineering Test Technician",
+        "active": true,
+        "date_updated": 1796947244,
+        "date_posted": 1796860800,
+        "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Mesa-Arizona-US/XMLNAME-2nd-Shift---Engineering-Test-Technician_R00273373",
+        "locations": [
+            "Mesa, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Magna",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Magna",
+        "id": "57f2161b-f049-475f-998d-997759adddb7",
+        "title": "Engineering Test Technician",
+        "active": true,
+        "date_updated": 1796947244,
+        "date_posted": 1796860800,
+        "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Mesa-Arizona-US/Engineering-Test-Technician_R00273371",
+        "locations": [
+            "Mesa, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Magna",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Torch Technologies",
+        "id": "3de1a1ce-c953-44c7-a406-b3ffe95cfb4d",
+        "title": "Entry-Level Systems Engineer/Analyst",
+        "active": true,
+        "date_updated": 1796947212,
+        "date_posted": 1796860800,
+        "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Entry-Level-Systems-Engineer-Analyst_R2298-1",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Torch-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
