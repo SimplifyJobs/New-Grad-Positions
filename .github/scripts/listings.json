@@ -307748,7 +307748,7 @@
         "company_name": "Appian",
         "id": "47eebf42-243b-4d68-8beb-0204c6bfec0b",
         "title": "Associate Product Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792769352,
         "date_posted": 1791497949,
         "url": "https://job-boards.greenhouse.io/appian/jobs/8264454",
@@ -355408,7 +355408,7 @@
         "company_name": "Emerson Electric",
         "id": "4f4da8e1-5a8f-471d-a330-b79488dcccad",
         "title": "Firmware Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796196961,
         "date_posted": 1796196896,
         "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014383",
@@ -366048,5 +366048,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "neurohire.ai",
+        "id": "e977f127-2424-41f3-a8c8-0ae82962209a",
+        "title": "Software Engineering",
+        "active": true,
+        "date_updated": 1797011823,
+        "date_posted": 1797011778,
+        "url": "https://apply.workable.com/neurohire-dot-a-i/j/631557F101/apply",
+        "locations": [
+            "Remote in Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Neurohire-Ai",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
     }
 ]
