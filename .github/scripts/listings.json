@@ -363295,7 +363295,7 @@
         "company_name": "RTX",
         "id": "9241368c-057e-4c71-aa7c-a79a76562346",
         "title": "Software Engineer 1 - Mission Systems",
-        "active": true,
+        "active": false,
         "date_updated": 1796774798,
         "date_posted": 1796688000,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685",
@@ -366171,5 +366171,28 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Crane Co.",
+        "id": "3a95e05a-f134-4c3f-bc3a-13ca77ceec01",
+        "title": "Test Engineer 1-2",
+        "active": true,
+        "date_updated": 1796991676,
+        "date_posted": 1790121600,
+        "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineer-II_JR102551",
+        "locations": [
+            "Lynnwood, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Crane-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD",
+            "Bachelor's",
+            "Bachelor's"
+        ]
     }
 ]
