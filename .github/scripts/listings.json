@@ -363230,7 +363230,7 @@
         "company_name": "ManTech",
         "id": "dabdeec7-dde4-4756-a9c7-09cb4fc1d3e2",
         "title": "Junior Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796830027,
         "date_posted": 1796829960,
         "url": "https://mantech.avature.net/en_US/careers/JobDetail/67459",
@@ -365780,5 +365780,64 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Entrust",
+        "id": "d638e615-4c8a-4877-8d5d-44b08f44669d",
+        "title": "AI Software Developer 1",
+        "active": true,
+        "date_updated": 1797002705,
+        "date_posted": 1796947200,
+        "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509",
+        "locations": [
+            "Shakopee, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Entrust",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Pugpig",
+        "id": "3ef61f56-9c64-447d-b570-8aecec9ec81a",
+        "title": "Product Manager",
+        "active": true,
+        "date_updated": 1797002695,
+        "date_posted": 1796987397,
+        "url": "https://pugpig.recruitee.com/o/product-manager-1",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Pugpig",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Faith Technologies",
+        "id": "87a49510-dfc0-43f6-b6ee-86bf94d12ecd",
+        "title": "Data Solutions Analyst 1",
+        "active": true,
+        "date_updated": 1797001631,
+        "date_posted": 1796947200,
+        "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Solutions-Analyst-I_R13289",
+        "locations": [
+            "Menasha, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Faith-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
