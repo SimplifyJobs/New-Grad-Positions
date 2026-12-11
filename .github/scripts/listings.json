@@ -3743,7 +3743,7 @@
         "company_name": "TikTok",
         "id": "ac4a0664-7251-4c89-828b-5bf31a2ce87d",
         "title": "Research Scientist - E-commerce Recommendation - LLM Applications",
-        "active": true,
+        "active": false,
         "date_updated": 1776406321,
         "date_posted": 1776406270,
         "url": "https://lifeattiktok.com/search/7629184028664563973",
@@ -272182,7 +272182,7 @@
         "company_name": "Lucid Computing",
         "id": "822b37cc-a0a6-437f-94cb-e1d7221ab0e9",
         "title": "Member of Technical Staff",
-        "active": true,
+        "active": false,
         "date_updated": 1790778062,
         "date_posted": 1790777935,
         "url": "https://jobs.ashbyhq.com/lucidcomputing/a19cd7c3-6ed2-4659-bf9a-1c27200319d7/application?embed=true",
@@ -358190,7 +358190,7 @@
         "company_name": "Microsoft",
         "id": "8ef5194a-03e1-4410-baae-4fe0f23c4c6e",
         "title": "Physical Design Engineer - CAD",
-        "active": true,
+        "active": false,
         "date_updated": 1796342101,
         "date_posted": 1796341985,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076429",
@@ -366053,6 +366053,45 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Atlas Copco Group",
+        "id": "01aed21c-be02-4692-b0f2-e39dc344eed9",
+        "title": "Electronic Engineer Apprentice",
+        "active": true,
+        "date_updated": 1796984344,
+        "date_posted": 1796984272,
+        "url": "https://www.jobs.atlascopcogroup.com/job/Eastbourne-Electronic-Engineering-Apprentice-(PC-Eastbourne)-Othe/1464186133/?ats=successfactors",
+        "locations": [
+            "Eastbourne, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Atlas-Copco-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Dataiku",
+        "id": "383b74fe-10b0-4768-90c1-9e8edbad8d38",
+        "title": "Associate GenAI Engineer",
+        "active": true,
+        "date_updated": 1796984102,
+        "date_posted": 1796981582,
+        "url": "https://job-boards.greenhouse.io/dataiku/jobs/6271322004",
+        "locations": [
+            "London, UK",
+            "Paris, France"
+        ],
+        "company_url": "https://simplify.jobs/c/Dataiku",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
