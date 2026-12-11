@@ -111504,7 +111504,7 @@
         "company_name": "Cerebras",
         "id": "c0479012-54e4-478d-922f-1948cd356ac4",
         "title": "Software Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1783416750,
         "date_posted": 1783415519,
         "url": "https://jobs.ashbyhq.com/cerebras/99c289fa-8fc6-49f7-b7e8-78ac4e9d99ac/application",
@@ -290702,7 +290702,7 @@
         "company_name": "STR",
         "id": "bb65ac0a-307a-4a41-976e-1baeafd3355f",
         "title": "Associate Embedded Systems Emulation Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1791842948,
         "date_posted": 1791842845,
         "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4721162006",
@@ -333061,7 +333061,7 @@
         "company_name": "Marketbridge",
         "id": "b7fb5bba-d5e1-40f9-9fc3-71051834f2dd",
         "title": "Analyst \u2013 Marketing Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1794351965,
         "date_posted": 1794351898,
         "url": "https://marketbridge.applytojob.com/apply/CVzc6Cuihe/Analyst-Marketing-Analytics",
@@ -344970,7 +344970,7 @@
         "company_name": "Zscaler",
         "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
         "title": "Software Development Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795218665,
         "date_posted": 1795196320,
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
@@ -357113,7 +357113,7 @@
         "company_name": "Cummins",
         "id": "c07bf5f5-6b02-47ed-b7dc-0b4fbfb1308f",
         "title": "Electronic Systems Engineer - Software",
-        "active": true,
+        "active": false,
         "date_updated": 1796255829,
         "date_posted": 1796255725,
         "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434901",
@@ -357740,7 +357740,7 @@
         "company_name": "Nike",
         "id": "c01ce30c-5c00-4692-ba3c-991541d5502d",
         "title": "Software Engineer 1 - CP&I",
-        "active": true,
+        "active": false,
         "date_updated": 1796284835,
         "date_posted": 1796169600,
         "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300",
@@ -362474,7 +362474,7 @@
         "company_name": "Honeywell Aerospace",
         "id": "b896e697-15c0-4bc7-af36-5f73f952eb4e",
         "title": "Hardware EEE Component Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796772480,
         "date_posted": 1796772383,
         "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130754",
@@ -366144,5 +366144,82 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Roblox",
+        "id": "cb320029-a1ed-49fa-8e9b-a86b9b15208b",
+        "title": "Data Scientist PhD Early Career - Economy",
+        "active": true,
+        "date_updated": 1796957489,
+        "date_posted": 1796950702,
+        "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Roblox",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cybernetic Labs",
+        "id": "b95e2396-760a-4b26-9e70-1ae7b921ae1e",
+        "title": "Forward Deployed Engineer New Grad",
+        "active": true,
+        "date_updated": 1796956796,
+        "date_posted": 1796947200,
+        "url": "https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Cybernetic-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cybernetic Labs",
+        "id": "355d9661-a33b-4f3f-8622-b0e6095186b1",
+        "title": "Software Engineer New Grad - Product",
+        "active": true,
+        "date_updated": 1796956777,
+        "date_posted": 1796947200,
+        "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Cybernetic-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Oracle",
+        "id": "c485340c-15ff-446d-bcbe-8ffba3282c76",
+        "title": "Applied Scientist Intern",
+        "active": true,
+        "date_updated": 1796956292,
+        "date_posted": 1796956201,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353626",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
