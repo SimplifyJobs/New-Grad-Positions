@@ -166346,7 +166346,7 @@
         "company_name": "TikTok",
         "id": "bf2f405c-0408-4c38-9e0c-74452b23f46e",
         "title": "Machine Learning Engineer Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1785738601,
         "date_posted": 1785737709,
         "url": "https://lifeattiktok.com/search/7667344113001384197",
@@ -175422,7 +175422,7 @@
         "company_name": "TikTok",
         "id": "ef652a5e-7a67-4ca7-befb-a5d65d0df79d",
         "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance",
-        "active": true,
+        "active": false,
         "date_updated": 1785981421,
         "date_posted": 1785981295,
         "url": "https://lifeattiktok.com/search/7669908897587824949",
@@ -363415,7 +363415,7 @@
         "company_name": "Allocator",
         "id": "c6ec1f53-a029-421b-b1a2-9fce35666cfd",
         "title": "Agentic AI Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1796784661,
         "date_posted": 1796784532,
         "url": "https://allocator.bamboohr.com/careers/67/",
@@ -366088,6 +366088,66 @@
             "Paris, France"
         ],
         "company_url": "https://simplify.jobs/c/Dataiku",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Komatsu",
+        "id": "cc34f3f4-1146-4a59-a76b-aeb4af286da0",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796986453,
+        "date_posted": 1796986344,
+        "url": "https://komatsu.jobs/job/Franklin-Software-Engineer-PA-16323/1455204800/?ats=successfactors",
+        "locations": [
+            "Franklin, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Komatsu",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Allianz",
+        "id": "730ce06f-ec41-4a45-8e33-811f8f1aefcb",
+        "title": "TechSTART Associate",
+        "active": true,
+        "date_updated": 1796985974,
+        "date_posted": 1796985796,
+        "url": "https://internal-careers.allianz.com/job/Minneapolis-TechSTART-Associate-2027_3318-MN-55416/1433610833/?ats=successfactors",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Allianz",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Sonova",
+        "id": "5da63df7-c849-4f39-bf6d-32c0b0743448",
+        "title": "Digital Signal Processing Engineer 1",
+        "active": true,
+        "date_updated": 1796985055,
+        "date_posted": 1796984842,
+        "url": "https://jobs.sonova.com/job/Valencia-(CA)-Engineer,-Digital-Signal-Processing/1458610333/?ats=successfactors",
+        "locations": [
+            "Valencia, Santa Clarita, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Sonova",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
