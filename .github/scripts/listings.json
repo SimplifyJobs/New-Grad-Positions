@@ -139029,7 +139029,7 @@
         "company_name": "NVIDIA",
         "id": "bcb96d36-65d0-4114-b61b-1a07e176a443",
         "title": "RTL Power Optimization Engineer New Grad",
-        "active": false,
+        "active": true,
         "date_updated": 1784686835,
         "date_posted": 1784592000,
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/RTL-Power-Optimization-Engineer---New-College-Grad-2026_JR2021841",
@@ -325967,7 +325967,7 @@
         "company_name": "RTX",
         "id": "8b389b63-42ed-4984-8afe-1c29b8be4ca4",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1793892884,
         "date_posted": 1793836800,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I_01885871-1",
@@ -330886,7 +330886,7 @@
         "company_name": "KLA Corporation",
         "id": "a98b2036-54da-4dd7-8d4e-cc56138087a7",
         "title": "Business Intelligence Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1794352330,
         "date_posted": 1794268800,
         "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Business-Intelligence-Analyst_2642995",
@@ -351170,7 +351170,7 @@
         "company_name": "Colorado State University",
         "id": "9535dcf2-5b63-4dc0-a9bd-56dd0d651ca7",
         "title": "Agricultural Electronics Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796080911,
         "date_posted": 1795996800,
         "url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Denver-CO-Spur/Agricultural-Electronics-Technician_R2026108842",
@@ -356284,7 +356284,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "bddaa660-740e-45bb-9805-ebebf69704ba",
         "title": "VLSI ASIC Logic Design Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796339887,
         "date_posted": 1796256000,
         "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Bloomington-Minnesota-United-States-of-America/VLSI-ASIC-Logic-Design-Engineer_1218732",
@@ -361048,7 +361048,7 @@
         "company_name": "Persona AI",
         "id": "aff69610-092d-4ad6-aa75-9b391ec3c993",
         "title": "Engineer 1 - Locomotion",
-        "active": true,
+        "active": false,
         "date_updated": 1796773899,
         "date_posted": 1796688000,
         "url": "https://jobs.ashbyhq.com/persona.ai/ee6a2445-6a20-49c5-bf26-15395707fc72/application?embed=true",
@@ -364007,7 +364007,7 @@
         "company_name": "NielsenIQ",
         "id": "18a16f7f-215f-471d-9c74-7a155de6bafe",
         "title": "Insights Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796947562,
         "date_posted": 1796923236,
         "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166501970",
@@ -365129,6 +365129,315 @@
             "Kent, WA"
         ],
         "company_url": "https://simplify.jobs/c/Stoke-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DMC Engineering",
+        "id": "c8b0881d-e7d4-41f3-9254-1465a13224a3",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1797033422,
+        "date_posted": 1797016321,
+        "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008",
+        "locations": [
+            "Seattle, WA",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/DMC-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DMC Engineering",
+        "id": "f3c4d84c-6ead-4417-86b1-e5953aa9f0c5",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1797033422,
+        "date_posted": 1797016966,
+        "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008",
+        "locations": [
+            "Seattle, WA",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/DMC-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DMC Engineering",
+        "id": "f4ab719b-a1f6-48a0-abd7-7dd45a027c13",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1797033422,
+        "date_posted": 1797016798,
+        "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008",
+        "locations": [
+            "Seattle, WA",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/DMC-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DMC Engineering",
+        "id": "fabd6e4a-5629-4112-8071-d783bc7d7513",
+        "title": "Entry Level Software Engineer - University of Dayton",
+        "active": true,
+        "date_updated": 1797033422,
+        "date_posted": 1797017178,
+        "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008",
+        "locations": [
+            "Seattle, WA",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/DMC-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DMC Engineering",
+        "id": "80e99a88-0499-4e5c-a940-8984cfe346b0",
+        "title": "Entry Level Software Engineer - NC State Spring 2027",
+        "active": true,
+        "date_updated": 1797033422,
+        "date_posted": 1797015114,
+        "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/DMC-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DMC Engineering",
+        "id": "454d8fed-be07-4896-bc6c-0a0be8c63653",
+        "title": "Entry Level Software Engineer - Mines Spring 2027",
+        "active": true,
+        "date_updated": 1797033422,
+        "date_posted": 1797014526,
+        "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008",
+        "locations": [
+            "Seattle, WA",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/DMC-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ByteDance",
+        "id": "d42625ac-cea4-4554-9034-c0f91fd192a8",
+        "title": "Research Scientist Graduate - AI-Native Database Systems",
+        "active": true,
+        "date_updated": 1797033061,
+        "date_posted": 1797033011,
+        "url": "https://jobs.bytedance.com/en/position/7709968441256888629/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Atoms",
+        "id": "64a83075-0a3c-4960-8c27-e093fbff1245",
+        "title": "AI Researcher New Grad - PhD",
+        "active": true,
+        "date_updated": 1797032903,
+        "date_posted": 1797026622,
+        "url": "https://job-boards.greenhouse.io/atoms/jobs/8980500002",
+        "locations": [
+            "SF",
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Atoms",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Atoms",
+        "id": "786b1cb4-bf68-46c3-b332-a0f85caef5ef",
+        "title": "AI Researcher New Grad",
+        "active": true,
+        "date_updated": 1797032893,
+        "date_posted": 1797026956,
+        "url": "https://job-boards.greenhouse.io/atoms/jobs/8980548002",
+        "locations": [
+            "SF",
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Atoms",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SpaceX",
+        "id": "a26b31bb-b57c-4d26-851b-616138498e9a",
+        "title": "Software Engineer New Grad - Software",
+        "active": true,
+        "date_updated": 1797032739,
+        "date_posted": 1797031697,
+        "url": "https://boards.greenhouse.io/spacex/jobs/8743440002",
+        "locations": [
+            "Hawthorne, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Publicis Groupe",
+        "id": "b173dfdf-0d9d-4d45-9d63-5de290d51c24",
+        "title": "Martech & Data Intelligence Coordinator",
+        "active": true,
+        "date_updated": 1797032582,
+        "date_posted": 1796843400,
+        "url": "https://publicisgroupe.jibeapply.com/jobs/194501?icims=1&lang=en-us",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Publicis-Groupe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "79abb93c-c539-4c40-bad2-ceb6b9fb4102",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797032414,
+        "date_posted": 1797032338,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
+        "locations": [
+            "Annapolis Junction, MD",
+            "Redmond, WA",
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Spark the Journey",
+        "id": "5e3688a7-d595-4980-b3a6-50c68c8f63ff",
+        "title": "Data Assistant - Youth Programs",
+        "active": true,
+        "date_updated": 1797032346,
+        "date_posted": 1797032209,
+        "url": "https://sparkthejourney.bamboohr.com/careers/76/",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/Spark-The-Journey",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of Wisconsin-Madison",
+        "id": "ce5da93d-45b3-4081-a148-3c6f97064d90",
+        "title": "Data Engineer",
+        "active": true,
+        "date_updated": 1797032197,
+        "date_posted": 1796947200,
+        "url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126",
+        "locations": [
+            "Madison, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Wisconsin-Madison",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "e580576d-922a-4d41-b9f8-af3e6af3b5bc",
+        "title": "Associate Electrical Engineer",
+        "active": true,
+        "date_updated": 1797032058,
+        "date_posted": 1797031921,
+        "url": "https://jobs.l3harris.com/job/Canoga-Park-Associate,-Electrical-Engineer-CA-91311/1458131200/?ats=successfactors",
+        "locations": [
+            "Canoga Park, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
