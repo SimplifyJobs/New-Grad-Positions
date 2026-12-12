@@ -1,135 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "5843c9fd-7590-467c-8beb-de472ce8f8bc",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776330361,
-        "date_posted": 1776330265,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057387",
-        "locations": [
-            "Brighton, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "43b5db4d-d0f3-4a54-9ee9-d68205504a04",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776330361,
-        "date_posted": 1776330264,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057388",
-        "locations": [
-            "Bolton, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "14507ffc-885f-43c5-a43c-64ffb6321be9",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776330361,
-        "date_posted": 1776330264,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057373",
-        "locations": [
-            "Belfast, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "7d2bf093-f3e7-4fb6-abf6-a1197ae4319e",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776330361,
-        "date_posted": 1776330265,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057351",
-        "locations": [
-            "Bolton, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "NVIDIA",
-        "id": "7a4f5642-d83f-4473-84aa-d4b7c872a71b",
-        "title": "Software Engineer - Machine Learning Inference",
-        "active": false,
-        "date_updated": 1776331315,
-        "date_posted": 1776331134,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Machine-Learning-Inference---New-College-Grad-2026_JR2016276-1",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/NVIDIA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "57b91a75-9c67-4065-9aa6-f64086488ad3",
-        "title": "Nightshift Trading Assistant",
-        "active": false,
-        "date_updated": 1776330361,
-        "date_posted": 1776330265,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057386",
-        "locations": [
-            "Bristol, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "BNY",
-        "id": "cf7f1e7a-aa08-4643-b22f-8b0f3c6e6557",
-        "title": "Loans Administrator and Data Analyst",
-        "active": false,
-        "date_updated": 1776330541,
-        "date_posted": 1776330399,
-        "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/71082",
-        "locations": [
-            "Manchester, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/BNY",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
         "date_updated": 1776941773,
         "sponsorship": "U.S. Citizenship is Required",
         "active": false,
@@ -243777,7 +243647,7 @@
         "company_name": "Garner Health",
         "id": "238b4335-e95e-471b-ad55-a3d3da60a5f6",
         "title": "Associate Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1788559562,
         "date_posted": 1788559488,
         "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004",
@@ -328621,7 +328491,7 @@
         "company_name": "CWILL",
         "id": "143a7f07-6964-47a5-a419-61a9237d26eb",
         "title": "Order Tracking R&D Trainee - Multiple Teams",
-        "active": true,
+        "active": false,
         "date_updated": 1794268086,
         "date_posted": 1794268050,
         "url": "https://apply.workable.com/cwill-us/j/F8335216DC/apply",
@@ -329491,7 +329361,7 @@
         "company_name": "Ande",
         "id": "1b06d46c-1d95-462b-a362-76624d029916",
         "title": "Software Engineer \u2013 Early Career - AI",
-        "active": true,
+        "active": false,
         "date_updated": 1794302292,
         "date_posted": 1794009600,
         "url": "https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true",
@@ -341457,7 +341327,7 @@
         "company_name": "Formlabs",
         "id": "227ae520-56a7-44bc-8495-2677c99cce9f",
         "title": "Revenue Strategy & Analytics Lead",
-        "active": true,
+        "active": false,
         "date_updated": 1795166642,
         "date_posted": 1794509279,
         "url": "https://careers.formlabs.com/job/8383697/apply/?gh_jid=8383697",
