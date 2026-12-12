@@ -1,26 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "22b973b8-0ce2-4916-b454-35d5e02a38da",
-        "title": "Applied Scientist - Multiple Teams",
-        "active": true,
-        "date_updated": 1776325321,
-        "date_posted": 1776325173,
-        "url": "https://lifeattiktok.com/search/7629188203299735813",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "5843c9fd-7590-467c-8beb-de472ce8f8bc",
@@ -234283,27 +234263,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Neuralink",
-        "id": "ea08c6c8-892c-4350-84a7-0e279db538a4",
-        "title": "Electrical Engineer - Implant Embedded Systems",
-        "active": true,
-        "date_updated": 1787649329,
-        "date_posted": 1776325812,
-        "url": "https://boards.greenhouse.io/neuralink/jobs/7702524003",
-        "locations": [
-            "Austin, TX",
-            "South SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Neuralink",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "MIO Partners",
         "id": "5af52f26-823c-4bd4-b760-0d5a9f9acf1b",
@@ -365219,6 +365178,86 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "f24645a1-ab9d-4fd5-8bbe-dd84d887feaa",
+        "title": "Platform Software Engineer Intern",
+        "active": true,
+        "date_updated": 1797061901,
+        "date_posted": 1797061775,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "59caea59-bda5-463f-87d3-5482d5221d4f",
+        "title": "Application Software Engineer New Grad Intern",
+        "active": true,
+        "date_updated": 1797061902,
+        "date_posted": 1797061775,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ByteDance",
+        "id": "17c55633-7262-4c24-99b6-90524a31f66c",
+        "title": "Research Scientist Graduate - Multimedia Lab",
+        "active": true,
+        "date_updated": 1788507361,
+        "date_posted": 1780438069,
+        "url": "https://jobs.bytedance.com/en/position/7629136672475040053/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ByteDance",
+        "id": "d5730234-520c-47e0-af2e-389f5f675a12",
+        "title": "Research Scientist Graduate - Multimedia Standards",
+        "active": true,
+        "date_updated": 1788507361,
+        "date_posted": 1780391172,
+        "url": "https://jobs.bytedance.com/en/position/7629137778379557173/detail",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
