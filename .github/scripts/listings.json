@@ -187526,7 +187526,7 @@
         "company_name": "Panasonic Holdings",
         "id": "9c569a74-622f-4862-8f43-84f0e63f9893",
         "title": "Software Engineer 1 - Embedded Systems",
-        "active": true,
+        "active": false,
         "date_updated": 1786583420,
         "date_posted": 1786583265,
         "url": "https://careers.na.panasonic.com/jobs/50269?icims=1",
@@ -280244,7 +280244,7 @@
         "company_name": "West Monroe",
         "id": "9af24976-afb3-443f-8436-3e6e1d2d782e",
         "title": "Data & Analytics Consultant",
-        "active": true,
+        "active": false,
         "date_updated": 1791269329,
         "date_posted": 1791269203,
         "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6167376004",
@@ -306736,7 +306736,7 @@
         "company_name": "Amentum",
         "id": "e53296b3-3f0e-49eb-b885-76a6319f2071",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1792775716,
         "date_posted": 1792713600,
         "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0173916",
@@ -329077,7 +329077,7 @@
         "company_name": "Self Financial",
         "id": "aa06c011-34d0-4cf6-b0c4-5c33904467d2",
         "title": "Staff Data Scientist - Credit Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1794268186,
         "date_posted": 1794246175,
         "url": "https://job-boards.greenhouse.io/selffinancial/jobs/6252143004",
@@ -339575,7 +339575,7 @@
         "company_name": "Atoms",
         "id": "ecb72fbf-8d4d-49e4-a81f-b5a9ab4f3fd2",
         "title": "AI Researcher New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1794958792,
         "date_posted": 1794945624,
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8924635002",
@@ -339736,7 +339736,7 @@
         "company_name": "Atoms",
         "id": "8def6542-2503-40f1-8280-b0696c33dba6",
         "title": "AI Researcher New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1794958251,
         "date_posted": 1794945626,
         "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8948819002",
@@ -342840,7 +342840,7 @@
         "company_name": "ECPI University",
         "id": "edc801c6-bd58-4fa1-a574-fa3e72eef52c",
         "title": "Associate Software Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1795215971,
         "date_posted": 1795215856,
         "url": "https://recruiting.ultipro.com/ecp1000ecpi/JobBoard/e017f5e5-4f5e-4a98-a5d2-83db591e186f/OpportunityDetail?opportunityId=4b69f6b1-0298-4c53-9d7a-5555320c1c56",
@@ -348457,7 +348457,7 @@
         "company_name": "Amentum",
         "id": "f5dc9e6d-9709-46bb-a327-74e4e2142182",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795826528,
         "date_posted": 1795478400,
         "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176222",
@@ -361434,7 +361434,7 @@
         "company_name": "Wolters Kluwer",
         "id": "fdb16791-ae0f-431d-823c-b9b9d799e3f4",
         "title": "AI Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796772601,
         "date_posted": 1796688000,
         "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Babylon-NY/AI-Software-Engineer_R0060906",
@@ -363946,7 +363946,7 @@
         "company_name": "Broadview Federal Credit Union",
         "id": "9d3c2566-95a1-44aa-9ae4-bd0463fec14d",
         "title": "AI Context Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796945771,
         "date_posted": 1796860800,
         "url": "https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1",
@@ -365443,5 +365443,121 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trinzic",
+        "id": "e9147204-344b-4696-b517-0215fd120fcd",
+        "title": "Entry-Level Research Engineer - AI/ML Assurance",
+        "active": true,
+        "date_updated": 1797033962,
+        "date_posted": 1796947200,
+        "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Trinzic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Trinzic",
+        "id": "d32f26d3-d5b3-4f75-9cb2-9e1885d4bdec",
+        "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
+        "active": true,
+        "date_updated": 1797033962,
+        "date_posted": 1796947200,
+        "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Trinzic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Alarm.com",
+        "id": "59c0aef8-33e8-4682-8905-508f98a1e1cf",
+        "title": "Software Engineer 1 \u2013 Android",
+        "active": true,
+        "date_updated": 1797033827,
+        "date_posted": 1797021816,
+        "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002",
+        "locations": [
+            "Tysons, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Alarm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Moffitt Cancer Center",
+        "id": "5e01c197-79bc-4372-8601-57dc838bd002",
+        "title": "Mid Revenue Cycle Reporting Associate",
+        "active": true,
+        "date_updated": 1797033790,
+        "date_posted": 1796947200,
+        "url": "https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Business-Center/Mid-Revenue-Cycle-Reporting-Associate_R-6590",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Moffitt-Cancer-Center",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amentum",
+        "id": "c4efad1c-9c11-4de7-9f31-c856f10c44a8",
+        "title": "Early Career Electrical Design Engineer - Analog/Digital",
+        "active": true,
+        "date_updated": 1797033649,
+        "date_posted": 1796947200,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Early-Career-Electrical-Design-Engineer-Analog-Digital_R0177661-1",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Geosyntec Consultants",
+        "id": "7b9435d7-9696-4b22-a845-85f8620186f0",
+        "title": "PCB Design Engineer",
+        "active": true,
+        "date_updated": 1797033790,
+        "date_posted": 1793863203,
+        "url": "https://careers.geosyntec.com/jobs/4712?icims=1&lang=en-us",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "company_url": "https://simplify.jobs/c/Geosyntec-Consultants",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
