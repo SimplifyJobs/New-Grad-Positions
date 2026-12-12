@@ -1,23 +1,5 @@
 [
     {
-        "date_updated": 1776663853,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [],
-        "url": "https://dish.jibeapply.com/jobs/98189",
-        "company_name": "EchoStar",
-        "title": "Data Scientist I",
-        "locations": [
-            "Englewood, CO"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "5f1a8d7f-7af5-477e-a2a1-33ededb2a10f",
-        "date_posted": 1776350076,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "source": "Simplify",
         "category": "Hardware",
         "company_name": "Nucor",
