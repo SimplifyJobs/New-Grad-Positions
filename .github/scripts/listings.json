@@ -347496,7 +347496,7 @@
         "company_name": "HireHawk",
         "id": "f41572e6-04cd-4d41-9f8e-e95b73b9724b",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795820766,
         "date_posted": 1795820629,
         "url": "https://apply.workable.com/hirehawk/j/E300AE4F78/apply",
@@ -365249,6 +365249,62 @@
             "Albuquerque, NM"
         ],
         "company_url": "https://simplify.jobs/c/Geosyntec-Consultants",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Hunter Douglas",
+        "id": "ec17a437-d8a2-46d2-8836-0ee930e9e0bf",
+        "title": "Associate Manufacturing Engineer",
+        "active": true,
+        "date_updated": 1797041882,
+        "date_posted": 1797032866,
+        "url": "https://jobs.hunterdouglas.com/division/hunterdouglas/job/8233202003?gh_jid=8233202003",
+        "locations": [
+            "Broomfield, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Hunter-Douglas",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "e660a39a-5321-40ed-b8e3-faaf848c2305",
+        "title": "Software Engineer - Core Infrastructure",
+        "active": true,
+        "date_updated": 1797041882,
+        "date_posted": 1797041786,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "083d3c3d-2c2a-4b76-b862-7134e9c9a2f5",
+        "title": "Software Engineer - Core Infrastructure Engineer",
+        "active": true,
+        "date_updated": 1797041882,
+        "date_posted": 1797041786,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
