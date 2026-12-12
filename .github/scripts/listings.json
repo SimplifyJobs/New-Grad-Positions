@@ -365308,5 +365308,67 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Boeing",
+        "id": "26ddf86f-5920-4ac5-bd66-96e5fc11194a",
+        "title": "Entry-level Software Engineer\u2013Developers",
+        "active": true,
+        "date_updated": 1797044249,
+        "date_posted": 1796947200,
+        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1",
+        "locations": [
+            "El Segundo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boeing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Snap",
+        "id": "c7538d3d-b204-4319-a4ee-0aaa95dac1cc",
+        "title": "Software Engineer 3 - Augmented Reality",
+        "active": true,
+        "date_updated": 1797043351,
+        "date_posted": 1796947200,
+        "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1",
+        "locations": [
+            "SF",
+            "LA",
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Snap",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Raptor Maps",
+        "id": "12032e1c-3156-4630-8e1c-7144a8e74971",
+        "title": "Contract Project Technician",
+        "active": true,
+        "date_updated": 1797042977,
+        "date_posted": 1797042811,
+        "url": "https://ats.rippling.com/raptor-maps-inc/jobs/0d13bdef-07cb-437c-874d-4546206a30e9",
+        "locations": [
+            "Boston, MA",
+            "Austin, TX",
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/RaptorMaps",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
