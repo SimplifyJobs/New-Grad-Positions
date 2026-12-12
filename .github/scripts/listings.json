@@ -365370,5 +365370,47 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Apple",
+        "id": "2b83fc17-4498-4b47-aff8-bcdeb0dfedda",
+        "title": "Silicon Prototyping Engineer",
+        "active": true,
+        "date_updated": 1797044763,
+        "date_posted": 1797044742,
+        "url": "https://jobs.apple.com/en-us/details/200698951",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Apple",
+        "id": "049ace6c-f930-479b-a844-8d35c940eda0",
+        "title": "Wireless SOC Design Verification Engineer",
+        "active": true,
+        "date_updated": 1797044763,
+        "date_posted": 1797044740,
+        "url": "https://jobs.apple.com/en-us/details/200699199",
+        "locations": [
+            "Irvine, CA",
+            "Sunnyvale, CA",
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
