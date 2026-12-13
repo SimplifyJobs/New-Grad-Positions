@@ -292832,7 +292832,7 @@
         "company_name": "Northrop Grumman",
         "id": "b5a395ae-42f1-46ba-a288-7d34298231bc",
         "title": "Associate Software Engineer - Pathways",
-        "active": true,
+        "active": false,
         "date_updated": 1792190280,
         "date_posted": 1792108800,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499",
@@ -298557,7 +298557,7 @@
         "company_name": "TD Bank",
         "id": "b81f0d85-3704-4a61-ba56-733b528bd6ba",
         "title": "Technology New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1792679298,
         "date_posted": 1792627200,
         "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Graduate-Programme_R_1518242",
@@ -363222,6 +363222,66 @@
         "date_updated": 1796976362,
         "date_posted": 1782956219,
         "url": "https://lifeattiktok.com/search/7629188203299735813",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "ac4a0664-7251-4c89-828b-5bf31a2ce87d",
+        "title": "Research Scientist - E-commerce Recommendation - LLM Applications - Global Frontier Tech Recruitment Program - 2027 Start - PhD",
+        "active": true,
+        "date_updated": 1796987528,
+        "date_posted": 1781503915,
+        "url": "https://lifeattiktok.com/search/7629184028664563973",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "d7f1b24a-b651-4239-81a5-05805190a745",
+        "title": "Research Scientist - E-commerce Recommendation - LLM Applications - Global Frontier Tech Recruitment Program - 2027 Start - PhD",
+        "active": true,
+        "date_updated": 1796976362,
+        "date_posted": 1781503957,
+        "url": "https://lifeattiktok.com/search/7629243930022267189",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "cd59c8ab-bb78-4dc8-bd88-7203bb950533",
+        "title": "Research Scientist - Multiple Teams",
+        "active": true,
+        "date_updated": 1796812928,
+        "date_posted": 1781503908,
+        "url": "https://lifeattiktok.com/search/7629235064786127109",
         "locations": [
             "San Jose, CA"
         ],
