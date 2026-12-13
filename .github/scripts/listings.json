@@ -361902,5 +361902,25 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "American Electric Power",
+        "id": "6b5b9c2e-6820-4b5d-a94c-fa263001d792",
+        "title": "TFS Asset Analyst Associate",
+        "active": true,
+        "date_updated": 1797203913,
+        "date_posted": 1797120000,
+        "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Tulsa-OK/TFS-Asset-Analyst-Assc_R20814",
+        "locations": [
+            "Tulsa, OK"
+        ],
+        "company_url": "https://simplify.jobs/c/American-Electric-Power",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
     }
 ]
