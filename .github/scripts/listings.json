@@ -3,116 +3,6 @@
         "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
-        "id": "e2319c7a-2908-4bc0-802c-ff5542f47517",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776416761,
-        "date_posted": 1776416664,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057121",
-        "locations": [
-            "Stockbridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "2bb3a5fd-17fb-4fba-87fc-665dc53d1c4a",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776416761,
-        "date_posted": 1776416664,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057496",
-        "locations": [
-            "Ashford District, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Elanco",
-        "id": "aee4bfd5-a584-484b-9da5-83c31b725215",
-        "title": "IT Analyst - Associate Product Manager - Supply Optimization",
-        "active": false,
-        "date_updated": 1776417843,
-        "date_posted": 1776417561,
-        "url": "https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/UK---Speke/Analyst-IT--Assoc-Product-Manager--Supply-Optimization_R0025520",
-        "locations": [
-            "Liverpool, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Elanco",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "d64e4f6e-f14b-41cc-9d20-bd23ac09d349",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776416761,
-        "date_posted": 1776416664,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057498",
-        "locations": [
-            "Ashford District, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "03380b23-d45f-4335-bfbb-e4c049d9443c",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776416761,
-        "date_posted": 1776416664,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057122",
-        "locations": [
-            "Stockbridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "4f19874d-92ed-45de-911c-aefbe0230af8",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776416761,
-        "date_posted": 1776416663,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057503",
-        "locations": [
-            "Trowbridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
         "id": "1313ac06-fef6-4d0b-8f42-5895f266f6ae",
         "title": "Trading Assistant",
         "active": false,
@@ -40784,27 +40674,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "a25655df-6e19-4c64-8b24-e85f531e94db",
-        "title": "Graduate Machine Learning Scientist - Global E-commerce Content Recommendation",
-        "active": false,
-        "date_updated": 1776417190,
-        "date_posted": 1776416990,
-        "url": "https://lifeattiktok.com/search/7553175919394638087",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -327443,7 +327312,7 @@
         "company_name": "Ande",
         "id": "1b06d46c-1d95-462b-a362-76624d029916",
         "title": "Software Engineer \u2013 Early Career - AI",
-        "active": false,
+        "active": true,
         "date_updated": 1794302292,
         "date_posted": 1794009600,
         "url": "https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true",
