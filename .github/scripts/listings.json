@@ -32357,7 +32357,7 @@
         "company_name": "TRM Labs",
         "id": "f5849d4c-d690-4d3a-95c8-768b874ff26e",
         "title": "Product Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1779153218,
         "date_posted": 1779152917,
         "url": "https://jobs.ashbyhq.com/trm-labs/0b8546c0-39ba-44db-aba5-3425bcb2e68d/application",
@@ -77024,7 +77024,7 @@
         "company_name": "The Home Depot",
         "id": "e4fe1246-7b41-43d4-ae14-874fab3e83aa",
         "title": "Associate Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1781646858,
         "date_posted": 1781639390,
         "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist_Req183776",
@@ -102089,7 +102089,7 @@
         "company_name": "Schweitzer Engineering Laboratories",
         "id": "4322cc67-bb6e-478f-a46a-0ebf9a0a9883",
         "title": "Associate Software Engineer - Artificial Intelligence / Machine Learning",
-        "active": false,
+        "active": true,
         "date_updated": 1783377363,
         "date_posted": 1783376277,
         "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Software-Engineer---AI-ML_2026-21421",
@@ -284959,7 +284959,7 @@
         "company_name": "Garmin",
         "id": "d43487d1-4809-495d-a719-9d722f620595",
         "title": "EMC Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1791969662,
         "date_posted": 1791583895,
         "url": "https://careers.garmin.com/jobs/20348?icims=1",
@@ -288838,7 +288838,7 @@
         "company_name": "T-Mobile",
         "id": "261d38fb-d89b-4d4e-8f69-57bb0c3586f9",
         "title": "Associate Engineer - Software - Mobile App Development",
-        "active": false,
+        "active": true,
         "date_updated": 1792189804,
         "date_posted": 1792108800,
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Associate-Engineer---Software---Mobile-App-Development_REQ370392-1",
@@ -309776,7 +309776,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "f28a763a-58cb-49ce-8088-3dbca4279481",
         "title": "Enterprise Kill Chain Modeling & Simulation Staff Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1793312095,
         "date_posted": 1793232000,
         "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Enterprise-Kill-Chain-M-S-Staff-Analyst_R017066",
@@ -315259,7 +315259,7 @@
         "company_name": "Alarm.com",
         "id": "74a85429-eafb-40a1-bca4-b27492a2b384",
         "title": "Software Rotation Program Associate",
-        "active": false,
+        "active": true,
         "date_updated": 1793748243,
         "date_posted": 1793723417,
         "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8923631002",
@@ -350257,7 +350257,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "d9d1b0d7-c811-4daf-a2e6-4e2dde75657c",
         "title": "Entry-Level Electrical Hardware Engineer - FPGA - Networking & Cybersecurity",
-        "active": true,
+        "active": false,
         "date_updated": 1796381101,
         "date_posted": 1793864887,
         "url": "https://careers-gdms.icims.com/jobs/74925/job?mobile=true&needsRedirect=false",
@@ -356791,7 +356791,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "f8a25eaa-6202-4ae9-a3ca-a421e14a28f9",
         "title": "Software Engineer Entry Level for Crypto and Cross Domain Solutions",
-        "active": true,
+        "active": false,
         "date_updated": 1796944542,
         "date_posted": 1796860800,
         "url": "https://careers-gdms.icims.com/jobs/89328/job?mobile=true&needsRedirect=false",
@@ -357237,7 +357237,7 @@
         "company_name": "Broadview Federal Credit Union",
         "id": "9d3c2566-95a1-44aa-9ae4-bd0463fec14d",
         "title": "AI Context Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1796945771,
         "date_posted": 1796860800,
         "url": "https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1",
@@ -360062,5 +360062,259 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Geek+",
+        "id": "e68367ec-c946-4c7c-aa5b-c95110d628c0",
+        "title": "Application Engineer - Robotics Integration",
+        "active": true,
+        "date_updated": 1797290651,
+        "date_posted": 1797290479,
+        "url": "https://geekplus.bamboohr.com/careers/412/",
+        "locations": [
+            "Alpharetta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Geekplus-Com",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Qnity",
+        "id": "8130b2f7-b103-4c23-a883-a1b7756a898b",
+        "title": "AI Productivity and Engineering Specialist",
+        "active": true,
+        "date_updated": 1797290651,
+        "date_posted": 1797206400,
+        "url": "https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/AI-Productivity-and-Engineering-Specialist_254363W-1",
+        "locations": [
+            "Wilmington, DE"
+        ],
+        "company_url": "https://simplify.jobs/c/Qnity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tokyo Electron",
+        "id": "53864748-f1d6-454f-a12a-1b42b243d332",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1797290461,
+        "date_posted": 1797206400,
+        "url": "https://tel.wd3.myworkdayjobs.com/tel-careers/job/Hillsboro-QRS-Shared/Engineering-Technician_R26-02851",
+        "locations": [
+            "Hillsboro, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Tokyo-Electron",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "iFIT",
+        "id": "a4694e3b-a924-46a8-bed8-1dec5e5a6350",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1797290282,
+        "date_posted": 1797276938,
+        "url": "http://www.ifit.com/careers?gh_jid=4545442009",
+        "locations": [
+            "Logan, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/IFIT",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Savannah River National Laboratory",
+        "id": "e8231525-b405-463f-80ad-8fe73aa6c9db",
+        "title": "Postdoctoral Research Associate - Robotics",
+        "active": true,
+        "date_updated": 1797290319,
+        "date_posted": 1797290193,
+        "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2265",
+        "locations": [
+            "Aiken, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Savannah-River-National-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Orennia",
+        "id": "a55df5c0-9ab5-4107-8c0a-68ebce6e7b7e",
+        "title": "Associate",
+        "active": true,
+        "date_updated": 1797290328,
+        "date_posted": 1797270744,
+        "url": "https://boards.greenhouse.io/orennia/jobs/5510271008",
+        "locations": [
+            "Calgary, AB, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Orennia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Procore Technologies",
+        "id": "1a35e96e-0626-456d-9ada-a84cb1c66009",
+        "title": "Software Engineer - UIAM Permissions",
+        "active": true,
+        "date_updated": 1797290115,
+        "date_posted": 1797206400,
+        "url": "https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Procore-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amplitude",
+        "id": "dc350f63-fea5-44bf-8b26-c07cfe072f9b",
+        "title": "Software Engineer 1 - Session Replay - Infrastructure",
+        "active": true,
+        "date_updated": 1797289800,
+        "date_posted": 1797206400,
+        "url": "https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f/application?embed=true",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Amplitude",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Kashi Clinical Laboratories",
+        "id": "8679aab5-1750-4ee5-b8cc-a7810dcc1919",
+        "title": "LIMS Product Manager",
+        "active": true,
+        "date_updated": 1797289743,
+        "date_posted": 1797289622,
+        "url": "https://kashilab.bamboohr.com/careers/86/",
+        "locations": [
+            "Portland, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Kashi-Clinical-Laboratories",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Adobe",
+        "id": "db9138e1-adcf-4a4a-ad28-ed6e3bef4aed",
+        "title": "Software Development Engineer",
+        "active": true,
+        "date_updated": 1797289786,
+        "date_posted": 1797206400,
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Software-Development-Engineer---2027-University-Graduate_R173579",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Adobe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amplitude",
+        "id": "92561558-c55e-4a16-94fd-5e67a6f44adc",
+        "title": "Software Engineer 1 - Session Replay - Product Engineering",
+        "active": true,
+        "date_updated": 1797289800,
+        "date_posted": 1797206400,
+        "url": "https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc/application?embed=true",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Amplitude",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Abbott",
+        "id": "0121e3a3-2237-4066-b4db-f3b23a3f17a0",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1797289564,
+        "date_posted": 1797206400,
+        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States--Madison--1-Exact-Lane/Associate-Product-Manager_31168365-1",
+        "locations": [
+            "Madison, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Abbott",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Xtract One",
+        "id": "166441cb-cfff-4a44-b616-9d3dd7c46b76",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1797289665,
+        "date_posted": 1797289451,
+        "url": "https://xtractone.bamboohr.com/careers/232/",
+        "locations": [
+            "Fredericton, NB, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Xtract-One",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
