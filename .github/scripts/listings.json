@@ -333130,7 +333130,7 @@
         "company_name": "Ecliptic Enterprises",
         "id": "ac333cb5-572b-4a8a-9a94-b32f063ac657",
         "title": "Electrical Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794969181,
         "date_posted": 1794969130,
         "url": "https://apply.workable.com/ecliptic-enterprises-corporation/j/57ECAFAD83/apply",
@@ -340382,7 +340382,7 @@
         "company_name": "Plug Technologies",
         "id": "88ccee9d-75ab-4ab8-82c4-c8d84636e492",
         "title": "Product Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1795649944,
         "date_posted": 1795564800,
         "url": "https://jobs.ashbyhq.com/plugmotors/6db37554-cd59-4546-b3d1-fb20bafecf97/application?embed=true",
@@ -344831,7 +344831,7 @@
         "company_name": "RTX",
         "id": "91b0c870-2252-465d-a7eb-3b7f97ede07d",
         "title": "Digital Electronics Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796082727,
         "date_posted": 1795996800,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB4--836-North-St--INNOVATION-BLDG/Digital-Electronics-Engineer-I---Onsite_01890401",
@@ -355271,7 +355271,7 @@
         "company_name": "WPP Media",
         "id": "88138f03-2d63-40d6-90c4-292c2c875db6",
         "title": "Associate Data Engineer - Data Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1796829679,
         "date_posted": 1796829548,
         "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5482994008",
@@ -360037,6 +360037,26 @@
             "Naperville, IL"
         ],
         "company_url": "https://simplify.jobs/c/TOGA-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SciTec",
+        "id": "aa2d877e-9b93-4968-81e1-372227ca7c55",
+        "title": "Associate / Staff Systems Analyst",
+        "active": true,
+        "date_updated": 1797287582,
+        "date_posted": 1797287554,
+        "url": "https://apply.workable.com/scitec/j/5BD21FA431/apply",
+        "locations": [
+            "Aurora, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/SciTec",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
