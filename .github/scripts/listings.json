@@ -1,64 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "J.Crew",
-        "id": "87cb7d5d-179b-4041-b03c-a20b16d02240",
-        "title": "Assistant Designer",
-        "active": false,
-        "date_updated": 1776505501,
-        "date_posted": 1776505414,
-        "url": "https://jcrew.wd1.myworkdayjobs.com/jcrewcareers/job/New-York-NY-USA-Headquarters/Assistant-Designer---JCrew-Men-s-Sweaters_123801",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/JCrew",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "KLA Corporation",
-        "id": "7a395a8e-0721-4064-878c-79913e51e2ab",
-        "title": "Electrical System Design Engineer - Power Distribution",
-        "active": false,
-        "date_updated": 1776504961,
-        "date_posted": 1776504810,
-        "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Electrical-System-Design-Engineer_2635286",
-        "locations": [
-            "Ann Arbor, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA-Corporation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Medtronic",
-        "id": "808b5c05-4145-4fbc-a1a4-317a05f174e3",
-        "title": "Software Engineer 2",
-        "active": false,
-        "date_updated": 1776505276,
-        "date_posted": 1776505135,
-        "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Jacksonville-Florida-United-States-of-America/Software-Engineer-II_R62263-2",
-        "locations": [
-            "Jacksonville, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/Medtronic",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "University of Texas at Austin",
         "id": "0a2c27c4-783b-47bb-9b5f-ae9f5bf46d0b",
@@ -1456,44 +1398,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "University of Texas at Austin",
-        "id": "8fbf6f2f-05d4-496f-8a7c-1ec41ba64c9d",
-        "title": "Control Room Technician Assistant",
-        "active": false,
-        "date_updated": 1776505861,
-        "date_posted": 1776505700,
-        "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/UT-MAIN-CAMPUS/Control-Room-Technician-Assistant_R_00044002",
-        "locations": [
-            "Austin, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Texas-Austin",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "The Wharton School",
-        "id": "8abc2a31-15c2-4609-8c19-29e9300bdb74",
-        "title": "Pre-Doctoral Research Specialist",
-        "active": false,
-        "date_updated": 1776505681,
-        "date_posted": 1776505532,
-        "url": "https://wd1.myworkdaysite.com/recruiting/upenn/Wharton/job/SD---Wharton-Finance/Pre-Doctoral-Research-Specialist_JR00114183",
-        "locations": [
-            "Philadelphia, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/The-Wharton-School",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "GE Aerospace",
         "id": "7389b0e4-2f52-4316-b303-dc377b3ffe9b",
@@ -1586,47 +1490,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "KLA",
-        "id": "894d82d9-bf75-44b7-b0a7-34562519e069",
-        "title": "Senior Systems Design Engineer",
-        "active": false,
-        "date_updated": 1776505638,
-        "date_posted": 1776505471,
-        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Design-Engineer_2532647",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Varian",
-        "id": "90ebf3e3-334f-44d2-b1a4-a4d43723a826",
-        "title": "Field Service Engineer - Proton Therapy",
-        "active": false,
-        "date_updated": 1776505861,
-        "date_posted": 1776505724,
-        "url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/BWI-S/Field-Service-Engineer---Baltimore--MD_R-26574-1",
-        "locations": [
-            "Baltimore, MD"
-        ],
-        "company_url": "https://simplify.jobs/c/670da3c5-bce0-4621-b519-da7ce7d528e6",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Equifax",
         "id": "7565c613-f435-462b-b2eb-c77c4235bec9",
@@ -1639,26 +1502,6 @@
             "Alpharetta, GA"
         ],
         "company_url": "https://simplify.jobs/c/Equifax",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "University of Pennsylvania",
-        "id": "930c71b0-ee68-4b51-914b-9acb1cc8f08c",
-        "title": "Pre-Doctoral Research Specialist",
-        "active": false,
-        "date_updated": 1776505861,
-        "date_posted": 1776505799,
-        "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/SD---Wharton-Finance/Pre-Doctoral-Research-Specialist_JR00114183-2",
-        "locations": [
-            "Philadelphia, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Pennsylvania",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -1683,27 +1526,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Northrop Grumman",
-        "id": "818e63ab-4b1a-4ba4-974a-4d8dad067a80",
-        "title": "Drafter Level 2 or 3",
-        "active": false,
-        "date_updated": 1776505305,
-        "date_posted": 1776505107,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Englewood/Drafter--Level-2-OR-3-_R10228662",
-        "locations": [
-            "Cherry Hills Village, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Certificate"
         ]
     },
     {
@@ -2731,26 +2553,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Onto Innovation",
-        "id": "932cb426-78da-42bc-9645-dd1be47033b5",
-        "title": "Sales Data Analyst 1",
-        "active": false,
-        "date_updated": 1776505861,
-        "date_posted": 1776505806,
-        "url": "https://onto.wd1.myworkdayjobs.com/onto_careers/job/Milpitas-CA/Sales-Data-Analyst-1_R-4671",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Onto-Innovation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -6021,26 +5823,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "University of Texas at Austin",
-        "id": "8ef14bc1-dc0d-4382-a505-75a002f977ba",
-        "title": "Seismology Postdoctoral Fellow",
-        "active": false,
-        "date_updated": 1776505861,
-        "date_posted": 1776505687,
-        "url": "https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PICKLE-RESEARCH-CAMPUS/Seismology-Postdoctoral-Fellow_R_00028107",
-        "locations": [
-            "Austin, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Texas-Austin",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Cadence Design Systems",
         "id": "5557ca5c-dd8c-4a30-b165-0900c9504d64",
@@ -6114,26 +5896,6 @@
             "Cambridge, MA"
         ],
         "company_url": "https://simplify.jobs/c/Osmo",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Cadence Design Systems",
-        "id": "8830ec1a-2eba-4554-892e-b63e37c7da62",
-        "title": "C++ Software Engineer",
-        "active": false,
-        "date_updated": 1776849661,
-        "date_posted": 1776505436,
-        "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineer_R53008-1",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Cadence-Design-Systems",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -284193,7 +283955,7 @@
         "company_name": "Lance",
         "id": "3006c01e-96d7-4dd6-92e3-db3d1467b46d",
         "title": "Product Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1791798663,
         "date_posted": 1782482879,
         "url": "https://jobs.ashbyhq.com/Lance/294e2602-725c-4d84-a7a0-a1fc602acec8/application?embed=true",
@@ -354160,7 +353922,7 @@
         "company_name": "Microsoft",
         "id": "4a6b1e5b-371e-4f5a-949e-53b8d1be68f7",
         "title": "Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1796638712,
         "date_posted": 1796638610,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027389",
@@ -361647,6 +361409,27 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Weekday AI",
+        "id": "33ef5292-f99c-4a01-89fc-c928185a05dd",
+        "title": "Software Engineer - AI Expert",
+        "active": true,
+        "date_updated": 1797240782,
+        "date_posted": 1797240765,
+        "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Weekday-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
