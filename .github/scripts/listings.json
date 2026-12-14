@@ -112195,7 +112195,7 @@
         "company_name": "Jump Trading",
         "id": "b2e656b6-1af2-450c-92b5-d767bbca6f1b",
         "title": "Quantitative Researcher",
-        "active": true,
+        "active": false,
         "date_updated": 1783952826,
         "date_posted": 1783952380,
         "url": "https://boards.greenhouse.io/embed/job_app?token=8050796",
@@ -216622,7 +216622,7 @@
         "company_name": "Micron Technology",
         "id": "b670db2d-c732-42ce-9b3c-0ba2e7ebe208",
         "title": "Digital Design Engineer New Grad - Mixed Signal Design Engineer - HBM",
-        "active": true,
+        "active": false,
         "date_updated": 1788286180,
         "date_posted": 1788220800,
         "url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Mixed-Signal-Design-Engineer--HBM_JR110753",
@@ -276023,7 +276023,7 @@
         "company_name": "Rambus",
         "id": "9c021fde-cbba-4abd-ba90-2763bd92ca19",
         "title": "Design Verification Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1791326159,
         "date_posted": 1791324778,
         "url": "https://careers-rambus.icims.com/jobs/23084/job?mobile=true&needsRedirect=false",
@@ -354931,7 +354931,7 @@
         "company_name": "CTG",
         "id": "b3306615-0079-4c58-9488-9dee109b234b",
         "title": "Junior Software Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1796772601,
         "date_posted": 1796758860,
         "url": "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us",
@@ -360144,6 +360144,26 @@
             "Columbus, OH"
         ],
         "company_url": "https://simplify.jobs/c/NetJets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Scotiabank",
+        "id": "29080246-b2f7-4ba3-b0d0-74e669a6bf03",
+        "title": "Developer",
+        "active": true,
+        "date_updated": 1797273010,
+        "date_posted": 1797272932,
+        "url": "https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?ats=successfactors",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Scotiabank",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
