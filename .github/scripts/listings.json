@@ -342029,7 +342029,7 @@
         "company_name": "Formlabs",
         "id": "b005b51d-d9c1-4b3b-9bf0-478b050cba83",
         "title": "Engineering Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1795602250,
         "date_posted": 1793110980,
         "url": "https://careers.formlabs.com/job/8327414/apply/?gh_jid=8327414",
@@ -361431,5 +361431,23 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "zaimler",
+        "id": "8318eb90-b6e0-4e78-8461-996c51a336ea",
+        "title": "Software Engineer - Query Engine",
+        "active": true,
+        "date_updated": 1797242627,
+        "date_posted": 1786679065,
+        "url": "https://jobs.lever.co/zaimler/28868c70-2d24-4446-9d9f-fa89f0649b02/apply",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Zaimler",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
