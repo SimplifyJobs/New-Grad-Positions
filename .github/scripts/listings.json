@@ -2,88 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "University of Texas at Austin",
-        "id": "0a2c27c4-783b-47bb-9b5f-ae9f5bf46d0b",
-        "title": "Hydrographic Survey Analyst",
-        "active": false,
-        "date_updated": 1776522107,
-        "date_posted": 1776521479,
-        "url": "https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PICKLE-RESEARCH-CAMPUS/Hydrographic-Survey-Analyst_R_00043224",
-        "locations": [
-            "Austin, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Texas-Austin",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Danaher Corporation",
-        "id": "f6de80cd-13e3-45cb-8520-859dd328d0e8",
-        "title": "Field Service Engineer - Multiple Teams",
-        "active": false,
-        "date_updated": 1776523340,
-        "date_posted": 1776522169,
-        "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/GBR---Remote/Beckman-Coulter---Diagnostics---Service---Field---Engineering_R1306331",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Danaher-Corporation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "University of Wisconsin-Madison",
-        "id": "f5da4638-4949-4d17-a6a3-3307d944a863",
-        "title": "Assistant/Associate/Full Professor - Artificial Intelligence in Medicine",
-        "active": false,
-        "date_updated": 1776521908,
-        "date_posted": 1776521188,
-        "url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/Assistant-Associate-Full-Professor--Artificial-Intelligence-in-Medicine_JR10009200",
-        "locations": [
-            "Madison, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Wisconsin-Madison",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD",
-            "MD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "CAE",
-        "id": "b725b58b-e2f0-4001-b0b4-7146cdf51e02",
-        "title": "Simulator Technician 1",
-        "active": false,
-        "date_updated": 1776522576,
-        "date_posted": 1776521620,
-        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Dallas/simulator-technician-I_120024",
-        "locations": [
-            "Dallas, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/CAE",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Argonne National Laboratory",
         "id": "c7cd6677-53a2-4f79-9a97-66ae02bcc06f",
         "title": "Postdoctoral Appointee",
@@ -303,42 +221,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "a3371e1f-525a-45f9-95dd-b5b9931747a8",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776530882,
-        "date_posted": 1776521197,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057690",
-        "locations": [
-            "Durham, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "412a5daa-83fb-4c4f-860a-8a8cc0c86cf8",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776530882,
-        "date_posted": 1776521198,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057660",
-        "locations": [
-            "Cardiff, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "The Boeing Company",
         "id": "1f421952-dd99-49d8-a250-2794391fd00b",
@@ -356,24 +238,6 @@
         "degrees": [
             "Bachelor's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "73446101-2549-497c-a595-5196e7ca16bc",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776530882,
-        "date_posted": 1776521196,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400055620",
-        "locations": [
-            "Canterbury, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -538,60 +402,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "d6f20a90-89dc-488d-8c7c-0782f13d5e14",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776530882,
-        "date_posted": 1776521196,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057544",
-        "locations": [
-            "Feltham, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "d98be6ca-c249-445a-9929-f9b5c91eaf05",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776530882,
-        "date_posted": 1776521197,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057669",
-        "locations": [
-            "Exeter, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "d8c7f6bb-65ce-4d4e-b24a-de41563ab544",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776530882,
-        "date_posted": 1776521197,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057692",
-        "locations": [
-            "Portsmouth, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "KLA Corporation",
         "id": "417a6b42-832e-4e0f-8ba9-d2e0edcc054d",
@@ -672,67 +482,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "The New School",
-        "id": "21707d77-85e7-4420-bdb2-a04735f07878",
-        "title": "Fixed Term Level 1 Support Technician",
-        "active": false,
-        "date_updated": 1776522694,
-        "date_posted": 1776521781,
-        "url": "https://newschool.wd1.myworkdayjobs.com/external/job/W---71-Fifth-Avenue/Fixed-Term-L1-Support-Technician_JR108351-1",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/The-New-School",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "IBC Bank",
-        "id": "262493c9-8529-4957-8434-8f1d51c8f14a",
-        "title": "Service Desk Technician 1",
-        "active": false,
-        "date_updated": 1776524151,
-        "date_posted": 1776522674,
-        "url": "https://ibc.wd5.myworkdayjobs.com/ibc_careers/job/San-Antonio-TX/Service-Desk-Technician-I_R15247",
-        "locations": [
-            "San Antonio, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/IBC-Bank",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Raymond James Financial",
-        "id": "d1a04fb2-0145-4a3d-a35a-52a10f525f37",
-        "title": "Investment Analyst 1",
-        "active": false,
-        "date_updated": 1776523384,
-        "date_posted": 1776522089,
-        "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Hunt-Valley-Maryland---United-States/Investment-Analyst-I_R-0009601",
-        "locations": [
-            "Sparks, MD"
-        ],
-        "company_url": "https://simplify.jobs/c/Raymond-James-Financial",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Amentum",
         "id": "be6b00f7-9be5-4629-91be-74bf98558aff",
@@ -769,26 +518,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Aerospace Corporation",
-        "id": "04270cfc-2349-48f6-b163-7cc6005f41f1",
-        "title": "Transmission Electron Microscopy Scientist",
-        "active": false,
-        "date_updated": 1776522533,
-        "date_posted": 1776521620,
-        "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2026-Transmission-Electron-Microscopy-Scientist_R014885",
-        "locations": [
-            "El Segundo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/The-Aerospace-Corporation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
             "PhD"
         ]
     },
@@ -1142,46 +871,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Northeastern University",
-        "id": "a95f2f9d-3c79-48c2-9ad5-7e3f373ddc83",
-        "title": "Postdoctoral Research Associate",
-        "active": false,
-        "date_updated": 1776521701,
-        "date_posted": 1776521652,
-        "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R137622",
-        "locations": [
-            "Boston, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Northeastern-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "University of Texas at Austin",
-        "id": "be41189a-e017-467d-83f2-ea5e1c196271",
-        "title": "Physical Oceanography Technician",
-        "active": false,
-        "date_updated": 1776521521,
-        "date_posted": 1776521450,
-        "url": "https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PORT-ARANSAS-TX/Physical-Oceanography-Technician_R_00045404",
-        "locations": [
-            "Corpus Christi, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Texas-Austin",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Equifax",
         "id": "a449a753-7999-46ad-85c5-c58ac06fdf97",
@@ -1194,26 +883,6 @@
             "Alpharetta, GA"
         ],
         "company_url": "https://simplify.jobs/c/Equifax",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "University System of New Hampshire",
-        "id": "a88d898e-76c4-44cf-b8f9-4ffb670cc6ae",
-        "title": "Adjunct Research Assistant",
-        "active": false,
-        "date_updated": 1776521521,
-        "date_posted": 1776521348,
-        "url": "https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Adjunct-Research-Assistant_JR7390",
-        "locations": [
-            "Dover, NH"
-        ],
-        "company_url": "https://simplify.jobs/c/University-System-Of-New-Hampshire",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -1282,26 +951,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "University of Rochester",
-        "id": "9ab6ed5f-ed9e-47b2-996f-30794a33906c",
-        "title": "Research Data Engineer 1",
-        "active": false,
-        "date_updated": 1776523953,
-        "date_posted": 1776522451,
-        "url": "https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/School-of-Medicine-and-Dentistry/Research-Data-Engineer-I_R266252",
-        "locations": [
-            "Rochester, NY"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Rochester",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Jabil",
         "id": "2724cb42-58ef-499e-8e6c-91ca5f56b62e",
@@ -1335,26 +984,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Intuitive Research and Technology Corporation",
-        "id": "c0c567ec-f27d-4b21-8439-43c98bdb6967",
-        "title": "Entry Level Model Based Systems Engineer/Analyst",
-        "active": false,
-        "date_updated": 1776525662,
-        "date_posted": 1776521495,
-        "url": "https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Model-Based-Systems-Engineer-Analyst_2526-252",
-        "locations": [
-            "Huntsville, AL"
-        ],
-        "company_url": "https://simplify.jobs/c/Intuitive-Research-And-Technology-Corporation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -1511,26 +1140,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Xylem",
-        "id": "ffd9690f-8849-415b-9261-0a3c48ef6f99",
-        "title": "RMA Technician",
-        "active": false,
-        "date_updated": 1776522241,
-        "date_posted": 1776522167,
-        "url": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Morrisville-North-Carolina-Office/RMA-Technician_R45816",
-        "locations": [
-            "Morrisville, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/Xylem",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "RTX",
         "id": "5eceded4-8aab-4bca-a037-2d39fc8715d6",
         "title": "Fulltime Systems Engineer 2",
@@ -1587,88 +1196,6 @@
             "Master's",
             "PhD"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Raymond James Financial",
-        "id": "cceea126-25da-4c54-8ecd-b14f8748eef1",
-        "title": "Technical Business Systems Analyst",
-        "active": false,
-        "date_updated": 1776522241,
-        "date_posted": 1776522124,
-        "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Pittsburgh-Pennsylvania---United-States/Technical-Business-Systems-Analyst_R-0008329",
-        "locations": [
-            "Pittsburgh, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Raymond-James-Financial",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Uline",
-        "id": "d0ed4ad6-abb3-490b-8347-1aba7a5f52c5",
-        "title": "Associate Business Systems Analyst",
-        "active": false,
-        "date_updated": 1776522602,
-        "date_posted": 1776522483,
-        "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Associate-Business-Systems-Analyst_R262545-1",
-        "locations": [
-            "Waukegan, IL",
-            "Milwaukee, WI",
-            "Pleasant Prairie, WI",
-            "Morton Grove, IL",
-            "Kenosha, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Uline",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Northeastern University",
-        "id": "62261d98-1eb7-4891-8291-675af55d5b80",
-        "title": "Research Assistant",
-        "active": false,
-        "date_updated": 1776521701,
-        "date_posted": 1776521653,
-        "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Research-Assistant_R134824",
-        "locations": [
-            "Boston, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Northeastern-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Malvern Panalytical",
-        "id": "3f9604a0-f118-4e86-b708-7b466775ce56",
-        "title": "Manufacturing Technician",
-        "active": false,
-        "date_updated": 1776532321,
-        "date_posted": 1776521903,
-        "url": "https://spectris.wd3.myworkdayjobs.com/Malvern_Panalytical_Careers/job/Malvern-GB/Manufacturing-Technician_17668",
-        "locations": [
-            "Hereford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Malvern-Panalytical",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -2553,26 +2080,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "University of Miami",
-        "id": "cc8793ca-371b-4373-be08-d327828879d4",
-        "title": "Post Doctoral Associate",
-        "active": false,
-        "date_updated": 1776522241,
-        "date_posted": 1776522226,
-        "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Gables-FL/Post-Doctoral-Associate_R100089997",
-        "locations": [
-            "Coral Gables, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Miami",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "MD"
-        ]
     },
     {
         "source": "Simplify",
@@ -4075,26 +3582,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Ohio State University",
-        "id": "4efdb981-d3bd-4261-904f-6f3e74971195",
-        "title": "Post Doctoral Scholar - AI in Arts and Humanities - Department of Linguistics",
-        "active": false,
-        "date_updated": 1776762001,
-        "date_posted": 1776521223,
-        "url": "https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Post-Doctoral-Scholar---AI-in-Arts-and-Humanities---Department-of-Linguistics_R148277-1",
-        "locations": [
-            "Columbus, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/Ohio-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
     },
     {
         "source": "Simplify",
@@ -5819,67 +5306,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Cadence Design Systems",
-        "id": "5557ca5c-dd8c-4a30-b165-0900c9504d64",
-        "title": "C++ Software Engineer",
-        "active": false,
-        "date_updated": 1776847861,
-        "date_posted": 1776521641,
-        "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineer_R53008",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Cadence-Design-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Vishay Intertechnology",
-        "id": "6b2ace10-68a9-45ae-a2f7-1df4d9eb1094",
-        "title": "Associate Engineer",
-        "active": false,
-        "date_updated": 1776848581,
-        "date_posted": 1776522017,
-        "url": "https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Marshall-MN/Associate-Engineer_JR-14225",
-        "locations": [
-            "Marshall, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/Vishay-Intertechnology",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Smith+Nephew",
-        "id": "b9a0a2bb-b8cf-4eb9-9d24-b2824c6e1a1d",
-        "title": "Associate Product Manager - Platform AI",
-        "active": false,
-        "date_updated": 1776851101,
-        "date_posted": 1776521684,
-        "url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Pittsburgh-PA/Senior-Marketing-Manager--Global-Platform-Robotics--Pittsburgh--PA-_R86564",
-        "locations": [
-            "Pittsburgh, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Smith-Nephew",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "MBA"
         ]
     },
     {
@@ -8344,26 +7770,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "University of Texas at Austin",
-        "id": "e7b8ba38-13c5-4926-9962-f314ca280f9d",
-        "title": "Postdoctoral Scholar",
-        "active": false,
-        "date_updated": 1776939144,
-        "date_posted": 1776521500,
-        "url": "https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Postdoctoral-Scholar--Department-of-Petroleum-and-Geosystems-Engineering--Cockrell-School-of-Engineering_R_00018034",
-        "locations": [
-            "Austin, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Texas-Austin",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Moog ",
         "id": "e8a153ba-3e67-42be-b459-8dc1a1158a86",
@@ -8909,46 +8315,6 @@
             "Burbank, CA"
         ],
         "company_url": "https://simplify.jobs/c/Disney",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "CAE",
-        "id": "42d78996-ab41-41e0-b84e-1bfd5d14d5f0",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1777020121,
-        "date_posted": 1776521628,
-        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Little-Rock/Software-Engineer_119497",
-        "locations": [
-            "Little Rock, AR"
-        ],
-        "company_url": "https://simplify.jobs/c/CAE",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "CAE",
-        "id": "5fc55292-6cc9-490d-990b-d68c0f25fde0",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1777020841,
-        "date_posted": 1776521628,
-        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Little-Rock/Software-Engineer_119459",
-        "locations": [
-            "Little Rock, AR"
-        ],
-        "company_url": "https://simplify.jobs/c/CAE",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -9822,26 +9188,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "University of Texas at Austin",
-        "id": "526e61a0-9dc3-483b-bed0-c73c2ab90591",
-        "title": "Postdoctoral Fellow",
-        "active": false,
-        "date_updated": 1776521521,
-        "date_posted": 1776521501,
-        "url": "https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/AUSTIN-TX/Postdoctoral-Fellow_R_00029121",
-        "locations": [
-            "Austin, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Texas-Austin",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Loop",
         "id": "e2e4c546-b4ed-4635-a571-273ecde451ac",
@@ -10107,26 +9453,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "GE Vernova",
-        "id": "8a2927e6-6b7c-46c6-a427-bd5d77545f2c",
-        "title": "GE Vernova Advanced Research Edison Rotational Program",
-        "active": false,
-        "date_updated": 1776523750,
-        "date_posted": 1776522436,
-        "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Niskayuna/GE-Vernova-Advanced-Research-2026-Edison-Rotational-Program_R5015939-1",
-        "locations": [
-            "Schenectady, NY"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Vernova",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
             "Master's"
         ]
     },
@@ -10547,27 +9873,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Greenheck Group",
-        "id": "0a372337-6906-483a-b03b-02fa09adadfd",
-        "title": "Application Engineer 1/2 Senior",
-        "active": false,
-        "date_updated": 1777278519,
-        "date_posted": 1776521212,
-        "url": "https://greenheckgroup.wd5.myworkdayjobs.com/external/job/Tulsa-OK/Application-Engineer_JR103400-1",
-        "locations": [
-            "Tulsa, OK"
-        ],
-        "company_url": "https://simplify.jobs/c/Greenheck-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
         ]
     },
     {
@@ -17267,26 +16572,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Rockwell Automation",
-        "id": "ed850ee0-ded6-4264-990b-103e293c681f",
-        "title": "Associate Hardware Development Engineer",
-        "active": false,
-        "date_updated": 1777717622,
-        "date_posted": 1776522662,
-        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Hardware-Development-Engineer_R26-230-1",
-        "locations": [
-            "Mayfield Heights, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/Rockwell-Automation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -25786,27 +25071,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Regeneron Pharmaceuticals",
-        "id": "5c6d9c84-9ff3-4a34-b77a-4fa1a8edcd09",
-        "title": "Process Development Engineer 1 - OT Data Management",
-        "active": false,
-        "date_updated": 1778323416,
-        "date_posted": 1776521851,
-        "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Process-Development-Engineer-II--OT-Data-Management_R45553",
-        "locations": [
-            "Tarrytown, NY"
-        ],
-        "company_url": "https://simplify.jobs/c/Regeneron-Pharmaceuticals",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Roche",
         "id": "81c84e7d-e1cf-4f38-8640-aa583a5ca748",
         "title": "Real World Data Scientist",
@@ -27321,28 +26585,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Argo Group",
-        "id": "4a5f2c9c-9296-413c-9fa3-6de984785fd6",
-        "title": "Product Management Analyst",
-        "active": false,
-        "date_updated": 1778594941,
-        "date_posted": 1776522667,
-        "url": "https://brookfield.wd5.myworkdayjobs.com/bpandc/job/US-NE---Omaha/Senior-Product-Management-Analyst_R2047338",
-        "locations": [
-            "Chicago, IL",
-            "Albany, NY",
-            "Omaha, NE"
-        ],
-        "company_url": "https://simplify.jobs/c/Argo-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -30128,26 +29370,6 @@
             "Boston, MA"
         ],
         "company_url": "https://simplify.jobs/c/Veeva-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Greystar Worldwide",
-        "id": "31dfa37b-8904-4206-a0fa-d1b41c412b6a",
-        "title": "Investment Analyst",
-        "active": false,
-        "date_updated": 1778747581,
-        "date_posted": 1776521658,
-        "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/London-Corporate-Office-London-UK/Investment-Analyst--Nordics-_R0180694",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Greystar",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -257633,7 +256855,7 @@
         "company_name": "Howmet Aerospace",
         "id": "5baf30f8-02d7-4767-bb77-4d65c2960a3f",
         "title": "Manufacturing Data Analyst - Training Program",
-        "active": true,
+        "active": false,
         "date_updated": 1790028902,
         "date_posted": 1790028570,
         "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/118740",
@@ -267089,7 +266311,7 @@
         "company_name": "RTX",
         "id": "6162982e-4ddb-4316-b2dc-5ab2cb383340",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1790807737,
         "date_posted": 1790726400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214",
@@ -359944,7 +359166,7 @@
         "company_name": "Faith Technologies",
         "id": "87a49510-dfc0-43f6-b6ee-86bf94d12ecd",
         "title": "Data Solutions Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797001631,
         "date_posted": 1796947200,
         "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Solutions-Analyst-I_R13289",
