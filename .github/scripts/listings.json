@@ -1,67 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Trane Technologies",
-        "id": "c9772e6e-07cf-42b0-8392-c8259e81b8f7",
-        "title": "Application Engineer 2",
-        "active": false,
-        "date_updated": 1776493081,
-        "date_posted": 1776492466,
-        "url": "https://careers.tranetechnologies.com/global/en/job/92600391",
-        "locations": [
-            "Columbus, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/Trane-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "ByteDance",
-        "id": "bab07581-3070-4b7a-bde7-cd6488937b23",
-        "title": "Research Scientist \u2013 Generative AI Graduate - Intelligent Creation",
-        "active": true,
-        "date_updated": 1776492721,
-        "date_posted": 1776492549,
-        "url": "https://jobs.bytedance.com/en/position/7629855646167091509/detail",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/ByteDance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "ByteDance",
-        "id": "98ce5fc8-fad6-4ac4-84a5-d3d8f7abf1f6",
-        "title": "Software Development Engineer-AI/LLM Network-Global Frontier Tech Recruitment Program",
-        "active": true,
-        "date_updated": 1776492780,
-        "date_posted": 1776492548,
-        "url": "https://jobs.bytedance.com/en/position/7629215845797218613/detail",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/ByteDance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "J.Crew",
         "id": "87cb7d5d-179b-4041-b03c-a20b16d02240",
@@ -208887,7 +208826,7 @@
         "company_name": "NewRocket",
         "id": "7eb1feaf-2674-4186-8e2b-9988a4887949",
         "title": "AI Engineer Graduate Level",
-        "active": true,
+        "active": false,
         "date_updated": 1787757682,
         "date_posted": 1787757655,
         "url": "https://www.newrocket.com/careers/job?gh_jid=6163544004&gh_jid=6163544004",
@@ -354217,7 +354156,7 @@
         "company_name": "U.S. Bank",
         "id": "87ff985c-6e87-4bc7-b8f0-37cd8fe33cff",
         "title": "Mainframe Software Engineer Apprentice",
-        "active": true,
+        "active": false,
         "date_updated": 1796629683,
         "date_posted": 1796601600,
         "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168",
@@ -361652,7 +361591,7 @@
         "company_name": "American Electric Power",
         "id": "6b5b9c2e-6820-4b5d-a94c-fa263001d792",
         "title": "TFS Asset Analyst Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1797203913,
         "date_posted": 1797120000,
         "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Tulsa-OK/TFS-Asset-Analyst-Assc_R20814",
