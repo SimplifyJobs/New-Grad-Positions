@@ -3,174 +3,6 @@
         "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
-        "id": "ffc9939b-076d-4556-899e-ce386050c236",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776550141,
-        "date_posted": 1776550010,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057715",
-        "locations": [
-            "Trowbridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "e7a95087-80b7-4cd2-aae3-8afb144f03d0",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776550141,
-        "date_posted": 1776550011,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057725",
-        "locations": [
-            "Stoke-on-Trent, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Applied Materials",
-        "id": "de3a416d-1a18-498b-ba01-ae938d4182c6",
-        "title": "Data Analyst NCG/Early Career",
-        "active": false,
-        "date_updated": 1776550141,
-        "date_posted": 1776550034,
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Data-Analyst-NCG-Early-Career_R2618071",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Applied-Materials",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "c3c822b1-d63e-4a29-ac8d-97073ead63e6",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776550141,
-        "date_posted": 1776550011,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057588",
-        "locations": [
-            "Stoke-on-Trent, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "b6a362af-02e4-488c-89b5-ab05bfbaa938",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776550141,
-        "date_posted": 1776550009,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057587",
-        "locations": [
-            "Brandon, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Northrop Grumman",
-        "id": "9f13a19a-16a3-4eda-bb2b-e692d3deedb3",
-        "title": "Software Integrator Engineer Level 2 or 3",
-        "active": false,
-        "date_updated": 1776550141,
-        "date_posted": 1776550026,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Aurora/Software-Integrator-Engineer-Level-2-or-3_R10222510",
-        "locations": [
-            "Aurora, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "90e8a4b5-bd8e-45e1-b245-fca99050a47a",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776550141,
-        "date_posted": 1776550009,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057701",
-        "locations": [
-            "Aldershot, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "4a7718eb-333b-4d6f-8914-821fe3596f10",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776550141,
-        "date_posted": 1776550010,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057702",
-        "locations": [
-            "Aldershot, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "3eb61339-6ea7-4b55-bc27-8965741314f3",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776550141,
-        "date_posted": 1776550016,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057719",
-        "locations": [
-            "Sheffield, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
         "id": "6ad13c4d-8adc-40ee-b7b1-bc9fd0dcb665",
         "title": "Trading Assistant",
         "active": false,
@@ -238,26 +70,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Jobs for Humanity",
-        "id": "98dd1ef0-743c-4623-b2f2-80b331d0f355",
-        "title": "Data Analyst",
-        "active": false,
-        "date_updated": 1776549961,
-        "date_posted": 1776549942,
-        "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000121584977",
-        "locations": [
-            "Cincinnati, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/Jobs-For-Humanity",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -347052,7 +346864,7 @@
         "company_name": "Fidelity National Information Services",
         "id": "767220be-24ed-405b-8e32-d10963671dc7",
         "title": "Analyst 1 \u2013 Client Services",
-        "active": true,
+        "active": false,
         "date_updated": 1796168405,
         "date_posted": 1796083200,
         "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-CMH-ONE-RIVERFRONT/Analyst-I--Client-Services_JR0310641",
@@ -354711,7 +354523,7 @@
         "company_name": "Amdocs",
         "id": "6e81becc-a488-4c25-8a07-bc92403716d0",
         "title": "Graduate Software Engineer - Java/Linux",
-        "active": true,
+        "active": false,
         "date_updated": 1796773349,
         "date_posted": 1796773162,
         "url": "https://amdocs.eightfold.ai/careers/job/563431015331019",
@@ -356530,7 +356342,7 @@
         "company_name": "Tandem Diabetes Care",
         "id": "7d6429af-92bb-4a89-9cf9-2eeb5f738474",
         "title": "Analytics Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796870356,
         "date_posted": 1796774400,
         "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768",
