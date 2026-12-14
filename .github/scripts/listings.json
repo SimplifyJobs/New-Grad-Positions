@@ -2,84 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Crane Co.",
-        "id": "30362efe-e596-4400-ac7f-0006b53228a2",
-        "title": "Quality Inspector 1",
-        "active": false,
-        "date_updated": 1776527936,
-        "date_posted": 1776525184,
-        "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Auburn-California/Quality-Inspector-I_JR100874",
-        "locations": [
-            "Auburn, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Crane-Co",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Best Buy",
-        "id": "f9fb9f48-f448-403d-aab6-fcd8a74ef986",
-        "title": "Product Tester",
-        "active": false,
-        "date_updated": 1776526022,
-        "date_posted": 1776525935,
-        "url": "https://bestbuycanada.wd3.myworkdayjobs.com/BestBuyCA_Career/job/40002-Brampton-DC-1/Product-Tester_R-49941",
-        "locations": [
-            "Brampton, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Best-Buy",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Applied Materials",
-        "id": "f0409dea-a331-46f3-a8cb-41bc69e9eac7",
-        "title": "Global Product Support - Early in Career",
-        "active": false,
-        "date_updated": 1776526022,
-        "date_posted": 1776525931,
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Global-Product-Support--Early-in-Career-_R2616983",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Applied-Materials",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Northrop Grumman",
-        "id": "bbb2f44f-3572-4c11-ae99-60184f76ed13",
-        "title": "Software Engineer - Integration & Test",
-        "active": false,
-        "date_updated": 1776529045,
-        "date_posted": 1776525926,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/Engineer-Software---Integration---Test--San-Diego-CA-_R10227814-1",
-        "locations": [
-            "San Diego, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "RTX",
         "id": "776e51d9-b936-4877-b61c-37ecb1768dec",
         "title": "Power & Analog Design Engineer 1",
@@ -136,26 +58,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "CSA Group",
-        "id": "9b80205c-07eb-4eb6-b84e-211ffedaf2d5",
-        "title": "Product Safety Engineer",
-        "active": false,
-        "date_updated": 1776528902,
-        "date_posted": 1776526288,
-        "url": "https://csagroup.wd3.myworkdayjobs.com/csagroup/job/Cleveland-OH/Product-Safety-Engineer_R004581",
-        "locations": [
-            "Cleveland, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/CSA-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -281,26 +183,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "e58659bb-5e53-463b-8307-01d295833da3",
-        "title": "Fulltime-Systems Engineer 1",
-        "active": false,
-        "date_updated": 1776532652,
-        "date_posted": 1776526171,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB1--235-Presidential-Way--SPENCER-BLDG/XMLNAME-2026--Fulltime-Systems-Engineer-I-Onsite_01821686",
-        "locations": [
-            "Burlington, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "CrossCountry Mortgage",
         "id": "9b476050-1e4b-4459-8974-e2f0731c749c",
@@ -333,88 +215,6 @@
             "Ann Arbor, MI"
         ],
         "company_url": "https://simplify.jobs/c/KLA-Corporation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Amentum",
-        "id": "be6b00f7-9be5-4629-91be-74bf98558aff",
-        "title": "Electronic Technician - IOR - Radar",
-        "active": false,
-        "date_updated": 1776525481,
-        "date_posted": 1776525380,
-        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-FL-Canaveral/Electronic-Technician--IOR----Radar_R0152733-1",
-        "locations": [
-            "Cape Canaveral, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/Amentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Amentum",
-        "id": "b68e2da3-521c-4da4-9441-a7d5292303e3",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1776525481,
-        "date_posted": 1776525377,
-        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Fredericksburg/Software-Engineer_R0157271",
-        "locations": [
-            "Fredericksburg, VA",
-            "Dahlgren, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/Amentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Pennsylvania State University",
-        "id": "a7a46174-9410-4fb5-89e4-8cf87f5d348e",
-        "title": "Research Assistant",
-        "active": false,
-        "date_updated": 1776528194,
-        "date_posted": 1776525368,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant_REQ_0000060844-1",
-        "locations": [
-            "State College, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Bank of America",
-        "id": "1c4bc99c-d937-4187-ab9e-8a62416e959b",
-        "title": "Data Scientist",
-        "active": false,
-        "date_updated": 1776525121,
-        "date_posted": 1776525074,
-        "url": "https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/New-York/Data-Scientist_23022413",
-        "locations": [
-            "Charlotte, NC",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Bank-Of-America",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -652,46 +452,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "RTX",
-        "id": "b2f97101-0809-4835-bdd7-d62829cf944d",
-        "title": "Software Engineer 1 - Space and RF Sensors",
-        "active": false,
-        "date_updated": 1776529489,
-        "date_posted": 1776524717,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/XMLNAME-2026-Full-time---Software-Engineer-I---Space-and-RF-Sensors----Onsite_01838274",
-        "locations": [
-            "Fort Wayne, IN"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Equifax",
-        "id": "a449a753-7999-46ad-85c5-c58ac06fdf97",
-        "title": "Rotational Technology Associate",
-        "active": false,
-        "date_updated": 1776524762,
-        "date_posted": 1776524651,
-        "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Rotational-Technology-Associate_J00170956",
-        "locations": [
-            "Alpharetta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Equifax",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Leidos",
         "id": "cb388efe-d374-4911-af46-aad02fa45408",
         "title": "Radio Frequency Engineer",
@@ -764,26 +524,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Walmart",
-        "id": "4d5e1cdd-3050-4107-88e9-088f77d0b2f4",
-        "title": "Senior Data Analyst",
-        "active": false,
-        "date_updated": 1776530735,
-        "date_posted": 1776525586,
-        "url": "https://walmart.wd5.myworkdayjobs.com/Non-WorkdayInternal/job/Bentonville-AR/Senior--Data-Analyst_R-2469785",
-        "locations": [
-            "Bentonville, AR"
-        ],
-        "company_url": "https://simplify.jobs/c/Walmart",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -340775,7 +340515,7 @@
         "company_name": "Formlabs",
         "id": "b005b51d-d9c1-4b3b-9bf0-478b050cba83",
         "title": "Engineering Technician",
-        "active": false,
+        "active": true,
         "date_updated": 1795602250,
         "date_posted": 1793110980,
         "url": "https://careers.formlabs.com/job/8327414/apply/?gh_jid=8327414",
@@ -360214,6 +359954,169 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Procter & Gamble",
+        "id": "b07d7163-2fdf-4ddf-982a-d1b5e58cfde8",
+        "title": "PhD Data & Modeling Scientist - North America Fabric Care",
+        "active": true,
+        "date_updated": 1797262026,
+        "date_posted": 1797206400,
+        "url": "https://pg.wd5.myworkdayjobs.com/1000/job/IVORYDALE-INNOVATION-CENTER/PhD-Data---Modeling-Scientist---North-America-Fabric-Care_R000164500",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Procter-Gamble-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "eClerx",
+        "id": "c5f54655-ad43-4e21-b90b-6c282fd9edeb",
+        "title": "AI Engineer",
+        "active": true,
+        "date_updated": 1797261842,
+        "date_posted": 1797261826,
+        "url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/EClerx",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Sompo International Holdings",
+        "id": "3244efc9-134f-4e3a-a2ea-eb52d56e7638",
+        "title": "AI Solutions Developer Trainee",
+        "active": true,
+        "date_updated": 1797261671,
+        "date_posted": 1797206400,
+        "url": "https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/London-United-Kingdom/AI-Solutions-Developer-Trainee_R5160",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Sompo-International-Holdings",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "f7907403-bb99-4e00-99c0-927574bce0ed",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1797261307,
+        "date_posted": 1797206400,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077444",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "d3eac963-ce6c-4c24-a1a2-f7f739dfce6d",
+        "title": "Graduate Electronics Engineer",
+        "active": true,
+        "date_updated": 1797261122,
+        "date_posted": 1797206400,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Harlow-Essex/Graduate-Electronics-Engineer--GDP---September-2027-Start-_01891369-1",
+        "locations": [
+            "Harlow, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "3fdf0c6e-a74c-40e4-8012-aa7521331dad",
+        "title": "Graduate Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1797261122,
+        "date_posted": 1797206400,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Harlow-Essex/Graduate-Embedded-Software-Engineer--GDP---September-2027-Start-_01891472",
+        "locations": [
+            "Harlow, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "AssetMark",
+        "id": "a6dbf09f-032e-4a3b-a0f5-0f87fa113db2",
+        "title": "Associate Engineer",
+        "active": true,
+        "date_updated": 1797260761,
+        "date_posted": 1797206400,
+        "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Charlotte-NC/Associate-Engineer_Req-003976",
+        "locations": [
+            "Charlotte, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/AssetMark",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NVIDIA",
+        "id": "e1fe1411-9600-4d23-813e-e09078e26430",
+        "title": "Research Scientist New Grad - Fundamental Generative AI",
+        "active": true,
+        "date_updated": 1795875142,
+        "date_posted": 1790979337,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698",
+        "locations": [
+            "Canada",
+            "Santa Clara, CA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
