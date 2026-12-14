@@ -361963,5 +361963,26 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Persona AI",
+        "id": "d1581ef1-7c94-4a8c-a443-9ed14d3b3953",
+        "title": "Engineer 1 - Perception",
+        "active": true,
+        "date_updated": 1797206970,
+        "date_posted": 1797120000,
+        "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Persona-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
