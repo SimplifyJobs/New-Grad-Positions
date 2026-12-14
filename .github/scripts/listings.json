@@ -246806,7 +246806,7 @@
         "company_name": "Scale AI",
         "id": "d6439164-b97e-4623-bbba-3d9ff79f8665",
         "title": "Software Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1789397735,
         "date_posted": 1789397626,
         "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
@@ -279210,7 +279210,7 @@
         "company_name": "Avis Budget Group",
         "id": "d0d29b39-faf3-49d3-a42f-bbd880e04252",
         "title": "Business Insights Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1791499731,
         "date_posted": 1791417600,
         "url": "https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---Business-Insights-Analyst---Post-Grad-Opportunity-June-2027_R0191169-1",
@@ -333916,7 +333916,7 @@
         "company_name": "Keysight Technologies",
         "id": "cae2bac1-48ca-4ed4-81e5-98fa2587e13f",
         "title": "AI Productivity Specialist - Corporate Communications",
-        "active": true,
+        "active": false,
         "date_updated": 1795043342,
         "date_posted": 1795032600,
         "url": "https://jobs.keysight.com/jobs/58059?icims=1&lang=en-us",
@@ -356999,7 +356999,7 @@
         "company_name": "Encepta",
         "id": "e1d42454-bdc2-4284-ae26-0ff21f0573ec",
         "title": "Geomatics Data Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796944502,
         "date_posted": 1796944359,
         "url": "https://encepta.bamboohr.com/careers/188/",
@@ -360164,6 +360164,67 @@
             "Toronto, ON, Canada"
         ],
         "company_url": "https://simplify.jobs/c/Scotiabank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Aspida",
+        "id": "e84e1669-7dc9-4f25-a6d1-bbe3b3bda559",
+        "title": "Hedging Analyst",
+        "active": true,
+        "date_updated": 1797274985,
+        "date_posted": 1781055642,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4045074",
+        "locations": [
+            "Durham, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Aspida",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Gravitate",
+        "id": "3eb0e9f2-fa35-4e7a-9482-cbdcdf1809fd",
+        "title": "Software Engineer Entry Level",
+        "active": true,
+        "date_updated": 1797275024,
+        "date_posted": 1789002291,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4491069",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Gravitate",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TOGA Technology",
+        "id": "e3193e58-1a19-4aed-b530-aa9444b380e5",
+        "title": "Junior AI Engineer",
+        "active": true,
+        "date_updated": 1797274804,
+        "date_posted": 1796081759,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285",
+        "locations": [
+            "Naperville, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/TOGA-Technology",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
