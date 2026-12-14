@@ -1,67 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Argonne National Laboratory",
-        "id": "c7cd6677-53a2-4f79-9a97-66ae02bcc06f",
-        "title": "Postdoctoral Appointee",
-        "active": false,
-        "date_updated": 1776523321,
-        "date_posted": 1776523275,
-        "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Artificial-Intelligence-Applied-to-Battery-Diagnosis-and-Prognosis_421300",
-        "locations": [
-            "Woodridge, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Argonne-National-Laboratory",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Northrop Grumman",
-        "id": "57387c4e-9995-4aa4-9b2e-f99343f11852",
-        "title": "Sentinel \u2013 Nuclear Surety Systems Engineer",
-        "active": false,
-        "date_updated": 1776523321,
-        "date_posted": 1776523172,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/Sentinel---Nuclear-Surety-Systems-Engineer-2-3---18404-_R10228510",
-        "locations": [
-            "Hill AFB, UT"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Equifax",
-        "id": "3e140e24-914a-47bb-907d-a78fd0345f62",
-        "title": "Rotational Technology Associate",
-        "active": false,
-        "date_updated": 1776523501,
-        "date_posted": 1776523385,
-        "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Rotational-Technology-Associate_J00170954",
-        "locations": [
-            "Alpharetta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Equifax",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Crane Co.",
         "id": "30362efe-e596-4400-ac7f-0006b53228a2",
@@ -382,26 +321,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "NVIDIA",
-        "id": "e1fe1411-9600-4d23-813e-e09078e26430",
-        "title": "Research Scientist - Fundamental Generative AI",
-        "active": true,
-        "date_updated": 1776531681,
-        "date_posted": 1776523604,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/NVIDIA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "KLA Corporation",
         "id": "417a6b42-832e-4e0f-8ba9-d2e0edcc054d",
@@ -424,64 +343,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Equifax",
-        "id": "d71fc70b-8fc6-475f-9ffb-2fcee83fb50e",
-        "title": "Rotational Technology Associate",
-        "active": false,
-        "date_updated": 1776524401,
-        "date_posted": 1776524290,
-        "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Rotational-Technology-Associate_J00170960",
-        "locations": [
-            "Alpharetta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Equifax",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Amentum",
-        "id": "f88b1b08-e975-47cd-8d19-eb5293b5a122",
-        "title": "Electronics Tech 1",
-        "active": false,
-        "date_updated": 1776526622,
-        "date_posted": 1776524293,
-        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Texarkana/Electronics-Tech-I_R0157014",
-        "locations": [
-            "Texarkana, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Amentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Equifax",
-        "id": "b85d42bd-be1e-40d2-8af8-9f4fa43ee609",
-        "title": "Rotational Technology Associate",
-        "active": false,
-        "date_updated": 1776524401,
-        "date_posted": 1776524290,
-        "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Rotational-Technology-Associate_J00170953",
-        "locations": [
-            "Alpharetta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Equifax",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Amentum",
         "id": "be6b00f7-9be5-4629-91be-74bf98558aff",
@@ -498,27 +359,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Nio",
-        "id": "0d75ffc7-fa83-4366-b40d-9b06e8cc035e",
-        "title": "Staff AI Researcher",
-        "active": false,
-        "date_updated": 1776523501,
-        "date_posted": 1776523403,
-        "url": "https://nio.wd3.myworkdayjobs.com/NIO_Careers/job/San-Jose-US/AI-Researcher_R-000133",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Nio",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
         ]
     },
     {
@@ -597,46 +437,6 @@
             "Marlborough, MA"
         ],
         "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Pennsylvania State University",
-        "id": "9e3a6b53-bdb1-4690-8102-b13e5959320f",
-        "title": "Research and Development Engineer Intern",
-        "active": false,
-        "date_updated": 1776524593,
-        "date_posted": 1776523076,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Research-and-Development-Engineer_REQ_0000056872",
-        "locations": [
-            "State College, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "J.Crew",
-        "id": "6db20bd4-70e7-45e9-b8b9-c5e510bee9d6",
-        "title": "Assistant Women's Denim Designer",
-        "active": false,
-        "date_updated": 1776525479,
-        "date_posted": 1776523490,
-        "url": "https://jcrew.wd1.myworkdayjobs.com/MadewellCareers/job/New-York-NY-USA-Headquarters/Assistant-Womens-Denim-Designer_121754",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/JCrew",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -932,26 +732,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Johnson & Johnson",
-        "id": "a993c9fa-c935-4d16-91df-f7c2fe6410c7",
-        "title": "Research and Development Leadership Development Program - Rdldp - 2026 Full-Time PhD",
-        "active": false,
-        "date_updated": 1776523142,
-        "date_posted": 1776523042,
-        "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Santa-Clara-California-United-States-of-America/Research-and-Development-Leadership-Development-Program--RDLDP---2026-Full-Time-PhD_R-051292",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Johnson-Johnson",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Jabil",
         "id": "2724cb42-58ef-499e-8e6c-91ca5f56b62e",
         "title": "Debug Technician-Conversion",
@@ -1023,26 +803,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Aerospace",
-        "id": "7389b0e4-2f52-4316-b303-dc377b3ffe9b",
-        "title": "Repair Technician",
-        "active": false,
-        "date_updated": 1776522961,
-        "date_posted": 1776522841,
-        "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Cheltenham/Repair-Technician_R5019978",
-        "locations": [
-            "Gloucester, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Aerospace",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Certificate"
         ]
     },
     {
@@ -1139,66 +899,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "5eceded4-8aab-4bca-a037-2d39fc8715d6",
-        "title": "Fulltime Systems Engineer 2",
-        "active": false,
-        "date_updated": 1776525790,
-        "date_posted": 1776523820,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB1--235-Presidential-Way--SPENCER-BLDG/XMLNAME-2026--Fulltime-Systems-Engineer-II--Onsite_01821697",
-        "locations": [
-            "Burlington, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "BlueScope",
-        "id": "a5f67b89-39f4-44cd-835a-c44bdd136626",
-        "title": "Operational Technology Analyst 2",
-        "active": false,
-        "date_updated": 1776524926,
-        "date_posted": 1776523149,
-        "url": "https://bluescopenac.wd5.myworkdayjobs.com/en-US/BNACareers/job/MO-Kansas-City/Operational-Technology-Analyst-II_REQ-2153",
-        "locations": [
-            "Kansas City, MO"
-        ],
-        "company_url": "https://simplify.jobs/c/BlueScope",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "KLA Corporation",
-        "id": "2df5accb-5f45-4f58-beb5-0315b9995f28",
-        "title": "Product Development Engineer - Semiconductor/Capital Equipment",
-        "active": false,
-        "date_updated": 1776523861,
-        "date_posted": 1776523778,
-        "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Product-Development-Engineer_2531052",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA-Corporation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Jobs for Humanity",
         "id": "98dd1ef0-743c-4623-b2f2-80b331d0f355",
@@ -1234,27 +934,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "3ed0bbcf-fb42-4476-bcbf-b4cd7a1dd7c6",
-        "title": "Optical Designer",
-        "active": false,
-        "date_updated": 1776587957,
-        "date_posted": 1776523557,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-ON-MIDLAND-450--450-Leitz-Rd--450-BLDG/Optical-Designer_01800862",
-        "locations": [
-            "Barrie, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
     },
     {
         "source": "Simplify",
@@ -1888,26 +1567,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Pennsylvania State University",
-        "id": "f10bd329-3c4c-4803-835f-40c7c033d067",
-        "title": "Postdoctoral Scholar - Postdoctoral Scholar - LIGO",
-        "active": false,
-        "date_updated": 1776524272,
-        "date_posted": 1776522826,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Academic/job/Penn-State-University-Park/Department-of-Physics---Postdoctoral-Scholar---LIGO_REQ_0000062439-1",
-        "locations": [
-            "State College, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
     },
     {
         "source": "Simplify",
@@ -3439,26 +3098,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Stryker",
-        "id": "58e40468-4128-4e05-992c-e239854aa0c2",
-        "title": "Associate Field Service Representative",
-        "active": false,
-        "date_updated": 1776762423,
-        "date_posted": 1776523176,
-        "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Vancouver-Canada/Associate-Field-Service-Representative--Vancouver_R562929",
-        "locations": [
-            "Vancouver, BC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Stryker",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "ae604612-3b5a-41b1-89d2-88598a0e958f",
@@ -3586,27 +3225,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Micron Technology",
-        "id": "a11c272a-80b3-4cfa-a850-2d2afe0cfc16",
-        "title": "New College Graduate - Design Engineer",
-        "active": false,
-        "date_updated": 1776765285,
-        "date_posted": 1776523821,
-        "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Senior-Design-Engineer_JR92316",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Micron-Technology",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "The Boeing Company",
         "id": "c806709b-2da0-4f47-905d-f2a017c35384",
         "title": "Spacecraft Software Engineer",
@@ -3722,27 +3340,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Applied Materials",
-        "id": "f41272f9-0120-450f-abf0-a8d6cbd6d49d",
-        "title": "AI Algorithm Developer",
-        "active": false,
-        "date_updated": 1776768714,
-        "date_posted": 1776523223,
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/AI-Algorithm-Developer_R2519827",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Applied-Materials",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
         ]
     },
     {
@@ -3904,34 +3501,6 @@
             "London, UK"
         ],
         "company_url": "https://simplify.jobs/c/4f931141-5573-4422-b005-60fe4fff1293",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Booz Allen",
-        "id": "c960558c-e068-4284-85c9-8370c8e52745",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1776767401,
-        "date_posted": 1776522971,
-        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer_R0237837",
-        "locations": [
-            "Annapolis Junction, MD",
-            "Colorado Springs, CO",
-            "Lexington, MA",
-            "Chantilly, VA",
-            "McLean, VA",
-            "Rome, NY",
-            "Beavercreek, OH",
-            "Huntsville, AL",
-            "El Segundo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Booz-Allen",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -8360,33 +7929,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Bank of America",
-        "id": "c2c4772a-0a92-4ed1-a066-c979a1eae1ef",
-        "title": "Customer Segment Consultant 1",
-        "active": false,
-        "date_updated": 1777024151,
-        "date_posted": 1776523611,
-        "url": "https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Pennington/Customer-Segment-Consultant-I_26010046",
-        "locations": [
-            "Boston, MA",
-            "Plano, TX",
-            "Charlotte, NC",
-            "Palatine, IL",
-            "Jacksonville, FL",
-            "Chandler, AZ",
-            "Central Falls, RI",
-            "Lawrence Township, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Bank-Of-America",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -16649,24 +16191,6 @@
         "degrees": [
             "Bachelor's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Wellington Management",
-        "id": "20b4da37-00a0-47df-94da-0183dd7cc7b4",
-        "title": "Technology Associate \u2013 Graduate",
-        "active": false,
-        "date_updated": 1777710484,
-        "date_posted": 1776523592,
-        "url": "https://wellington.wd5.myworkdayjobs.com/external/job/Technology-Associate-Programme--Graduate---2025_R92580-2",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Wellington-Management",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -180388,7 +179912,7 @@
         "company_name": "TikTok",
         "id": "b7fadd8a-1f88-4b03-9fa5-8befef1a3a26",
         "title": "Backend Engineer Graduate - TikTok Vertical Recommendation Architecture - 2027 Start",
-        "active": true,
+        "active": false,
         "date_updated": 1786545181,
         "date_posted": 1786545102,
         "url": "https://lifeattiktok.com/search/7672532801686571317",
@@ -207234,7 +206758,7 @@
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "id": "8cf72dd6-f0f9-40d1-85c5-813990262e3e",
         "title": "Data Scientist/Engineer New Grad - Analytic Capabilities",
-        "active": true,
+        "active": false,
         "date_updated": 1787707373,
         "date_posted": 1787707177,
         "url": "https://careers.jhuapl.edu/jobs/59818?icims=1",
@@ -360671,5 +360195,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "0e90b4f6-4a85-4be8-b375-3c53a3a79e16",
+        "title": "Product Test Development Graduate Engineer - GDP",
+        "active": true,
+        "date_updated": 1797258832,
+        "date_posted": 1797206400,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Glenrothes-Fife/Graduate-Test-Development-Engineer--GDP---September-2027-Start-_01892333",
+        "locations": [
+            "Glenrothes, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
