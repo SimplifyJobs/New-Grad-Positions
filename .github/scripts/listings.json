@@ -1,87 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "776e51d9-b936-4877-b61c-37ecb1768dec",
-        "title": "Power & Analog Design Engineer 1",
-        "active": false,
-        "date_updated": 1776531198,
-        "date_posted": 1776527615,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Fulltime-Raytheon-2026---Power---Analog-Design-Engineer-I_01836162",
-        "locations": [
-            "McKinney, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Equifax",
-        "id": "797283a3-845d-4408-9a7b-b3fad3eb78fb",
-        "title": "Rotational Technology Associate",
-        "active": false,
-        "date_updated": 1776528902,
-        "date_posted": 1776527351,
-        "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Rotational-Technology-Associate_J00170962",
-        "locations": [
-            "Alpharetta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Equifax",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "dc6c89e6-9e43-433f-a036-0d10d32ee7da",
-        "title": "MP&P Engineer - Nondestructive Evaluation",
-        "active": false,
-        "date_updated": 1776529082,
-        "date_posted": 1776527033,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Mesa-AZ/MP-P-Engineer---NDE_JR2026497106-1",
-        "locations": [
-            "Mesa, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "1f421952-dd99-49d8-a250-2794391fd00b",
-        "title": "Nondestructive Test - NDT - UT & RT",
-        "active": false,
-        "date_updated": 1776531602,
-        "date_posted": 1776527921,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Nondestructive-Test--NDT--Technician---UT---RT_JR2026504841-1",
-        "locations": [
-            "St. Louis, MO"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Mondelez International",
         "id": "fc9011f1-b783-4b6e-8d1e-67e603f58f57",
@@ -98,187 +17,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Argonne National Laboratory",
-        "id": "411726b3-426c-4a80-a453-ec82c3e2f47a",
-        "title": "Postdoctoral Appointee - Nuclear Theory",
-        "active": false,
-        "date_updated": 1776530882,
-        "date_posted": 1776526668,
-        "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Nuclear-Theory_421235",
-        "locations": [
-            "Woodridge, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Argonne-National-Laboratory",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Micron Technology",
-        "id": "f2caa6ac-afd9-4175-957b-43635e557e57",
-        "title": "New College Grad - CAD/Computer Engineer - Central Engineering",
-        "active": false,
-        "date_updated": 1776532141,
-        "date_posted": 1776527634,
-        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---CAD-Computer-Engineer--Central-Engineering_JR86567",
-        "locations": [
-            "Boise, ID"
-        ],
-        "company_url": "https://simplify.jobs/c/Micron-Technology",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Argonne National Laboratory",
-        "id": "9a003881-b3b0-4c8e-ae64-f8cbc3537232",
-        "title": "Postdoctoral Appointee",
-        "active": false,
-        "date_updated": 1776532141,
-        "date_posted": 1776527023,
-        "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Synchrotron-Studies-of-Crystal-Defects-for-AI-Modeling_421323",
-        "locations": [
-            "Woodridge, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Argonne-National-Laboratory",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Pennsylvania State University",
-        "id": "1ba9f671-2148-4ffe-995d-640492494dd2",
-        "title": "Engineering Technologist",
-        "active": false,
-        "date_updated": 1776531284,
-        "date_posted": 1776527708,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Engineering-Technologist_REQ_0000073103-2",
-        "locations": [
-            "State College, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "CrossCountry Mortgage",
-        "id": "9b476050-1e4b-4459-8974-e2f0731c749c",
-        "title": "Digital Adoption Analyst",
-        "active": false,
-        "date_updated": 1776531242,
-        "date_posted": 1776527903,
-        "url": "https://crosscountrymortgage.wd1.myworkdayjobs.com/CCMCareers/job/LC10530---2160-Superior-Avenue-Cleveland-OH/Digital-Adoption-Analyst_JR02457",
-        "locations": [
-            "Cleveland, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/CrossCountry-Mortgage",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bootcamp"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "KLA Corporation",
-        "id": "417a6b42-832e-4e0f-8ba9-d2e0edcc054d",
-        "title": "Product Development Engineer",
-        "active": false,
-        "date_updated": 1776531961,
-        "date_posted": 1776527730,
-        "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Product-Development-Engineer--E-_2320054-1",
-        "locations": [
-            "Ann Arbor, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA-Corporation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "d7184834-121e-4490-a990-70d4409975fe",
-        "title": "Fulltime - Systems Engineer I",
-        "active": false,
-        "date_updated": 1776529457,
-        "date_posted": 1776526338,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/XMLNAME-2026-Fulltime---Systems-Engineer-I---Onsite_01836465",
-        "locations": [
-            "Marlborough, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "e4540e87-b8b8-4ce9-a1d3-57d4c30a9d85",
-        "title": "Field Service Engineer",
-        "active": false,
-        "date_updated": 1776528722,
-        "date_posted": 1776526344,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/Harlow-Essex/Field-Service-Engineer_01807492",
-        "locations": [
-            "Harlow, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "NVIDIA",
-        "id": "d46c66be-947f-480c-9755-e5f35c3340ac",
-        "title": "Research Scientist \u2013 New College Grad - AI Accelerator Design and VLSI",
-        "active": false,
-        "date_updated": 1776529685,
-        "date_posted": 1776526490,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--AI-Accelerator-SW-HW-Co-Design---New-College-Grad-2026_JR2011644",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/NVIDIA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
         ]
     },
     {
@@ -451,102 +189,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Leidos",
-        "id": "cb388efe-d374-4911-af46-aad02fa45408",
-        "title": "Radio Frequency Engineer",
-        "active": false,
-        "date_updated": 1776529668,
-        "date_posted": 1776526488,
-        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/RF-Engineer_R-00176557-1",
-        "locations": [
-            "Huntsville, AL"
-        ],
-        "company_url": "https://simplify.jobs/c/Leidos",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Argonne National Laboratory",
-        "id": "14e94b69-6087-4067-8771-5d8e1702c5a4",
-        "title": "Postdoctoral Appointee",
-        "active": false,
-        "date_updated": 1776529082,
-        "date_posted": 1776526839,
-        "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---MSD-Nanoscale-Magnetic-Heterostructures_421822-1",
-        "locations": [
-            "Woodridge, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Argonne-National-Laboratory",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Jabil",
-        "id": "2724cb42-58ef-499e-8e6c-91ca5f56b62e",
-        "title": "Debug Technician-Conversion",
-        "active": false,
-        "date_updated": 1776530356,
-        "date_posted": 1776527087,
-        "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Debug-Technician--Conversion--CVG200_J2413698",
-        "locations": [
-            "Florence, KY"
-        ],
-        "company_url": "https://simplify.jobs/c/Jabil",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Solera Holdings",
-        "id": "c9c78489-108b-4228-85c9-4c23c641e566",
-        "title": "Service Delivery Engineer",
-        "active": false,
-        "date_updated": 1776528722,
-        "date_posted": 1776527005,
-        "url": "https://solera.wd5.myworkdayjobs.com/global_career_site/job/Virtual-UK/Service-Delivery-Engineer_JR-018926",
-        "locations": [
-            "Remote in UK"
-        ],
-        "company_url": "https://simplify.jobs/c/63e7c5e8-d41d-4c0b-98f9-f293a5bf3e26",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Astreya",
-        "id": "590a8de1-e58b-491e-a539-4fda141bd411",
-        "title": "Inventory Technician 1",
-        "active": false,
-        "date_updated": 1776531192,
-        "date_posted": 1776527540,
-        "url": "https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/San-Francisco-CA/Inventory-Technician-I_R0015060",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Astreya",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "6ad13c4d-8adc-40ee-b7b1-bc9fd0dcb665",
@@ -616,26 +258,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Equifax",
-        "id": "7565c613-f435-462b-b2eb-c77c4235bec9",
-        "title": "Rotational Technology Associate",
-        "active": false,
-        "date_updated": 1776529262,
-        "date_posted": 1776526994,
-        "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Rotational-Technology-Associate_J00170959",
-        "locations": [
-            "Alpharetta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Equifax",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -15719,24 +15341,6 @@
             "Bachelor's",
             "Master's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Blue Origin",
-        "id": "0ff7572f-3be1-4417-af19-6856dd4e5e0d",
-        "title": "Nondestructive Testing Technician - Radiography",
-        "active": false,
-        "date_updated": 1777709958,
-        "date_posted": 1776527746,
-        "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Space-Coast-FL/NDT-Technician---Radiography--RT----Level-I---D-Shift_R62087",
-        "locations": [
-            "Florida"
-        ],
-        "company_url": "https://simplify.jobs/c/Blue-Origin",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -354734,7 +354338,7 @@
         "company_name": "Booz Allen",
         "id": "f7d4b545-61c3-41d5-85a3-2bdf22a7a34e",
         "title": "Systems Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796771338,
         "date_posted": 1796688000,
         "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--Systems-Engineer_R0252176",
@@ -360117,6 +359721,211 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Netcompany",
+        "id": "0dc2d7ba-7d70-4aa9-a9a5-19f9deb46d4d",
+        "title": "Software Developer - .NET",
+        "active": true,
+        "date_updated": 1797263644,
+        "date_posted": 1797257423,
+        "url": "https://jobs.smartrecruiters.com/Netcompany1/744000166953494",
+        "locations": [
+            "Birmingham, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Netcompany",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amentum",
+        "id": "87513f2d-9467-432e-9a23-1ca26ebc318a",
+        "title": "Hardware Engineer Junior",
+        "active": true,
+        "date_updated": 1797263461,
+        "date_posted": 1797206400,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-CA-Vandenberg-AFB/Hardware-Engineer-Junior_R0177502",
+        "locations": [
+            "Vandenberg Space Force Base, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amentum",
+        "id": "0646579c-43c0-4c3d-8d2c-477701faeb7c",
+        "title": "Hardware Engineer Junior",
+        "active": true,
+        "date_updated": 1797263461,
+        "date_posted": 1797206400,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-CA-Vandenberg-AFB/Hardware-Engineer-Junior_R0177510",
+        "locations": [
+            "Vandenberg Space Force Base, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Boskalis",
+        "id": "c84653b9-1f84-41a8-8a97-13ced87bec67",
+        "title": "Workshop Technician - Electronics",
+        "active": true,
+        "date_updated": 1797262742,
+        "date_posted": 1797260112,
+        "url": "https://jobs.smartrecruiters.com/Boskalis/744000166969579",
+        "locations": [
+            "Great Yarmouth, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Boskalis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "GitLab",
+        "id": "54d22900-739d-4c57-9b38-3fd14ecb502b",
+        "title": "Associate Backend Engineer",
+        "active": true,
+        "date_updated": 1797262742,
+        "date_posted": 1796774622,
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+        "locations": [
+            "Remote in UK"
+        ],
+        "company_url": "https://simplify.jobs/c/GitLab",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "EUROPEAN DYNAMICS",
+        "id": "d22dbb51-a4fc-4ec2-95bc-c4b4194cda64",
+        "title": "Junior Java Web Developer with German",
+        "active": true,
+        "date_updated": 1797262382,
+        "date_posted": 1797262291,
+        "url": "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply",
+        "locations": [
+            "Remote in Finland",
+            "Remote in Poland",
+            "Remote in Portugal",
+            "Remote in Russia",
+            "Remote in Czechia",
+            "Remote in Slovenia",
+            "Remote in Germany",
+            "Remote in Belgium",
+            "Remote in North Macedonia",
+            "Remote in Norway",
+            "Remote in Slovakia",
+            "Remote in Belarus",
+            "Remote in Iceland",
+            "Remote in Monaco",
+            "Remote in Guernsey",
+            "Remote in Jersey",
+            "Remote in UK",
+            "Remote in Ireland",
+            "Remote in Ukraine",
+            "Remote in Greece",
+            "Remote in Faroe Islands",
+            "Remote in Andorra",
+            "Remote in Netherlands",
+            "Remote in Svalbard and Jan Mayen",
+            "Remote in Liechtenstein",
+            "Remote in Hungary",
+            "Remote in San Marino",
+            "Remote in Holy See (Vatican City State)",
+            "Remote in Bulgaria",
+            "Remote in Denmark",
+            "Remote in Malta",
+            "Remote in Albania",
+            "Remote in Serbia",
+            "Remote in Moldova",
+            "Remote in Isle of Man",
+            "Remote in Spain",
+            "Remote in Luxembourg",
+            "Remote in Sweden",
+            "Remote in Switzerland",
+            "Remote in \u00c5land Islands",
+            "Remote in Gibraltar",
+            "Remote in Croatia",
+            "Remote in Montenegro",
+            "Remote in Romania",
+            "Remote in Latvia",
+            "Remote in Bosnia and Herzegovina",
+            "Remote in Austria",
+            "Remote in Italy",
+            "Remote in Lithuania",
+            "Remote in Estonia",
+            "Remote in France"
+        ],
+        "company_url": "https://simplify.jobs/c/EUROPEAN-DYNAMICS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rocket Companies",
+        "id": "98f312f3-ddb8-4cf7-b1ee-eef9baa27690",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797262251,
+        "date_posted": 1797206400,
+        "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858",
+        "locations": [
+            "Detroit, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocket-Companies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "id": "1ca27197-f747-42a8-9d9e-8798f95af621",
+        "title": "Quantum Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1797262250,
+        "date_posted": 1797256800,
+        "url": "https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
