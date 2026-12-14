@@ -1,26 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "Mondelez International",
-        "id": "fc9011f1-b783-4b6e-8d1e-67e603f58f57",
-        "title": "Chocolate Product Developer",
-        "active": false,
-        "date_updated": 1776531242,
-        "date_posted": 1776528315,
-        "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Wroclaw-Poland/Chocolate-Product-Developer_R-158585-2",
-        "locations": [
-            "Birmingham, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Mondelez-International",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "ffc9939b-076d-4556-899e-ce386050c236",
@@ -150525,7 +150505,7 @@
         "company_name": "Fifth Third Bank",
         "id": "ef55f078-97dd-4d24-b83e-fe4a5d11a422",
         "title": "IT Leadership Program - 2027",
-        "active": false,
+        "active": true,
         "date_updated": 1785449882,
         "date_posted": 1785449831,
         "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/IT-Leadership-Program---2027_R67329",
@@ -179256,7 +179236,7 @@
         "company_name": "TikTok",
         "id": "b7fadd8a-1f88-4b03-9fa5-8befef1a3a26",
         "title": "Backend Engineer Graduate - TikTok Vertical Recommendation Architecture - 2027 Start",
-        "active": false,
+        "active": true,
         "date_updated": 1786545181,
         "date_posted": 1786545102,
         "url": "https://lifeattiktok.com/search/7672532801686571317",
