@@ -39,24 +39,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "b739c08c-3c3b-4619-89af-4248ba52e629",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776503161,
-        "date_posted": 1776502999,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057650",
-        "locations": [
-            "Orton Southgate, Peterborough, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Medtronic",
         "id": "808b5c05-4145-4fbc-a1a4-317a05f174e3",
@@ -1625,24 +1607,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "2aa0219d-b1bd-45df-92ce-069504d77703",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776503161,
-        "date_posted": 1776502998,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057651",
-        "locations": [
-            "Orton Southgate, Peterborough, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Varian",
         "id": "90ebf3e3-334f-44d2-b1a4-a4d43723a826",
@@ -1864,28 +1828,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "KLA",
-        "id": "7679adc8-8aab-403b-942d-cf8dbbf9547f",
-        "title": "Algorithm Engineer",
-        "active": false,
-        "date_updated": 1776504601,
-        "date_posted": 1776504585,
-        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineer_2635247",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
         ]
     },
     {
