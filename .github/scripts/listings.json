@@ -286471,7 +286471,7 @@
         "company_name": "BDO Canada",
         "id": "5c5fc62e-abf7-4944-a1ef-7941a70c803c",
         "title": "Data, Analytics & AI Consultant",
-        "active": true,
+        "active": false,
         "date_updated": 1792017034,
         "date_posted": 1791936000,
         "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Consultant--Data--Analytics---AI_JR7209",
@@ -351353,7 +351353,7 @@
         "company_name": "Jerry",
         "id": "5c3c403f-b9ae-466e-96f2-37bbb1c6e15f",
         "title": "Product Manager-in-Training",
-        "active": true,
+        "active": false,
         "date_updated": 1796427726,
         "date_posted": 1796342400,
         "url": "https://jobs.ashbyhq.com/jerry.ai/e804d180-d752-46cd-bf9e-c85bfbf332f2/application?embed=true",
@@ -352151,7 +352151,7 @@
         "company_name": "Northrop Grumman",
         "id": "524e5078-ab78-42c8-b2a8-5f305bb03cd0",
         "title": "Associate Simulation Software Engineer / Simulation Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796659567,
         "date_posted": 1796601600,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10263121",
@@ -357405,7 +357405,7 @@
         "company_name": "CAE",
         "id": "56f12fad-9c40-4eea-b840-facc0ff4d560",
         "title": "Avionics Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796945771,
         "date_posted": 1796860800,
         "url": "https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124857",
@@ -358164,7 +358164,7 @@
         "company_name": "Argonne National Laboratory",
         "id": "96acdd45-7977-4350-a48d-2f45d986b9c5",
         "title": "Predoctoral Appointee",
-        "active": true,
+        "active": false,
         "date_updated": 1797003181,
         "date_posted": 1796947200,
         "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Predoctoral-Appointee---SI-Analytics-Services_423826",
@@ -358969,7 +358969,7 @@
         "company_name": "Alarm.com",
         "id": "59c0aef8-33e8-4682-8905-508f98a1e1cf",
         "title": "Software Engineer 1 \u2013 Android",
-        "active": true,
+        "active": false,
         "date_updated": 1797033827,
         "date_posted": 1797021816,
         "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002",
@@ -359906,6 +359906,248 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASRC Federal",
+        "id": "ef9ab0d8-24d5-4d0a-aa29-a6950decf1de",
+        "title": "Geospatial Technician 1",
+        "active": true,
+        "date_updated": 1797272840,
+        "date_posted": 1795496400,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32050",
+        "locations": [
+            "Suitland-Silver Hill, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ASRC Federal",
+        "id": "bcedcc59-7078-4cdc-adc7-3a47db4c7898",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1797272830,
+        "date_posted": 1792641600,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30399",
+        "locations": [
+            "Moorestown, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "ASRC Federal",
+        "id": "e2418bb2-d0c3-4dbe-8eb2-215baa5fd805",
+        "title": "Computer Engineer",
+        "active": true,
+        "date_updated": 1797272830,
+        "date_posted": 1793332800,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30806",
+        "locations": [
+            "Oklahoma City, OK"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "ASRC Federal",
+        "id": "dfb016d7-5925-47f6-b2d3-3ee84f87e3e4",
+        "title": "Electronics Engineer",
+        "active": true,
+        "date_updated": 1797272830,
+        "date_posted": 1796360400,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32432",
+        "locations": [
+            "Oklahoma City, OK"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Security Benefit",
+        "id": "2bbbab72-50bc-458f-a512-8154513c64b6",
+        "title": "Associate Business Data Analyst",
+        "active": true,
+        "date_updated": 1797272642,
+        "date_posted": 1791266400,
+        "url": "https://jobs.dayforcehcm.com/en-US/hcmportal/CANDIDATEPORTAL/jobs/3088",
+        "locations": [
+            "Topeka, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Security-Benefit",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ASRC Federal",
+        "id": "7dbdb832-5f5b-484d-a393-e57c00ed419c",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1797272830,
+        "date_posted": 1793854800,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31191",
+        "locations": [
+            "Moorestown, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ASRC Federal",
+        "id": "1fd7f560-daa5-4469-97e9-ee0694709f1e",
+        "title": "Full Stack Developer",
+        "active": true,
+        "date_updated": 1797272830,
+        "date_posted": 1796101200,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32234",
+        "locations": [
+            "Egg Harbor Township, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASRC Federal",
+        "id": "e63c2b25-2105-4c7d-aba5-f39fff2626ec",
+        "title": "Associate Research Analyst - Supporting U.S. Space Force",
+        "active": true,
+        "date_updated": 1797272830,
+        "date_posted": 1795410000,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32015",
+        "locations": [
+            "Colorado Springs, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "New Jersey Resources",
+        "id": "8cdfea89-7a8a-4a4f-95f8-a9ba661d1212",
+        "title": "Associate Business Application Developer",
+        "active": true,
+        "date_updated": 1797272642,
+        "date_posted": 1796878800,
+        "url": "https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8703",
+        "locations": [
+            "Wall Township, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/New-Jersey-Resources",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NetJets",
+        "id": "5d6370f7-6e0a-4440-b30b-01e126691703",
+        "title": "Software Engineer - Associate - Njus",
+        "active": true,
+        "date_updated": 1797272642,
+        "date_posted": 1797272520,
+        "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1438403200/?ats=successfactors",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/NetJets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Eclipse Automation",
+        "id": "06420b0e-2336-492a-9864-852b6000a9bd",
+        "title": "Junior Omniverse Developer",
+        "active": true,
+        "date_updated": 1797272642,
+        "date_posted": 1796360400,
+        "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4345",
+        "locations": [
+            "Cambridge, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Eclipse-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NetJets",
+        "id": "127c2c68-37d3-4f23-9b36-558d6f11ae5b",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797272642,
+        "date_posted": 1797272509,
+        "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1452541200/?ats=successfactors",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/NetJets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
