@@ -168868,7 +168868,7 @@
         "company_name": "Litera",
         "id": "ab71d070-1a5b-40d5-a65e-a1b8fbf30f38",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1786055222,
         "date_posted": 1785974400,
         "url": "https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347",
@@ -302365,7 +302365,7 @@
         "company_name": "Microsoft",
         "id": "add2af69-d211-451e-87a2-8feb56317943",
         "title": "Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1793054576,
         "date_posted": 1793054508,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557025694",
@@ -332663,7 +332663,7 @@
         "company_name": "Encompass Supply Chain Solutions",
         "id": "b8bf7448-3cd3-4a6c-b49a-fd97fee6ab4f",
         "title": "Web Analytics Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1794959101,
         "date_posted": 1794959023,
         "url": "https://jobs.jobvite.com/encompass-supply-chain-solutions-inc/job/o7TjAfwD?nl=1&nl=1&fr=false",
@@ -341549,7 +341549,7 @@
         "company_name": "GSK",
         "id": "b1d2c06a-2fa2-4019-9a10-0f5175045ea4",
         "title": "AI/ML Engineer - AI for Portfolio Strategy",
-        "active": true,
+        "active": false,
         "date_updated": 1795827066,
         "date_posted": 1795046400,
         "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/London-The-Stanley-Building/AI-ML-Engineer---AI-for-Portfolio-Strategy_451935",
@@ -360983,5 +360983,147 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Celestica",
+        "id": "e951f35f-b0c7-4246-8558-4195a603fe16",
+        "title": "Engineer Graduate Development Program - Program/Project Mgmt",
+        "active": true,
+        "date_updated": 1797303476,
+        "date_posted": 1797303241,
+        "url": "https://careers.celestica.com/job/San-Jose-Engineer,-ProgramProject-Mgmt-Graduate-Development-Program-CA-95101/1457353633/?ats=successfactors",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Celestica",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "MBA",
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Celestica",
+        "id": "95ed956b-cce6-4ac7-92e6-4710d56abf6d",
+        "title": "Software Engineer Graduate Development Program - Software",
+        "active": true,
+        "date_updated": 1797303479,
+        "date_posted": 1797303245,
+        "url": "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Celestica",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Celestica",
+        "id": "9b068c53-a919-4d8c-ac6d-90b7524c15e6",
+        "title": "Engineer New Grad - Electrical Design",
+        "active": true,
+        "date_updated": 1797303473,
+        "date_posted": 1797303242,
+        "url": "https://careers.celestica.com/job/Maple-Grove-Engineer,-Electrical-Design-Graduate-Development-Program-MN/1455332833/?ats=successfactors",
+        "locations": [
+            "Maple Grove, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Celestica",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Celestica",
+        "id": "32229498-5ca3-4f4d-850e-f87aa6115184",
+        "title": "Engineer Graduate Development Program - Electrical Design",
+        "active": true,
+        "date_updated": 1797303472,
+        "date_posted": 1797303241,
+        "url": "https://careers.celestica.com/job/Richardson-Engineer,-Electrical-Design-Graduate-Development-Program-TX-75080/1457029333/?ats=successfactors",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Celestica",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Super Micro Computer",
+        "id": "4b60950a-bfc6-486f-aeb2-81d33f8bc2a6",
+        "title": "Software Engineer - Switch Design",
+        "active": true,
+        "date_updated": 1797303247,
+        "date_posted": 1797303156,
+        "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Super-Micro-Computer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Super Micro Computer",
+        "id": "99862a1c-0ee4-48da-b1f2-cedb287f4aa1",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797303247,
+        "date_posted": 1797303155,
+        "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Super-Micro-Computer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "HSBC",
+        "id": "0f6cb1b8-1c9d-407f-b585-0ba707a02e30",
+        "title": "Data Graduate",
+        "active": true,
+        "date_updated": 1797303344,
+        "date_posted": 1797303147,
+        "url": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Data-Graduate-S1-4NB/1379804357/?ats=successfactors",
+        "locations": [
+            "Sheffield, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/HSBC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
