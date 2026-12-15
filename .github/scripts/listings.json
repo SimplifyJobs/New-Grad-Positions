@@ -196990,7 +196990,7 @@
         "company_name": "Fannie Mae",
         "id": "5c1339cf-b909-45f0-8b4d-d3383a87dde2",
         "title": "Analytics & Modeling Associate - Analytics and Modeling Program",
-        "active": false,
+        "active": true,
         "date_updated": 1787235624,
         "date_posted": 1787184000,
         "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Analytics---Modeling-Program-Associate_JR2816-1",
@@ -270144,7 +270144,7 @@
         "company_name": "RTX",
         "id": "f4abd014-83a4-4f62-b404-1fe28a2f422a",
         "title": "Receiver \u2013 Exciter - & Processing Architecture Software Engineer I",
-        "active": true,
+        "active": false,
         "date_updated": 1791118130,
         "date_posted": 1789516800,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Receiver--Exciter----Processing-Architecture-Software-Engineer-I---Onsite_01873475",
@@ -281960,7 +281960,7 @@
         "company_name": "TriNet",
         "id": "b2923a29-715c-4b61-b190-c00f11a10529",
         "title": "Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1791842782,
         "date_posted": 1791842782,
         "url": "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004087",
@@ -332730,7 +332730,7 @@
         "company_name": "Wyetech",
         "id": "de4afa09-2c49-4e70-8b0b-5ae5e2b83e2c",
         "title": "Software Engineer 0",
-        "active": true,
+        "active": false,
         "date_updated": 1794958249,
         "date_posted": 1794958153,
         "url": "https://wyetech.applytojob.com/apply/9N1fCIgQkv/SWE-0-Software-Engineer",
@@ -343071,7 +343071,7 @@
         "company_name": "GlobalFoundries",
         "id": "ea60737f-7820-48d9-ad85-73bfa192de43",
         "title": "Design-for-Test Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1795830508,
         "date_posted": 1795830441,
         "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Sr-Engineer-Design_JR-2604155",
@@ -355418,7 +355418,7 @@
         "company_name": "Northrop Grumman",
         "id": "e769df77-f78f-44e9-9366-58fc08c75905",
         "title": "Associate Data Insight Analyst / Data Insight Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796858648,
         "date_posted": 1796774400,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Remote/Associate-Data-Insight-Analyst---Data-Insight-Analyst_R10263452",
@@ -359184,7 +359184,7 @@
         "company_name": "Huntington Bancshares",
         "id": "f7907403-bb99-4e00-99c0-927574bce0ed",
         "title": "Technology Delivery Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797261307,
         "date_posted": 1797206400,
         "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077444",
@@ -361712,5 +361712,202 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Microchip Technology",
+        "id": "14e1e04c-3bc0-4bcf-95ee-b2e7f28e1224",
+        "title": "Technician 1 - Package and PCB Assembly Lab",
+        "active": true,
+        "date_updated": 1797362860,
+        "date_posted": 1797292800,
+        "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Technician-I---Package-and-PCB-Assembly-Lab_R4453-26-1",
+        "locations": [
+            "Chandler, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Microchip-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Microchip Technology",
+        "id": "1313b6b1-cff8-40ff-9e5d-977150e025a5",
+        "title": "Engineer 1 - Layout - Layout",
+        "active": true,
+        "date_updated": 1797362870,
+        "date_posted": 1797292800,
+        "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/PA---Allentown---Winchester-Rd/Engineer-I---Layout_R5346-26",
+        "locations": [
+            "Allentown, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microchip-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trinity Health",
+        "id": "2b5c1271-bd03-4fc6-9e07-e9825e1f68ea",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1797362647,
+        "date_posted": 1797292800,
+        "url": "https://trinityhealth.wd1.myworkdayjobs.com/jobs/job/Loyola-Medicine---Loyola-University-Medical-Center/Data-Analyst_00712978",
+        "locations": [
+            "Maywood, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Trinity-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Henry Ford Health",
+        "id": "4917deb2-5d05-45b6-98fb-7497768a91e3",
+        "title": "Business Intelligence Analyst",
+        "active": true,
+        "date_updated": 1797362462,
+        "date_posted": 1797359988,
+        "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017461086",
+        "locations": [
+            "Detroit, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Henry-Ford-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Draper",
+        "id": "3c7def90-fa4d-4ff9-9d4a-5a9f51f35170",
+        "title": "Hardware Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1797362283,
+        "date_posted": 1797292800,
+        "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Draper",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "46a52d91-0690-430c-a968-b8359db7702e",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1797362283,
+        "date_posted": 1797292800,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077480",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "0de03718-5016-42f0-a42f-05fe5ecbec15",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1797362283,
+        "date_posted": 1797292800,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077478",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "cbae9988-35d4-4487-ac60-c118191a3020",
+        "title": "Associate Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1797361965,
+        "date_posted": 1797361789,
+        "url": "https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "AMD",
+        "id": "3dead2f1-5553-40e2-b424-d8362c4e1f36",
+        "title": "SoC Emulation & Prototyping Engineer",
+        "active": true,
+        "date_updated": 1797361750,
+        "date_posted": 1797353340,
+        "url": "https://careers.amd.com/jobs/107445?icims=1&lang=en-us",
+        "locations": [
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/AMD",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Caterpillar",
+        "id": "1de6871b-dbe7-4d36-8156-1d3a7fe37010",
+        "title": "IT Generalist Apprentice",
+        "active": true,
+        "date_updated": 1797361750,
+        "date_posted": 1797292800,
+        "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Caterpillar-Inc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
