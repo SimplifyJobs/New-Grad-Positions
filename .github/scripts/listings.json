@@ -356518,7 +356518,7 @@
         "company_name": "CTDI",
         "id": "64189c05-842a-4b13-b390-929f672d0ad2",
         "title": "Assistant Tech",
-        "active": true,
+        "active": false,
         "date_updated": 1796945065,
         "date_posted": 1796944883,
         "url": "https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=05ad4723-b59e-4911-aa4e-5ee21df8ef70",
@@ -361388,6 +361388,209 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Walden Robotics",
+        "id": "20d7fcf9-c84a-4f61-a2e0-6c847a06cd33",
+        "title": "Member of Technical Staff - Engineer - RL and Control",
+        "active": true,
+        "date_updated": 1797348456,
+        "date_posted": 1797348274,
+        "url": "https://ats.rippling.com/walden-robotics/jobs/79d3b808-9763-4028-880e-30b5487af9d3",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Walden-Robotics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CoW DAO",
+        "id": "f5ed0634-c631-4daa-aec2-8c222d83926e",
+        "title": "Software/Data Engineer",
+        "active": true,
+        "date_updated": 1797347557,
+        "date_posted": 1797292800,
+        "url": "https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8/application?embed=true",
+        "locations": [
+            "Remote in Portugal",
+            "Remote in Germany",
+            "Remote in UK",
+            "Remote in Italy"
+        ],
+        "company_url": "https://simplify.jobs/c/CoW-DAO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "RFA Engineering",
+        "id": "301007f6-9545-41fb-9f62-ad2aacdf9d5a",
+        "title": "Systems Engineer",
+        "active": true,
+        "date_updated": 1797347346,
+        "date_posted": 1797347195,
+        "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=91136134-b3e5-41a8-8514-d25755be0dcc",
+        "locations": [
+            "Dubuque, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RFA-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RFA Engineering",
+        "id": "bb8b24aa-6131-41fb-b104-b715275d779f",
+        "title": "Application Software Engineer 1",
+        "active": true,
+        "date_updated": 1797347449,
+        "date_posted": 1797347195,
+        "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=2b5688b9-4ce8-4da8-9909-5a8c783c9d03",
+        "locations": [
+            "Eden Prairie, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/RFA-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RFA Engineering",
+        "id": "fdb1184b-6d33-4b9d-8b3c-ed1b62ef6122",
+        "title": "Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1797347346,
+        "date_posted": 1797347194,
+        "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=82cfbe4e-b3cf-46d9-bb79-a18a9d08c42b",
+        "locations": [
+            "Dubuque, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RFA-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RFA Engineering",
+        "id": "c524b4e6-384f-42e0-9c07-7ee34cc36702",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1797347346,
+        "date_posted": 1797347197,
+        "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=209c7b7f-cd94-47ce-854c-e9be9df91db1",
+        "locations": [
+            "Dubuque, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RFA-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RFA Engineering",
+        "id": "cebacf2d-c315-44ec-bc51-8dc5ba91dbbe",
+        "title": "Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1797347346,
+        "date_posted": 1797347199,
+        "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=40830bfe-9cb5-4e46-ab8f-c59fac436833",
+        "locations": [
+            "Chillicothe, IL",
+            "East Peoria, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/RFA-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RFA Engineering",
+        "id": "9490121e-09e2-4acb-998a-41243fe8fcbc",
+        "title": "Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1797347346,
+        "date_posted": 1797347196,
+        "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=d6581ddf-acb5-4bad-bd4d-5655cc7e2b25",
+        "locations": [
+            "Dubuque, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RFA-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Peraton",
+        "id": "63769e52-b828-43fb-8622-a8a2774138df",
+        "title": "Physical Scientist/Software Developer",
+        "active": true,
+        "date_updated": 1797347346,
+        "date_posted": 1797343740,
+        "url": "https://peraton.jibeapply.com/jobs/184572?icims=1&lang=en-us",
+        "locations": [
+            "John C. Stennis Space Center, MS"
+        ],
+        "company_url": "https://simplify.jobs/c/Peraton",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Mirion Technologies",
+        "id": "5dbb5c6a-664d-4b84-8613-128bfeb00e68",
+        "title": "Hardware Staging Technician - Technician 3",
+        "active": true,
+        "date_updated": 1797347294,
+        "date_posted": 1797310800,
+        "url": "https://jobs.dayforcehcm.com/en-US/mirion/CANDIDATEPORTAL/jobs/2492",
+        "locations": [
+            "Carrollton, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Mirion-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
         ]
     }
 ]
