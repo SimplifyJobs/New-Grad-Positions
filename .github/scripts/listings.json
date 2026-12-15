@@ -289465,7 +289465,7 @@
         "company_name": "Leonardo",
         "id": "3c77f02f-7923-4b6b-8141-fd3a96423118",
         "title": "Graduate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792286821,
         "date_posted": 1792281600,
         "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Graduate-Software-Engineer_R0033861",
@@ -327758,7 +327758,7 @@
         "company_name": "Genentech",
         "id": "a8dc959c-a131-4ab3-8ebf-3a97642af63b",
         "title": "Machine Learning Scientist - Multiple Teams",
-        "active": true,
+        "active": false,
         "date_updated": 1794497401,
         "date_posted": 1794441600,
         "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery--AIDD-_202611-128905",
@@ -334861,7 +334861,7 @@
         "company_name": "Wiser",
         "id": "34c5b296-6333-4ba6-bc9b-8a973608af2e",
         "title": "Product Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1795159262,
         "date_posted": 1794938962,
         "url": "https://wiser.teamtailor.com/jobs/8757835-product-associate?ats=teamtailor",
@@ -361491,6 +361491,26 @@
             "Edinburgh, UK"
         ],
         "company_url": "https://simplify.jobs/c/Cirrus-Logic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Vermeer",
+        "id": "0fc8f5f3-65a5-4714-a171-a04daa447771",
+        "title": "IT Software Engineer",
+        "active": true,
+        "date_updated": 1797341419,
+        "date_posted": 1797292800,
+        "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Vermeer",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
