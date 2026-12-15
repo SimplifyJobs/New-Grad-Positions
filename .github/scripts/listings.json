@@ -188643,7 +188643,7 @@
         "company_name": "Optiver",
         "id": "be3e6820-439b-4242-84a6-7638cd7ad5a9",
         "title": "Quantitative Researcher Graduate - 2027 Start",
-        "active": true,
+        "active": false,
         "date_updated": 1786979619,
         "date_posted": 1786979361,
         "url": "https://www.optiver.com/join-us/jobs/8585609002/?gh_jid=8585609002",
@@ -264736,7 +264736,7 @@
         "company_name": "RTX",
         "id": "6162982e-4ddb-4316-b2dc-5ab2cb383340",
         "title": "Software Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1790807737,
         "date_posted": 1790726400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214",
@@ -305845,7 +305845,7 @@
         "company_name": "Grayce",
         "id": "fabf8881-9392-4594-8303-a4d34402502f",
         "title": "Mobile Software Developer - Android / iOS",
-        "active": true,
+        "active": false,
         "date_updated": 1793180881,
         "date_posted": 1792189783,
         "url": "https://apply.workable.com/grayce/j/9D6835622E/apply",
@@ -357881,7 +357881,7 @@
         "company_name": "St. Jude Children's Research Hospital",
         "id": "adbb35fc-d4ab-48fb-b665-a286175fee8f",
         "title": "AI Scientific Computing Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797031483,
         "date_posted": 1796947200,
         "url": "https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1",
@@ -361591,6 +361591,66 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Actfore",
+        "id": "0e681e89-b9ed-4e19-9f6f-acbece0337cc",
+        "title": "Junior Data Scientist",
+        "active": true,
+        "date_updated": 1797349727,
+        "date_posted": 1797349624,
+        "url": "https://actfore.bamboohr.com/careers/58/",
+        "locations": [
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Actfore",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "34bfc953-0c92-4a6a-ba48-db4d30c71358",
+        "title": "Electrical Design Engineer - Traffic Surveillance",
+        "active": true,
+        "date_updated": 1797349330,
+        "date_posted": 1797292800,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-313--1344-S-Babcock-St--BLDG-313/Electrical-Design-Engineer---Traffic-Surveillance--ONSITE-_01894686",
+        "locations": [
+            "Melbourne, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Samsung",
+        "id": "6eb20458-77c1-4fb2-86fe-0abefd4e586c",
+        "title": "Research Scientist",
+        "active": true,
+        "date_updated": 1797348961,
+        "date_posted": 1797292800,
+        "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/5060-Station-Road-Cambridge-United-Kingdom/Research-Scientist_R122971",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Samsung",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
