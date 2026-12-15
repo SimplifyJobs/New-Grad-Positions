@@ -3,133 +3,6 @@
         "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
-        "id": "fa1599cc-d133-48a4-b7e6-220764336f26",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776607741,
-        "date_posted": 1776607592,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057198",
-        "locations": [
-            "Slough, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "b7a87d0b-8ed4-42fb-b0f4-fc5cb2ce54eb",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776607741,
-        "date_posted": 1776607594,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057746",
-        "locations": [
-            "Warrington, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "ae4ea2a1-fad4-4e94-8546-8821c64956f1",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776607741,
-        "date_posted": 1776607594,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057761",
-        "locations": [
-            "Bristol, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "a5fd4a0c-45a2-4c42-8f44-aab51b94b2f4",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776607741,
-        "date_posted": 1776607594,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057759",
-        "locations": [
-            "Bristol, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "35f22058-c7b4-4a6c-8dce-a753f720431f",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776607741,
-        "date_posted": 1776607594,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057763",
-        "locations": [
-            "Feltham, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "24a9efeb-eb38-4e15-9c22-9d5df84782f8",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776607741,
-        "date_posted": 1776607592,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057760",
-        "locations": [
-            "Durham, UK",
-            "Thirsk, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "179760ab-331a-4b2c-a7ae-9c8ed0c912ed",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776607741,
-        "date_posted": 1776607593,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057714",
-        "locations": [
-            "Midlothian, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
         "id": "4e6cdfef-c851-4c77-ae16-f26e94d92acb",
         "title": "Trading Assistant - Shift",
         "active": false,
@@ -325404,7 +325277,7 @@
         "company_name": "Sirion",
         "id": "828e0967-a10d-43b8-a626-6768e2d26833",
         "title": "Junior AI Agent Builder",
-        "active": true,
+        "active": false,
         "date_updated": 1794394866,
         "date_posted": 1794388487,
         "url": "https://job-boards.anz.greenhouse.io/sirionlabspteltd/jobs/4009600201",
@@ -360233,7 +360106,7 @@
         "company_name": "Pekin Insurance",
         "id": "7d09d6b7-8e44-4532-a634-d53d9d9c7d0d",
         "title": "Data Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797292672,
         "date_posted": 1797292495,
         "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a",
