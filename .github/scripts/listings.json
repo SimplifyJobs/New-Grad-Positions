@@ -249693,7 +249693,7 @@
         "company_name": "Valitana",
         "id": "e3fef2a4-b7e1-4354-9ccd-b21b2d2e9a29",
         "title": "Client Onboarding Software Engineer - Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1789511761,
         "date_posted": 1789510748,
         "url": "https://valitanallc.applytojob.com/apply/2gc9lR7vgG/Client-Onboarding-Software-Engineer-Analyst",
@@ -361413,6 +361413,84 @@
             "Hanover, MD"
         ],
         "company_url": "https://simplify.jobs/c/Accenture-FS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Radical Health",
+        "id": "b668116e-acb7-48b8-b11d-76ed8165d869",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797333842,
+        "date_posted": 1797292800,
+        "url": "https://jobs.ashbyhq.com/radical-health/b45a4041-309a-4086-ad51-ecba054f2d9c/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Radical-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Triple Point",
+        "id": "fbe4f3a1-0cc1-4b39-bf5c-45188c5ea692",
+        "title": "Junior Developer",
+        "active": true,
+        "date_updated": 1797333842,
+        "date_posted": 1797322940,
+        "url": "https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073624101",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Triple-Point",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Accredited Insurance",
+        "id": "1847fded-24bf-4202-9a3d-0379a1235bcd",
+        "title": "Associate Data Engineer",
+        "active": true,
+        "date_updated": 1797333842,
+        "date_posted": 1797328300,
+        "url": "https://accredited.pinpointhq.com/en/postings/9ea49363-6e75-4929-80fa-ae4d42a4d857?ats=pinpointhq",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Accredited-Insurance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cirrus Logic",
+        "id": "7def1e72-5bcc-472a-8e4d-c98452b40a8a",
+        "title": "Graduate Product Test Engineer",
+        "active": true,
+        "date_updated": 1797333122,
+        "date_posted": 1797333077,
+        "url": "https://jobs.eu.lever.co/cirrus/bc7ca5bc-a26b-4a49-91e8-101a954f3467/apply",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Cirrus-Logic",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
