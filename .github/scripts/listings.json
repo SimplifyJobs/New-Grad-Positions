@@ -306279,7 +306279,7 @@
         "company_name": "Tyson Foods",
         "id": "4d284738-4d7d-4b47-b60d-aaeda221fb75",
         "title": "Data Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1793196623,
         "date_posted": 1793145600,
         "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-Emma---Springdale-Arkansas/Data-Engineer-I---Onsite-_R0492784-2",
@@ -360794,6 +360794,148 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Capgemini",
+        "id": "9e8cb023-db8b-4685-9ad8-992b79b5d934",
+        "title": "Junior AI-Native Software Engineer",
+        "active": true,
+        "date_updated": 1797293344,
+        "date_posted": 1797293227,
+        "url": "https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors",
+        "locations": [
+            "NYC",
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Capgemini",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "LabCorp",
+        "id": "27202b2e-47da-4b8e-9eab-d9587b1728aa",
+        "title": "Associate Data Scientist",
+        "active": true,
+        "date_updated": 1797293362,
+        "date_posted": 1797206400,
+        "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/LabCorp",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Carnegie Mellon University",
+        "id": "eb1f8219-70df-47d9-9181-f1b942f4f752",
+        "title": "Innovation Engineer - Multiple Teams",
+        "active": true,
+        "date_updated": 1797293161,
+        "date_posted": 1797206400,
+        "url": "https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Innovation-Engineer---Institute-for-Computer-Aided-Reasoning-in-Mathematics--ICARM----Office-of-the-Vice-President-for-Research_2025453",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Carnegie-Mellon-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Apple",
+        "id": "7a92a7a5-8028-43fc-86a9-4a3f2590ee2a",
+        "title": "Embedded Systems Engineer",
+        "active": true,
+        "date_updated": 1797292985,
+        "date_posted": 1797292964,
+        "url": "https://jobs.apple.com/en-us/details/200698884",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Applied Materials",
+        "id": "d71f6b30-c14c-4953-bdff-71e5f2ccc315",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1797292985,
+        "date_posted": 1797292925,
+        "url": "https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Engineering-Technician_R2633441",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Applied-Materials",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Jerry",
+        "id": "993b11bf-66e6-4fcb-a573-c7eb04553a04",
+        "title": "Product Manager-in-Training",
+        "active": true,
+        "date_updated": 1797292802,
+        "date_posted": 1797206400,
+        "url": "https://jobs.ashbyhq.com/jerry.ai/13fc1324-2a61-4f8b-9a23-a5a766075618/application?embed=true",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Jerry",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "8778880f-2003-4d27-8816-814b8484b704",
+        "title": "ASIC Engineer - ASIC Engineering",
+        "active": true,
+        "date_updated": 1797292839,
+        "date_posted": 1797292747,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722649605",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
