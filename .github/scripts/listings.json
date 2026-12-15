@@ -360937,5 +360937,43 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CIeNET International",
+        "id": "b6f0c0b8-7ef0-4a29-8e5f-c4880019d69f",
+        "title": "Automotive Lab Engineering Specialist",
+        "active": true,
+        "date_updated": 1797294966,
+        "date_posted": 1797294805,
+        "url": "https://apply.workable.com/cienet/j/3574B34D3D/apply",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/CIeNET-International",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "College of the Holy Cross",
+        "id": "d063c711-5cf8-4ef6-a7a5-56b5618b0d0f",
+        "title": "Statistician - Seasonal Athletics",
+        "active": true,
+        "date_updated": 1797294611,
+        "date_posted": 1785801600,
+        "url": "https://holycross.wd12.myworkdayjobs.com/careers/job/Worcester-MA/Statistician--Seasonal-Athletics-_JREQ-000616",
+        "locations": [
+            "Worcester, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/College-Of-The-Holy-Cross",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
