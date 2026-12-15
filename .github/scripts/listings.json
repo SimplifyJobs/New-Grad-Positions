@@ -361143,5 +361143,192 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Snap",
+        "id": "e22c09d1-2228-4050-87a6-36b036fdabcd",
+        "title": "Software Engineer 3 - Augmented Reality",
+        "active": true,
+        "date_updated": 1797312928,
+        "date_posted": 1796947200,
+        "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766",
+        "locations": [
+            "SF",
+            "LA",
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Snap",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "ca8f99ea-1a3d-4d69-a1de-5e83f73741b9",
+        "title": "Platform System/Hardware Engineer - Customer Solutions Engineering",
+        "active": true,
+        "date_updated": 1797312781,
+        "date_posted": 1790035200,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Platform-System-Hardware-Engineer---Customer-Solutions-Engineering_1213922-1",
+        "locations": [
+            "Spring, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "bb9ff999-23a1-491e-90a2-88c5536fecd0",
+        "title": "Research Engineer",
+        "active": true,
+        "date_updated": 1797312927,
+        "date_posted": 1779148800,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Research-Engineer_1206781-1",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "64229d89-7681-4284-9299-184a64384ab1",
+        "title": "Storage Systems/Software Engineer",
+        "active": true,
+        "date_updated": 1797312781,
+        "date_posted": 1791417600,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1215626-1",
+        "locations": [
+            "Andover, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "36d4694b-a9b8-4f15-834d-92f1fa1b642f",
+        "title": "ASIC Design Engineer 2",
+        "active": true,
+        "date_updated": 1797312781,
+        "date_posted": 1787702400,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/ASIC-Design-Engineer-2_1211208-1",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Snap",
+        "id": "60618a98-7eda-4814-af5c-8f87ac52c19a",
+        "title": "Embedded Software Engineer - Camera - Level 3",
+        "active": true,
+        "date_updated": 1797312781,
+        "date_posted": 1796342400,
+        "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Snap",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "ad3343b8-c98c-4523-8ed8-70f2d7589491",
+        "title": "Linux Software Engineer",
+        "active": true,
+        "date_updated": 1797312847,
+        "date_posted": 1794960000,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-1",
+        "locations": [
+            "Roseville, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "2bbdf39b-30fc-4c0e-bc6f-917fa1035a51",
+        "title": "Software Engineer - Block Storage UK",
+        "active": true,
+        "date_updated": 1797312601,
+        "date_posted": 1795737600,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1218994",
+        "locations": [
+            "Bristol, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "75965faf-21b6-4861-8e75-df5246075c1c",
+        "title": "Cloud Software Developer",
+        "active": true,
+        "date_updated": 1797312601,
+        "date_posted": 1796515200,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
