@@ -3,24 +3,6 @@
         "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
-        "id": "fc9bca78-1dd7-4281-83f9-14e2d65f52c9",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776578941,
-        "date_posted": 1776578783,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057550",
-        "locations": [
-            "Sheffield, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
         "id": "fa1599cc-d133-48a4-b7e6-220764336f26",
         "title": "Trading Assistant",
         "active": false,
@@ -338717,7 +338699,7 @@
         "company_name": "LHB",
         "id": "83756d53-a795-4c09-a48e-acb453337919",
         "title": "GIS Specialist Entry Level",
-        "active": true,
+        "active": false,
         "date_updated": 1795478060,
         "date_posted": 1795392000,
         "url": "https://careers-lhbcorp.icims.com/jobs/2012/job?mobile=true&needsRedirect=false",
