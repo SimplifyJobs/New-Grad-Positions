@@ -317135,7 +317135,7 @@
         "company_name": "Sony",
         "id": "5064e3b2-e63b-4802-9a09-a4ac41a2db8f",
         "title": "Associate Data Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1793847244,
         "date_posted": 1793750400,
         "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/San-Diego/Associate-Data-Analyst_JR-119868",
@@ -354906,7 +354906,7 @@
         "company_name": "Northrop Grumman",
         "id": "a2334b32-8060-43bc-b08d-f10e102b6e3f",
         "title": "Associate Electronics Engineer / Electronics Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1796782383,
         "date_posted": 1796688000,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Electronics-Engineer-Electronics-Engineer_R10263444",
@@ -360316,5 +360316,484 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "ZOLL Medical",
+        "id": "25f905e5-8540-4115-93fe-16ff8ab49429",
+        "title": "System Level Debug Technician 1",
+        "active": true,
+        "date_updated": 1797292705,
+        "date_posted": 1797206400,
+        "url": "https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/System-Level-Debug-Technician-I_R21101",
+        "locations": [
+            "Chelmsford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Zoll",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Pekin Insurance",
+        "id": "7d09d6b7-8e44-4532-a634-d53d9d9c7d0d",
+        "title": "Data Engineer 1",
+        "active": true,
+        "date_updated": 1797292672,
+        "date_posted": 1797292495,
+        "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a",
+        "locations": [
+            "Pekin, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Pekin-Insurance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "a7836a80-633e-4e98-876f-f11129914403",
+        "title": "Engineer \u2013 Modem Technologies - Modem Technologies Software",
+        "active": true,
+        "date_updated": 1797292674,
+        "date_posted": 1797292500,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722650952",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "13a255f8-c6e2-45e0-9d6b-51d989ec12a7",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1797292622,
+        "date_posted": 1797206400,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077435",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "89a1224f-d5ce-4492-8dcf-3a54e1f29232",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1797292622,
+        "date_posted": 1797206400,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077447",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ryan",
+        "id": "e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596",
+        "title": "Full Stack AI Engineer",
+        "active": true,
+        "date_updated": 1797292459,
+        "date_posted": 1797292442,
+        "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1",
+        "locations": [
+            "Washington",
+            "Houston, TX",
+            "Plano, TX",
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Ryan",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Northrop Grumman",
+        "id": "ca5baefd-cc9b-4f56-b954-3f1f9b43338e",
+        "title": "Associate Software Systems Engineer - Engineering Knowledge Systems",
+        "active": true,
+        "date_updated": 1797292298,
+        "date_posted": 1797206400,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117",
+        "locations": [
+            "Linthicum Heights, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Zuru",
+        "id": "233af8e7-0fd8-40a0-bc78-b023a9a25a84",
+        "title": "Business Analyst",
+        "active": true,
+        "date_updated": 1797292261,
+        "date_posted": 1797206400,
+        "url": "https://jobs.ashbyhq.com/zuru/53b5e6e3-ce4c-4ace-9d91-b85cda7e415d/application?embed=true",
+        "locations": [
+            "Bentonville, AR",
+            "Rogers, AR"
+        ],
+        "company_url": "https://simplify.jobs/c/Zuru",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ernst & Young",
+        "id": "d1ba9890-0c3d-4034-b8d3-f47aed4979a8",
+        "title": "Financial Services Organization Senior Engineer - Service Delivery Center - Agentic AI Engineering",
+        "active": true,
+        "date_updated": 1797292120,
+        "date_posted": 1797291992,
+        "url": "https://careers.ey.com/ey/job/Dallas-FSO-SDC-Senior-Engineer-Agentic-AI-Engineering-TX-75270/1466100633/",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Ernst-And-Young",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Analog Devices",
+        "id": "b4195f5f-67cc-4b8a-bca5-de2a1b6981b3",
+        "title": "Analog Design Engineer",
+        "active": true,
+        "date_updated": 1797292113,
+        "date_posted": 1797206400,
+        "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-VT-Colchester/Analog-Design-Engineering_R266807",
+        "locations": [
+            "Colchester, VT"
+        ],
+        "company_url": "https://simplify.jobs/c/Analog-Devices",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TXSE",
+        "id": "2137eb52-3096-4ec1-b9c7-f912d1888059",
+        "title": "Core Exchange Developer",
+        "active": true,
+        "date_updated": 1797291903,
+        "date_posted": 1797291882,
+        "url": "https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/TXSE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Google",
+        "id": "e69c889d-a0a2-48cf-a8c1-bd7aba306288",
+        "title": "Research Engineer - Polaris",
+        "active": true,
+        "date_updated": 1797291730,
+        "date_posted": 1797291723,
+        "url": "https://www.google.com/about/careers/applications/jobs/results/93417524359504582",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Google",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "January",
+        "id": "60617999-8547-4652-b6a8-04a4c95e2e9c",
+        "title": "Applied Scientist - Machine Learning",
+        "active": true,
+        "date_updated": 1797291771,
+        "date_posted": 1797206400,
+        "url": "https://jobs.ashbyhq.com/january/26901465-0cd7-4d2d-a201-318b46037c90/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/January",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Wolverine Trading",
+        "id": "b42047f7-23eb-4bdc-bab9-356e7d25acbb",
+        "title": "Entry Level C++ Software Engineer",
+        "active": true,
+        "date_updated": 1797291762,
+        "date_posted": 1797275257,
+        "url": "https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Wolverine-Trading",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Coats",
+        "id": "00b39a87-5df5-487a-9cbd-e3260c8ae36a",
+        "title": "Embedded Software Engineer 1",
+        "active": true,
+        "date_updated": 1797291758,
+        "date_posted": 1797291584,
+        "url": "https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I",
+        "locations": [
+            "La Vergne, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Coats",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SOCOTEC UK & Ireland",
+        "id": "3324c38d-2c19-4543-8c89-6ef21da639f6",
+        "title": "GIS Engineer",
+        "active": true,
+        "date_updated": 1797291587,
+        "date_posted": 1797266181,
+        "url": "https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000166995245",
+        "locations": [
+            "Derby, UK",
+            "Hessle, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/SOCOTEC-UK-And-Ireland",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Kafene",
+        "id": "536f609d-0148-42fb-83f9-d7fbfc4ce289",
+        "title": "Revenue Operations Automation Engineer",
+        "active": true,
+        "date_updated": 1797291545,
+        "date_posted": 1797206400,
+        "url": "https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application?embed=true",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Kafene",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CAE",
+        "id": "fca761cf-78ac-4e2d-8e05-865b5ed362df",
+        "title": "Integration Specialist",
+        "active": true,
+        "date_updated": 1797291361,
+        "date_posted": 1797206400,
+        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Integration-Specialist_124906",
+        "locations": [
+            "Arlington, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CAE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CAE",
+        "id": "9d62ed66-19c9-44f7-bf97-0545fc4a46b3",
+        "title": "Integration Specialist",
+        "active": true,
+        "date_updated": 1797291361,
+        "date_posted": 1797206400,
+        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Integration-Specialist_124905",
+        "locations": [
+            "Arlington, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CAE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CAE",
+        "id": "d47ede8f-37c5-4006-b5ca-7d2bda93c746",
+        "title": "Integration Specialist",
+        "active": true,
+        "date_updated": 1797291361,
+        "date_posted": 1797206400,
+        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Integration-Specialist_124904",
+        "locations": [
+            "Arlington, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CAE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "FirstCash",
+        "id": "480f61d0-9e25-459c-9109-5a015507a523",
+        "title": "IT Hardware Repair Technician",
+        "active": true,
+        "date_updated": 1797291361,
+        "date_posted": 1794956788,
+        "url": "https://jobs.jobvite.com/firstcash-holdings-inc/job/otzXAfwj?nl=1&nl=1&fr=false",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/FirstCash",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Micron Technology",
+        "id": "e974c8fa-edac-4d4d-b353-93517a4a1933",
+        "title": "Mixed Signal Design Engineer New Grad - HBM",
+        "active": true,
+        "date_updated": 1797291251,
+        "date_posted": 1797206400,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Mixed-Signal-Design-Engineer--HBM_JR120683",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Micron-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "York Space Systems",
+        "id": "e8f51b5a-7274-41fe-87bc-6d9caa230160",
+        "title": "SkillBridge - Flight Software",
+        "active": true,
+        "date_updated": 1797291239,
+        "date_posted": 1789624800,
+        "url": "https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/3960",
+        "locations": [
+            "Greenwood Village, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/York-Space-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Abbott",
+        "id": "2a81fd55-25a9-44f5-80dc-8b5325afb6a4",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1797291014,
+        "date_posted": 1797206400,
+        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/Associate-Product-Manager_31168365-2",
+        "locations": [
+            "Madison, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Abbott",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
