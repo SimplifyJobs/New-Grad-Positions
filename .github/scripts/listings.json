@@ -3,78 +3,6 @@
         "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
-        "id": "6ad13c4d-8adc-40ee-b7b1-bc9fd0dcb665",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776560941,
-        "date_posted": 1776560810,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057728",
-        "locations": [
-            "Aldershot, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "e9d49f69-2119-44c4-bd35-ac2db18db24f",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776560941,
-        "date_posted": 1776560809,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057642",
-        "locations": [
-            "Brent Cross, London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "52eff6d8-c7d2-4a0c-918e-fbc9143d592e",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776560941,
-        "date_posted": 1776560809,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057730",
-        "locations": [
-            "Aldershot, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "43613fc3-8d6c-47f8-8993-bf1ab5b9a784",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776560941,
-        "date_posted": 1776560809,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057731",
-        "locations": [
-            "Aldershot, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
         "id": "fc9bca78-1dd7-4281-83f9-14e2d65f52c9",
         "title": "Trading Assistant",
         "active": false,
@@ -289862,7 +289790,7 @@
         "company_name": "Expedia Group",
         "id": "22d264c1-a7cc-4340-a28d-c5cdad8ca6bd",
         "title": "Data Scientist 1 - Competitive Intelligence",
-        "active": true,
+        "active": false,
         "date_updated": 1792405143,
         "date_posted": 1792368000,
         "url": "https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Data-Scientist-I--Competitive-Intelligence_R-110175-1",
@@ -347994,7 +347922,7 @@
         "company_name": "Space Dynamics Laboratory",
         "id": "243a6652-1866-46ac-8e2e-1d9ce0acb1c1",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796253662,
         "date_posted": 1796253561,
         "url": "https://spacedynamicslaboratory.applytojob.com/apply/lyGLfHnIwb/Software-Engineer",
@@ -357032,7 +356960,7 @@
         "company_name": "Qualcomm",
         "id": "18d8f89e-e14d-4ca4-9d11-07180ae6bd45",
         "title": "IPS Hardware Support Engineering Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796946662,
         "date_posted": 1796946572,
         "url": "https://qualcomm.eightfold.ai/careers/job/446722597237",
@@ -360975,5 +360903,47 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Clark Construction",
+        "id": "56e1ed86-f260-4b15-bfa7-0a8c09d4a8d5",
+        "title": "Construction Schedule Analyst",
+        "active": true,
+        "date_updated": 1797297433,
+        "date_posted": 1795478400,
+        "url": "https://clark.wd503.myworkdayjobs.com/clarkexternal/job/San-Diego-CA/Construction-Scheduling-Analyst_R5024712",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Clark-Construction",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Clark Construction",
+        "id": "87d3fa6c-c3b3-412c-b47d-1d5859feb12e",
+        "title": "Construction Scheduling Analyst",
+        "active": true,
+        "date_updated": 1797297302,
+        "date_posted": 1795478400,
+        "url": "https://clark.wd503.myworkdayjobs.com/clarkexternal/job/Los-Angeles-CA/Construction-Scheduling-Analyst_R5024710-1",
+        "locations": [
+            "LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Clark-Construction",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
     }
 ]
