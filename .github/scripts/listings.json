@@ -344285,7 +344285,7 @@
         "company_name": "Element Materials Technology",
         "id": "912125cf-84b1-4355-83be-3af469919d0a",
         "title": "Associate Test Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796054820,
         "date_posted": 1795996800,
         "url": "https://element-ext-us.icims.com/jobs/21055/job?mobile=true&needsRedirect=false",
@@ -355059,7 +355059,7 @@
         "company_name": "Aechelon Technology",
         "id": "a33fe4d9-f088-4e7d-8125-de5be53e3ba3",
         "title": "Associate Platform Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796811852,
         "date_posted": 1788560572,
         "url": "https://job-boards.greenhouse.io/aechelontechnology/jobs/5407414008",
@@ -357062,7 +357062,7 @@
         "company_name": "Accenture",
         "id": "914b6d4a-23a6-41f2-8bda-a1e7759a32e7",
         "title": "Application Developer Springboot Java",
-        "active": true,
+        "active": false,
         "date_updated": 1796946130,
         "date_posted": 1796860800,
         "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850",
@@ -360945,5 +360945,43 @@
             "Bachelor's",
             "Associate's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Leidos",
+        "id": "066edb83-9113-4012-ade3-51796e9ff856",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1797301275,
+        "date_posted": 1797206400,
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173",
+        "locations": [
+            "Eagan, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Leidos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Ultra Clean Holdings",
+        "id": "5701466c-3823-48ee-95d9-91cb0afda222",
+        "title": "Engineering Technician 1",
+        "active": true,
+        "date_updated": 1797301133,
+        "date_posted": 1797301028,
+        "url": "https://recruiting2.ultipro.com/ULT1005UCH/JobBoard/93be8725-1d6c-4162-aba5-e796cf8ea1b5/OpportunityDetail?opportunityId=f521d89d-ca31-41bf-97b5-1d6e89dbe15a",
+        "locations": [
+            "Hillsboro, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Ultra-Clean-Holdings",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
