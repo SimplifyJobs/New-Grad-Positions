@@ -311097,7 +311097,7 @@
         "company_name": "Microsoft",
         "id": "744cbad0-fb7b-4d61-bd7e-98bb423c0513",
         "title": "Firmware Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793342203,
         "date_posted": 1793342000,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557039426",
@@ -317639,7 +317639,7 @@
         "company_name": "FedWriters",
         "id": "702b13be-972b-4077-b20c-e3e44c6e6ac7",
         "title": "Data Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1793867041,
         "date_posted": 1792108800,
         "url": "https://careers-fedwriters.icims.com/jobs/2536/job?mobile=true&needsRedirect=false",
@@ -337833,7 +337833,7 @@
         "company_name": "GrayMatter Robotics",
         "id": "300a3078-84ab-4ba2-a881-d74186eb9064",
         "title": "Forward Deployed Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1795361941,
         "date_posted": 1794960000,
         "url": "https://jobs.ashbyhq.com/graymatter-robotics/7f806a1c-2874-4a0b-a64c-d8e8e87822bf/application?embed=true",
@@ -348208,7 +348208,7 @@
         "company_name": "Fin",
         "id": "573a6840-b3dd-4c99-a26f-f4138fb3b67d",
         "title": "Senior Forward Deployed Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1796252949,
         "date_posted": 1796226847,
         "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896",
@@ -361288,6 +361288,47 @@
             "Sunnyvale, CA"
         ],
         "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Fin",
+        "id": "5995490b-9178-4170-82ff-f248ee95603e",
+        "title": "Staff Forward Deployed Product Manager",
+        "active": true,
+        "date_updated": 1797328088,
+        "date_posted": 1796226659,
+        "url": "https://job-boards.greenhouse.io/intercom/jobs/8437863",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Fin-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Anduril",
+        "id": "72e6fea2-1172-47a7-ba68-e81f532d614f",
+        "title": "Early Career Business Operations Analyst - Connected Warfare",
+        "active": true,
+        "date_updated": 1797328657,
+        "date_posted": 1792620375,
+        "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271811007",
+        "locations": [
+            "Seattle, WA",
+            "Washington, DC",
+            "Costa Mesa, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Anduril",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
