@@ -361652,5 +361652,65 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MiniMed",
+        "id": "d51ac7ba-1adb-449b-b643-897fb4096769",
+        "title": "Software Engineer 1 - Mobile Apps",
+        "active": true,
+        "date_updated": 1797350451,
+        "date_posted": 1797292800,
+        "url": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/MiniMed",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "HavocAI",
+        "id": "0dfb966a-a27d-4904-9c2b-a420dbbc31dc",
+        "title": "Ground Vehicle Autonomy Integration Engineer",
+        "active": true,
+        "date_updated": 1797350418,
+        "date_posted": 1797292800,
+        "url": "https://jobs.ashbyhq.com/havocai/2c0229a0-d1f8-4a81-8d8d-ca4c7d05e2c8/application?embed=true",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Havoc-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Peraton",
+        "id": "afd28428-b573-4eca-9081-28b2a369f806",
+        "title": "Physical Scientist/Software Developer",
+        "active": true,
+        "date_updated": 1797350418,
+        "date_posted": 1797292800,
+        "url": "https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "John C. Stennis Space Center, MS"
+        ],
+        "company_url": "https://simplify.jobs/c/Peraton",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
