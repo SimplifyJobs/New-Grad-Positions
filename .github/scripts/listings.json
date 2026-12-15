@@ -361376,5 +361376,47 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Avanade",
+        "id": "e9aa5347-e131-46a3-a156-d061f23525c2",
+        "title": "Data Engineer New Grad",
+        "active": true,
+        "date_updated": 1797331366,
+        "date_posted": 1796947200,
+        "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Avanade",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Accenture",
+        "id": "cf904f5a-a670-482c-be58-58e7136a8cc7",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1797331141,
+        "date_posted": 1792190805,
+        "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4720695006",
+        "locations": [
+            "Hanover, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Accenture-FS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
