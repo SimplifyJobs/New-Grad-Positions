@@ -267203,7 +267203,7 @@
         "company_name": "Neuralink",
         "id": "ddfacb50-7b30-40f1-ad9c-d18ea7fec641",
         "title": "Robotics Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1791065349,
         "date_posted": 1790374554,
         "url": "https://boards.greenhouse.io/neuralink/jobs/8005705003",
@@ -282012,7 +282012,7 @@
         "company_name": "Cummins",
         "id": "9426d522-84e7-4228-908c-6edd89863fc3",
         "title": "Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1791844662,
         "date_posted": 1791843677,
         "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2438046",
@@ -322365,7 +322365,7 @@
         "company_name": "Old Republic Title",
         "id": "7f130807-a283-464e-bc70-343196c30308",
         "title": "Associate Developer - C#/.Net",
-        "active": true,
+        "active": false,
         "date_updated": 1794267542,
         "date_posted": 1794182400,
         "url": "https://oldrepublic.wd1.myworkdayjobs.com/oldrepublictitle/job/FL-Orlando-6545-Corporate-Ctr-Blvd/Associate-Developer---C--NET_R-4410",
@@ -330777,7 +330777,7 @@
         "company_name": "Z1 Tech",
         "id": "db760eeb-1dca-424c-9880-1d786564b04a",
         "title": "Drone Building & Assembly Assistant",
-        "active": true,
+        "active": false,
         "date_updated": 1794872701,
         "date_posted": 1794872552,
         "url": "https://jobs.lever.co/z1tech/bb973c83-4401-4c7f-bee5-3adc58ba1a74/apply",
@@ -352142,7 +352142,7 @@
         "company_name": "Everfox",
         "id": "e4c9afac-dcb1-4148-a536-45c045b8ed97",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796684805,
         "date_posted": 1796601600,
         "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763",
@@ -356189,7 +356189,7 @@
         "company_name": "Chickasaw Nation Industries",
         "id": "e7a3f232-0640-4569-ae99-c481577449e6",
         "title": "Technical Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1796903461,
         "date_posted": 1796342400,
         "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Egg-Harbor-Twp-NJ/Technical-Specialist_R9834",
@@ -362421,6 +362421,216 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Monaco",
+        "id": "4fe08c0a-1313-405b-ac63-417dbac76eae",
+        "title": "AI Operations Lead",
+        "active": true,
+        "date_updated": 1797377222,
+        "date_posted": 1797292800,
+        "url": "https://jobs.ashbyhq.com/monaco/150ad743-640c-4d3b-bffd-cdb3b6cf1632/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Monaco",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Roblox",
+        "id": "e4f058b6-ac42-4067-8b56-653048329985",
+        "title": "Machine Learning Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1797377072,
+        "date_posted": 1797376728,
+        "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Roblox",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Roblox",
+        "id": "73e0abf2-e8c5-41e3-9df6-a2cd24685dde",
+        "title": "Software Engineer \u2013 Early Career - Rendering",
+        "active": true,
+        "date_updated": 1797377072,
+        "date_posted": 1797376786,
+        "url": "https://careers.roblox.com/jobs/8435829?gh_jid=8435829",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Roblox",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Roblox",
+        "id": "3e6e18ec-8bfa-495a-b5b8-03e9a3929336",
+        "title": "Frontend Software Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1797377057,
+        "date_posted": 1797376757,
+        "url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Roblox",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Roblox",
+        "id": "85b3069a-0910-40a1-9e8b-8406c0a0ae93",
+        "title": "Software Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1797377058,
+        "date_posted": 1797376780,
+        "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Roblox",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "440b2ee2-fb4d-45ad-b0c9-fd65f27ef13f",
+        "title": "Core Infrastructure Engineer 2",
+        "active": true,
+        "date_updated": 1797376505,
+        "date_posted": 1797376334,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352976",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "83f5fd47-55bd-411d-b86f-0c4826313fc4",
+        "title": "Core Infrastructure Engineer 2",
+        "active": true,
+        "date_updated": 1797376505,
+        "date_posted": 1797376337,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352974",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "532dfdaf-8753-4688-9f85-d45a60345f4d",
+        "title": "Core Infrastructure Engineer 2",
+        "active": true,
+        "date_updated": 1797376505,
+        "date_posted": 1797376331,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352953",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "3fc1e4a4-320f-400e-b000-046f6a7e728b",
+        "title": "Storage Systems/Software Engineer",
+        "active": true,
+        "date_updated": 1797376505,
+        "date_posted": 1797292800,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-1",
+        "locations": [
+            "Andover, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Varex Imaging",
+        "id": "a4c4bd9b-c96e-461a-b606-acc9b1d42588",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1797376141,
+        "date_posted": 1797292800,
+        "url": "https://vareximaging.wd103.myworkdayjobs.com/External_Career_Site/job/Salt-Lake-City/Electrical-Engineer_R0006152",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Varex-Imaging-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Haskell",
+        "id": "50e82316-4df8-4367-bd89-10270a6568b3",
+        "title": "Construction Technology Specialist - AI Researcher",
+        "active": true,
+        "date_updated": 1797376141,
+        "date_posted": 1797367620,
+        "url": "https://haskell.jibeapply.com/jobs/8832?icims=1&lang=en-us",
+        "locations": [
+            "Jacksonville, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Haskell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
