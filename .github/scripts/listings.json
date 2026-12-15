@@ -348975,7 +348975,7 @@
         "company_name": "AECOM",
         "id": "bb3fe220-cb19-46a2-8074-ec81b25c9f67",
         "title": "Assistant Project Information Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1796293623,
         "date_posted": 1796289236,
         "url": "https://jobs.smartrecruiters.com/AECOM2/744000164980573",
@@ -361329,6 +361329,47 @@
             "Costa Mesa, CA"
         ],
         "company_url": "https://simplify.jobs/c/Anduril",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Akamai Technologies",
+        "id": "503e3f75-9fdd-4c49-bd76-34f0ea352c65",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797329342,
+        "date_posted": 1797329264,
+        "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Akamai",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Welo Global",
+        "id": "9daa715c-7b95-44c6-8a4c-ec891289881c",
+        "title": "MSR Project - English - Quality Control",
+        "active": true,
+        "date_updated": 1797329881,
+        "date_posted": 1796988115,
+        "url": "https://jobs.lever.co/weloglobal/f4ac7eda-7a65-4f38-ad69-24fc03cad679/apply",
+        "locations": [
+            "Remote in UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Welo-Global",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
