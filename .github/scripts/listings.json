@@ -277171,7 +277171,7 @@
         "company_name": "NVIDIA",
         "id": "d76fbe12-b84b-46ff-9963-f1995dbcadea",
         "title": "Research Scientist PhD New Grad - Autonomous Systems and Physical AI Research",
-        "active": true,
+        "active": false,
         "date_updated": 1791411481,
         "date_posted": 1791331200,
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2026_JR2027551",
@@ -360173,7 +360173,7 @@
         "company_name": "Adobe",
         "id": "db9138e1-adcf-4a4a-ad28-ed6e3bef4aed",
         "title": "Software Development Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797289786,
         "date_posted": 1797206400,
         "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Software-Development-Engineer---2027-University-Graduate_R173579",
@@ -361125,5 +361125,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "AVUM",
+        "id": "e87a7637-eb3c-4057-b2dd-8a2c0e1aee3d",
+        "title": "Java Developer \u2013 Intermediate & Senior - Junior",
+        "active": true,
+        "date_updated": 1797304507,
+        "date_posted": 1797304449,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4562092",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/AVUM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
