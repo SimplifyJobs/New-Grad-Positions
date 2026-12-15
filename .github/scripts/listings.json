@@ -286249,7 +286249,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "1b0f87a8-276f-4a3a-9c55-02609b1b724d",
         "title": "VLSI Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1792028051,
         "date_posted": 1791936000,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/VLSI-Engineer-I---0T1191_1214956",
@@ -361909,5 +361909,333 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Motorola Solutions",
+        "id": "b998bde8-8288-4f16-9666-bce666f918a9",
+        "title": "Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1797364622,
+        "date_posted": 1797292800,
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Embedded-Software-Engineer_R71727",
+        "locations": [
+            "Schaumburg, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Austin Capital Bank",
+        "id": "12ecfd1e-df07-4e24-8a9d-5eb1aa2a836d",
+        "title": "Product Manager",
+        "active": true,
+        "date_updated": 1797364622,
+        "date_posted": 1797364448,
+        "url": "https://austincapitalbank.applytojob.com/apply/TFRMWgN97t/Product-Manager",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Austin-Capital-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "DaVita",
+        "id": "5f55e672-fae6-4078-8e7b-c9afa79816b9",
+        "title": "Hospital Services Strategy and Operations Analyst",
+        "active": true,
+        "date_updated": 1797364659,
+        "date_posted": 1797292800,
+        "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Hospital-Services-Strategy-and-Operations-Analyst_R0490033",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/DaVita",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Adobe",
+        "id": "085c6f87-3167-4639-be79-87b477b6c116",
+        "title": "2027 University Graduate - Research Scientist/Engineer",
+        "active": true,
+        "date_updated": 1797364445,
+        "date_posted": 1797292800,
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173593",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Adobe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "a8db0301-d8ae-4272-a3f2-6fac73103c68",
+        "title": "BTVI Engineer - Hardware Engineering",
+        "active": true,
+        "date_updated": 1797364271,
+        "date_posted": 1797364183,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722706002",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DMC Engineering",
+        "id": "ba5b56f2-43a5-4b95-89e9-abff1bc9ad99",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1797364271,
+        "date_posted": 1797348857,
+        "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008",
+        "locations": [
+            "Seattle, WA",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/DMC-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "ec697ac1-566a-46c0-a57c-c31fe5575ca5",
+        "title": "Storage Systems/Software Engineer",
+        "active": true,
+        "date_updated": 1797363919,
+        "date_posted": 1797292800,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2",
+        "locations": [
+            "Andover, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SEI",
+        "id": "9bb0e9d9-c73b-4306-a72c-47bcd74b7287",
+        "title": "AI & Data Decision Analyst",
+        "active": true,
+        "date_updated": 1797363728,
+        "date_posted": 1797292800,
+        "url": "https://seic.wd1.myworkdayjobs.com/SEI_Global_Services/job/USA---PA---Oaks/AI---Data-Decision-Analyst_R0039465",
+        "locations": [
+            "Oaks, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/SEIC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nordson",
+        "id": "80572814-4c6d-4de3-8ca5-d7d664d027e5",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797363757,
+        "date_posted": 1797292800,
+        "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
+        "locations": [
+            "Carlsbad, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Nordson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Trinzic",
+        "id": "99a4076d-d4cd-4316-a1ef-5412089d7efd",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1797363181,
+        "date_posted": 1797292800,
+        "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261",
+        "locations": [
+            "Beavercreek, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Trinzic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Trinzic",
+        "id": "f6e55b7e-b3f6-49b3-a2e0-05955724f003",
+        "title": "Operations Research Analyst",
+        "active": true,
+        "date_updated": 1797363181,
+        "date_posted": 1797292800,
+        "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Operations-Research-Analyst_R3002291",
+        "locations": [
+            "Dayton, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Trinzic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Dover",
+        "id": "4897262e-ba54-41ab-9b8c-c54643a8c1a8",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1797363212,
+        "date_posted": 1797292800,
+        "url": "https://dover.wd103.myworkdayjobs.com/Dover/job/Salem-New-Hampshire-United-States-of-America/Electrical-Engineer-I_JR103806",
+        "locations": [
+            "Salem, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/Dover",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "KLA",
+        "id": "a982caa3-4b3a-4dfb-b7a0-e63c6c55f8a9",
+        "title": "Full Stack Software Engineer",
+        "active": true,
+        "date_updated": 1797363021,
+        "date_posted": 1797292800,
+        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Future Technologies",
+        "id": "92b3bffb-2270-4db0-a9c4-ee8ff0bbeadf",
+        "title": "Junior Engineer/Analyst",
+        "active": true,
+        "date_updated": 1797363021,
+        "date_posted": 1797362838,
+        "url": "https://secure7.saashr.com/ta/6208390.careers?ShowJob=654816043&lang=en-US",
+        "locations": [
+            "King George, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Future-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Newell Brands",
+        "id": "68c84aaa-d2a5-4397-88d8-097b9fcc84f3",
+        "title": "AI Solutions Analyst",
+        "active": true,
+        "date_updated": 1797363055,
+        "date_posted": 1797362858,
+        "url": "https://jobs.newellbrands.com/job/Atlanta-AI-Talent-Development-Program,-Analyst-Geor/1458817100/?ats=successfactors",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Newell-Brands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "KLA",
+        "id": "5f4c313d-46fd-4741-b65c-70dbde4a0693",
+        "title": "AI Deep Learning and Image Processing Engineer",
+        "active": true,
+        "date_updated": 1797363021,
+        "date_posted": 1797292800,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
