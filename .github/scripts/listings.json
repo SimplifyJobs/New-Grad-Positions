@@ -356322,7 +356322,7 @@
         "company_name": "CAE",
         "id": "56f12fad-9c40-4eea-b840-facc0ff4d560",
         "title": "Avionics Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1796945771,
         "date_posted": 1796860800,
         "url": "https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124857",
@@ -362930,5 +362930,61 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Equiniti",
+        "id": "6613be21-b2d9-443c-8f7f-8edfba393444",
+        "title": "Tracing Analyst",
+        "active": true,
+        "date_updated": 1797451923,
+        "date_posted": 1797379200,
+        "url": "https://equiniti.wd3.myworkdayjobs.com/Opportunities/job/Worthing---Highdown-House/Tracing-Analyst_R18216-1",
+        "locations": [
+            "Worthing, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Equiniti",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Clemson University",
+        "id": "04301994-d01b-4948-ba20-8c6c16eff473",
+        "title": "Business Intelligence Analyst",
+        "active": true,
+        "date_updated": 1797451381,
+        "date_posted": 1797379200,
+        "url": "https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/CLEMSON-SC/Business-Intelligence-Analyst_JR-11208",
+        "locations": [
+            "Clemson, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Clemson-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Milliman",
+        "id": "874b9b4a-9169-4fed-bdb7-adc74277c155",
+        "title": "Product Analyst",
+        "active": true,
+        "date_updated": 1797451220,
+        "date_posted": 1797451053,
+        "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=8091571a-beb5-4212-a893-b26177f3af7f",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Milliman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
