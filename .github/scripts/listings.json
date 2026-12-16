@@ -288376,7 +288376,7 @@
         "company_name": "T-Mobile",
         "id": "261d38fb-d89b-4d4e-8f69-57bb0c3586f9",
         "title": "Associate Engineer - Software - Mobile App Development",
-        "active": true,
+        "active": false,
         "date_updated": 1792189804,
         "date_posted": 1792108800,
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Associate-Engineer---Software---Mobile-App-Development_REQ370392-1",
@@ -353253,7 +353253,7 @@
         "company_name": "Nike",
         "id": "3ed8f7f6-65d3-4b64-bc65-8563f8e61060",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796745670,
         "date_posted": 1796688000,
         "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294",
@@ -361412,7 +361412,7 @@
         "company_name": "Samsung",
         "id": "6eb20458-77c1-4fb2-86fe-0abefd4e586c",
         "title": "Research Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1797348961,
         "date_posted": 1797292800,
         "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/5060-Station-Road-Cambridge-United-Kingdom/Research-Scientist_R122971",
@@ -362939,6 +362939,28 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NVIDIA",
+        "id": "45f7fac8-2763-40a2-a763-2939a29b527e",
+        "title": "Research Scientist New Grad - Autonomous Systems and Physical AI Research",
+        "active": true,
+        "date_updated": 1797423336,
+        "date_posted": 1797292800,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1",
+        "locations": [
+            "Canada",
+            "Santa Clara, CA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
