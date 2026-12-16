@@ -335357,7 +335357,7 @@
         "company_name": "Zscaler",
         "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
         "title": "Software Development Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1795218665,
         "date_posted": 1795196320,
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
@@ -350012,7 +350012,7 @@
         "company_name": "Amazon",
         "id": "4ddd3857-d361-49d5-8681-942b34a1fbb4",
         "title": "Software Development Engineer - AWS Neuron Graph Compiler",
-        "active": false,
+        "active": true,
         "date_updated": 1796425924,
         "date_posted": 1796425818,
         "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
@@ -354335,7 +354335,7 @@
         "company_name": "ManTech",
         "id": "dabdeec7-dde4-4756-a9c7-09cb4fc1d3e2",
         "title": "Junior Data Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1796830027,
         "date_posted": 1796829960,
         "url": "https://mantech.avature.net/en_US/careers/JobDetail/67459",
@@ -362748,5 +362748,187 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Leidos",
+        "id": "c739e894-6ffd-43af-aacb-2d0373e0239f",
+        "title": "Entry-Level Computer Scientist",
+        "active": true,
+        "date_updated": 1797451042,
+        "date_posted": 1797379200,
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Computer-Scientist_R-00198985",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Leidos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Applied Materials",
+        "id": "6347097f-57d0-45d5-81fc-11995d9cb5d3",
+        "title": "Marketing Analyst - New College Grad-Master's",
+        "active": true,
+        "date_updated": 1797450849,
+        "date_posted": 1797379200,
+        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Marketing-Analyst--New-College-Grad--Master-s--Santa-Clara--CA-_R2635818",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Applied-Materials",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NVIDIA",
+        "id": "149755d9-2203-47f2-bb46-36eb4f4b69e4",
+        "title": "Research Scientist - Robotics Research",
+        "active": true,
+        "date_updated": 1797450364,
+        "date_posted": 1797379200,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "9298478b-5d9a-4b79-a9e7-db848af3782b",
+        "title": "Software Engineer Security",
+        "active": true,
+        "date_updated": 1797450341,
+        "date_posted": 1797450186,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557054037",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "d399317a-b809-48e6-859e-ddbbb2a7e43a",
+        "title": "Test and Validation Engineer 1 - 2nd Shift",
+        "active": true,
+        "date_updated": 1797450152,
+        "date_posted": 1797379200,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-ANDOVER-AN1--350-Lowell-St--AN1-ESSEX-BLDG/Test-and-Validation-Engineer-I---2nd-Shift_01895254",
+        "locations": [
+            "Andover, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Anduril",
+        "id": "3d25e867-47fb-4610-b42d-e42a1e2a24ab",
+        "title": "Product Manager New Grad",
+        "active": true,
+        "date_updated": 1797450166,
+        "date_posted": 1797447319,
+        "url": "https://boards.greenhouse.io/andurilindustries/jobs/5277788007",
+        "locations": [
+            "Washington, DC",
+            "Costa Mesa, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Anduril",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "3182f09e-c170-4471-993f-4fd029010713",
+        "title": "Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1797450132,
+        "date_posted": 1797379200,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Subsense",
+        "id": "8fdd9585-2f80-4f31-a1aa-bb02a46121b9",
+        "title": "Electrical Engineer - Hardware",
+        "active": true,
+        "date_updated": 1797449761,
+        "date_posted": 1797449692,
+        "url": "https://jobs.lever.co/subsense/2d93beb2-7226-4ffc-95e8-c27936a1f10c/apply",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Subsense",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Element Materials Technology",
+        "id": "be2649f1-70d8-495b-97a5-8847bf87e5d3",
+        "title": "EMC Test Technician - Commercial",
+        "active": true,
+        "date_updated": 1797449406,
+        "date_posted": 1797379200,
+        "url": "https://element-ext-row.icims.com/jobs/24684/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Woolsbridge, Wimborne, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Element-Materials-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
