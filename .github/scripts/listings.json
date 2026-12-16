@@ -1,81 +1,5 @@
 [
     {
-        "date_updated": 1776941773,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://blentech.applytojob.com/apply/jIPpwTc2bl/Software-Engineer-I",
-        "company_name": "Blentech Corporation",
-        "title": "Software Engineer I",
-        "locations": [
-            "Santa Rosa, CA"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "888c32f4-b10b-4ceb-b230-ea639f89d930",
-        "date_posted": 1776665945,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780659485,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5111912007?gh_jid=5111912007",
-        "company_name": "TransMarket Group",
-        "title": "Junior Software Engineer",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "05be55c6-2c63-435c-8a78-0845e89d8a99",
-        "date_posted": 1776666108,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Visa",
-        "id": "fd0a91ad-d738-4017-8dfb-6709b43759f2",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1776665162,
-        "date_posted": 1776665044,
-        "url": "https://jobs.smartrecruiters.com/Visa/744000121657362",
-        "locations": [
-            "Austin, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Visa",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Hewlett Packard Enterprise",
-        "id": "1ebee2fb-eb8a-47ae-9436-b4655564fab6",
-        "title": "R&D Product Engineering Support-Agile Analysis",
-        "active": false,
-        "date_updated": 1776665341,
-        "date_posted": 1776665274,
-        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Chippewa-Falls-Wisconsin-United-States-of-America/R-D-Product-Engineering-Support-Agile-Analysis_1205262",
-        "locations": [
-            "Eau Claire, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "source": "Simplify",
         "category": "Software",
         "company_name": "TikTok",
@@ -359764,7 +359688,7 @@
         "company_name": "Qnity",
         "id": "8130b2f7-b103-4c23-a883-a1b7756a898b",
         "title": "AI Productivity and Engineering Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1797290651,
         "date_posted": 1797206400,
         "url": "https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/AI-Productivity-and-Engineering-Specialist_254363W-1",
