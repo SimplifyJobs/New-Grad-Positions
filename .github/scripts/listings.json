@@ -1,67 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "TikTok",
-        "id": "77aa9848-628c-4453-9ecf-56ca0d0b14f4",
-        "title": "Backend Software Engineer",
-        "active": false,
-        "date_updated": 1776676501,
-        "date_posted": 1776676328,
-        "url": "https://lifeattiktok.com/search/7629632305942432053",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "MBA",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "b1d06522-7152-44d4-9f44-6f1334ef7fec",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776675961,
-        "date_posted": 1776675925,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057799",
-        "locations": [
-            "United Kingdom"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "7b909c9e-883c-46f0-8f77-76797ee3fe84",
-        "title": "Software Engineer 1",
-        "active": false,
-        "date_updated": 1776676839,
-        "date_posted": 1776676664,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/XMLNAME-2026--Raytheon-Full-Time--Software-Engineer-I---Onsite-_01839123",
-        "locations": [
-            "Marlborough, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
         "id": "6c84f93d-49fd-4b31-9af9-a80a710508b5",
@@ -339448,7 +339387,7 @@
         "company_name": "Rivian",
         "id": "230a36c8-fd73-4c8d-be1f-577d6095c6cf",
         "title": "Electrical FA Engineer - Failure Analysis",
-        "active": true,
+        "active": false,
         "date_updated": 1795598666,
         "date_posted": 1778796466,
         "url": "https://careers.rivian.com/jobs/30823?icims=1&lang=en-us",
