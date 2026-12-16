@@ -187813,7 +187813,7 @@
         "company_name": "Procter & Gamble",
         "id": "d1bec560-c941-4d65-aac4-42cacb52b2c9",
         "title": "Data Engineer - North America Fabric Care",
-        "active": true,
+        "active": false,
         "date_updated": 1787006881,
         "date_posted": 1786924800,
         "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer---North-America-Fabric-Care_R000157463",
@@ -268061,7 +268061,7 @@
         "company_name": "RTX",
         "id": "9c0aa30d-d426-43c7-a629-0ec4268286c7",
         "title": "Software Engineer 2",
-        "active": false,
+        "active": true,
         "date_updated": 1791118087,
         "date_posted": 1788825600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-107--400-Collins-Rd-NE--BLDG-107/Software-Engineer-II--Onsite-_01872779",
@@ -341484,7 +341484,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "acc4ff9a-885b-4a5a-b793-68fd6cd9898c",
         "title": "Embedded Software Developer",
-        "active": false,
+        "active": true,
         "date_updated": 1795829764,
         "date_posted": 1795305600,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2",
@@ -350122,7 +350122,7 @@
         "company_name": "Intel",
         "id": "b37682f7-fa9c-46c1-ac2e-eb8700829560",
         "title": "Silicon Packaging Design Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796685691,
         "date_posted": 1796601600,
         "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Engineer_JR0289142",
@@ -350659,7 +350659,7 @@
         "company_name": "Machina Cognita Technologies",
         "id": "cf4cba73-7c46-4e33-b2b5-577a767b16c3",
         "title": "Junior Machine Learning Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796686921,
         "date_posted": 1796601600,
         "url": "https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true",
@@ -352776,7 +352776,7 @@
         "company_name": "Intact",
         "id": "e6597eea-5e08-4ac2-8846-5380aed33a97",
         "title": "Rating Systems Programmer-Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796774630,
         "date_posted": 1796688000,
         "url": "https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Montral-Quebec-CAN/Rating-Systems-Programmer-Analyst-I_R157111",
@@ -361792,5 +361792,185 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualitest",
+        "id": "02cdcf72-a2bd-41fe-9589-e84ea03189ff",
+        "title": "Device Operator",
+        "active": true,
+        "date_updated": 1797463621,
+        "date_posted": 1797463472,
+        "url": "https://careers.quality-ai.com/job/Santa-Clara-Device-Operator-CA-95054/62424844/?ats=successfactors",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualitest",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Leidos",
+        "id": "77ce8199-2487-4985-b27d-310426c51956",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797463662,
+        "date_posted": 1797379200,
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Engineer_R-00199385",
+        "locations": [
+            "Bethesda, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Leidos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Red Hawk Technologies",
+        "id": "39667119-9873-4056-9ab6-55558bf51c54",
+        "title": "AI Engineer Entry Level",
+        "active": true,
+        "date_updated": 1797463460,
+        "date_posted": 1797463305,
+        "url": "https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Red-Hawk-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "2b74e0b8-516f-48e0-ae9f-ec4663925925",
+        "title": "Embedded Software Developer",
+        "active": true,
+        "date_updated": 1797463081,
+        "date_posted": 1797379200,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1",
+        "locations": [
+            "Spring, TX",
+            "Chippewa Falls, WI",
+            "Fort Collins, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "d0c2dcf7-c931-4e7c-867b-83d645279122",
+        "title": "AIOps Product Manager Graduate",
+        "active": true,
+        "date_updated": 1797462976,
+        "date_posted": 1797379200,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Arista Networks",
+        "id": "5066f273-1f89-45e0-9612-67bb58db2976",
+        "title": "Hardware Design Engineer - High Speed Networking",
+        "active": true,
+        "date_updated": 1797462723,
+        "date_posted": 1797462112,
+        "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000167532719",
+        "locations": [
+            "Nashua, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/Arista-Networks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "McDonald's",
+        "id": "8fef5219-fbc2-4356-9873-1dbf7abe7b3b",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797462588,
+        "date_posted": 1797462538,
+        "url": "https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/?ats=successfactors",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/McDonald",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "2047add8-0850-4f6e-bb86-db34ceba6343",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797462507,
+        "date_posted": 1797379200,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/AGS-Software-Engineer-1_01895312",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Capgemini",
+        "id": "089a37b0-e95f-46e8-9222-0fc2aa1a66e8",
+        "title": "Associate Data Analyst - Business & Data Analyst - PowerBI / Microsoft Fabric",
+        "active": true,
+        "date_updated": 1797462367,
+        "date_posted": 1797462364,
+        "url": "https://careers.capgemini.com/job/Vancouver-Associate-Data-Analyst-BC/1467025933/?ats=successfactors",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Capgemini",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
