@@ -317610,7 +317610,7 @@
         "company_name": "Yusen Logistics",
         "id": "59307afb-eb2a-496c-8815-402ff6fafd53",
         "title": "IT Reporting Analyst 1 - Reports & Labels",
-        "active": true,
+        "active": false,
         "date_updated": 1793866286,
         "date_posted": 1793865113,
         "url": "https://careers-yusen-logistics.icims.com/jobs/6521/job?mobile=true&needsRedirect=false",
@@ -362742,6 +362742,44 @@
             "Los Altos, CA"
         ],
         "company_url": "https://simplify.jobs/c/Cheiron",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "RWS",
+        "id": "47bdc65b-c598-43db-a06e-0797a767ff76",
+        "title": "AI Data Quality Rater",
+        "active": true,
+        "date_updated": 1797413941,
+        "date_posted": 1793807098,
+        "url": "https://jobs.lever.co/rws/b9b1b466-3df3-4ed8-9c6c-9fd894ce2369/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/RWS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Fortinet",
+        "id": "59ea5eff-97be-466a-b0d2-fa6b256c2c7c",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797414481,
+        "date_posted": 1784682845,
+        "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23620",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Fortinet",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
