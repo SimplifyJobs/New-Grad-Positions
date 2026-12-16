@@ -362839,5 +362839,30 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "185cc5fc-d8d0-48d4-a243-58dd6784f750",
+        "title": "Applied Scientist",
+        "active": true,
+        "date_updated": 1797387128,
+        "date_posted": 1797386964,
+        "url": "https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
+        "locations": [
+            "Boston, MA",
+            "Seattle, WA",
+            "SF",
+            "East Palo Alto, CA",
+            "NYC",
+            "Portland, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
