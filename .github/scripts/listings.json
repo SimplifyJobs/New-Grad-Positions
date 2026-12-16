@@ -361089,7 +361089,7 @@
         "company_name": "Triple Point",
         "id": "fbe4f3a1-0cc1-4b39-bf5c-45188c5ea692",
         "title": "Junior Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1797333842,
         "date_posted": 1797322940,
         "url": "https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073624101",
@@ -362107,7 +362107,7 @@
         "company_name": "Stuller",
         "id": "eed0cb85-c616-4ccd-a04d-81a091f267a9",
         "title": "Digital Systems Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797365172,
         "date_posted": 1797364996,
         "url": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057276932&lang=en-US",
@@ -362857,5 +362857,88 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ProfileTree",
+        "id": "4d164ea0-d4fd-4242-9c9d-fb944b2c6a58",
+        "title": "Entry Level Web Developer (WordPress) - WordPress",
+        "active": true,
+        "date_updated": 1797419739,
+        "date_posted": 1797419561,
+        "url": "https://profiletree.bamboohr.com/careers/92/",
+        "locations": [
+            "Belfast, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/ProfileTree-Digital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Quantium",
+        "id": "dfb941bb-b0b4-483c-a1ac-2db2795db7ab",
+        "title": "Graduate Data Engineer",
+        "active": true,
+        "date_updated": 1797419522,
+        "date_posted": 1796990711,
+        "url": "https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4008786201",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Quantium",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Quantium",
+        "id": "ffa82756-59d4-4422-934d-9f7394a204a7",
+        "title": "Graduate Data & AI Analyst",
+        "active": true,
+        "date_updated": 1797419522,
+        "date_posted": 1796990724,
+        "url": "https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4008785201",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Quantium",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Quantium",
+        "id": "45ce6b85-d599-47a8-b2e1-84b20cd6c9bb",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1797419548,
+        "date_posted": 1796990694,
+        "url": "https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4010049201",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Quantium",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
