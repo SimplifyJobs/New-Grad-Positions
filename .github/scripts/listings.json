@@ -338855,7 +338855,7 @@
         "company_name": "Metropolitan Transportation Authority",
         "id": "d1793677-6679-4021-a52b-75b87bbb2676",
         "title": "Application Developer Analyst Levels 1\u20132",
-        "active": true,
+        "active": false,
         "date_updated": 1795570574,
         "date_posted": 1795570395,
         "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oHP8AfwY?nl=1&nl=1&fr=false",
@@ -362528,6 +362528,46 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Barclays",
+        "id": "f9312a0b-8dec-4b60-b4e9-467486655fbb",
+        "title": "Customer and Digital Data Science New Grad",
+        "active": true,
+        "date_updated": 1797434485,
+        "date_posted": 1797379200,
+        "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-Glasgow_JR-0000129328",
+        "locations": [
+            "Glasgow, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Barclays",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Analytical Mechanics Associates",
+        "id": "82f28cf5-7044-47c8-a665-af0c3f24267b",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1797433565,
+        "date_posted": 1797379200,
+        "url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886",
+        "locations": [
+            "Indiana"
+        ],
+        "company_url": "https://simplify.jobs/c/Analytical-Mechanics-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
