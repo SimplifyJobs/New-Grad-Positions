@@ -154884,7 +154884,7 @@
         "company_name": "RTX",
         "id": "f6f48127-bff1-47be-aab1-c96716c9b7b2",
         "title": "FPGA Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1785622612,
         "date_posted": 1785456000,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-315--315-Bob-Heath-Dr--BOB-HEATH/FPGA-Engineer-I_01863350-1",
@@ -260315,7 +260315,7 @@
         "company_name": "Quora",
         "id": "3ecd14db-e4e2-468a-9cdf-c4007834664b",
         "title": "Software Engineer New Grad - Machine Learning Platform",
-        "active": false,
+        "active": true,
         "date_updated": 1790385301,
         "date_posted": 1790385289,
         "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0/application?embed=true",
@@ -260660,7 +260660,7 @@
         "company_name": "SpaceX",
         "id": "23dfd8e4-f91c-43b3-87fc-4ea57c85e129",
         "title": "Software Engineer New Grad - Software - Starfall",
-        "active": false,
+        "active": true,
         "date_updated": 1790645435,
         "date_posted": 1790645193,
         "url": "https://boards.greenhouse.io/spacex/jobs/8854394002",
@@ -306795,7 +306795,7 @@
         "company_name": "Graphcore",
         "id": "f4b38ce7-f6c9-46f7-84d8-796b61fd3004",
         "title": "Graduate Engineer - System Validation",
-        "active": true,
+        "active": false,
         "date_updated": 1793236146,
         "date_posted": 1792105315,
         "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8893623002",
@@ -327030,7 +327030,7 @@
         "company_name": "SpaceX",
         "id": "d195e49a-0c54-46a9-aba8-414e38f7ec6d",
         "title": "Aerospace Software Engineer New Grad - Aerospace Software",
-        "active": false,
+        "active": true,
         "date_updated": 1794525712,
         "date_posted": 1794506168,
         "url": "https://boards.greenhouse.io/spacex/jobs/8939697002",
@@ -337963,7 +337963,7 @@
         "company_name": "L3Harris Technologies",
         "id": "19c9469b-4c0e-4a88-9856-8040e5e5ecb5",
         "title": "Associate Systems Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795477869,
         "date_posted": 1795477752,
         "url": "https://jobs.l3harris.com/job/Palm-Bay-Associate,-Systems-Engineer-FL-32905/1422832200/?ats=successfactors",
@@ -362585,6 +362585,164 @@
             "Glasgow, UK"
         ],
         "company_url": "https://simplify.jobs/c/Ramboll",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Trimble",
+        "id": "afeb94cf-496d-4745-9e0c-1de13cc40b03",
+        "title": "AI Agentic Software Engineer",
+        "active": true,
+        "date_updated": 1797449222,
+        "date_posted": 1797379200,
+        "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806",
+        "locations": [
+            "Westminster, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Trimble",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cummins",
+        "id": "4505d272-ba8f-4e0d-b1f3-06704a46f1d4",
+        "title": "Electronic Systems Engineer - Software",
+        "active": true,
+        "date_updated": 1797448862,
+        "date_posted": 1797448745,
+        "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628",
+        "locations": [
+            "Columbus, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Cummins",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "neurohire.ai",
+        "id": "dcf2b5e7-2e15-4480-bba2-7ceb8bf1d018",
+        "title": "AI & ML Engineer",
+        "active": true,
+        "date_updated": 1797448516,
+        "date_posted": 1797448451,
+        "url": "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Neurohire-Ai",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Schneider Electric",
+        "id": "c4e24032-7f45-45cb-8adf-0e56f64615b8",
+        "title": "Engineer 1 / Senior Technician 1 - Electronics Hardware Tools and Methods",
+        "active": true,
+        "date_updated": 1797448378,
+        "date_posted": 1797438180,
+        "url": "https://se.jibeapply.com/jobs/163397?icims=1&lang=en-us",
+        "locations": [
+            "Lake Forest, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Schneider-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Red Arch Solutions",
+        "id": "0382be13-ec9a-4047-baf2-2978cbe7e73b",
+        "title": "Junior Cloud Software Engineer",
+        "active": true,
+        "date_updated": 1797448383,
+        "date_posted": 1797448310,
+        "url": "https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Red-Arch-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Booz Allen",
+        "id": "de2768ec-6a00-48e1-a160-45ff4afc8278",
+        "title": "Intelligence Specialist",
+        "active": true,
+        "date_updated": 1797448142,
+        "date_posted": 1797379200,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Intelligence-Specialist_R0255435",
+        "locations": [
+            "McLean, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tyler Technologies",
+        "id": "a87d4727-74ae-4e3e-8895-a7ee09e70026",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1797448142,
+        "date_posted": 1797448068,
+        "url": "https://jobs.jobvite.com/tylertech/job/oSKaBfw7?nl=1&nl=1&fr=false",
+        "locations": [
+            "Yarmouth, ME"
+        ],
+        "company_url": "https://simplify.jobs/c/Tyler-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Booz Allen",
+        "id": "6211047e-7c2b-4b17-a41f-8ece45208ed1",
+        "title": "Data Scientist",
+        "active": true,
+        "date_updated": 1797448142,
+        "date_posted": 1797206400,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Meade-MD/Data-Scientist_R0255287",
+        "locations": [
+            "Annapolis Junction, MD",
+            "Fort Meade, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
