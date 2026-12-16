@@ -247036,7 +247036,7 @@
         "company_name": "CHAOS Industries",
         "id": "ef07c4cf-16b0-4b15-84fa-7ca0c57883cf",
         "title": "Applied AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1789414496,
         "date_posted": 1789414357,
         "url": "https://job-boards.greenhouse.io/chaosindustries/jobs/5237013007",
@@ -324356,7 +324356,7 @@
         "company_name": "Shield AI",
         "id": "a30d1d5c-8782-400c-b224-073781eec8ae",
         "title": "Engineer 1 New Grad - Electrical Integration & Test",
-        "active": true,
+        "active": false,
         "date_updated": 1794362946,
         "date_posted": 1792540800,
         "url": "https://jobs.ashbyhq.com/shield/278bdf33-85f0-49ab-a448-567e7e362ca2/application?embed=true",
@@ -339449,7 +339449,7 @@
         "company_name": "Formlabs",
         "id": "b005b51d-d9c1-4b3b-9bf0-478b050cba83",
         "title": "Engineering Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1795602250,
         "date_posted": 1793110980,
         "url": "https://careers.formlabs.com/job/8327414/apply/?gh_jid=8327414",
@@ -346565,7 +346565,7 @@
         "company_name": "Amazon",
         "id": "cff3ff4e-4715-480b-b754-520ffd3968d5",
         "title": "Member of Technical Staff - Frontier AI & Robotics",
-        "active": false,
+        "active": true,
         "date_updated": 1796169962,
         "date_posted": 1796169856,
         "url": "https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
@@ -362785,5 +362785,77 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "bb1b5428-f0ef-4b5c-af37-6b28e35d359c",
+        "title": "Software Development Engineer Apprentice",
+        "active": true,
+        "date_updated": 1797417181,
+        "date_posted": 1793977608,
+        "url": "https://amazon.jobs/en/jobs/10598611/software-development-engineer-apprentice-48-month-fixed-term-contract",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "d04bd8db-ab02-464f-a321-b8f4226f36a9",
+        "title": "Vision Engineering Technician",
+        "active": true,
+        "date_updated": 1797417901,
+        "date_posted": 1793845641,
+        "url": "https://www.tesla.com/careers/search/job/272278",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "RWS",
+        "id": "be33c898-6bad-4b60-9389-b888151756b1",
+        "title": "Search Engine Evaluator - French - Canada",
+        "active": true,
+        "date_updated": 1797417362,
+        "date_posted": 1791930033,
+        "url": "https://jobs.lever.co/rws/8cab48f0-ae23-4bd4-864a-ba98744d7a2b/apply",
+        "locations": [
+            "Remote in Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/RWS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "E-Space",
+        "id": "cf0528a8-6879-4132-9ee3-77417f4aeec2",
+        "title": "DSP Software Engineer",
+        "active": true,
+        "date_updated": 1797417721,
+        "date_posted": 1790288241,
+        "url": "https://jobs.lever.co/espace/134f3928-5b13-41dd-af7e-83a5436a10be/apply",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/E-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
