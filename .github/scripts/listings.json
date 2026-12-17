@@ -213675,7 +213675,7 @@
         "company_name": "Tower Research Capital",
         "id": "de7cae28-4d2d-4045-9053-985a6dcbe719",
         "title": "Quantitative Trader/Researcher Graduate Programme",
-        "active": true,
+        "active": false,
         "date_updated": 1788286251,
         "date_posted": 1788286130,
         "url": "https://www.tower-research.com/open-positions/?gh_jid=8037824",
@@ -352415,7 +352415,7 @@
         "company_name": "WPP Media",
         "id": "88138f03-2d63-40d6-90c4-292c2c875db6",
         "title": "Associate Data Engineer - Data Engineering",
-        "active": false,
+        "active": true,
         "date_updated": 1796829679,
         "date_posted": 1796829548,
         "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5482994008",
@@ -360434,7 +360434,7 @@
         "company_name": "RWS",
         "id": "be33c898-6bad-4b60-9389-b888151756b1",
         "title": "Search Engine Evaluator - French - Canada",
-        "active": true,
+        "active": false,
         "date_updated": 1797417362,
         "date_posted": 1791930033,
         "url": "https://jobs.lever.co/rws/8cab48f0-ae23-4bd4-864a-ba98744d7a2b/apply",
@@ -361760,6 +361760,44 @@
             "London, UK"
         ],
         "company_url": "https://simplify.jobs/c/Fogsphere",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "PGTEK",
+        "id": "d3d44629-14c0-4dfb-97dc-30047be3ae86",
+        "title": "Data Center Hardware Engineer",
+        "active": true,
+        "date_updated": 1797505029,
+        "date_posted": 1797359802,
+        "url": "https://apply.workable.com/pgtek/j/A9F74F00E6/apply",
+        "locations": [
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/PGTEK",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Western & Southern Financial Group",
+        "id": "ce803892-6b1b-4656-8557-dade988f25b2",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1797504132,
+        "date_posted": 1793862552,
+        "url": "https://careers-westernsouthern.icims.com/jobs/25098/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Western-Southern-Financial-Group",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
