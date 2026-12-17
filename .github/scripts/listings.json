@@ -79236,7 +79236,7 @@
         "company_name": "The Home Depot",
         "id": "854edc4e-b75d-45db-b9f6-9af76f207298",
         "title": "Associate Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1781831701,
         "date_posted": 1781831410,
         "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist_Req183993",
@@ -168507,7 +168507,7 @@
         "company_name": "Belvedere Trading",
         "id": "9b0f8950-0501-4d6a-b6c6-0079f375db8f",
         "title": "Quantitative Trader",
-        "active": true,
+        "active": false,
         "date_updated": 1786141129,
         "date_posted": 1786140656,
         "url": "https://jobs.lever.co/belvederetrading/34369a5c-55c0-4e9f-9d2e-4f21b9418bee/apply",
@@ -282481,7 +282481,7 @@
         "company_name": "NVIDIA",
         "id": "f04443f2-cd0f-40dd-b8c7-d6ee6e987cb0",
         "title": "SRAM Circuit Design Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1791941878,
         "date_posted": 1791849600,
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/SRAM-Circuit-Design-Engineer---New-College-Grad-2026_JR2027839",
@@ -298890,7 +298890,7 @@
         "company_name": "Affirm",
         "id": "850876ae-8b94-413e-b8a4-a0ffdc45be3a",
         "title": "Software Engineer New Grad - Instruments team",
-        "active": true,
+        "active": false,
         "date_updated": 1792795201,
         "date_posted": 1791794592,
         "url": "https://job-boards.greenhouse.io/affirm/jobs/8011718003",
@@ -339851,7 +339851,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "3cb57587-6165-46e6-a74b-7f7c4db8c584",
         "title": "Embedded Software Developer",
-        "active": false,
+        "active": true,
         "date_updated": 1795826342,
         "date_posted": 1795305600,
         "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679",
@@ -354781,7 +354781,7 @@
         "company_name": "Raptor Maps",
         "id": "7f53e06e-dd5e-41df-b415-a48561d35c57",
         "title": "Contract Data Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796944541,
         "date_posted": 1796944492,
         "url": "https://ats.rippling.com/raptor-maps-inc/jobs/1a5df389-14c5-4c4e-abb5-2f5ec4b5083e",
@@ -356548,7 +356548,7 @@
         "company_name": "Publicis Groupe",
         "id": "b173dfdf-0d9d-4d45-9d63-5de290d51c24",
         "title": "Martech & Data Intelligence Coordinator",
-        "active": true,
+        "active": false,
         "date_updated": 1797032582,
         "date_posted": 1796843400,
         "url": "https://publicisgroupe.jibeapply.com/jobs/194501?icims=1&lang=en-us",
@@ -360208,7 +360208,7 @@
         "company_name": "SEI",
         "id": "9bb0e9d9-c73b-4306-a72c-47bcd74b7287",
         "title": "AI & Data Decision Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797363728,
         "date_posted": 1797292800,
         "url": "https://seic.wd1.myworkdayjobs.com/SEI_Global_Services/job/USA---PA---Oaks/AI---Data-Decision-Analyst_R0039465",
@@ -361972,5 +361972,206 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "PetSafe Brands",
+        "id": "f002ea2d-2c48-4b7a-8fa1-9147db103b4a",
+        "title": "Data Engineer 1",
+        "active": true,
+        "date_updated": 1797465497,
+        "date_posted": 1797379200,
+        "url": "https://radiosystemscorporation.wd501.myworkdayjobs.com/psbcareers/job/RSC-Knoxville/Data-Engineer-I_JR101119",
+        "locations": [
+            "Knoxville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/PetSafe-Brands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SDI Presence",
+        "id": "9f703ad6-b751-4ff2-be04-d920f0df3fa2",
+        "title": "Junior Data Engineer",
+        "active": true,
+        "date_updated": 1797464882,
+        "date_posted": 1797464758,
+        "url": "https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/SDI-Presence",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Meta",
+        "id": "73badf81-a323-4043-82c1-8053f950ff9c",
+        "title": "ASIC Engineer - Performance Architecture and Modeling",
+        "active": true,
+        "date_updated": 1797464901,
+        "date_posted": 1797464768,
+        "url": "https://www.metacareers.com/jobs/1182958034123806",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Meta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "13203d5b-0a6b-440d-9f9b-8275ca1d61b4",
+        "title": "AIOps Product Manager Graduate",
+        "active": true,
+        "date_updated": 1797464900,
+        "date_posted": 1797379200,
+        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043-2",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NVIDIA",
+        "id": "bae383be-2f1f-4666-a86a-6283c8ddaed3",
+        "title": "Research Scientist - LLM and Foundation Model",
+        "active": true,
+        "date_updated": 1797464556,
+        "date_posted": 1797379200,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505",
+        "locations": [
+            "Santa Clara, CA",
+            "Westford, MA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Martin Sprocket & Gear",
+        "id": "a851d90e-5032-4be5-8103-3e3ee49bb2ab",
+        "title": "Analytics Developer 1",
+        "active": true,
+        "date_updated": 1797464576,
+        "date_posted": 1797464507,
+        "url": "https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61",
+        "locations": [
+            "Arlington, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Martin-Sprocket-Gear",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Disco",
+        "id": "baef8b2c-850e-41b9-9ad7-16d5f1f5bc0b",
+        "title": "Junior AI Product Engineer",
+        "active": true,
+        "date_updated": 1797464378,
+        "date_posted": 1797464287,
+        "url": "https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Disco-Network",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Huntington Bancshares",
+        "id": "0bc864c7-6d19-45a5-8dd3-acab487953a8",
+        "title": "Product Specialist - Corporate Ops & Transformation",
+        "active": true,
+        "date_updated": 1797464341,
+        "date_posted": 1797379200,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Product-Specialist--Corporate-Ops---Transformation_R0077961",
+        "locations": [
+            "Detroit, MI",
+            "Tupelo, MS",
+            "Minnesota",
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Endeavor Health",
+        "id": "6f0d6482-9dbb-4ae9-a56b-1702fe382561",
+        "title": "Data Analytics Analyst 1",
+        "active": true,
+        "date_updated": 1797464187,
+        "date_posted": 1797379200,
+        "url": "https://nshs.wd1.myworkdayjobs.com/ns-eeh/job/SRO-Corporate-Center-Warrenville-4201-Winfield-Road/Data-Analytics-Analyst-I_R51326",
+        "locations": [
+            "Skokie, IL",
+            "Warrenville, IL",
+            "Arlington Heights, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Endeavor-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Subsense",
+        "id": "e1e9723d-7fe8-4288-b5d7-77b6e7b64d76",
+        "title": "Optoelectronics Engineer",
+        "active": true,
+        "date_updated": 1797463801,
+        "date_posted": 1797463652,
+        "url": "https://jobs.lever.co/subsense/62592aea-141e-431c-9603-ba3d44ef2d36/apply",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Subsense",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
