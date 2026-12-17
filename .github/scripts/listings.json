@@ -1,276 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Pfizer",
-        "id": "f062f839-26ca-48ee-91cf-491116f4749e",
-        "title": "Postdoctoral Fellow Generative AI for Antibody Drug Conjugate Discovery",
-        "active": false,
-        "date_updated": 1776781171,
-        "date_posted": 1776780750,
-        "url": "https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---Washington--Bothell/Postdoctoral-Fellow-Generative-AI-for-Antibody-Drug-Conjugate-Discovery_4955427",
-        "locations": [
-            "Bothell, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pfizer",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Jane Street",
-        "id": "d45ab101-255d-4a8e-b0ad-917ad0a1cc88",
-        "title": "Linux Engineer",
-        "active": false,
-        "date_updated": 1776780901,
-        "date_posted": 1776780831,
-        "url": "https://job-boards.greenhouse.io/janestreet/jobs/8061059002",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Jane-Street",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Pfizer",
-        "id": "5aec1207-ae58-48b6-b2ac-b048c066c5a4",
-        "title": "Postdoctoral Fellow Generative AI for Antibody Drug Conjugate Discovery",
-        "active": false,
-        "date_updated": 1776781170,
-        "date_posted": 1776780742,
-        "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Washington--Bothell/Postdoctoral-Fellow-Generative-AI-for-Antibody-Drug-Conjugate-Discovery_4955427-1",
-        "locations": [
-            "Bothell, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pfizer",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Cummins",
-        "id": "e4e55ff9-a0af-41dd-ba03-9f877e02cb04",
-        "title": "Product Engineering Specialist",
-        "active": false,
-        "date_updated": 1776780361,
-        "date_posted": 1776780262,
-        "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2425317",
-        "locations": [
-            "Daventry, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Cummins",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "af0242ed-2168-4157-a67e-ee4dd7ce162c",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776780541,
-        "date_posted": 1776780395,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400058023",
-        "locations": [
-            "Reading, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "JP Morgan Chase",
-        "id": "98a2f8f9-4540-4b97-98d4-019ccfd9ca5c",
-        "title": "Quant Model Risk Analyst/Associate - Equities",
-        "active": false,
-        "date_updated": 1776780541,
-        "date_posted": 1776780529,
-        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210736677",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/JP-Morgan-Chase",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "75f8125c-7682-4eeb-a7fa-d09e9779cebf",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776780541,
-        "date_posted": 1776780392,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057236",
-        "locations": [
-            "Ipswich, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "6ed93e91-b56e-4200-be6b-60d2ac79b388",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776780541,
-        "date_posted": 1776780402,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400058031",
-        "locations": [
-            "Brighton, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "f3e4e2d2-083c-4994-926d-74bd0218c034",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776780541,
-        "date_posted": 1776780393,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400058003",
-        "locations": [
-            "Kelso, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Robert Bosch Venture Capital",
-        "id": "75997427-8e44-42cc-9eb4-0da8a52c495c",
-        "title": "Product Management Specialist - Diablo Tools",
-        "active": false,
-        "date_updated": 1776780541,
-        "date_posted": 1776780413,
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000122026477",
-        "locations": [
-            "Atlanta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Bosch",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "L3Harris Technologies",
-        "id": "5f74e686-6810-4482-8f85-18b30012e11c",
-        "title": "Associate \u2013 Application Development",
-        "active": false,
-        "date_updated": 1776780721,
-        "date_posted": 1776780695,
-        "url": "https://jobs.l3harris.com/job/Greenville-Associate,-Application-Development-TX-75402/1384093800/?ats=successfactors",
-        "locations": [
-            "Greenville, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Fiserv",
-        "id": "c336bd56-5739-4ee2-a5b4-98e083bfb665",
-        "title": "Technical Business Analysis RPA Analyst Program 1",
-        "active": false,
-        "date_updated": 1776780902,
-        "date_posted": 1776780380,
-        "url": "https://fiserv.wd5.myworkdayjobs.com/ext/job/Coral-Springs-Florida/Technical-Business-Analysis-RPA-Analyst-Program-I_R-10381715",
-        "locations": [
-            "Coral Springs, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/Fiserv",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "L3Harris Technologies",
-        "id": "33139a18-6ca9-490e-8cd8-b2c7c269afe4",
-        "title": "Associate \u2013 Application Development",
-        "active": false,
-        "date_updated": 1776780721,
-        "date_posted": 1776780694,
-        "url": "https://jobs.l3harris.com/job/Greenville-Associate,-Application-Development-TX-75402/1384102900/?ats=successfactors",
-        "locations": [
-            "Greenville, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Jabil",
-        "id": "5a027a74-c291-4806-937c-26e1b72784a1",
-        "title": "Diagnostic Technician 1",
-        "active": false,
-        "date_updated": 1776781217,
-        "date_posted": 1776780771,
-        "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Diagnostic-Technician-I---401_J2447204",
-        "locations": [
-            "Florence, KY"
-        ],
-        "company_url": "https://simplify.jobs/c/Jabil",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Danaher Corporation",
         "id": "f4f1b4ba-000b-4a98-90ac-865cda3498f5",
@@ -28221,24 +27951,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Formlabs",
-        "id": "e31c7672-ff9d-4eac-a55c-237b6c1e29c5",
-        "title": "3D Print Technician",
-        "active": false,
-        "date_updated": 1778923621,
-        "date_posted": 1776780828,
-        "url": "https://careers.formlabs.com/job/7836739/apply/?gh_jid=7836739",
-        "locations": [
-            "Cambridge, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Formlabs",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Expedia Group",
         "id": "41fd45ef-3a95-4f27-aaca-c58bbb12f457",
@@ -28350,24 +28062,6 @@
             "El Dorado, AR"
         ],
         "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Formlabs",
-        "id": "4fcbdfaa-351c-4307-b6a7-0c446997a058",
-        "title": "3D Print Technician",
-        "active": false,
-        "date_updated": 1778920741,
-        "date_posted": 1776780828,
-        "url": "https://careers.formlabs.com/job/7836740/apply/?gh_jid=7836740",
-        "locations": [
-            "Boston, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Formlabs",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
@@ -43273,27 +42967,6 @@
             "Remote in USA"
         ],
         "company_url": "https://simplify.jobs/c/Evolent",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Charles River Associates (CRA)",
-        "id": "cd1696c6-b084-4ef2-8691-672ceb6f7fdc",
-        "title": "Labor and Employment Analyst",
-        "active": false,
-        "date_updated": 1779891915,
-        "date_posted": 1776780670,
-        "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/5065324",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Charles-River-Associates",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -337303,7 +336976,7 @@
         "company_name": "Vestwell",
         "id": "73abdb25-d3db-4ec4-8ebd-2716bebe3cae",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795649074,
         "date_posted": 1795634020,
         "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209363003",
@@ -352965,7 +352638,7 @@
         "company_name": "GE Aerospace",
         "id": "2fbe7ce6-4430-48b6-92b8-8c2a487a7474",
         "title": "Engineering Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796858012,
         "date_posted": 1796774400,
         "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Grand-Rapids/Engineering-Technician_R5042906-2",
@@ -359461,7 +359134,7 @@
         "company_name": "Nordson",
         "id": "80572814-4c6d-4de3-8ca5-d7d664d027e5",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797363757,
         "date_posted": 1797292800,
         "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
