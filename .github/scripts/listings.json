@@ -295319,7 +295319,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "e25826ec-3025-47d4-a2f3-764658079478",
         "title": "ASIC Design Engineer 2",
-        "active": true,
+        "active": false,
         "date_updated": 1792755011,
         "date_posted": 1787702400,
         "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/ASIC-Design-Engineer-2_1211208",
@@ -348900,7 +348900,7 @@
         "company_name": "Nike",
         "id": "f29ad5c1-7ba3-4ef5-8641-9a8f9376305a",
         "title": "Software Engineer 1 - CP&I",
-        "active": true,
+        "active": false,
         "date_updated": 1796427760,
         "date_posted": 1796342400,
         "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392",
@@ -361099,7 +361099,7 @@
         "company_name": "Quantium",
         "id": "dfb941bb-b0b4-483c-a1ac-2db2795db7ab",
         "title": "Graduate Data Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797419522,
         "date_posted": 1796990711,
         "url": "https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4008786201",
@@ -362090,6 +362090,108 @@
             "Golden, CO"
         ],
         "company_url": "https://simplify.jobs/c/CoorsTek",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Northrop Grumman",
+        "id": "d646fa49-0aa2-44ac-a3d7-10eac3c7f286",
+        "title": "Associate Software Engineer/Software Engineer",
+        "active": true,
+        "date_updated": 1797476042,
+        "date_posted": 1797379200,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670",
+        "locations": [
+            "Manhattan Beach, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Northrop Grumman",
+        "id": "a43f0e3b-aaba-4101-aece-59a5aa0ccc78",
+        "title": "Associate Software Engineer/Software Engineer",
+        "active": true,
+        "date_updated": 1797476042,
+        "date_posted": 1797379200,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666",
+        "locations": [
+            "Manhattan Beach, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "d1b126ad-0a68-4630-a389-d0341e506542",
+        "title": "AI and Machine Learning Resident - Siri Speech",
+        "active": true,
+        "date_updated": 1797476077,
+        "date_posted": 1797475879,
+        "url": "https://jobs.apple.com/en-us/details/200700430",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "cba63735-27af-40ab-8a8c-5a3d0ee7f03b",
+        "title": "AI/ML Resident - Machine Learning Research",
+        "active": true,
+        "date_updated": 1797476082,
+        "date_posted": 1797475881,
+        "url": "https://jobs.apple.com/en-us/details/200700410",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oddball",
+        "id": "061a5864-d312-4108-9c2f-d286f7ded3dd",
+        "title": "Front End Accessibility Engineer",
+        "active": true,
+        "date_updated": 1797475504,
+        "date_posted": 1797469976,
+        "url": "https://job-boards.greenhouse.io/oddball/jobs/8237487003",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Oddball",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
