@@ -251544,7 +251544,7 @@
         "company_name": "Aptiv",
         "id": "05386b2e-54b8-402a-bbf8-5741d516ed30",
         "title": "Associate Cloud Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1789780336,
         "date_posted": 1789689600,
         "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Associate-Cloud-Engineer_J000703943",
@@ -295167,7 +295167,7 @@
         "company_name": "General Dynamics",
         "id": "6f78f746-4ca2-4c3b-8060-d129ffc182b2",
         "title": "Junior System Integration Engineer - Qualification & Verification Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792761521,
         "date_posted": 1789596476,
         "url": "https://jobs.smartrecruiters.com/GDMSI/744000149889730",
@@ -303510,47 +303510,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "CCLIM - Quantitative Equity",
-        "id": "7709e62a-05e2-495f-a334-33a4e65cca72",
-        "title": "Quantitative Equity Analyst Process Engineering",
-        "active": true,
-        "date_updated": 1793225342,
-        "date_posted": 1776794026,
-        "url": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223791009",
-        "locations": [
-            "Vancouver, BC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/CCLIM-Quantitative-Equity",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "CCLIM - Quantitative Equity",
-        "id": "0a4f3d49-2408-4a8a-805f-42212e3fc287",
-        "title": "Quantitative Equity Developer",
-        "active": true,
-        "date_updated": 1793225342,
-        "date_posted": 1776794030,
-        "url": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223796009",
-        "locations": [
-            "Vancouver, BC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/CCLIM-Quantitative-Equity",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Glean",
         "id": "d60a7b28-15b3-470d-b806-5a0f00d2746b",
@@ -303594,47 +303553,6 @@
         "source": "Simplify",
         "category": "Quant",
         "company_name": "CCLIM - Quantitative Equity",
-        "id": "2996f9b5-088d-43a2-bc1e-d5e15df92c1a",
-        "title": "Quantitative Equity Analyst Reliability Engineering",
-        "active": true,
-        "date_updated": 1793225342,
-        "date_posted": 1776794027,
-        "url": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223780009",
-        "locations": [
-            "Vancouver, BC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/CCLIM-Quantitative-Equity",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "CCLIM - Quantitative Equity",
-        "id": "8fce7d8d-e9a1-42bb-b39a-b9e17d84213b",
-        "title": "Portfolio Research Analyst",
-        "active": true,
-        "date_updated": 1793225504,
-        "date_posted": 1776794024,
-        "url": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223860009",
-        "locations": [
-            "Vancouver, BC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/CCLIM-Quantitative-Equity",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "CCLIM - Quantitative Equity",
         "id": "07b5a879-e31c-4af5-b195-d496e8dcc364",
         "title": "Quantitative Equity Market Implementation Research",
         "active": true,
@@ -303651,45 +303569,6 @@
             "Bachelor's",
             "Master's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "CCLIM - Quantitative Equity",
-        "id": "603ed83c-b417-492b-83b6-abcbab38e7c1",
-        "title": "Quantitative Equity Analyst",
-        "active": true,
-        "date_updated": 1793225342,
-        "date_posted": 1776794026,
-        "url": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223766009",
-        "locations": [
-            "Vancouver, BC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/CCLIM-Quantitative-Equity",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "CCLIM - Quantitative Equity",
-        "id": "5bb5a62d-5898-49f2-8cf3-a1eb5384a1e1",
-        "title": "Quantitative Equity Alpha Research",
-        "active": true,
-        "date_updated": 1793225342,
-        "date_posted": 1776794028,
-        "url": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223730009",
-        "locations": [
-            "Vancouver, BC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/CCLIM-Quantitative-Equity",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -343118,7 +342997,7 @@
         "company_name": "Data Intellect",
         "id": "4b575e51-38fb-42cd-896f-0936d47e7d46",
         "title": "Graduate STEM Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1796140820,
         "date_posted": 1796138973,
         "url": "https://jobs.smartrecruiters.com/DataIntellect/744000164585440",
