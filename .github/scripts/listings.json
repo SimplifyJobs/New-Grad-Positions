@@ -345071,7 +345071,7 @@
         "company_name": "Capgemini",
         "id": "216d218c-5382-4100-8109-8dce34044642",
         "title": "Junior Data & AI Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1796255829,
         "date_posted": 1796255707,
         "url": "https://careers.capgemini.com/job/New-York,-NY-Junior-Data-&-AI-Engineer-NY-10001/1462693533/?ats=successfactors",
@@ -362217,6 +362217,67 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Ambiq",
+        "id": "d6e2ab12-53d5-4dfc-abc4-170ba3d275b3",
+        "title": "Digital Verification Engineer",
+        "active": true,
+        "date_updated": 1797538168,
+        "date_posted": 1797521984,
+        "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4449037009",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Ambiq",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "HUB",
+        "id": "b45aa57d-5755-4953-ab7e-11f01bbfb986",
+        "title": "Business Intelligence Associate",
+        "active": true,
+        "date_updated": 1797537623,
+        "date_posted": 1797465600,
+        "url": "https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Wilmington-MA/Business-Intelligence-Associate_R0040113",
+        "locations": [
+            "Wilmington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/HUB",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nike",
+        "id": "70f915b6-6bbc-41e0-b080-0c87d71f27b3",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797537652,
+        "date_posted": 1797465600,
+        "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041",
+        "locations": [
+            "Beaverton, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Nike",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
