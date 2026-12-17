@@ -345292,7 +345292,7 @@
         "company_name": "Hearst",
         "id": "69a85103-d565-498b-b851-4d745bfd587d",
         "title": "Audience Insights Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796255117,
         "date_posted": 1796248488,
         "url": "https://job-boards.greenhouse.io/hearst/jobs/4529649009",
@@ -362001,5 +362001,222 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "f35b3cad-8b66-4199-bd06-5719c1b60cac",
+        "title": "Software Development Engineer - SoC HAL",
+        "active": true,
+        "date_updated": 1797537244,
+        "date_posted": 1797537215,
+        "url": "https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "5eab45d4-1294-4c2c-9dfd-c16ee2cd02eb",
+        "title": "Formal Verification Engineer",
+        "active": true,
+        "date_updated": 1797537244,
+        "date_posted": 1797537216,
+        "url": "https://amazon.jobs/en/jobs/10502839/formal-verification-engineer",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rocscience",
+        "id": "acb0c286-2a3d-43ac-a4c5-fee6236113cc",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1797537061,
+        "date_posted": 1797537007,
+        "url": "https://rocscience.bamboohr.com/careers/146/",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocscience",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lloyd's",
+        "id": "dad53627-528b-418d-9443-c857312a4436",
+        "title": "Junior AI Engineers",
+        "active": true,
+        "date_updated": 1797536881,
+        "date_posted": 1797465600,
+        "url": "https://lloyds.wd3.myworkdayjobs.com/Lloyds-of-London/job/Lloyds-UK-London/Junior-AI-Engineer-2_R5367",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Lloyds-Of-London",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "UCSF",
+        "id": "f95b5012-9114-4f7c-800d-7dd6492b369b",
+        "title": "Research Data Analyst",
+        "active": true,
+        "date_updated": 1797536717,
+        "date_posted": 1797536593,
+        "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12360",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/UCSF",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Honeywell Aerospace",
+        "id": "1145322d-690c-46ab-b166-6cee8ddfae0f",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797536756,
+        "date_posted": 1797536647,
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131499",
+        "locations": [
+            "Clearwater, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Honeywell-Aerospace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Auto-Owners Insurance",
+        "id": "0b645f23-7900-420a-bcc7-d2ddc4fda146",
+        "title": "Business Intelligence Developer",
+        "active": true,
+        "date_updated": 1797536717,
+        "date_posted": 1797465600,
+        "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099",
+        "locations": [
+            "Lansing, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Auto-Owners-Insurance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "SciPlay",
+        "id": "d6d265ee-40e8-4c6a-9ef5-bc9a75927b7f",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1797536717,
+        "date_posted": 1797536648,
+        "url": "https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SciPlay",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ciena",
+        "id": "9a59975b-cd42-4af1-bd66-a32948e47183",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1797536362,
+        "date_posted": 1797465600,
+        "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Ciena",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Evio",
+        "id": "1b0ab6a6-fabd-4105-a213-f5c5cb52880d",
+        "title": "Associate AI Software Engineer",
+        "active": true,
+        "date_updated": 1797536342,
+        "date_posted": 1797535676,
+        "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Evio",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "GlobalFoundries",
+        "id": "f82fe5a0-ad8a-44da-b841-432df1b1f32a",
+        "title": "RF Technology Development Device Engineer New Grad",
+        "active": true,
+        "date_updated": 1797536000,
+        "date_posted": 1797535857,
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/RF-Technology-Development-Device-Engineer--2027-New-College-Graduate-_JR-2604296",
+        "locations": [
+            "Essex Junction, VT"
+        ],
+        "company_url": "https://simplify.jobs/c/GlobalFoundries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
