@@ -332619,7 +332619,7 @@
         "company_name": "Watchfire Signs",
         "id": "424807e1-9dd8-494a-906c-f515eb14696e",
         "title": "Systems Integration Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1795216504,
         "date_posted": 1795216393,
         "url": "https://watchfiresigns.rec.pro.ukg.net/WAT1501WFSI/JobBoard/d3278620-b590-426f-899b-eb88c1096ad9/OpportunityDetail?opportunityId=d1739135-5f01-4885-af91-ad21b5e2ad4e",
@@ -339018,7 +339018,7 @@
         "company_name": "LSEG",
         "id": "50ee4c82-d5b2-4ab3-8b20-ea1ac9a87de7",
         "title": "Associate Product Manager - Enterprise AI",
-        "active": true,
+        "active": false,
         "date_updated": 1795828690,
         "date_posted": 1795046400,
         "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/London-United-Kingdom/Associate-Product-Manager--Enterprise-AI_R0124430-1",
@@ -361942,5 +361942,64 @@
         "degrees": [
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "EXL",
+        "id": "9ad96b8f-7cff-412b-8ac0-8cc952fa542f",
+        "title": "Junior Software Developer",
+        "active": true,
+        "date_updated": 1797535098,
+        "date_posted": 1797534959,
+        "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/EXL",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Synopsys",
+        "id": "92ff0ce2-9bd8-4b0a-b84d-269715421924",
+        "title": "AI Director",
+        "active": true,
+        "date_updated": 1797535109,
+        "date_posted": 1797535031,
+        "url": "https://synopsys.avature.net/careers/JobDetail/20201",
+        "locations": [
+            "Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Synopsys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Triumph Labs",
+        "id": "a15b6e96-3a8e-4d57-ae65-d6b0d5c6f178",
+        "title": "Data Engineer",
+        "active": true,
+        "date_updated": 1797534726,
+        "date_posted": 1797465600,
+        "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Triumph-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
