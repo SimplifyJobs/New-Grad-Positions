@@ -361961,5 +361961,23 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Live Nation Entertainment",
+        "id": "85c7fdbc-bfd3-4bac-8fe9-3042088704a4",
+        "title": "Business Intelligence Analyst",
+        "active": true,
+        "date_updated": 1797509341,
+        "date_posted": 1797292800,
+        "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Farringdon-London-United-Kingdom/Business-Analyst---Business-Intelligence_JR-94880-2",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Live-Nation-Entertainment",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
