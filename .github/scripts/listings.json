@@ -1,83 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "ff8d933a-be8e-47cc-b180-53869a031d61",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776751561,
-        "date_posted": 1776751552,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057933",
-        "locations": [
-            "Exeter, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Comcast",
-        "id": "c90bcf6d-ee84-4a35-a902-6d364f26978c",
-        "title": "Support Engineer",
-        "active": false,
-        "date_updated": 1776751741,
-        "date_posted": 1776751635,
-        "url": "https://comcast.wd5.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Support-Engineer---FreeWheel_R435446",
-        "locations": [
-            "Reston, VA",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Comcast",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "c1652b8d-2561-4dac-9497-cc94990868e6",
-        "title": "Trading Assistant - Shift",
-        "active": false,
-        "date_updated": 1776751741,
-        "date_posted": 1776751564,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400057932",
-        "locations": [
-            "Gloucester, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "9a531d9a-ec5c-48d0-8017-13d33985791c",
-        "title": "Radio Frequency Engineering Technician 1",
-        "active": false,
-        "date_updated": 1776751957,
-        "date_posted": 1776751704,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-842--1151-E-Hermans-Rd--BLDG-842/RF-Engineering-Technician-I_01836635",
-        "locations": [
-            "Tucson, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Shield AI",
         "id": "994496ce-b5a7-4e69-a9eb-b70c6f001308",
@@ -271620,7 +271543,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "7547208c-b206-48cf-bf2b-86a347e7984b",
         "title": "ASIC Design Engineer 2",
-        "active": true,
+        "active": false,
         "date_updated": 1791268024,
         "date_posted": 1787702400,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/ASIC-Design-Engineer-2_1211208-2",
