@@ -246677,7 +246677,7 @@
         "company_name": "Apple",
         "id": "82c69acd-73ca-4a6f-b334-fd16a295ccbf",
         "title": "Systems Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1789509978,
         "date_posted": 1789509819,
         "url": "https://jobs.apple.com/en-us/details/200683808",
@@ -264890,7 +264890,7 @@
         "company_name": "Anduril",
         "id": "8366b835-fcb2-42c4-870b-33c348adf1e5",
         "title": "Senior Mission Software Engineer - Undersea Reconnaissance & Strike",
-        "active": true,
+        "active": false,
         "date_updated": 1791066464,
         "date_posted": 1788238701,
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226472007",
@@ -266393,7 +266393,7 @@
         "company_name": "Saalex",
         "id": "9f59c214-a78e-4f90-a7c4-6d48fb988dc4",
         "title": "Computer Systems Analyst 1 - Geospatial - Technical Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1791110098,
         "date_posted": 1785979092,
         "url": "https://apply.workable.com/saalex/j/B90591BEE2/apply",
@@ -306963,7 +306963,7 @@
         "company_name": "Volga Partners",
         "id": "886faca9-b8b0-40ae-b0a0-e4cd84789f54",
         "title": "Data Annotation Specialist - Object Detection",
-        "active": true,
+        "active": false,
         "date_updated": 1793311921,
         "date_posted": 1793311842,
         "url": "https://apply.workable.com/volga-partners/j/6371769632/apply",
@@ -310008,26 +310008,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Cambridge Consultants",
-        "id": "98513caa-9d83-4dfc-98c9-a34a20e9fbf4",
-        "title": "PhD Graduate AI and Algorithms Engineer",
-        "active": true,
-        "date_updated": 1793428407,
-        "date_posted": 1776767198,
-        "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4718809101",
-        "locations": [
-            "United Kingdom"
-        ],
-        "company_url": "https://simplify.jobs/c/Cambridge-Consultants",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
         ]
     },
     {
@@ -342356,7 +342336,7 @@
         "company_name": "Rocket Lab Corporation",
         "id": "79089c9e-ffdb-4464-84c5-7f4429d7d67a",
         "title": "HITL Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796081659,
         "date_posted": 1796064195,
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8219680003",
@@ -358634,7 +358614,7 @@
         "company_name": "Welo Global",
         "id": "9daa715c-7b95-44c6-8a4c-ec891289881c",
         "title": "MSR Project - English - Quality Control",
-        "active": true,
+        "active": false,
         "date_updated": 1797329881,
         "date_posted": 1796988115,
         "url": "https://jobs.lever.co/weloglobal/f4ac7eda-7a65-4f38-ad69-24fc03cad679/apply",
@@ -361628,6 +361608,162 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NationsBenefits",
+        "id": "cd9d19c7-f330-48bf-9f7d-7595a948d952",
+        "title": "Data Engineer 1",
+        "active": true,
+        "date_updated": 1797503290,
+        "date_posted": 1797503191,
+        "url": "https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply",
+        "locations": [
+            "Plantation, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/NationsBenefits",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "WhiteMatter",
+        "id": "41beb771-edf9-41fe-8db8-8fc8a46a58a6",
+        "title": "AI Field Developer",
+        "active": true,
+        "date_updated": 1797502715,
+        "date_posted": 1797502592,
+        "url": "https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/WhiteMatter",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Gournay Consulting",
+        "id": "1922449e-efc0-42cd-83fd-e1adfaae6a14",
+        "title": "Systems Engineer 1",
+        "active": true,
+        "date_updated": 1797502199,
+        "date_posted": 1797502144,
+        "url": "https://ats.rippling.com/gournay-consulting/jobs/1e56ca8d-f574-445f-96c6-a318c30c1cfc",
+        "locations": [
+            "New Hope, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Gournay-Consulting",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Air Distribution Technologies",
+        "id": "7e8f70b7-0efc-4a6f-9d63-da61825e631a",
+        "title": "Manufacturing Support Specialist",
+        "active": true,
+        "date_updated": 1797502154,
+        "date_posted": 1796772872,
+        "url": "https://airdistribution.rec.pro.ukg.net/AIR1501ADTI/JobBoard/e0c92f4e-2f94-474d-95c7-2d0f178ae3e6/OpportunityDetail?opportunityId=08d5209f-2a68-4c1e-b7e9-8ffb32de0ebe",
+        "locations": [
+            "Tarboro, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Air-Distribution-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "RWS",
+        "id": "84ab9b1f-265b-4714-af9e-1b7e1f8c304b",
+        "title": "Search Engine Evaluator",
+        "active": true,
+        "date_updated": 1797502154,
+        "date_posted": 1794927953,
+        "url": "https://jobs.lever.co/rws/0fb7e6e9-3a8c-4602-b4c4-1b75ab6eab23/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/RWS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Nokia",
+        "id": "ab8a3c94-a31b-4d9c-81f3-a85f986d67d8",
+        "title": "Optical Lab Operations & Test Support Technician",
+        "active": true,
+        "date_updated": 1797503253,
+        "date_posted": 1793806660,
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41697",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Nokia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "K2 Space",
+        "id": "969a6a47-97c6-4dbe-abf9-34febbd03ced",
+        "title": "Ground Software Engineer",
+        "active": true,
+        "date_updated": 1797502513,
+        "date_posted": 1793670234,
+        "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5470597008",
+        "locations": [
+            "Torrance, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/K2-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Fogsphere",
+        "id": "87946142-e726-4425-9df1-b131bf574a1c",
+        "title": "Junior Software Engineer - With Site Reliability Engineering Influences",
+        "active": true,
+        "date_updated": 1797502347,
+        "date_posted": 1784596589,
+        "url": "https://ats.rippling.com/fogsphere/jobs/0adaa747-0dd7-49ba-8514-7cd01438c5f5",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Fogsphere",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
