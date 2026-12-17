@@ -361803,5 +361803,163 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cyngyn",
+        "id": "db4b8fb7-217a-4f0e-99f9-bbad029d2ecf",
+        "title": "Software Engineer - Multiple Teams",
+        "active": true,
+        "date_updated": 1797506745,
+        "date_posted": 1797506576,
+        "url": "https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Cyngyn",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Steelhead Technologies",
+        "id": "5cce29f9-16d8-4287-bafc-1ae5e1cdd5ed",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797506731,
+        "date_posted": 1797506589,
+        "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/c21fa91c-1028-4442-9319-617d84ef64ed",
+        "locations": [
+            "Calumet, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Steelhead-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nucleus Group",
+        "id": "ba49b242-a429-4b5a-afa0-9d88a14961d6",
+        "title": "Junior AI Developer",
+        "active": true,
+        "date_updated": 1797506652,
+        "date_posted": 1797504227,
+        "url": "https://nucleusfinancial.careers.hibob.com/jobs/df7847b0-a4a1-4e11-b860-4337769f73a9",
+        "locations": [
+            "Remote in UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Nucleus-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mistral AI",
+        "id": "1d8c3960-ae53-4105-9cfe-1bf954ce854e",
+        "title": "AI Scientist - Recursive Self-Improvement",
+        "active": true,
+        "date_updated": 1797506652,
+        "date_posted": 1797465600,
+        "url": "https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d/application?embed=true",
+        "locations": [
+            "Palo Alto, CA",
+            "London, UK",
+            "\u00cele-de-France, France",
+            "SF",
+            "Warsaw, Poland",
+            "Z\u00fcrich, Switzerland"
+        ],
+        "company_url": "https://simplify.jobs/c/Mistral-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Omnicom Group",
+        "id": "8bdefc5a-48ee-4b93-a3d4-dc1a18478b2f",
+        "title": "Analyst",
+        "active": true,
+        "date_updated": 1797506701,
+        "date_posted": 1797465600,
+        "url": "https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Analyst--Weber-Analytics_R18780",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Omnicom-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Helvar",
+        "id": "370e8dec-38ab-4fce-bfd1-f4388e5ab2af",
+        "title": "Junior Embedded Software Engineer - IoT",
+        "active": true,
+        "date_updated": 1797506461,
+        "date_posted": 1797504783,
+        "url": "https://helvarhelvarc-690395.careers.hibob.com/jobs/5d93b607-224f-4dcf-b471-62d71c0a33e6",
+        "locations": [
+            "Dartford, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Helvar",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "d967f19b-0706-4b8f-9399-4cd99dbb163b",
+        "title": "Research Engineer Graduate - Privacy Innovation Lab",
+        "active": true,
+        "date_updated": 1797505742,
+        "date_posted": 1797505601,
+        "url": "https://lifeattiktok.com/search/7720069798315804933",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "EVgo",
+        "id": "d69f5e42-6b56-4fdf-921c-f0d31e3f73db",
+        "title": "Hardware Laboratory Technician",
+        "active": true,
+        "date_updated": 1797505221,
+        "date_posted": 1785547419,
+        "url": "https://ats.rippling.com/evgo-careers/jobs/2edc6085-0204-43f3-88de-8aebf0997c58",
+        "locations": [
+            "El Segundo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/EVgo",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
