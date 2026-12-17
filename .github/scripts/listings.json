@@ -190801,7 +190801,7 @@
         "company_name": "Vanguard",
         "id": "22755f9b-9d1f-4025-a4d1-1c1a4f434ee2",
         "title": "Technology Leadership Program - Application Development",
-        "active": true,
+        "active": false,
         "date_updated": 1787093101,
         "date_posted": 1787011200,
         "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/DallasFt-Worth-TX/Technology-Leadership-Program---Application-Development--TX-_181647",
@@ -361607,6 +361607,27 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CAS",
+        "id": "5afcd2c6-8348-4f54-9c9e-bbef77c02c74",
+        "title": "Information Scientist-Organic Chemist",
+        "active": true,
+        "date_updated": 1797501091,
+        "date_posted": 1795160575,
+        "url": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=5729a39e-7df8-4982-845f-dae72fb3535f",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Chemical-Abstracts-Service",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
