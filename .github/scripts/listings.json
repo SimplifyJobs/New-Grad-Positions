@@ -340144,7 +340144,7 @@
         "company_name": "Lyreco",
         "id": "a5734bd7-e591-4403-819e-5adf5ccc95c8",
         "title": "Assistant Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1795830302,
         "date_posted": 1795737600,
         "url": "https://lyreco.wd3.myworkdayjobs.com/Lyreco_Careers/job/Telford/Assistant-Product-Manager_JR-1000031708-2",
@@ -341607,7 +341607,7 @@
         "company_name": "Frontier Economics",
         "id": "7bdf2b05-35ba-4646-b668-39999d052325",
         "title": "Junior Data Scientist",
-        "active": false,
+        "active": true,
         "date_updated": 1796082917,
         "date_posted": 1795996800,
         "url": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/XMLNAME-2027-Junior-Data-Scientist---London_JR10258",
@@ -361649,6 +361649,103 @@
             "London, UK"
         ],
         "company_url": "https://simplify.jobs/c/Live-Nation-Entertainment",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ABC Fitness",
+        "id": "84229004-513c-418a-bba8-436867b3384f",
+        "title": "Data Conversion Analyst",
+        "active": true,
+        "date_updated": 1797518521,
+        "date_posted": 1797465600,
+        "url": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/ABC-Fitness",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Adobe",
+        "id": "62d49226-0c5c-4ab5-857d-c5e7ff831bfd",
+        "title": "Research Scientist New Grad",
+        "active": true,
+        "date_updated": 1797518675,
+        "date_posted": 1797379200,
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Adobe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Genentech",
+        "id": "0f218955-3e65-4ff7-9086-9d8917850168",
+        "title": "Machine Learning Scientist - Frontier Research, AI for Drug Discovery",
+        "active": true,
+        "date_updated": 1797518521,
+        "date_posted": 1797465600,
+        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Genentech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GE Aerospace",
+        "id": "b1569ae8-31d5-4b6a-bc63-578b965b0c21",
+        "title": "Data Analytics and Applied Statistics Lead Engineer",
+        "active": true,
+        "date_updated": 1797518521,
+        "date_posted": 1797465600,
+        "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Cheltenham/Data-Analytics-and-Applied-Statistics-Lead-Engineer_R5044800-1",
+        "locations": [
+            "Cheltenham, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/GE-Aerospace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Weekday AI",
+        "id": "b463d306-3143-401c-9527-b7361d2f0e2f",
+        "title": "Generalist AI Trainer - Visual Evaluator",
+        "active": true,
+        "date_updated": 1797518178,
+        "date_posted": 1797517983,
+        "url": "https://apply.workable.com/weekday-1/j/B479FCC76D/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Weekday-AI",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
