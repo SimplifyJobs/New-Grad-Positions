@@ -95428,7 +95428,7 @@
         "company_name": "Northrop Grumman",
         "id": "a13cbb72-8a90-4b24-83d8-1896547d8948",
         "title": "Associate Simulation Software Engineer / Simulation Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1783031221,
         "date_posted": 1783030633,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10238808",
@@ -269223,7 +269223,7 @@
         "company_name": "Emerson Electric",
         "id": "df704a48-3c5f-406e-b6a4-452d97ad51b4",
         "title": "Electrical Design Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1791240302,
         "date_posted": 1791239303,
         "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011530",
@@ -323269,7 +323269,7 @@
         "company_name": "Argonne National Laboratory",
         "id": "3b913d8a-7b70-428e-a4de-d9e7a183b23a",
         "title": "Predoctoral Appointee - Techno-Economic Analysis",
-        "active": false,
+        "active": true,
         "date_updated": 1794440702,
         "date_posted": 1794355200,
         "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Predoctoral-Appointee----Techno-Economic-Analysis_423697",
@@ -347665,7 +347665,7 @@
         "company_name": "CACI",
         "id": "8c1e487e-6864-42e4-bc7e-31354ddd43a4",
         "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796426108,
         "date_posted": 1796342400,
         "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800",
@@ -361809,5 +361809,259 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Smartodds",
+        "id": "b9b8e409-7e9a-4e12-8775-ae2ac3e0528f",
+        "title": "Junior / Mid-level Quant Developer - Quant Research & Execution",
+        "active": true,
+        "date_updated": 1797528066,
+        "date_posted": 1797527900,
+        "url": "https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Smartodds",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Textron",
+        "id": "9cd08d12-f53e-475d-9db5-cc88e8c5e21b",
+        "title": "Electronics Technician - Instrumentation Lab",
+        "active": true,
+        "date_updated": 1797528066,
+        "date_posted": 1797527899,
+        "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346904",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Textron",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SoundOff Signal",
+        "id": "18348850-f0ec-49df-b1dd-d1f5395edb84",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1797528086,
+        "date_posted": 1797527924,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740519",
+        "locations": [
+            "Hudsonville, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/SoundOff-Signal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Helvar",
+        "id": "9825726e-a5ba-4f02-b277-ac62679ee90f",
+        "title": "Junior Embedded Software Engineer - IoT",
+        "active": true,
+        "date_updated": 1797527888,
+        "date_posted": 1797505534,
+        "url": "https://helvarhelvarc-690395.careers.hibob.com/jobs/70bf68a9-df8b-4385-8c27-b8765507b66b",
+        "locations": [
+            "Dartford, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Helvar",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Sherwin-Williams",
+        "id": "76fa624a-2b6a-498f-97a9-93961a5be77a",
+        "title": "Associate Full Stack Application Developer - Industrial Automation",
+        "active": true,
+        "date_updated": 1797527888,
+        "date_posted": 1797527802,
+        "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559",
+        "locations": [
+            "Cleveland, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Sherwin-Williams",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Ford Motor Company",
+        "id": "03496c24-d3db-490d-b1f7-0eb4935ad843",
+        "title": "Electronics Hardware Engineer - Failure Analysis",
+        "active": true,
+        "date_updated": 1797527718,
+        "date_posted": 1797527715,
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75396",
+        "locations": [
+            "Long Beach, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Ford-Motor-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CLEAR",
+        "id": "e0d0e400-6440-40b4-b3b1-4965dc952828",
+        "title": "Data Engineer 1",
+        "active": true,
+        "date_updated": 1797527763,
+        "date_posted": 1797526128,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8486476",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Micron Technology",
+        "id": "82f604a5-b6df-4854-83c7-af85e10f402c",
+        "title": "AI Engineer New Grad",
+        "active": true,
+        "date_updated": 1797527732,
+        "date_posted": 1797527711,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949",
+        "locations": [
+            "Boise, ID"
+        ],
+        "company_url": "https://simplify.jobs/c/Micron-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Booz Allen",
+        "id": "f1b1c661-0809-4889-88e9-c4621b017968",
+        "title": "AI/ML Engineer",
+        "active": true,
+        "date_updated": 1797527537,
+        "date_posted": 1797465600,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of Texas at Austin",
+        "id": "fb25f8b1-3b94-4b75-8ef4-751f41c590dd",
+        "title": "Student Data Analyst",
+        "active": true,
+        "date_updated": 1797527537,
+        "date_posted": 1797465600,
+        "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Texas-Austin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Integrity",
+        "id": "16881d9c-245e-417a-a55e-7240306b2f3b",
+        "title": "Data Analyst 1",
+        "active": true,
+        "date_updated": 1797527445,
+        "date_posted": 1797465600,
+        "url": "https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Orange-CA/Data-Analyst_JR5177",
+        "locations": [
+            "Orange, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Integrity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Boston Engineering",
+        "id": "afa65129-f403-434b-b3e4-e33ef27251aa",
+        "title": "Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1797527346,
+        "date_posted": 1797518641,
+        "url": "https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boston-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Renesas Electronics",
+        "id": "da08effa-ea64-4554-ab15-72243afe5d05",
+        "title": "Associate Validation Engineer",
+        "active": true,
+        "date_updated": 1797527200,
+        "date_posted": 1797515926,
+        "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167681699",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Renesas-Electronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
     }
 ]
