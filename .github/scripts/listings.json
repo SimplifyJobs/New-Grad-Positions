@@ -315856,7 +315856,7 @@
         "company_name": "Ultra Intelligence and Communications",
         "id": "793a4665-16a2-453a-9f19-f63750227711",
         "title": "Graduate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793891344,
         "date_posted": 1793836800,
         "url": "https://ultra.wd3.myworkdayjobs.com/uiccareers/job/Maidenhead-GBR/Graduate-Software-Engineer_REQ-12499-1",
@@ -361746,6 +361746,66 @@
             "Remote in USA"
         ],
         "company_url": "https://simplify.jobs/c/Weekday-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Gauntlet Networks",
+        "id": "81fd4aa4-8dc3-46fd-986a-9b247deedee5",
+        "title": "Software Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1797520145,
+        "date_posted": 1797520016,
+        "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply",
+        "locations": [
+            "SF",
+            "LA",
+            "Remote in USA",
+            "NYC",
+            "Remote in Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Gauntlet-Networks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Allianz",
+        "id": "3b85ef6c-bdd6-4045-8757-4e2db91fdac4",
+        "title": "Junior Product Specialist",
+        "active": true,
+        "date_updated": 1797519962,
+        "date_posted": 1797519941,
+        "url": "https://internal-careers.allianz.com/job/Owings-Mills-Junior-Product-Specialist-MD-21117/1467310733/?ats=successfactors",
+        "locations": [
+            "Owings Mills, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Allianz",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Mastercard",
+        "id": "6dd6812a-f975-420b-af66-b3e7d881e808",
+        "title": "Product Development & Management Specialist - Payment Optimization",
+        "active": true,
+        "date_updated": 1797520168,
+        "date_posted": 1797465600,
+        "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/New-York-City-New-York/Specialist--Product-Development---Management--Payment-Optimization_R-296692",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Mastercard",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
