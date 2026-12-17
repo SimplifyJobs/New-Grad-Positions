@@ -362173,5 +362173,45 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Republic Services",
+        "id": "6d0c5ff2-e1ad-4ea1-b1b4-2cdcc9a4a75d",
+        "title": "Full Stack Engineer 1",
+        "active": true,
+        "date_updated": 1797466158,
+        "date_posted": 1797379200,
+        "url": "https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Republic-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Multiply Labs",
+        "id": "57641c09-7636-4c07-a841-ee3f1368f862",
+        "title": "Software Engineer - Planning",
+        "active": true,
+        "date_updated": 1797465601,
+        "date_posted": 1797465547,
+        "url": "https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198/apply",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Multiply-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
     }
 ]
