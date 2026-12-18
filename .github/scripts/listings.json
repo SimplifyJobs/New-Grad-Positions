@@ -56352,7 +56352,7 @@
         "company_name": "Tesla",
         "id": "bec609da-553d-44eb-86bf-8d2ed96264de",
         "title": "Data Collection Operator - Optimus",
-        "active": false,
+        "active": true,
         "date_updated": 1780824369,
         "date_posted": 1780824026,
         "url": "https://www.tesla.com/careers/search/job/271843",
@@ -183366,7 +183366,7 @@
         "company_name": "Auto-Owners Insurance",
         "id": "e9b531d5-7ba1-4cb4-9503-7b13a773f87d",
         "title": "Business Intelligence Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1787005083,
         "date_posted": 1786924800,
         "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_13426-1",
@@ -257945,7 +257945,7 @@
         "company_name": "Hewlett Packard",
         "id": "e9fbe253-4c0b-4fd1-9213-529c36cc87a4",
         "title": "Channel Enablement and Digital Entry",
-        "active": true,
+        "active": false,
         "date_updated": 1790775181,
         "date_posted": 1785715200,
         "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Vancouver-Washington-United-States-of-America/Digital-and-eCommerce--Partner-Sales-Manager_3166619",
@@ -360887,6 +360887,67 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Texas Instruments",
+        "id": "8237dab8-20bb-43a6-bf06-c66fa0f411ac",
+        "title": "Career Accelerator Program - Systems Engineer, MS/PhD",
+        "active": true,
+        "date_updated": 1797635702,
+        "date_posted": 1797635578,
+        "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020972",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Texas-Instruments",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Axios",
+        "id": "50163875-710f-4175-b51e-5913f6b1a425",
+        "title": "Revenue Analyst",
+        "active": true,
+        "date_updated": 1797635367,
+        "date_posted": 1797628254,
+        "url": "https://job-boards.greenhouse.io/axios/jobs/8502237",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/Axios",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BTIG",
+        "id": "fcd7befa-f388-4a15-8ba4-b9f73d4b7319",
+        "title": "Software Developer - Artificial Intelligence",
+        "active": true,
+        "date_updated": 1797635243,
+        "date_posted": 1797626078,
+        "url": "https://job-boards.greenhouse.io/btig27/jobs/8992961002",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/BTIG",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
