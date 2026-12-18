@@ -233435,7 +233435,7 @@
         "company_name": "FieldPulse",
         "id": "e382d44a-0453-4b79-8b67-afae254a5e16",
         "title": "Product Manager - Core Product",
-        "active": true,
+        "active": false,
         "date_updated": 1788562016,
         "date_posted": 1788561797,
         "url": "https://ats.rippling.com/fieldpulse/jobs/efebb108-3d13-4024-803f-0b991c0c6c08",
@@ -346645,7 +346645,7 @@
         "company_name": "Dexcom",
         "id": "b563ac98-24c2-4f6d-b815-032c2d78ba6e",
         "title": "Software Development Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796427405,
         "date_posted": 1796342400,
         "url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-California/SW-Development-Engineer-1_JR122210",
@@ -357354,7 +357354,7 @@
         "company_name": "MiniMed",
         "id": "d51ac7ba-1adb-449b-b643-897fb4096769",
         "title": "Software Engineer 1 - Mobile Apps",
-        "active": true,
+        "active": false,
         "date_updated": 1797350451,
         "date_posted": 1797292800,
         "url": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737",
@@ -361642,6 +361642,47 @@
             "Chantilly, VA"
         ],
         "company_url": "https://simplify.jobs/c/SAIC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Computational Physics",
+        "id": "0112e571-6500-4aa8-b0c3-ce2bcdd18ffd",
+        "title": "Research Scientist",
+        "active": true,
+        "date_updated": 1797592905,
+        "date_posted": 1797592813,
+        "url": "https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/Computational-Physics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Optiver",
+        "id": "8ccd4c89-2cd8-437a-8d74-d52a56942d99",
+        "title": "Graduate ASIC Physical Design Engineer",
+        "active": true,
+        "date_updated": 1797592682,
+        "date_posted": 1797585133,
+        "url": "https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002",
+        "locations": [
+            "London, UK",
+            "Amsterdam, Netherlands"
+        ],
+        "company_url": "https://simplify.jobs/c/Optiver",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
