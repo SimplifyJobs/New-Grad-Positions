@@ -331952,7 +331952,7 @@
         "company_name": "Milliman",
         "id": "18bba3cb-0f88-4e35-a154-125d4dca9c2c",
         "title": "Pharmacy Informatics Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1795218123,
         "date_posted": 1795217974,
         "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=cca0cbdd-4bd8-42d2-ab28-fdddd51a4259",
@@ -343352,7 +343352,7 @@
         "company_name": "HPR (Hyannis Port Research)",
         "id": "244954ee-00c6-4ba8-a8a5-5faff2ce5fcb",
         "title": "FPGA Design & Verification Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796253888,
         "date_posted": 1796233726,
         "url": "https://job-boards.greenhouse.io/hyannisportresearch/jobs/7860829003",
@@ -357130,7 +357130,7 @@
         "company_name": "RFA Engineering",
         "id": "301007f6-9545-41fb-9f62-ad2aacdf9d5a",
         "title": "Systems Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797347346,
         "date_posted": 1797347195,
         "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=91136134-b3e5-41a8-8514-d25755be0dcc",
@@ -361541,6 +361541,29 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "DoorDash",
+        "id": "10c4872c-1d1c-4451-b4dc-415fd467c7ff",
+        "title": "Applied Scientist New Grad - Experimentation",
+        "active": true,
+        "date_updated": 1797585154,
+        "date_posted": 1792229020,
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
+        "locations": [
+            "Seattle, WA",
+            "California",
+            "SF",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/DoorDash",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
             "PhD"
         ]
     }
