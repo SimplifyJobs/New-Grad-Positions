@@ -339518,7 +339518,7 @@
         "company_name": "Allstate",
         "id": "52d56302-e949-4106-b27b-27649e4d92ac",
         "title": "Leadership Development Program Technology Consultant 2",
-        "active": false,
+        "active": true,
         "date_updated": 1796051722,
         "date_posted": 1792540800,
         "url": "https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Leadershhip-Development-Program-Technology-Consultant-II_R36314",
@@ -350548,7 +350548,7 @@
         "company_name": "WPP Media",
         "id": "88138f03-2d63-40d6-90c4-292c2c875db6",
         "title": "Associate Data Engineer - Data Engineering",
-        "active": false,
+        "active": true,
         "date_updated": 1796829679,
         "date_posted": 1796829548,
         "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5482994008",
@@ -361683,6 +361683,109 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "PPL",
+        "id": "7e0fe723-4a3d-4645-ab4e-ac1c5c10b787",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1797610141,
+        "date_posted": 1796118979,
+        "url": "https://ppl.teamtailor.com/jobs/8818535-data-analyst-london-bristol-manchester?ats=teamtailor",
+        "locations": [
+            "London, UK",
+            "Bristol, UK",
+            "Manchester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/PPL-Org-UK",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BNY",
+        "id": "ae9dd466-2e6b-4902-a67b-c2ff7e7b75c4",
+        "title": "Associate Full-Stack Engineer",
+        "active": true,
+        "date_updated": 1797610193,
+        "date_posted": 1797610123,
+        "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367",
+        "locations": [
+            "Jersey City, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/BNY",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MDA Space",
+        "id": "ec5e5522-4391-422f-ba9c-5cb0a8c0c8d8",
+        "title": "Geospatial Solution Operator",
+        "active": true,
+        "date_updated": 1797609621,
+        "date_posted": 1797609460,
+        "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/4f9bafdd-9002-4e06-975a-bcaae5edaf84/OpportunityDetail?opportunityId=27ccd6cf-70cc-4581-93ff-181be52ef21d",
+        "locations": [
+            "Barcelona, Spain",
+            "Vicenza, Italy",
+            "Spain",
+            "Milan, Metropolitan City of Milan, Italy",
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/MDA-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Legal & General",
+        "id": "9bd86190-1653-4c75-83ba-0dfb4cc972d5",
+        "title": "Asset Management Data Programme Apprentice",
+        "active": true,
+        "date_updated": 1797609656,
+        "date_posted": 1797601191,
+        "url": "https://jobs.smartrecruiters.com/LegalAndGeneral/744000167886950",
+        "locations": [
+            "Cardiff, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Legal-And-General",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MDA Space",
+        "id": "78394f05-9a3e-419e-abc5-8520fa283f60",
+        "title": "AIT Test Technician - Assembly, Integration and Test, Lab Technician",
+        "active": true,
+        "date_updated": 1797609621,
+        "date_posted": 1797609460,
+        "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/4f9bafdd-9002-4e06-975a-bcaae5edaf84/OpportunityDetail?opportunityId=48ad3c45-ad96-4116-80d8-0f1e043e8275",
+        "locations": [
+            "Farnborough, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/MDA-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's",
+            "Certificate"
         ]
     }
 ]
