@@ -229385,7 +229385,7 @@
         "company_name": "Texas Instruments",
         "id": "e97b8903-c5ea-4374-99a8-47f5eebe4847",
         "title": "Design Verification Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1788490448,
         "date_posted": 1788473756,
         "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017553",
@@ -259249,7 +259249,7 @@
         "company_name": "Hewlett Packard",
         "id": "f954dc3c-0a9f-4083-acd4-848332bf036b",
         "title": "Channel Enablement and Digital Entry",
-        "active": true,
+        "active": false,
         "date_updated": 1790773757,
         "date_posted": 1785715200,
         "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Vancouver-Washington-United-States-of-America/Digital-and-eCommerce--Partner-Sales-Manager_3166619-1",
@@ -279227,7 +279227,7 @@
         "company_name": "Boeing",
         "id": "67e50615-aefb-42db-9faa-45a6f990591b",
         "title": "Entry Level Design and Analysis Engineer - Support Equipt Design, Elect",
-        "active": false,
+        "active": true,
         "date_updated": 1791929717,
         "date_posted": 1791849600,
         "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Entry-Level-Design-and-Analysis-Engineer--Support-Equipt-Design---Elect-_JR2026518227-1",
@@ -336877,7 +336877,7 @@
         "company_name": "Booz Allen",
         "id": "df315241-eb49-45d9-af28-1d1bd4760716",
         "title": "Junior Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1795827463,
         "date_posted": 1795827353,
         "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/Data-Scientist--Junior_R0251120",
@@ -346956,7 +346956,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "edbf4aeb-48b7-49ac-8a65-ff792b907a33",
         "title": "Cloud Software Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1796610431,
         "date_posted": 1796515200,
         "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528",
@@ -350994,7 +350994,7 @@
         "company_name": "Cerebras",
         "id": "f1c6ee4f-b2e4-4be0-bd2d-d5f3cfd6ac40",
         "title": "Electrical Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1796858288,
         "date_posted": 1796774400,
         "url": "https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676/application?embed=true",
@@ -354018,7 +354018,7 @@
         "company_name": "Trinzic",
         "id": "e9147204-344b-4696-b517-0215fd120fcd",
         "title": "Entry-Level Research Engineer - AI/ML Assurance",
-        "active": true,
+        "active": false,
         "date_updated": 1797033962,
         "date_posted": 1796947200,
         "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210",
@@ -354038,7 +354038,7 @@
         "company_name": "Trinzic",
         "id": "d32f26d3-d5b3-4f75-9cb2-9e1885d4bdec",
         "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
-        "active": true,
+        "active": false,
         "date_updated": 1797033962,
         "date_posted": 1796947200,
         "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1",
@@ -358866,7 +358866,7 @@
         "company_name": "Booz Allen",
         "id": "de2768ec-6a00-48e1-a160-45ff4afc8278",
         "title": "Intelligence Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1797448142,
         "date_posted": 1797379200,
         "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Intelligence-Specialist_R0255435",
@@ -361807,5 +361807,126 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Dell Technologies",
+        "id": "d31ecdc9-7b95-47ca-b2b0-be65fe847a81",
+        "title": "Applied Data Scientist - User Insights",
+        "active": true,
+        "date_updated": 1797621841,
+        "date_posted": 1797621783,
+        "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Dell-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Inferact",
+        "id": "0f779852-50d8-443a-920f-c846effd5992",
+        "title": "Member of Technical Staff - Post-Training Infrastructure",
+        "active": true,
+        "date_updated": 1797621661,
+        "date_posted": 1797552000,
+        "url": "https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application?embed=true",
+        "locations": [
+            "SF",
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Inferact",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Rosendin",
+        "id": "e10641b6-2287-447f-873a-9d249492cc1b",
+        "title": "Pursuits Data Analyst",
+        "active": true,
+        "date_updated": 1797621349,
+        "date_posted": 1797552000,
+        "url": "https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621",
+        "locations": [
+            "Pflugerville, TX",
+            "Sterling, VA",
+            "Anaheim, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rosendin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Danaher",
+        "id": "b0427b98-41a8-4f01-aa47-2a9dc0dc0af4",
+        "title": "Intermediate Engineering Technologist",
+        "active": true,
+        "date_updated": 1797621121,
+        "date_posted": 1797552000,
+        "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Concord-Ontario-Canada/Intermediate-Engineering-Technologist_R1323936",
+        "locations": [
+            "Concord, Vaughan, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Danaher-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Royal Bank of Canada",
+        "id": "4328c9b6-6b3b-4e1f-a8e7-79765391ce26",
+        "title": "Applied AI Scientist - Investment Analytics",
+        "active": true,
+        "date_updated": 1797620977,
+        "date_posted": 1797552000,
+        "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/Applied-AI-Scientist--Investment-Analytics_R-0000194891-2",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Future Tech",
+        "id": "904895f4-d6b3-4d5b-8589-42c17c6db991",
+        "title": "Computer Repair Technician",
+        "active": true,
+        "date_updated": 1797620762,
+        "date_posted": 1797620690,
+        "url": "https://futuretechenterpriseinc.applytojob.com/apply/ZIfgYc5zww/Computer-Repair-Technician-Temporary",
+        "locations": [
+            "Rancho Dominguez, Compton, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Future-Tech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
