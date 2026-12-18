@@ -83,24 +83,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "University of Southern California",
-        "id": "01765e96-3dd7-43fa-a156-c7b5c4a227c6",
-        "title": "Digital Fabrication Technician",
-        "active": false,
-        "date_updated": 1776819781,
-        "date_posted": 1776819683,
-        "url": "https://usc.wd5.myworkdayjobs.com/ExternalUSCCareers/job/Los-Angeles-CA---University-Park-Campus/Digital-Fabrication-Technician_REQ20174326",
-        "locations": [
-            "LA"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Southern-California",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "CACI",
         "id": "16a142ae-9a5d-4259-a91b-ae46a304b222",
