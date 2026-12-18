@@ -355686,7 +355686,7 @@
         "company_name": "Procore Technologies",
         "id": "1a35e96e-0626-456d-9ada-a84cb1c66009",
         "title": "Software Engineer - UIAM Permissions",
-        "active": true,
+        "active": false,
         "date_updated": 1797290115,
         "date_posted": 1797206400,
         "url": "https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205",
@@ -361434,6 +361434,85 @@
             "Jacksonville, FL"
         ],
         "company_url": "https://simplify.jobs/c/Kraft-Heinz",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SpaceX",
+        "id": "dde986b3-1ce2-47ed-99db-4aaa53aeddcc",
+        "title": "AI Tutor \u2013 Maltese",
+        "active": true,
+        "date_updated": 1797560823,
+        "date_posted": 1796189370,
+        "url": "https://boards.greenhouse.io/spacex/jobs/8946178002",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nutanix",
+        "id": "07f5953b-5a2f-446a-8d8a-2bb62b6f47ad",
+        "title": "Senior Member of Technical Staff",
+        "active": true,
+        "date_updated": 1797559751,
+        "date_posted": 1797559740,
+        "url": "https://jobs.jobvite.com/nutanix/job/odl5AfwX?nl=1&nl=1&fr=false",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Nutanix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Adaptive Security",
+        "id": "b0d011aa-b8d5-43d0-ae2c-258af6315942",
+        "title": "Data Annotation Analyst",
+        "active": true,
+        "date_updated": 1797559561,
+        "date_posted": 1797552000,
+        "url": "https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Adaptive-Security",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Good Apple",
+        "id": "258c75b6-5887-4ae3-a852-6172ab1ff52b",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1797559561,
+        "date_posted": 1797559482,
+        "url": "https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Good-Apple",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
