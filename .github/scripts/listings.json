@@ -1,146 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Latitude AI",
-        "id": "a486a144-028c-4fe3-aef1-270f86d67cca",
-        "title": "GIS Production Analyst - Contractor",
-        "active": false,
-        "date_updated": 1776820861,
-        "date_posted": 1776820843,
-        "url": "https://job-boards.greenhouse.io/latitude/jobs/7839701",
-        "locations": [
-            "Pittsburgh, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/LatitudeAI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Esri",
-        "id": "d17bf9a7-bb19-4613-b3a3-f7492609cdbc",
-        "title": "Backend Engineer 1 - Data Pipelines",
-        "active": false,
-        "date_updated": 1776820745,
-        "date_posted": 1776820524,
-        "url": "https://www.esri.com/careers/5070036007?gh_jid=5070036007",
-        "locations": [
-            "West Redlands, Redlands, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Esri",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Johnson & Johnson",
-        "id": "28729fe5-5a9a-4375-bf42-228fe34e4f0e",
-        "title": "Postdoctoral Scientist Data Science AI/ML & DH",
-        "active": false,
-        "date_updated": 1776820141,
-        "date_posted": 1776820106,
-        "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Neuss-North-Rhine-Westphalia-Germany/Postdoctoral-Scientist-Data-Science-AI-ML---DH_R-071295-1",
-        "locations": [
-            "Cambridge, MA",
-            "New Hope, PA",
-            "Ambler, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Johnson-Johnson",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "General Dynamics UK",
-        "id": "0cb87be4-1d0e-4286-8ec5-05a3363b04c4",
-        "title": "Electronics Technologist",
-        "active": false,
-        "date_updated": 1776820141,
-        "date_posted": 1776819977,
-        "url": "https://jobs.smartrecruiters.com/GDMSI/744000122136405",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-UK",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "CACI",
-        "id": "16a142ae-9a5d-4259-a91b-ae46a304b222",
-        "title": "IT Data Specialist \u2013 Entry Level",
-        "active": false,
-        "date_updated": 1776820141,
-        "date_posted": 1776820054,
-        "url": "https://caci.wd1.myworkdayjobs.com/external/job/US-DC-Washington/IT-Data-Specialist---Entry-Level_325192",
-        "locations": [
-            "Washington, DC"
-        ],
-        "company_url": "https://simplify.jobs/c/CACI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "qode.world",
-        "id": "e484294a-39a5-4521-8626-1eb4d9a8614e",
-        "title": "Associate Software Engineer",
-        "active": false,
-        "date_updated": 1776820280,
-        "date_posted": 1776820122,
-        "url": "https://apply.workable.com/qodeworld/j/E6E64CE2FC/apply",
-        "locations": [
-            "Livingston, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Qode-World",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "qode.world",
-        "id": "b1298b09-5441-4fc3-b603-cd80d0a889d1",
-        "title": "Associate Data Scientist",
-        "active": false,
-        "date_updated": 1776820141,
-        "date_posted": 1776820122,
-        "url": "https://apply.workable.com/qodeworld/j/F0125B8AA5/apply",
-        "locations": [
-            "Livingston, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Qode-World",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Intel",
         "id": "f620bfdc-56c0-4a22-a3bb-b3640b5b1fd8",
@@ -44891,45 +44751,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Truveta",
-        "id": "f55b43ae-479e-40b6-89ae-203f3ae6b5f8",
-        "title": "Machine Learning Postdoctoral Researcher - Healthcare AI Innovation",
-        "active": true,
-        "date_updated": 1779949842,
-        "date_posted": 1776820832,
-        "url": "https://job-boards.greenhouse.io/truveta/jobs/5978375004",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Truveta",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Truveta",
-        "id": "5f6b649f-5e21-43c5-aee4-de21d2192836",
-        "title": "Software Engineer - Data Fulfillment",
-        "active": false,
-        "date_updated": 1779949565,
-        "date_posted": 1776820833,
-        "url": "https://job-boards.greenhouse.io/truveta/jobs/5978337004",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Truveta",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -265969,7 +265790,7 @@
         "company_name": "RTX",
         "id": "9c0aa30d-d426-43c7-a629-0ec4268286c7",
         "title": "Software Engineer 2",
-        "active": true,
+        "active": false,
         "date_updated": 1791118087,
         "date_posted": 1788825600,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-107--400-Collins-Rd-NE--BLDG-107/Software-Engineer-II--Onsite-_01872779",
