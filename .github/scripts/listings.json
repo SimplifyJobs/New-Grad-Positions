@@ -279189,7 +279189,7 @@
         "company_name": "Boeing",
         "id": "9864b3ec-765c-40f0-9db9-5dc911daed42",
         "title": "Entry Level Design and Analysis Engineer - Support Equipt Design, Elect",
-        "active": false,
+        "active": true,
         "date_updated": 1791929717,
         "date_posted": 1791849600,
         "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Saint-Charles-MO/Entry-Level-Design-and-Analysis-Engineer--Support-Equipt-Design---Elect-_JR2026518227",
@@ -339099,7 +339099,7 @@
         "company_name": "Genentech",
         "id": "e47aeb80-6f37-4213-b328-e61f42f755d5",
         "title": "Scientific Product Leader - Technical Innovation Domain",
-        "active": false,
+        "active": true,
         "date_updated": 1795831236,
         "date_posted": 1795132800,
         "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Scientific-Product-Leader--Technical-Innovation-Domain_202611-129378",
@@ -343652,7 +343652,7 @@
         "company_name": "Capgemini",
         "id": "216d218c-5382-4100-8109-8dce34044642",
         "title": "Junior Data & AI Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1796255829,
         "date_posted": 1796255707,
         "url": "https://careers.capgemini.com/job/New-York,-NY-Junior-Data-&-AI-Engineer-NY-10001/1462693533/?ats=successfactors",
@@ -362155,5 +362155,85 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Fortegra",
+        "id": "225c22df-3a83-4e1c-b45a-267e63f7f51c",
+        "title": "Junior Data Analyst",
+        "active": true,
+        "date_updated": 1797624542,
+        "date_posted": 1797624504,
+        "url": "https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b",
+        "locations": [
+            "Jacksonville, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Fortegra",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Aggreko",
+        "id": "b1f86466-3e2a-448d-9441-6e301d041d60",
+        "title": "Graduate Data Engineer",
+        "active": true,
+        "date_updated": 1797624361,
+        "date_posted": 1797552000,
+        "url": "https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Graduate-Data-Engineer---Glasgow_JR22787",
+        "locations": [
+            "Glasgow, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Aggreko",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Mastercard",
+        "id": "311a9a70-671d-44bf-9890-9e6d4b163d4c",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797624233,
+        "date_posted": 1797552000,
+        "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
+        "locations": [
+            "O'Fallon, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Mastercard",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Anthropic",
+        "id": "a12775f1-ae29-4ca7-8df8-242bdced05c3",
+        "title": "Associate Applied AI - Rotational Program",
+        "active": true,
+        "date_updated": 1797624056,
+        "date_posted": 1797616061,
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Anthropic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
