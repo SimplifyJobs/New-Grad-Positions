@@ -150839,7 +150839,7 @@
         "company_name": "Oligo Space",
         "id": "3985a844-5488-44dd-b1c2-938877e7d062",
         "title": "AI Space Systems Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1785613861,
         "date_posted": 1784596440,
         "url": "https://jobs.ashbyhq.com/oligo/1eda6c7f-694c-497e-a648-f9f388130cbc/application?embed=true",
@@ -241549,7 +241549,7 @@
         "company_name": "Acuity",
         "id": "65385932-6dbf-4273-a714-fb96e148e534",
         "title": "Data & AI Specialist - BUILD Leadership Program",
-        "active": true,
+        "active": false,
         "date_updated": 1789175626,
         "date_posted": 1789175490,
         "url": "https://careers.acuityinc.com/job/Atlanta-Specialist-Data-&-AI-BUILD-Leadership-Program-GA-30309/1429285300/?ats=successfactors",
@@ -282804,7 +282804,7 @@
         "company_name": "Micron Technology",
         "id": "25e41706-146c-4f0f-957d-7f2cd557405e",
         "title": "Computer Engineer New Grad - Central Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1792102361,
         "date_posted": 1792022400,
         "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1",
@@ -293456,7 +293456,7 @@
         "company_name": "Texas Instruments",
         "id": "6a7ab916-134c-4a13-8d4c-3f50358f5a29",
         "title": "Data Scientist - Digital Experience Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1792760090,
         "date_posted": 1789165331,
         "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017931",
@@ -343495,7 +343495,7 @@
         "company_name": "eBay",
         "id": "23c11e9d-e667-448b-b69d-f4d4f5b05052",
         "title": "Software Engineer 2 - Search Backend",
-        "active": true,
+        "active": false,
         "date_updated": 1796253662,
         "date_posted": 1796169600,
         "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/New-York-City/Software-Engineer-2--Search-Backend_R0077548",
@@ -347831,7 +347831,7 @@
         "company_name": "State of Montana",
         "id": "4b3c6758-4e4f-445e-b36a-3708176b147a",
         "title": "Software Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1796684945,
         "date_posted": 1796684925,
         "url": "https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142998",
@@ -353556,7 +353556,7 @@
         "company_name": "ITS Logistics",
         "id": "5d175e3f-c96b-4b62-bbd0-e7869e75b521",
         "title": "Associate Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797031623,
         "date_posted": 1797031532,
         "url": "https://job-boards.greenhouse.io/itslogisticsllc/jobs/4816589008",
@@ -357593,7 +357593,7 @@
         "company_name": "Caterpillar",
         "id": "1de6871b-dbe7-4d36-8156-1d3a7fe37010",
         "title": "IT Generalist Apprentice",
-        "active": true,
+        "active": false,
         "date_updated": 1797361750,
         "date_posted": 1797292800,
         "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729",
@@ -361565,6 +361565,47 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Ria Money Transfer",
+        "id": "42c7d14a-09e9-45a4-baa0-e325b992d007",
+        "title": "Associate Product Manager - Omnichannel",
+        "active": true,
+        "date_updated": 1797586787,
+        "date_posted": 1796688000,
+        "url": "https://jobs.ashbyhq.com/ria-money-transfer/ceebcfd5-cac9-4662-b63a-76f94c4633cc/application?embed=true",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Ria-Money-Transfer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Micron Technology",
+        "id": "1f567b89-2df7-46ea-8339-8d32c6b8e422",
+        "title": "NAND Custom Test Circuit Design Engineer New Grad",
+        "active": true,
+        "date_updated": 1797587151,
+        "date_posted": 1794355200,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/NAND-Custom-Test-Circuit-Design-Engineer_JR117243",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Micron-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
