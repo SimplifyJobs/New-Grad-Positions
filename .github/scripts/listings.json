@@ -331449,7 +331449,7 @@
         "company_name": "Garmin",
         "id": "0f148b88-dec2-44e9-8f58-c1bcb66881f3",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795215783,
         "date_posted": 1795211820,
         "url": "https://careers.garmin.com/jobs/21486?icims=1&lang=en-us",
@@ -361585,6 +361585,104 @@
         "degrees": [
             "Bachelor's",
             "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Harvard University",
+        "id": "a16aeb69-9dde-4701-add6-37d32a7737fa",
+        "title": "Strategic Analytics Fellow",
+        "active": true,
+        "date_updated": 1797609243,
+        "date_posted": 1797604753,
+        "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Harvard-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Ralliant",
+        "id": "7ddc61de-1df2-47a8-aa8f-3198b1834105",
+        "title": "Associate Hardware Technician",
+        "active": true,
+        "date_updated": 1797609243,
+        "date_posted": 1797609186,
+        "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11404",
+        "locations": [
+            "Beaverton, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Ralliant",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SharkNinja",
+        "id": "af5c1eb0-74a2-4403-900b-1d958a42a958",
+        "title": "Applied AI & Analytics New Grad",
+        "active": true,
+        "date_updated": 1797607822,
+        "date_posted": 1797601187,
+        "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736129006",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/SharkNinja",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Trafigura",
+        "id": "7fb641c7-7c13-4db8-87e8-0fce73ae9aea",
+        "title": "Associate Forward Deployed Engineer",
+        "active": true,
+        "date_updated": 1797607802,
+        "date_posted": 1797552000,
+        "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Trafigura",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Trafigura",
+        "id": "9f31cf95-c8b7-4bd3-94cc-6cd739a03b27",
+        "title": "Associate Forward Deployed Engineer",
+        "active": true,
+        "date_updated": 1797607802,
+        "date_posted": 1797552000,
+        "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/London---Greenergy-Traf-Office/Associate-Forward-Deployed-Engineer---London_R-019222",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Trafigura",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
