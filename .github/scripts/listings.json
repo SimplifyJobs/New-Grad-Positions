@@ -329708,7 +329708,7 @@
         "company_name": "Koch Industries",
         "id": "503772a8-8c8b-473a-b256-7c19df4fd35f",
         "title": "Software Engineer - AI Agents",
-        "active": false,
+        "active": true,
         "date_updated": 1795130648,
         "date_posted": 1795130632,
         "url": "https://koch.avature.net/en_US/careers/JobDetail/197657",
@@ -361925,6 +361925,233 @@
             "Rancho Dominguez, Compton, CA"
         ],
         "company_url": "https://simplify.jobs/c/Future-Tech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Scotiabank",
+        "id": "1d71b87e-8aa8-479a-8a4c-0dc1f66f875f",
+        "title": "Associate AI Engineer",
+        "active": true,
+        "date_updated": 1797623821,
+        "date_posted": 1797623670,
+        "url": "https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Scotiabank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Milliman",
+        "id": "ed6427b5-ce1d-40c7-ade5-a4f361df4d5a",
+        "title": "Quantitative Analyst",
+        "active": true,
+        "date_updated": 1797623641,
+        "date_posted": 1797623465,
+        "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d0934886-8cd2-4117-8cff-bc5ba177aec1",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Milliman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Procter & Gamble",
+        "id": "5898baf4-dbc2-444f-8c91-bfe4d5a6d57b",
+        "title": "Data Engineer",
+        "active": true,
+        "date_updated": 1797623641,
+        "date_posted": 1797552000,
+        "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Procter-Gamble-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Jack Henry",
+        "id": "2c6ebb74-af21-4b8c-873d-315033101b39",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797623641,
+        "date_posted": 1797623465,
+        "url": "https://jackhenry.avature.net/careers/JobDetail/17794",
+        "locations": [
+            "Allen, TX",
+            "Louisville, KY",
+            "Birmingham, AL",
+            "Cedar Falls, IA",
+            "Charlotte, NC",
+            "Monett, MO",
+            "Springfield, MO",
+            "Overland Park, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Jack-Henry",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "3f2fd482-75b3-4a39-b1b8-d7e3568107e5",
+        "title": "Software Development Engineer \u2013 Early Career - Robotics",
+        "active": true,
+        "date_updated": 1797623281,
+        "date_posted": 1797623193,
+        "url": "https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cirrus Logic",
+        "id": "adab0218-441c-49cf-87d7-cccc2086a1d1",
+        "title": "Graduate Validation Engineer",
+        "active": true,
+        "date_updated": 1797622921,
+        "date_posted": 1797622906,
+        "url": "https://jobs.eu.lever.co/cirrus/7301cd9b-9b8f-4f65-a550-2312f8cd004f/apply",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Cirrus-Logic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cirrus Logic",
+        "id": "3c54b411-9dac-497b-aecc-bf10b5f1d083",
+        "title": "Graduate Validation and Characterization Engineer",
+        "active": true,
+        "date_updated": 1797622921,
+        "date_posted": 1797622907,
+        "url": "https://jobs.eu.lever.co/cirrus/1b7044f3-1e80-4ac2-9467-b75ed401f095/apply",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Cirrus-Logic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MDA Space",
+        "id": "adc365f0-9d74-405d-bdcf-40094aa9c940",
+        "title": "Junior Electrical Technician - Digital Payload",
+        "active": true,
+        "date_updated": 1797622742,
+        "date_posted": 1797622584,
+        "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=604813e4-ac99-482b-bc45-904bc5f5043b",
+        "locations": [
+            "Sainte-Anne-de-Bellevue, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/MDA-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Fifth Third Bank",
+        "id": "8a74f379-fc0b-4912-85ee-a7c26ade21c0",
+        "title": "Digital Product Owner Associate",
+        "active": true,
+        "date_updated": 1797622381,
+        "date_posted": 1797552000,
+        "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Digital-Product-Owner-Associate_R76087",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Fifth-Third-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Johnson Controls",
+        "id": "7cf39dca-4da5-4076-93e9-afea6cc3271c",
+        "title": "Nextgen Software Engineer",
+        "active": true,
+        "date_updated": 1797622381,
+        "date_posted": 1797552000,
+        "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273",
+        "locations": [
+            "Milwaukee, WI",
+            "Westford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Johnson-Controls",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WME Express",
+        "id": "2b4b42dd-369d-484b-9fda-6da9cce543e3",
+        "title": "Vehicle Robotics Data Collection Operator",
+        "active": true,
+        "date_updated": 1797622255,
+        "date_posted": 1797622115,
+        "url": "https://wmeexpress.applytojob.com/apply/fzKr1yQAwb/Vehicle-Data-Collection-Operator",
+        "locations": [
+            "San Carlos, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/WME-Express",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
