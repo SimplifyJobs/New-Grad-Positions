@@ -152586,27 +152586,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "RoboForce",
-        "id": "cb8969ea-a048-45c2-8ba6-f00ae4e5743a",
-        "title": "AI Resident",
-        "active": false,
-        "date_updated": 1785662101,
-        "date_posted": 1776838561,
-        "url": "https://job-boards.greenhouse.io/roboforce/jobs/5196164008",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/RoboForce",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "GE Appliances",
         "id": "9fc101eb-aefb-4a77-bb87-b91570e12034",
@@ -166666,7 +166645,7 @@
         "company_name": "DRW",
         "id": "8409f053-0a2e-4db0-a442-df2b158519eb",
         "title": "Quantitative Trading Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1786142341,
         "date_posted": 1786141839,
         "url": "https://job-boards.greenhouse.io/drweng/jobs/7957241",
@@ -223769,24 +223748,6 @@
             "Bachelor's",
             "Master's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Collaborative Robotics",
-        "id": "a9532db8-4444-455d-91ae-5c168366dab3",
-        "title": "Robotics Assistant",
-        "active": true,
-        "date_updated": 1788240601,
-        "date_posted": 1776838153,
-        "url": "https://jobs.ashbyhq.com/cobot/80ce0222-0e42-4479-8e49-a484cc6126a5/application?embed=true",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Collaborative-Robotics",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -356582,7 +356543,7 @@
         "company_name": "Celestica",
         "id": "95ed956b-cce6-4ac7-92e6-4710d56abf6d",
         "title": "Software Engineer Graduate Development Program - Software",
-        "active": true,
+        "active": false,
         "date_updated": 1797303479,
         "date_posted": 1797303245,
         "url": "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors",
