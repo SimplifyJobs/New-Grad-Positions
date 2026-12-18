@@ -1,149 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Intel",
-        "id": "f620bfdc-56c0-4a22-a3bb-b3640b5b1fd8",
-        "title": "Atom CPU Architecture Engineer",
-        "active": false,
-        "date_updated": 1776867110,
-        "date_posted": 1776866790,
-        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Texas-Austin/Atom-CPU-Architecture-Engineer_JR0282747",
-        "locations": [
-            "Austin, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Intel",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "The Boeing Company",
-        "id": "884a26c6-6036-4d65-8dc8-dd004fcf14f5",
-        "title": "Software Engineer \u2013 Experienced or Senior - DevSecOps",
-        "active": false,
-        "date_updated": 1776866941,
-        "date_posted": 1776866816,
-        "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Software-Engineer---DevSecOps--Associate--Experienced-or-Senior-_JR2026506945-2",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "ING",
-        "id": "e81c9ad3-9d72-4619-ab89-ea509846cd76",
-        "title": "Graduate - Technology",
-        "active": false,
-        "date_updated": 1776867059,
-        "date_posted": 1776866902,
-        "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/London/ING-Graduate---Technology_REQ-10108003-1",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/ING",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Leidos",
-        "id": "b2af94e3-0505-4f3a-932e-a3a67f89f858",
-        "title": "Junior Software Engineer",
-        "active": false,
-        "date_updated": 1776867332,
-        "date_posted": 1776867117,
-        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Gaithersburg-MD/Jr-Software-Engineer_R-00181428",
-        "locations": [
-            "Gaithersburg, MD"
-        ],
-        "company_url": "https://simplify.jobs/c/Leidos",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Microsoft",
-        "id": "e460e7b9-d48a-46b1-9136-994b4676adee",
-        "title": "Software Engineer Foundry Agent",
-        "active": false,
-        "date_updated": 1776867219,
-        "date_posted": 1776866810,
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393556858394",
-        "locations": [
-            "Redmond, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Microsoft",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Groupon",
-        "id": "977e9e4c-669d-4c80-a8c9-433e0d4fd933",
-        "title": "AI-Powered Growth Intelligence Associate",
-        "active": false,
-        "date_updated": 1776867301,
-        "date_posted": 1776867172,
-        "url": "https://job-boards.eu.greenhouse.io/groupon/jobs/4847419101",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Groupon",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Iowa State University",
-        "id": "3d613e98-d9c3-423f-bf07-f884c2c3bd95",
-        "title": "Software Developer 1",
-        "active": false,
-        "date_updated": 1776867019,
-        "date_posted": 1776866617,
-        "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R18979",
-        "locations": [
-            "Ames, IA"
-        ],
-        "company_url": "https://simplify.jobs/c/Iowa-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "JP Morgan Chase",
         "id": "021d998b-4810-4dfb-b7a8-9ddcef06fbe1",
@@ -18710,26 +18567,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TekSynap",
-        "id": "e1db8742-8a47-4a70-b402-b9509ed7b794",
-        "title": "Senior Data Engineer",
-        "active": false,
-        "date_updated": 1778233501,
-        "date_posted": 1776866741,
-        "url": "https://careers-teksynap.icims.com/jobs/9179/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Washington, DC"
-        ],
-        "company_url": "https://simplify.jobs/c/TekSynap",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -116147,26 +115984,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Western & Southern Financial Group",
-        "id": "e671d1ed-b76e-49b7-8d2a-81b5e6f9f4ed",
-        "title": "Software Developer 1",
-        "active": false,
-        "date_updated": 1784284207,
-        "date_posted": 1776866666,
-        "url": "https://careers-westernsouthern.icims.com/jobs/24908/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Cincinnati, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/Western-Southern-Financial-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Applied Materials",
         "id": "c2443618-c54b-459e-92ba-adf7795466cb",
@@ -196619,7 +196436,7 @@
         "company_name": "Northrop Grumman",
         "id": "f6b37c2b-7ce8-46be-9bd2-52ee453ee815",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1787388047,
         "date_posted": 1787270400,
         "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Resource-Control-Team-Software-Engineer--Level-1-or-2----AHT_R10247178",
@@ -354657,7 +354474,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "c887fe24-f039-4130-a985-4407a374a926",
         "title": "Electrical Hardware Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797206065,
         "date_posted": 1797120000,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Electrical-Hardware-Engineer-I---0T1011_1214966",
