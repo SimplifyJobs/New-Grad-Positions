@@ -361212,5 +361212,121 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nintendo",
+        "id": "6d445ea5-0a02-4b52-b2d3-23d835b3c077",
+        "title": "Associate Engineer",
+        "active": true,
+        "date_updated": 1797638958,
+        "date_posted": 1797627105,
+        "url": "https://careers.nintendo.com/?gh_jid=4557423009",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Nintendo",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Iron Mountain",
+        "id": "0c9a4d82-156c-430a-99ae-bdf79734e2df",
+        "title": "Specialist",
+        "active": true,
+        "date_updated": 1797638803,
+        "date_posted": 1797552000,
+        "url": "https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs/job/US--FL--Brooksville--2005-Broad-St/Specialist-A_J0111114",
+        "locations": [
+            "Brooksville, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Iron-Mountain",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hedge Specialty",
+        "id": "af017e1e-73b1-42d8-b550-b8c50052e8fa",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1797638777,
+        "date_posted": 1797552000,
+        "url": "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Hedge-Specialty",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Home Depot",
+        "id": "cb30cc9c-3523-4b53-a4d8-c04b5d929d76",
+        "title": "Data Engineer 2",
+        "active": true,
+        "date_updated": 1797638625,
+        "date_posted": 1797552000,
+        "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Data-Engineer-II_Req201437",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Home-Depot",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amentum",
+        "id": "b74f0561-6a39-40e7-b1a2-39ed9b276808",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1797638586,
+        "date_posted": 1797552000,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908",
+        "locations": [
+            "Dahlgren, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "GM Financial",
+        "id": "d3724099-f566-449c-b3a1-6c9c2e3fadf3",
+        "title": "Software Development Engineer 1 - Multiple Teams",
+        "active": true,
+        "date_updated": 1797638463,
+        "date_posted": 1797638361,
+        "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498",
+        "locations": [
+            "Irving, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/GM-Financial",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
