@@ -296619,7 +296619,7 @@
         "company_name": "Sampura Research",
         "id": "9fe507c0-fe3a-44e4-8e7d-238340757cae",
         "title": "Founding Member of Technical Staff",
-        "active": true,
+        "active": false,
         "date_updated": 1793063882,
         "date_posted": 1790777935,
         "url": "https://jobs.ashbyhq.com/sampura/a83213a5-6d70-4ed1-8f79-542a34051637/application?embed=true",
@@ -300320,7 +300320,7 @@
         "company_name": "CharterUP",
         "id": "87799173-7076-48ee-9f17-760013907e8f",
         "title": "Data Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1793226061,
         "date_posted": 1793218711,
         "url": "https://job-boards.greenhouse.io/charterup/jobs/5466377008",
@@ -329798,7 +329798,7 @@
         "company_name": "STR",
         "id": "c339b2ee-361c-42dc-9a66-57e89474841d",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795216045,
         "date_posted": 1795197345,
         "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727237006",
@@ -359337,7 +359337,7 @@
         "company_name": "CAE",
         "id": "51509937-d62a-4366-a813-f0ee2847353a",
         "title": "Integrated Logistics Support Analyst - Data Management Profile",
-        "active": true,
+        "active": false,
         "date_updated": 1797548761,
         "date_posted": 1797465600,
         "url": "https://cae.wd3.myworkdayjobs.com/career/job/Mirabel/Integrated-Logistics-Support-Analyst--Data-Management-Profile-_124638",
@@ -361141,5 +361141,57 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "RWS",
+        "id": "a39718c1-dcfe-49f0-99a7-54e88caeeffb",
+        "title": "AI Language Evaluators - French",
+        "active": true,
+        "date_updated": 1797675133,
+        "date_posted": 1797549783,
+        "url": "https://jobs.lever.co/rws/a204dc3e-b7e6-4c44-958e-a372a4f9d78e/apply",
+        "locations": [
+            "Saint-Jean-sur-Richelieu, QC, Canada",
+            "Drummondville, QC, Canada",
+            "Montreal, QC, Canada",
+            "Laval, QC, Canada",
+            "Moncton, NB, Canada",
+            "Sherbrooke, QC, Canada",
+            "Saguenay, QC, Canada",
+            "Gatineau, QC, Canada",
+            "Trois-Rivi\u00e8res, QC, Canada",
+            "Levis, QC, Canada",
+            "Ottawa, ON, Canada",
+            "Greater Sudbury, ON, Canada",
+            "Terrebonne, QC, Canada",
+            "Qu\u00e9bec City, QC, Canada",
+            "Longueuil, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/RWS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "GE Aerospace",
+        "id": "7be5d7d5-cfb0-42b2-97b8-f8211646bc04",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1797676068,
+        "date_posted": 1797379200,
+        "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Vandalia/Advanced-Lead-Engineer---Electrical-Component_R5044799-1",
+        "locations": [
+            "Vandalia, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/GE-Aerospace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
