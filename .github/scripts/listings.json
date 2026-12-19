@@ -103284,7 +103284,7 @@
         "company_name": "NVIDIA",
         "id": "896852cc-417e-4bba-ba7f-1e1cb726008d",
         "title": "ASIC Design Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1783636947,
         "date_posted": 1783555200,
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Design-Engineer---New-College-Grad-2026_JR2020309",
@@ -236177,7 +236177,7 @@
         "company_name": "Texas Instruments",
         "id": "6e6c40af-e772-40f7-bb8e-88e05976d3be",
         "title": "Software Engineer - Career Accelerator Program",
-        "active": true,
+        "active": false,
         "date_updated": 1788994157,
         "date_posted": 1788992767,
         "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017577",
@@ -326443,7 +326443,7 @@
         "company_name": "EMC Research",
         "id": "9eb439a2-c660-4fc9-96ae-8b30d09e2b53",
         "title": "Strategy Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1794959101,
         "date_posted": 1794958998,
         "url": "https://emcresearch.applytojob.com/apply/Eg3VEKohul/Strategy-Associate",
@@ -361145,6 +361145,46 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Apple",
+        "id": "fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1",
+        "title": "Systems Software Engineer",
+        "active": true,
+        "date_updated": 1797645964,
+        "date_posted": 1797645882,
+        "url": "https://jobs.apple.com/en-us/details/200700499",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Jerry",
+        "id": "4098c53a-e532-4b0e-beda-8182820ed8c8",
+        "title": "Product Manager-in-Training",
+        "active": true,
+        "date_updated": 1797645964,
+        "date_posted": 1797638400,
+        "url": "https://jobs.ashbyhq.com/jerry.ai/eaab1f82-ac20-4178-9ff4-f69f0d65aadd/application?embed=true",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Jerry",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
