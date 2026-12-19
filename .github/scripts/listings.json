@@ -361074,5 +361074,28 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Boeing",
+        "id": "0922cfdd-61cf-4efd-8879-1b440f6cf085",
+        "title": "Associate/Entry Level Design, Analysis and Test Engineer",
+        "active": true,
+        "date_updated": 1797695841,
+        "date_posted": 1797638400,
+        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330",
+        "locations": [
+            "St Charles, MO",
+            "Berkeley, MO",
+            "Mascoutah, IL",
+            "Hazelwood, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Boeing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
