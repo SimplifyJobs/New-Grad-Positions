@@ -353262,7 +353262,7 @@
         "company_name": "EUROPEAN DYNAMICS",
         "id": "d22dbb51-a4fc-4ec2-95bc-c4b4194cda64",
         "title": "Junior Java Web Developer with German",
-        "active": true,
+        "active": false,
         "date_updated": 1797262382,
         "date_posted": 1797262291,
         "url": "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply",
@@ -356160,7 +356160,7 @@
         "company_name": "Booz Allen",
         "id": "ae9785d4-adda-4d71-9733-67c582d395b6",
         "title": "Engineering Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1797365349,
         "date_posted": 1797292800,
         "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/California-MD/Engineering-Technician_R0255358",
@@ -361192,6 +361192,68 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "JP Morgan Chase",
+        "id": "61c058ba-56fa-4874-b55f-8affca9eae0d",
+        "title": "Market Risk Time Series Analytics Analyst",
+        "active": true,
+        "date_updated": 1797676283,
+        "date_posted": 1797676047,
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076",
+        "locations": [
+            "Jersey City, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/JP-Morgan-Chase",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "JP Morgan Chase",
+        "id": "40567fbf-36f0-4cc9-95bc-0a0c5bd62b5b",
+        "title": "Public Finance Analyst - Digital Products",
+        "active": true,
+        "date_updated": 1797676283,
+        "date_posted": 1797676048,
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818458",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/JP-Morgan-Chase",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "STR",
+        "id": "c9493f89-1c40-4684-9275-70da7b4765a6",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797676223,
+        "date_posted": 1795197343,
+        "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727235006",
+        "locations": [
+            "Woburn, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/STR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
