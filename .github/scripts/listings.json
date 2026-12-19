@@ -360949,5 +360949,268 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SteerBridge",
+        "id": "88b11529-e9ad-4eba-967a-22c05031611a",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1797638223,
+        "date_posted": 1797638052,
+        "url": "https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply",
+        "locations": [
+            "Vienna, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/SteerBridge",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TriNet",
+        "id": "54c05737-dad4-42b3-a5f2-2fc929e0791c",
+        "title": "Associate Front-End Developer",
+        "active": true,
+        "date_updated": 1797638223,
+        "date_posted": 1797638198,
+        "url": "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547",
+        "locations": [
+            "Remote in USA",
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/TriNet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "b00fa69c-9498-4085-8fff-51ea26c09f35",
+        "title": "Software Development Engineer",
+        "active": true,
+        "date_updated": 1797638046,
+        "date_posted": 1797637979,
+        "url": "https://amazon.jobs/en/jobs/10508336/software-development-engineer",
+        "locations": [
+            "Seattle, WA",
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "52c41999-ffe4-42cd-853e-189bd63c7e09",
+        "title": "Software Development Engineer New Grad - Product Knowledge Store",
+        "active": true,
+        "date_updated": 1797638077,
+        "date_posted": 1797637974,
+        "url": "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "The Aerospace Corporation",
+        "id": "04df25fd-9835-4d18-b746-bd63f8bfc91d",
+        "title": "Analog Circuit Electrical Engineer",
+        "active": true,
+        "date_updated": 1797637895,
+        "date_posted": 1797552000,
+        "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Analog-Circuit-Electrical-Engineer_R017536",
+        "locations": [
+            "El Segundo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Aerospace-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Daimler Truck",
+        "id": "22f542a2-97fd-4500-8eef-f9f71f027b03",
+        "title": "Vehicle Control and Upfit Engineer",
+        "active": true,
+        "date_updated": 1797637682,
+        "date_posted": 1797552000,
+        "url": "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Vehicle-Control-and-Upfit-Engineer_DT-21066",
+        "locations": [
+            "Portland, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Daimler-Truck",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Puma",
+        "id": "bf11558e-f614-4196-99db-a55b0a92098b",
+        "title": "Apprentice Product Line Management Sportstyle Footwear",
+        "active": true,
+        "date_updated": 1797637682,
+        "date_posted": 1797552000,
+        "url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/PUMA-Boston-International-Office/Apprentice-Product-Line-Management-Sportstyle-Footwear_R44946",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Puma",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "AssetMark",
+        "id": "b4073114-61ce-4465-8bd7-b87c0defe022",
+        "title": "Junior Calculations Software Engineer",
+        "active": true,
+        "date_updated": 1797637502,
+        "date_posted": 1797552000,
+        "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/AssetMark",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Horizon Intelligence Labs",
+        "id": "48d68603-8fe0-4683-ae03-566437792ce0",
+        "title": "AI Software Engineer",
+        "active": true,
+        "date_updated": 1797637502,
+        "date_posted": 1797379200,
+        "url": "https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7/application?embed=true",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Horizon-Intelligence-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Q2",
+        "id": "6ab9c691-df98-492d-b870-9a8fc509bcaf",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797637502,
+        "date_posted": 1797552000,
+        "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Q2Software",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Jack Henry",
+        "id": "54b21254-9142-4483-9c6d-a0186697bf7f",
+        "title": "Software Engineer Early Career",
+        "active": true,
+        "date_updated": 1797637384,
+        "date_posted": 1797637277,
+        "url": "https://jackhenry.avature.net/careers/JobDetail/17462",
+        "locations": [
+            "Monett, MO",
+            "Springfield, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Jack-Henry",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Dynamics Information Technology",
+        "id": "503a4b9c-d0a0-4f0e-ac0b-2b12e90ca552",
+        "title": "AI Software Engineer Associate",
+        "active": true,
+        "date_updated": 1797637142,
+        "date_posted": 1797552000,
+        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/AI-Software-Engineer-Associate_RQ234312-1",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/GDIT",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University Health Network",
+        "id": "4eaa7405-d1af-46a2-80d6-1d7c09a91cdd",
+        "title": "Postdoctoral Researcher - Machine Learning for Multimodal Healthcare Artificial Intelligence",
+        "active": true,
+        "date_updated": 1797637142,
+        "date_posted": 1797626128,
+        "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167959685",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Health-Network",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
