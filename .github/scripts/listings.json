@@ -21,48 +21,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Thoughtworks",
-        "id": "e5dd0f1c-86c3-4447-b9d0-779fe877df19",
-        "title": "Associate Graduate Developer",
-        "active": false,
-        "date_updated": 1776936040,
-        "date_posted": 1776935840,
-        "url": "https://www.thoughtworks.com/careers/jobs/7783764?gh_jid=7783764",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Thoughtworks",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Uline",
-        "id": "f2386c38-d074-4e16-99bc-739d68e52f2b",
-        "title": "Product Management Analyst",
-        "active": false,
-        "date_updated": 1776935701,
-        "date_posted": 1776935661,
-        "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Product-Management-Analyst_R263363-1",
-        "locations": [
-            "Waukegan, IL",
-            "Milwaukee, WI",
-            "Pleasant Prairie, WI",
-            "Morton Grove, IL",
-            "Kenosha, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Uline",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "STR",
         "id": "c3b4fe80-6415-4687-9bde-c72f31712dca",
         "title": "Associate Researcher",
@@ -112331,7 +112289,7 @@
         "company_name": "Microsoft",
         "id": "3aa50c82-9381-4d06-bbd0-5f063ed38312",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1784190873,
         "date_posted": 1784106196,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
@@ -361166,5 +361124,41 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Freetrade",
+        "id": "0f206c87-5327-4d11-90a0-52913f549a3f",
+        "title": "Junior iOS Engineer",
+        "active": true,
+        "date_updated": 1797671703,
+        "date_posted": 1795564800,
+        "url": "https://jobs.ashbyhq.com/freetrade/a9d99b17-bd4f-4151-bd36-b269e718bbc8/application?embed=true",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Freetrade",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Maxinsights",
+        "id": "23f85879-e285-4e75-bd3a-3c82bd6304e5",
+        "title": "Data Collection Operator",
+        "active": true,
+        "date_updated": 1797672254,
+        "date_posted": 1793836800,
+        "url": "https://jobs.ashbyhq.com/maxinsights/ad3525be-df56-444f-9485-a20b25f392bc/application?embed=true",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Maxinsights",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
