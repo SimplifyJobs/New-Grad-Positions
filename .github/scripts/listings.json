@@ -132190,7 +132190,7 @@
         "company_name": "Bridger",
         "id": "e2dbbfb0-5164-4098-99ba-6fc554978c24",
         "title": "Early Career Product Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1784846702,
         "date_posted": 1784845363,
         "url": "https://jobs.ashbyhq.com/bridger/5a4a77e4-31a0-40c6-8e3d-9b5c6205943f/application?embed=true",
@@ -361254,6 +361254,26 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "General Dynamics Information Technology",
+        "id": "d47aed2b-a792-486b-be48-a1105a9843bd",
+        "title": "AI Engineer Associate",
+        "active": true,
+        "date_updated": 1797678368,
+        "date_posted": 1797638400,
+        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/GDIT",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
