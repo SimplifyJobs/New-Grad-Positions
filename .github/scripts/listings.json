@@ -2,86 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Analog Devices",
-        "id": "9ababd6f-46cf-434c-899e-528035093d73",
-        "title": "Associate Product Development Engineer",
-        "active": false,
-        "date_updated": 1777040222,
-        "date_posted": 1777039668,
-        "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Product-Development-Engineering_R256047",
-        "locations": [
-            "Burlington, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Analog-Devices",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Wells Fargo",
-        "id": "0d8a9b1a-68d2-44d6-9e7b-06ecb88aca7b",
-        "title": "Securities Algorithmic Trading Associate",
-        "active": false,
-        "date_updated": 1777039741,
-        "date_posted": 1777039592,
-        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Securities-Algorithmic-Trading-Associate_R-540211",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Wells-Fargo",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Memorial Healthcare System",
-        "id": "391d0b21-c936-47cd-8aa4-c7d250e47ad6",
-        "title": "Software Developer - Python",
-        "active": false,
-        "date_updated": 1777039561,
-        "date_posted": 1777039540,
-        "url": "https://memorialhealthcare.wd1.myworkdayjobs.com/mhs_careers/job/Digital-Innovation-Office/Software-Developer---Python---FT---Days---DIO_JR-20054-1",
-        "locations": [
-            "Miramar, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/Memorial-Healthcare-System",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Smiths Detection Group",
-        "id": "9ab020b5-ef53-48fe-830f-ec5132abf92b",
-        "title": "Embedded Software Engineer",
-        "active": false,
-        "date_updated": 1777039561,
-        "date_posted": 1777039401,
-        "url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000122636835",
-        "locations": [
-            "Watford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Smiths-Detection-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Northwood Space",
         "id": "6805a542-b373-4362-a01b-1340de5ba6db",
         "title": "Software Engineer \u2013 New grad / early career",
@@ -6482,27 +6402,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Walmart",
-        "id": "fa7f7383-4e2e-4f23-b0cb-3f3d596388ce",
-        "title": "Software Engineer 3 - Fullstack",
-        "active": false,
-        "date_updated": 1777619579,
-        "date_posted": 1777039667,
-        "url": "https://walmart.wd5.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-III---Fullstack_R-2435586",
-        "locations": [
-            "Bentonville, AR"
-        ],
-        "company_url": "https://simplify.jobs/c/Walmart",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "KLA",
         "id": "f1423916-5779-4671-b492-b9d1730988c0",
@@ -6662,24 +6561,6 @@
             "Bachelor's",
             "Associate's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "M&G",
-        "id": "6d35e7f1-d238-4a42-bcbc-af9626b7a1fb",
-        "title": "Data Engineer Associate",
-        "active": false,
-        "date_updated": 1777626001,
-        "date_posted": 1777039447,
-        "url": "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Data-Engineer_R19149",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/M-And-G",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -31164,27 +31045,6 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Rice University",
-        "id": "187693e3-6bfa-4f2d-bdc6-a02a23e5ce8e",
-        "title": "Rice360 Global Health Post-Baccalaureate Fellow",
-        "active": false,
-        "date_updated": 1779819667,
-        "date_posted": 1777039318,
-        "url": "https://emdz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5750",
-        "locations": [
-            "Houston, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Rice-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
