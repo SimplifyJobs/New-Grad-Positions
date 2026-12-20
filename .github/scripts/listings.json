@@ -359435,5 +359435,26 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Gartner",
+        "id": "78f3a2ae-f3f0-46b2-b702-483c27e0ef27",
+        "title": "Associate Data Analyst",
+        "active": true,
+        "date_updated": 1797777541,
+        "date_posted": 1797724800,
+        "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838",
+        "locations": [
+            "Stamford, CT",
+            "Irving, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Gartner",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
