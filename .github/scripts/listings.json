@@ -359640,5 +359640,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Parambil",
+        "id": "5a3d0683-c5d9-4245-ae1c-b2dc51f6913b",
+        "title": "Forward Deployed Engineer",
+        "active": true,
+        "date_updated": 1797734701,
+        "date_posted": 1797724800,
+        "url": "https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Parambil",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
