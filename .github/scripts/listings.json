@@ -358297,5 +358297,23 @@
             "Bachelor's",
             "Associate's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Actively AI",
+        "id": "ca70b038-d0d2-4b96-9ca3-78792fd9a30d",
+        "title": "Applied Research Engineer New Grad",
+        "active": true,
+        "date_updated": 1797808877,
+        "date_posted": 1797797603,
+        "url": "http://www.actively.ai/careers?gh_jid=5516477008",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Actively-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
