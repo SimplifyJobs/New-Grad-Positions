@@ -1,186 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Anduril",
-        "id": "e4979f9b-5fe5-4d6d-becc-580d197badef",
-        "title": "Electro-Mechanical Technician - Ew",
-        "active": false,
-        "date_updated": 1776992941,
-        "date_posted": 1776992894,
-        "url": "https://boards.greenhouse.io/andurilindustries/jobs/5115409007",
-        "locations": [
-            "Newport Beach, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Anduril",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Emerson Electric",
-        "id": "b89d91a6-1823-4169-b916-658df70f6686",
-        "title": "Software Engineer 1",
-        "active": false,
-        "date_updated": 1776992941,
-        "date_posted": 1776992764,
-        "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26004760",
-        "locations": [
-            "Austin, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Emerson-Electric",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Leidos",
-        "id": "858b2934-fcd3-4120-8985-8a3b5df3a13d",
-        "title": "Airborne Software Engineer",
-        "active": false,
-        "date_updated": 1776993267,
-        "date_posted": 1776993013,
-        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/8314-Huntsville-AL-Home-Office/Airborne-Software-Engineer_R-00181616",
-        "locations": [
-            "Huntsville, AL"
-        ],
-        "company_url": "https://simplify.jobs/c/Leidos",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "f3916852-1757-4e3f-98ee-3c671cecfa94",
-        "title": "Machine Learning Engineer - Local Services Search",
-        "active": false,
-        "date_updated": 1776993121,
-        "date_posted": 1776993042,
-        "url": "https://lifeattiktok.com/search/7534641468595489032",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Wonderschool",
-        "id": "e5fee829-850f-4ae1-9f1f-eda2ab36fdbe",
-        "title": "Early Career Software Engineer - Applied AI",
-        "active": true,
-        "date_updated": 1776993121,
-        "date_posted": 1776993120,
-        "url": "https://job-boards.greenhouse.io/wonderschool/jobs/6359139003",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Wonderschool",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "AT&T",
-        "id": "66f5c919-4f16-4374-a401-b9a26aacb171",
-        "title": "Systems Integration Engineer",
-        "active": false,
-        "date_updated": 1776992941,
-        "date_posted": 1776992892,
-        "url": "https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Reston-Virginia/Systems-Integration-Engineer--Government-_R-107706",
-        "locations": [
-            "Reston, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/ATT",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Moog ",
-        "id": "0bcb1488-2e16-402e-92fd-8fe3f7383fd4",
-        "title": "Associate Project Engineer",
-        "active": false,
-        "date_updated": 1776992941,
-        "date_posted": 1776992845,
-        "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Santa-Barbara-CA/Associate-Project-Engineer_R-26-17405",
-        "locations": [
-            "Santa Barbara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Moog",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Hewlett Packard Enterprise",
-        "id": "7509052f-8758-4df7-9d85-1372fb4d3084",
-        "title": "HPC Technical Consultant",
-        "active": false,
-        "date_updated": 1776993213,
-        "date_posted": 1776992862,
-        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/All-Tennessee-United-States-of-America/HPC-Technical-Consultant-On-site--ORNL--Oakridge--TN_1205641-3",
-        "locations": [
-            "Oak Ridge, TN"
-        ],
-        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "The Walt Disney Company",
-        "id": "1beac4d8-5251-47bd-8ef6-de348a31f826",
-        "title": "Product Owner Intern",
-        "active": false,
-        "date_updated": 1776993273,
-        "date_posted": 1776992825,
-        "url": "https://disney.wd5.myworkdayjobs.com/disneycareer/job/Burbank-CA-USA/Product-Owner_10147528",
-        "locations": [
-            "Burbank, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Disney",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Northumbria University",
         "id": "bdc0a0d6-e899-4815-963c-144ad2bfb399",
@@ -31368,27 +31188,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "The J. Paul Getty Trust",
-        "id": "64bdd829-a551-459b-8b23-ade1409cd6a5",
-        "title": "Metadata Specialist 1",
-        "active": false,
-        "date_updated": 1779819667,
-        "date_posted": 1776992598,
-        "url": "https://jobs-getty.icims.com/jobs/4780/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "LA"
-        ],
-        "company_url": "https://simplify.jobs/c/The-J-Paul-Getty-Trust",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
     },
     {
         "source": "Simplify",
@@ -114863,24 +114662,6 @@
         "degrees": [
             "Bachelor's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Heron Power",
-        "id": "cad2f1cb-bef8-45a0-acbe-7a9c714ef9c4",
-        "title": "Engineering Technician",
-        "active": false,
-        "date_updated": 1776992941,
-        "date_posted": 1776992940,
-        "url": "http://jobs.ashbyhq.com/heron-power/9f03d489-7fb1-48f8-9f41-70a9e64aed62/application?embed=true",
-        "locations": [
-            "Santa Cruz, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Heron-Power",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -261971,24 +261752,6 @@
         "degrees": [
             "PhD"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Patch",
-        "id": "dbf7fba9-0d13-4ff6-ab82-81622153e130",
-        "title": "Product Engineer \u2013 Senior / Staff+",
-        "active": false,
-        "date_updated": 1791111424,
-        "date_posted": 1776992933,
-        "url": "https://jobs.ashbyhq.com/patch.io/8d3edb1a-3846-436c-a286-700a1e923e0f/application?embed=true",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Patch",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
