@@ -1,24 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Susquehanna International Group (SIG)",
-        "id": "f6330022-551c-4e0a-a098-747bdf19dd1a",
-        "title": "Fixed Income Trading Analyst - Early Careers",
-        "active": false,
-        "date_updated": 1777021561,
-        "date_posted": 1777021387,
-        "url": "https://careers-sig.icims.com/jobs/10827/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Susquehanna",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Analog Devices",
         "id": "9ababd6f-46cf-434c-899e-528035093d73",
@@ -339072,7 +339054,7 @@
         "company_name": "NewsBreak",
         "id": "30d421c1-f252-4d69-9998-3be162101161",
         "title": "Data Infrastructure Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1796169688,
         "date_posted": 1796169190,
         "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
