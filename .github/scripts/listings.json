@@ -287471,24 +287471,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "FGE NexantECA",
-        "id": "7378a1c2-8793-422d-83bd-2c750a9c4f0f",
-        "title": "Gas & LNG Analyst",
-        "active": true,
-        "date_updated": 1792718283,
-        "date_posted": 1777045459,
-        "url": "https://fgenexanteca.careers.hibob.com/jobs/4c7d0547-b565-4fa6-b008-fbbabad11913",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/FGE-NexantECA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Alto-Shaam",
         "id": "c2bad99a-0049-4c2e-89dc-30014446f953",
@@ -359456,5 +359438,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "385fd0f8-e3ce-4283-a3d2-9aacbd7c6ef9",
+        "title": "Oracle NetSuite Cash & Treasury - Application Software Engineer 2",
+        "active": true,
+        "date_updated": 1797782234,
+        "date_posted": 1797782082,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
