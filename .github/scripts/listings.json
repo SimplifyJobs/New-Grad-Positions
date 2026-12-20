@@ -25135,29 +25135,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Anthropic",
-        "id": "e017280c-734c-4023-945e-28d06b72676c",
-        "title": "Anthropic Fellows Program - Institute Fellows - Economics & Policy",
-        "active": false,
-        "date_updated": 1779153121,
-        "date_posted": 1777010708,
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
-        "locations": [
-            "London, UK",
-            "SF",
-            "Ontario, Canada",
-            "Berkeley, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Anthropic",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Cisco",
         "id": "cfe777d3-31a8-4a86-937e-e9a4366da3fb",
@@ -230825,7 +230802,7 @@
         "company_name": "Domino's",
         "id": "a9ebc0e6-faa2-45a6-9574-034918f9ee80",
         "title": "Customer Service Representative",
-        "active": true,
+        "active": false,
         "date_updated": 1788657669,
         "date_posted": 1788657585,
         "url": "https://jobs.smartrecruiters.com/Dominos/744000147654929",
@@ -246178,7 +246155,7 @@
         "company_name": "Booz Allen",
         "id": "7dff0b00-236d-4f26-8a29-058f5efe4fcb",
         "title": "Hardware Test Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1789769531,
         "date_posted": 1789689600,
         "url": "https://bah.wd1.myworkdayjobs.com/Confidential/job/Rome-NY/Hardware-Test-Engineer_R0249841",
