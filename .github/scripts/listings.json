@@ -304755,26 +304755,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Neptune North",
-        "id": "c5025403-6265-427a-a5b9-7633280c5bce",
-        "title": "Graduate Software Developer",
-        "active": true,
-        "date_updated": 1793429478,
-        "date_posted": 1777037659,
-        "url": "https://job-boards.eu.greenhouse.io/neptunenorth/jobs/4847890101",
-        "locations": [
-            "Newcastle upon Tyne, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Neptune-North",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Deliveroo",
         "id": "8c0e4885-6127-43aa-87bf-feb4c2d73be8",
         "title": "Software Engineer New Grad",
