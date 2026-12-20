@@ -345319,7 +345319,7 @@
         "company_name": "PNC Financial Services",
         "id": "2b485fda-24ff-4937-8490-b1731b830d27",
         "title": "Data Modeling and Analytics Development Program Analyst/Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1796744906,
         "date_posted": 1796688000,
         "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Development-Program-Analyst-Associate_R243874",
@@ -359456,5 +359456,26 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "FirstEnergy",
+        "id": "1e1d1064-53e9-4d87-b78b-dba7b4077408",
+        "title": "Data Analyst 1/2 - Supply Chain Analytics",
+        "active": true,
+        "date_updated": 1797796290,
+        "date_posted": 1797796234,
+        "url": "https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/106286",
+        "locations": [
+            "Akron, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/FirstEnergy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
     }
 ]
