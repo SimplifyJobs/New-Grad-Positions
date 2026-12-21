@@ -230933,7 +230933,7 @@
         "company_name": "Trane Technologies",
         "id": "35b9ab4b-1941-46cc-a853-d424973939ea",
         "title": "Accelerated Development Program New Grad",
-        "active": false,
+        "active": true,
         "date_updated": 1788907978,
         "date_posted": 1788906765,
         "url": "https://careers.tranetechnologies.com/global/en/job/JR-7611",
@@ -254150,7 +254150,7 @@
         "company_name": "GlobalFoundries",
         "id": "480e2374-a639-4f3a-aab8-ccdf1c18ef44",
         "title": "Device Compact Modeling Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1790730751,
         "date_posted": 1790640000,
         "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Compact-Modeling-Engineer--2027-New-College-Graduate-_JR-2604318",
@@ -358341,6 +358341,86 @@
             "Atlanta, GA"
         ],
         "company_url": "https://simplify.jobs/c/State-Of-Georgia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Eversource Energy",
+        "id": "900a098e-2016-4938-984d-6caff310beab",
+        "title": "Associate Analyst - Project Controls, Risk Management",
+        "active": true,
+        "date_updated": 1797868261,
+        "date_posted": 1797811200,
+        "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010",
+        "locations": [
+            "Hooksett, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/Eversource-Energy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trane Technologies",
+        "id": "6be8579a-0d61-41e4-beeb-9bdb25081a09",
+        "title": "Accelerated Development Program - AI & Analytics",
+        "active": true,
+        "date_updated": 1797867412,
+        "date_posted": 1797867325,
+        "url": "https://careers.tranetechnologies.com/global/en/job/JR-7594",
+        "locations": [
+            "Davidson, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Trane-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "GlobalFoundries",
+        "id": "99ba63b9-2823-44be-b8bb-3b9871d73e2e",
+        "title": "New Product Development Test Engineer New Grad",
+        "active": true,
+        "date_updated": 1797867226,
+        "date_posted": 1797811200,
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/GlobalFoundries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "GlobalFoundries",
+        "id": "114512e0-a7f2-4f4d-b35e-85420403779f",
+        "title": "New Product Development Test Engineer New Grad",
+        "active": true,
+        "date_updated": 1797867227,
+        "date_posted": 1797811200,
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/GlobalFoundries",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
