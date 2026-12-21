@@ -358248,5 +358248,43 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "ION Group",
+        "id": "a9aaeafb-0477-4bb5-98c5-b4dcc32ecc2f",
+        "title": "Product Management Analyst - Leadership Development Program",
+        "active": true,
+        "date_updated": 1797850449,
+        "date_posted": 1797850286,
+        "url": "https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply",
+        "locations": [
+            "Uniondale, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/ION-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Palisade Research",
+        "id": "c93a512e-9b4c-40b8-8bb5-95c796a7541f",
+        "title": "Research Associate",
+        "active": true,
+        "date_updated": 1797849362,
+        "date_posted": 1797552000,
+        "url": "https://jobs.ashbyhq.com/palisade-research/6fb3f2f3-8975-4d85-ba5e-0255a8eededf/application?embed=true",
+        "locations": [
+            "Berkeley, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Palisade-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
