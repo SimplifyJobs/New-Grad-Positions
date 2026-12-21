@@ -197136,7 +197136,7 @@
         "company_name": "Marshall Wace",
         "id": "b9818860-8ae5-4d0d-85c4-fa881f59838a",
         "title": "Quant Research - Quantitative Associate Programme",
-        "active": false,
+        "active": true,
         "date_updated": 1787752982,
         "date_posted": 1787752837,
         "url": "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8636830002",
@@ -358425,6 +358425,156 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Texas A&M University System",
+        "id": "80442171-1715-4bbd-bacd-1a4a0d6ccb04",
+        "title": "Software Applications Developer 1",
+        "active": true,
+        "date_updated": 1797869820,
+        "date_posted": 1797811200,
+        "url": "https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1",
+        "locations": [
+            "College Station, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Texas-AM-University-System",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ION Group",
+        "id": "3323951e-d978-4459-9d3a-ffce6f866d39",
+        "title": "Software Developer - 2027 Leadership Development Program",
+        "active": true,
+        "date_updated": 1797869578,
+        "date_posted": 1797868814,
+        "url": "https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply",
+        "locations": [
+            "Uniondale, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/ION-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Elliott Davis",
+        "id": "2b8c7ebd-3a5d-46d9-a21c-a9475ffbb3e9",
+        "title": "Associate Data Engineer",
+        "active": true,
+        "date_updated": 1797869735,
+        "date_posted": 1797811200,
+        "url": "https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237",
+        "locations": [
+            "Nashville, TN",
+            "Remote in USA",
+            "Raleigh, NC",
+            "Greenville, SC",
+            "Charlotte, NC",
+            "Charleston, SC",
+            "Chattanooga, TN",
+            "Columbia, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Elliott-Davis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "ION Group",
+        "id": "1417038f-7958-4359-8a8d-caa6b083ee11",
+        "title": "Product Management Quantitative Analyst - 2027 Leadership Development Program",
+        "active": true,
+        "date_updated": 1797869578,
+        "date_posted": 1797868814,
+        "url": "https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply",
+        "locations": [
+            "Uniondale, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/ION-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lilly USA",
+        "id": "0a350e83-bc6d-463e-9cc2-e211ddcfbd9b",
+        "title": "Associate Director \u2013 Digital/Data Lead",
+        "active": true,
+        "date_updated": 1797869578,
+        "date_posted": 1797811200,
+        "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Houston-TX/Associate-Director---Digital-Data-Lead_R-117051",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Lilly-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Greenwood Village South",
+        "id": "36120c22-081a-421b-932b-b6b8ec80501a",
+        "title": "Data Engineering Associate",
+        "active": true,
+        "date_updated": 1797868803,
+        "date_posted": 1797868677,
+        "url": "https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985",
+        "locations": [
+            "Des Moines, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Greenwood-Village-South",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "RTX",
+        "id": "f67c0acf-97b3-4183-90bb-1cae790e81e3",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1797868803,
+        "date_posted": 1797811200,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343",
+        "locations": [
+            "Annapolis, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
