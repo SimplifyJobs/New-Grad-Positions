@@ -1,67 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "xAI",
-        "id": "c4af72be-3beb-4321-af28-1206dea74e31",
-        "title": "Data Engineer",
-        "active": false,
-        "date_updated": 1777079161,
-        "date_posted": 1777079121,
-        "url": "https://job-boards.greenhouse.io/xai/jobs/5120884007",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/XAI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "NVIDIA",
-        "id": "32c2a62f-2039-4562-a9ec-eed34df2238f",
-        "title": "Software Engineer - AI Networking",
-        "active": false,
-        "date_updated": 1777079535,
-        "date_posted": 1777079226,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--AI-Networking--New-College-Grad-2026_JR2017100",
-        "locations": [
-            "Seattle, WA",
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/NVIDIA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Turo",
-        "id": "300ed511-d9bc-49b8-a6be-9c8006189469",
-        "title": "Product Data Analyst",
-        "active": false,
-        "date_updated": 1777079429,
-        "date_posted": 1777079240,
-        "url": "https://turo.wd12.myworkdayjobs.com/Turo_careers/job/San-Francisco/Product-Data-Analyst_R-102416",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Turo",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "RTX",
         "id": "778db0b1-5a54-43fe-9d59-fb02905f19ab",
@@ -2796,26 +2735,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Mixpanel",
-        "id": "48ff5f79-c75d-4ba5-8486-934d9e21b582",
-        "title": "Software Engineer - AI Product Insights",
-        "active": false,
-        "date_updated": 1777424941,
-        "date_posted": 1777079346,
-        "url": "https://job-boards.greenhouse.io/mixpanel/jobs/7850958",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Mixpanel",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Fireworks AI",
         "id": "6460dfb3-ab86-4757-b345-032cebc6e1a8",
@@ -5368,26 +5287,6 @@
             "Bangor, ME"
         ],
         "company_url": "https://simplify.jobs/c/e955406a-7989-4ed8-aff1-01032b96e141",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Twitch",
-        "id": "84537aaf-2816-4b2c-9c5e-d04454e92f47",
-        "title": "Software Engineer 1",
-        "active": false,
-        "date_updated": 1777619701,
-        "date_posted": 1777080097,
-        "url": "https://job-boards.greenhouse.io/twitch/jobs/8519628002",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Twitch",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -30074,26 +29973,6 @@
             "Morgantown, WV"
         ],
         "company_url": "https://simplify.jobs/c/WVUMedicine",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Wilson Elser",
-        "id": "5f434d07-0b1d-4a05-b639-ad6e47108448",
-        "title": "Data Analyst",
-        "active": false,
-        "date_updated": 1779819842,
-        "date_posted": 1777079614,
-        "url": "https://job-boards.greenhouse.io/wilsonelser/jobs/5200828008",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Wilson-Elser",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
