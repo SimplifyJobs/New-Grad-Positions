@@ -358315,5 +358315,23 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tutor Intelligence",
+        "id": "b5071006-c132-42a1-b260-1765efa13ecd",
+        "title": "Electrical Engineer \u2013 Early Career - Robotics",
+        "active": true,
+        "date_updated": 1797810301,
+        "date_posted": 1797724800,
+        "url": "https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true",
+        "locations": [
+            "Watertown, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/TutorIntelligence",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
