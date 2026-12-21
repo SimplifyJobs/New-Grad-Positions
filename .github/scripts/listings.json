@@ -92525,7 +92525,7 @@
         "company_name": "Amentum",
         "id": "037965da-859d-4532-a3b3-45dc8fd6220f",
         "title": "Entry Level Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1783376641,
         "date_posted": 1783376017,
         "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259",
@@ -309649,7 +309649,7 @@
         "company_name": "Ciena",
         "id": "d443fe25-1d32-477b-ac73-07787d1cc05a",
         "title": "Software Design/Engineer New Grad",
-        "active": false,
+        "active": true,
         "date_updated": 1793893339,
         "date_posted": 1793836800,
         "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Design-Engineer---New-Grad_R032059",
@@ -358591,6 +358591,140 @@
             "Minneapolis, MN"
         ],
         "company_url": "https://simplify.jobs/c/PURIS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "tastytrade",
+        "id": "a53a0a6c-340c-4412-b269-dfcc7d3edae2",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1797883088,
+        "date_posted": 1797881674,
+        "url": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Tastytrade",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Royal Bank of Canada",
+        "id": "bb608cf4-eb86-4168-8c92-f6089b9f9ea6",
+        "title": "Machine Learning Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1797883061,
+        "date_posted": 1797811200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Royal Bank of Canada",
+        "id": "798f3950-6df1-439f-a2a4-ed815c89e2b3",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1797883063,
+        "date_posted": 1797811200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Software-Engineer---New-Grad_R-0000195493",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Royal Bank of Canada",
+        "id": "7104859a-80dc-4601-8224-e62bd8616757",
+        "title": "Data Engineer New Grad",
+        "active": true,
+        "date_updated": 1797883061,
+        "date_posted": 1797811200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tastylive",
+        "id": "00f745db-8d23-438c-9a96-300500538297",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1797882689,
+        "date_posted": 1797881676,
+        "url": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Tastylive",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CenturyLink",
+        "id": "f73cca89-9c40-48ab-8aa4-7b5236ab70b5",
+        "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+        "active": true,
+        "date_updated": 1797881469,
+        "date_posted": 1797881376,
+        "url": "https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/CenturyLink",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CenturyLink",
+        "id": "3da26818-1a48-4c7d-b9fa-43aa62f2eb58",
+        "title": "Software Engineer 2",
+        "active": true,
+        "date_updated": 1797881470,
+        "date_posted": 1797881376,
+        "url": "https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/CenturyLink",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
