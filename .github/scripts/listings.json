@@ -270750,7 +270750,7 @@
         "company_name": "Goldman Sachs",
         "id": "efd12c2b-ee8c-4336-b12d-d2cfad76be41",
         "title": "Quantitative Strategist - Investment Strategy Group - SQAA Research Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1791556201,
         "date_posted": 1791555824,
         "url": "https://higher.gs.com/roles/185943",
@@ -303729,7 +303729,7 @@
         "company_name": "Verisk",
         "id": "f8132bd9-b6f0-40a3-8199-b5d339caac61",
         "title": "Data Scientist",
-        "active": false,
+        "active": true,
         "date_updated": 1793456112,
         "date_posted": 1793455981,
         "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5093",
@@ -321629,7 +321629,7 @@
         "company_name": "Symbotic",
         "id": "69f5a8df-73e6-472d-b6d0-048a78eb3197",
         "title": "Software Engineer - Core Systems & Platform Services",
-        "active": false,
+        "active": true,
         "date_updated": 1794871801,
         "date_posted": 1794787200,
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer--Core-Systems---Platform-Services_R8392",
@@ -334000,7 +334000,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "e70bd684-5fd9-48c2-b667-9372d7900d2b",
         "title": "Linux Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795829895,
         "date_posted": 1794960000,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-2",
@@ -343316,7 +343316,7 @@
         "company_name": "Ordnance Survey",
         "id": "8757acdf-f8bc-4ddb-9c5b-ab7a1e1b73ad",
         "title": "Associate Product Manager",
-        "active": false,
+        "active": true,
         "date_updated": 1796686743,
         "date_posted": 1796601600,
         "url": "https://ordnancesurvey.wd3.myworkdayjobs.com/OS_Careers/job/Southampton-United-Kingdom/Associate-Product-Manager_JR003120",
@@ -358301,6 +358301,46 @@
             "Cambridge, UK"
         ],
         "company_url": "https://simplify.jobs/c/Microchip-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Texas A&M University - College Station",
+        "id": "ae91dd6d-f98c-4147-b689-ea0527c3330d",
+        "title": "Software Applications Developer 1",
+        "active": true,
+        "date_updated": 1797866852,
+        "date_posted": 1797811200,
+        "url": "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2",
+        "locations": [
+            "College Station, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Texas-AM-University-College-Station",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "State of Georgia",
+        "id": "6a929931-45d9-4c1d-b83e-150f53ac7af2",
+        "title": "Data Engineer 1",
+        "active": true,
+        "date_updated": 1797866672,
+        "date_posted": 1797811200,
+        "url": "https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Georgia",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
