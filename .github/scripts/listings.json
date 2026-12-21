@@ -309649,7 +309649,7 @@
         "company_name": "Ciena",
         "id": "d443fe25-1d32-477b-ac73-07787d1cc05a",
         "title": "Software Design/Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1793893339,
         "date_posted": 1793836800,
         "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Design-Engineer---New-Grad_R032059",
@@ -310308,7 +310308,7 @@
         "company_name": "Magnite",
         "id": "fae59f96-5710-421a-bfae-8a351efd0dd7",
         "title": "Engineer 1 - Automation and Custom Applications",
-        "active": true,
+        "active": false,
         "date_updated": 1793921933,
         "date_posted": 1793836800,
         "url": "https://osv-rubicon.wd5.myworkdayjobs.com/en-US/MagniteCareers/job/New-York---New-York/Engineer-I_R-01440",
@@ -346943,7 +346943,7 @@
         "company_name": "Chickasaw Nation Industries",
         "id": "e7a3f232-0640-4569-ae99-c481577449e6",
         "title": "Technical Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1796903461,
         "date_posted": 1796342400,
         "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Egg-Harbor-Twp-NJ/Technical-Specialist_R9834",
@@ -358830,5 +358830,149 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "JSL Technologies",
+        "id": "4b07c92d-573c-4050-93ff-af4e2063ce2e",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1797895622,
+        "date_posted": 1796252092,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662",
+        "locations": [
+            "Port Hueneme, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/JSLTechnologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "JSL Technologies",
+        "id": "c0f10d52-bf91-44ba-86a5-f28f0549a9ce",
+        "title": "Sustainment Data Science & Analysis Support",
+        "active": true,
+        "date_updated": 1797895622,
+        "date_posted": 1796179416,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702232",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/JSLTechnologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Vicor",
+        "id": "1e6e7449-8fe5-4f3c-af39-b86ec5066605",
+        "title": "Associate Electrical Design Product Engineer",
+        "active": true,
+        "date_updated": 1797895262,
+        "date_posted": 1797895145,
+        "url": "https://careers.vicorpower.com/job/Andover-Associate-Electrical-Design-Product-Engineer-MA-01810/1457670700/?ats=successfactors",
+        "locations": [
+            "Andover, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Vicor",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Alloy Partners",
+        "id": "c8fc41ea-7be1-470b-af9e-c1ad534d8b3b",
+        "title": "Software Engineer - Digital Health & AI",
+        "active": true,
+        "date_updated": 1797895262,
+        "date_posted": 1797895233,
+        "url": "https://apply.workable.com/alloy-partners/j/427D8B6A74/apply",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Alloy-Partners",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Fit Franchise Brands",
+        "id": "7baffd9d-2d61-4f09-b714-f1ca681910ce",
+        "title": "AI & Systems Integration Coordinator",
+        "active": true,
+        "date_updated": 1797894723,
+        "date_posted": 1797894648,
+        "url": "https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator",
+        "locations": [
+            "Manalapan Township, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Fit-Franchise-Brands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Omnicom Group",
+        "id": "72d1999b-3690-486d-a07f-84d2f391a9d8",
+        "title": "Digital Analytics Associate",
+        "active": true,
+        "date_updated": 1797894556,
+        "date_posted": 1797811200,
+        "url": "https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Associate--Analytics_R20776",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Omnicom-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CapTech Consulting",
+        "id": "ef092e08-0756-4cd7-bb95-bf508b0bd0ab",
+        "title": "Data Engineering Associate Consultant",
+        "active": true,
+        "date_updated": 1797894251,
+        "date_posted": 1797882889,
+        "url": "https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097",
+        "locations": [
+            "Philadelphia, PA",
+            "Richmond, VA",
+            "Charlotte, NC",
+            "Columbus, OH",
+            "Denver, CO",
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/CapTech-Consulting",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
