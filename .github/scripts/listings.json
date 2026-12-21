@@ -282188,7 +282188,7 @@
         "company_name": "Octopus Energy",
         "id": "b607ca14-0423-4f94-b891-30982d05f168",
         "title": "Graduate Hardware Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792506962,
         "date_posted": 1792506932,
         "url": "https://jobs.lever.co/octoenergy/e8a3afb6-dad5-4820-a601-f1a549b1f827/apply",
@@ -354158,7 +354158,7 @@
         "company_name": "Microsoft",
         "id": "9298478b-5d9a-4b79-a9e7-db848af3782b",
         "title": "Software Engineer Security",
-        "active": true,
+        "active": false,
         "date_updated": 1797450341,
         "date_posted": 1797450186,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557054037",
@@ -356803,7 +356803,7 @@
         "company_name": "SharkNinja",
         "id": "af5c1eb0-74a2-4403-900b-1d958a42a958",
         "title": "Applied AI & Analytics New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1797607822,
         "date_posted": 1797601187,
         "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736129006",
@@ -358227,6 +358227,24 @@
             "Remote in USA"
         ],
         "company_url": "https://simplify.jobs/c/Weekday-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oracle",
+        "id": "a0ff7708-eecd-4cca-8f73-d062d91a94f2",
+        "title": "Core Infrastructure Engineer 2",
+        "active": true,
+        "date_updated": 1797847924,
+        "date_posted": 1797795133,
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Oracle",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
