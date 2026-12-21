@@ -358212,5 +358212,23 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Weekday AI",
+        "id": "543b0d2b-5053-41c6-b370-5165047f095c",
+        "title": "Associate Forward Deployed Engineer",
+        "active": true,
+        "date_updated": 1797841981,
+        "date_posted": 1797841913,
+        "url": "https://apply.workable.com/weekday-1/j/F7299B70B0/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Weekday-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
