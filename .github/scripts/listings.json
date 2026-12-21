@@ -226875,7 +226875,7 @@
         "company_name": "AQR Capital Management",
         "id": "441bed2a-c5c1-476e-8af7-39277ff0da39",
         "title": "Portfolio Implementation Analyst - Stock Selection",
-        "active": false,
+        "active": true,
         "date_updated": 1788509701,
         "date_posted": 1781130022,
         "url": "https://careers.aqr.com/jobs?gh_jid=7995183&gh_jid=7995183",
@@ -252966,7 +252966,7 @@
         "company_name": "Early Warning",
         "id": "b81ad8d8-409c-4563-b87b-1aa4661b4937",
         "title": "Software Engineer - Java - Paze",
-        "active": false,
+        "active": true,
         "date_updated": 1790720282,
         "date_posted": 1790640000,
         "url": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/Scottsdale/Software-Engineer---Java--Paze_REQ2026933",
@@ -293183,7 +293183,7 @@
         "company_name": "Madhive",
         "id": "f5c56e74-6403-4a4b-9708-7ec43edb0886",
         "title": "Software Engineer - Financial Systems",
-        "active": true,
+        "active": false,
         "date_updated": 1793053981,
         "date_posted": 1792972800,
         "url": "https://jobs.ashbyhq.com/madhive/b95e6485-c017-49a0-a966-61f68404279c/application?embed=true",
@@ -318412,7 +318412,7 @@
         "company_name": "Senseye",
         "id": "f28de8cd-1902-4fee-969b-6defdce6acd3",
         "title": "AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794525663,
         "date_posted": 1794525592,
         "url": "https://apply.workable.com/senseye/j/56F6BB2046/apply",
@@ -326288,7 +326288,7 @@
         "company_name": "Medical Mutual of Ohio",
         "id": "f6272546-70c7-4121-bcb6-2adb3f7b1947",
         "title": "Sales Reporting Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1795216866,
         "date_posted": 1795216700,
         "url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=5af39ef4-1004-4d44-84f3-ef2fcf103b08",
@@ -358575,6 +358575,26 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "PURIS",
+        "id": "a1c24723-2ba8-44cf-99e7-69e7c0cc8523",
+        "title": "Business Intelligence Developer",
+        "active": true,
+        "date_updated": 1797880682,
+        "date_posted": 1797880625,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/PURIS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
