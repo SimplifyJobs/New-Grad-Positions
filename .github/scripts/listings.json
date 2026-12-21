@@ -358730,5 +358730,105 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "EDC Engineering Design Consultants",
+        "id": "45cf9e9b-0f76-44ef-98dc-385959f92e2e",
+        "title": "Junior AI Developer",
+        "active": true,
+        "date_updated": 1797883742,
+        "date_posted": 1797883642,
+        "url": "https://edcengineering.bamboohr.com/careers/147/",
+        "locations": [
+            "\u0130stanbul, T\u00fcrkiye",
+            "Ireland",
+            "United Kingdom"
+        ],
+        "company_url": "https://simplify.jobs/c/EDC-Engineering-Design-Consultants",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Leidos",
+        "id": "fc43888b-0c84-4fb0-9212-dd4d290c2c83",
+        "title": "Junior Growth Production Engineer",
+        "active": true,
+        "date_updated": 1797883585,
+        "date_posted": 1797811200,
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Junior-Growth-Production-Engineer_R-00199675",
+        "locations": [
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Leidos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Catalis",
+        "id": "07b212d6-c143-4bad-a38a-ac7d02702d71",
+        "title": "Data Migration Specialist",
+        "active": true,
+        "date_updated": 1797883381,
+        "date_posted": 1795479375,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4642272",
+        "locations": [
+            "Edmonton, AB, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Catalis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Meow",
+        "id": "c65f8703-e674-487a-83f1-ae9c924992e4",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797883320,
+        "date_posted": 1797811200,
+        "url": "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Meow",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SAIC",
+        "id": "846c3077-db86-4e6d-abc1-dc6e8ec57781",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1797883233,
+        "date_posted": 1797883058,
+        "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620202",
+        "locations": [
+            "Middletown, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/SAIC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
