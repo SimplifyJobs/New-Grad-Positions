@@ -53074,7 +53074,7 @@
         "company_name": "Tesla",
         "id": "beae5fed-5dcf-4894-bb75-645072927b79",
         "title": "Data Collection Operator - Optimus",
-        "active": false,
+        "active": true,
         "date_updated": 1780824366,
         "date_posted": 1780824027,
         "url": "https://www.tesla.com/careers/search/job/271842",
@@ -334948,7 +334948,7 @@
         "company_name": "IREN",
         "id": "b250163d-1e30-4b0b-9c34-6b27cb2cb161",
         "title": "Data Analyst, Reliability",
-        "active": true,
+        "active": false,
         "date_updated": 1796080535,
         "date_posted": 1796073354,
         "url": "https://iren.careers.hibob.com/jobs/f7c73078-93c9-4f1f-acf5-6043838d726a",
@@ -359279,6 +359279,46 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Trimble",
+        "id": "0af94a02-ac66-4fee-935b-05d008b6f28a",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797906972,
+        "date_posted": 1797811200,
+        "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531",
+        "locations": [
+            "Westminster, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Trimble",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Super Micro Computer",
+        "id": "cd8a6c3c-227a-495b-8626-a65ccf2bdb26",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797906614,
+        "date_posted": 1780967255,
+        "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/?ats=successfactors",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Super-Micro-Computer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
