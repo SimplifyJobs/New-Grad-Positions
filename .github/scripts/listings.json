@@ -350496,7 +350496,7 @@
         "company_name": "SciTec",
         "id": "aa2d877e-9b93-4968-81e1-372227ca7c55",
         "title": "Associate / Staff Systems Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1797287582,
         "date_posted": 1797287554,
         "url": "https://apply.workable.com/scitec/j/5BD21FA431/apply",
@@ -355520,7 +355520,7 @@
         "company_name": "Sherwin-Williams",
         "id": "76fa624a-2b6a-498f-97a9-93961a5be77a",
         "title": "Associate Full Stack Application Developer - Industrial Automation",
-        "active": false,
+        "active": true,
         "date_updated": 1797527888,
         "date_posted": 1797527802,
         "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559",
@@ -359613,5 +359613,134 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Marvell",
+        "id": "cbb8ae25-63c9-43e3-a103-196e25005dd7",
+        "title": "Accelerated Computing Solutions Analyst \u2013 Early Career",
+        "active": true,
+        "date_updated": 1797967628,
+        "date_posted": 1797967519,
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Marvell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Honeywell Aerospace",
+        "id": "18234a39-ebd8-4135-a0a9-7e0928106738",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797967654,
+        "date_posted": 1797967515,
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707",
+        "locations": [
+            "Clearwater, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Honeywell-Aerospace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amentum",
+        "id": "35d13256-2877-45bc-b286-19999d397f0b",
+        "title": "Junior C or C++ Developer",
+        "active": true,
+        "date_updated": 1797967443,
+        "date_posted": 1797897600,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112",
+        "locations": [
+            "Dahlgren, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CDPHP",
+        "id": "60bc5727-fff7-47f4-b274-560b8f01ca50",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1797966915,
+        "date_posted": 1797897600,
+        "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2",
+        "locations": [
+            "Rochester, NY",
+            "De Witt, NY",
+            "Utica, NY",
+            "Albany, NY",
+            "Binghamton, NY",
+            "Buffalo, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/CDPHP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Marvell",
+        "id": "f1fcf68f-8890-42fe-ac03-f0005d940502",
+        "title": "Accelerated Computing Solutions Analyst \u2013 Early Career",
+        "active": true,
+        "date_updated": 1797966722,
+        "date_posted": 1797966689,
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Marvell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SciTec",
+        "id": "dc6279d6-db11-4e67-9aa7-9a9472450fd7",
+        "title": "Associate / Staff Mission Data Analyst",
+        "active": true,
+        "date_updated": 1797966366,
+        "date_posted": 1797966362,
+        "url": "https://apply.workable.com/scitec/j/2060C25E9A/apply",
+        "locations": [
+            "Aurora, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/SciTec",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
