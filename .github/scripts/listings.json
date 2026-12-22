@@ -182281,7 +182281,7 @@
         "company_name": "Ambral",
         "id": "f2d96d04-27a3-470a-a0c3-7a3c8e65528e",
         "title": "Member of Technical Staff New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1787034174,
         "date_posted": 1787034006,
         "url": "https://jobs.ashbyhq.com/ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90/application?embed=true",
@@ -297651,7 +297651,7 @@
         "company_name": "Ciena",
         "id": "e6907f43-71de-428c-8324-c647aedfa475",
         "title": "Routing/IP Software Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1793227545,
         "date_posted": 1793145600,
         "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006",
@@ -319215,7 +319215,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "de56310c-a4c9-44cf-ad8a-38657d8fb7e8",
         "title": "Software Engineer - Block Storage",
-        "active": true,
+        "active": false,
         "date_updated": 1794575719,
         "date_posted": 1794528000,
         "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1218994-3",
@@ -335217,7 +335217,7 @@
         "company_name": "Chewy",
         "id": "fcb78aff-16af-409a-bb10-832d15efe21e",
         "title": "Software Engineer 2",
-        "active": true,
+        "active": false,
         "date_updated": 1796083055,
         "date_posted": 1795996800,
         "url": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-II_R31648-1",
@@ -351530,7 +351530,7 @@
         "company_name": "Celestica",
         "id": "95ed956b-cce6-4ac7-92e6-4710d56abf6d",
         "title": "Software Engineer Graduate Development Program - Software",
-        "active": false,
+        "active": true,
         "date_updated": 1797303479,
         "date_posted": 1797303245,
         "url": "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors",
@@ -359521,5 +359521,41 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TD Bank",
+        "id": "d9687896-3d79-4a3b-9b42-cda78dabbef6",
+        "title": "Engineer 2 - Enterprise Metadata Platforms & Integration",
+        "active": true,
+        "date_updated": 1797953253,
+        "date_posted": 1797897600,
+        "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/TD-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SAIC",
+        "id": "835bff73-3b56-4deb-b835-d16860569a5f",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1797952861,
+        "date_posted": 1797952772,
+        "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620237",
+        "locations": [
+            "Middletown, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/SAIC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
