@@ -295994,7 +295994,7 @@
         "company_name": "Mural",
         "id": "f88acee1-e8f7-4a59-a421-4f83cb55b4c4",
         "title": "Forward Deployed Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793168821,
         "date_posted": 1791417600,
         "url": "https://jobs.ashbyhq.com/careers.mural/5a15f088-d06a-484a-9d87-79aa9e2ee3a1/application?embed=true",
@@ -359315,6 +359315,68 @@
             "San Jose, CA"
         ],
         "company_url": "https://simplify.jobs/c/Super-Micro-Computer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Broadcom",
+        "id": "fb8853a7-0ee0-4c02-86a9-8b82f9acf5eb",
+        "title": "Physical Design Engineer New Grad - ASIC Products Division",
+        "active": true,
+        "date_updated": 1797908435,
+        "date_posted": 1797811200,
+        "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028391",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Broadcom-Limited",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Broadcom",
+        "id": "f6f8c726-8c0f-40cf-823a-903da60ea49c",
+        "title": "Physical Design Engineer - ASIC Products Division",
+        "active": true,
+        "date_updated": 1797908423,
+        "date_posted": 1797811200,
+        "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028390",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Broadcom-Limited",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Broadcom",
+        "id": "183f2232-4b03-48ca-841f-e3c3da21ba08",
+        "title": "Physical Design Engineer",
+        "active": true,
+        "date_updated": 1797908423,
+        "date_posted": 1797811200,
+        "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028388-1",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Broadcom-Limited",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
