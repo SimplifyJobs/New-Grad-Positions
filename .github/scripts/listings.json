@@ -205199,7 +205199,7 @@
         "company_name": "Everlaw",
         "id": "8adee4fc-765b-4e1a-8de9-ec518bf68f19",
         "title": "Software Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1788226146,
         "date_posted": 1788224292,
         "url": "https://job-boards.greenhouse.io/everlaw/jobs/4705236006",
@@ -358973,6 +358973,85 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "UMRF Ventures Website",
+        "id": "f291dc92-b01d-489f-aac8-a1a389232900",
+        "title": "Associate AI Solutions Developer",
+        "active": true,
+        "date_updated": 1797897246,
+        "date_posted": 1797889592,
+        "url": "https://job-boards.greenhouse.io/umrfventures/jobs/4559317009",
+        "locations": [
+            "Memphis, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/UMRF-Ventures-Website",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Westinghouse Electric Company",
+        "id": "503b6054-a33f-4277-92e7-599bea0b40d5",
+        "title": "Chemistry Technician - Nuclear",
+        "active": true,
+        "date_updated": 1797897246,
+        "date_posted": 1797897156,
+        "url": "https://careers.westinghousenuclear.com/WECTEC_Staffing/job/Wadsworth-Chemistry-Technician-TX-77483/1460539100/?ats=successfactors",
+        "locations": [
+            "Wadsworth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Westinghouse-Electric-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Foley Entertainment Group",
+        "id": "481e7f7b-50a3-4a33-8569-0c62137abc99",
+        "title": "Associate \u2013 Business Strategy and Analytics",
+        "active": true,
+        "date_updated": 1797896185,
+        "date_posted": 1794647402,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666784",
+        "locations": [
+            "Las Vegas, NV"
+        ],
+        "company_url": "https://simplify.jobs/c/FoleyEntertainmentGroup",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Churchill Downs",
+        "id": "a9ceea68-0e42-4c94-ab6d-fd1d84c3355c",
+        "title": "Junior Data Analyst",
+        "active": true,
+        "date_updated": 1797895983,
+        "date_posted": 1797895835,
+        "url": "https://jobs.churchilldowns.com/job/Louisville-Junior-Data-Analyst-KY-40222/1455831600/?ats=successfactors",
+        "locations": [
+            "Louisville, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/ChurchillDowns",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
