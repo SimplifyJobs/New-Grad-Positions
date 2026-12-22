@@ -356394,7 +356394,7 @@
         "company_name": "SpaceX",
         "id": "dde986b3-1ce2-47ed-99db-4aaa53aeddcc",
         "title": "AI Tutor \u2013 Maltese",
-        "active": true,
+        "active": false,
         "date_updated": 1797560823,
         "date_posted": 1796189370,
         "url": "https://boards.greenhouse.io/spacex/jobs/8946178002",
@@ -359437,6 +359437,28 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "c578f30b-17af-4dd5-9a7e-dc82401bc195",
+        "title": "CPU Formal Verification Engineer - CPU Engineering",
+        "active": true,
+        "date_updated": 1797935762,
+        "date_posted": 1797935703,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722855354",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
