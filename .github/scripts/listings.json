@@ -359053,5 +359053,108 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Verisk",
+        "id": "2a0a8c2b-0621-4a69-81de-9f0d30de99e8",
+        "title": "Data Analyst - Commercial Property Insurance Programs",
+        "active": true,
+        "date_updated": 1797898326,
+        "date_posted": 1797898165,
+        "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278",
+        "locations": [
+            "Jersey City, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Verisk",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "exacare ai",
+        "id": "062e1963-78c6-4d5c-9730-7316f230bffe",
+        "title": "Data Product and Strategy Associate",
+        "active": true,
+        "date_updated": 1797897973,
+        "date_posted": 1797897801,
+        "url": "https://ats.rippling.com/exacare-inc/jobs/4ab5ffd7-cf88-4cf9-8974-94b982ab5b77",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Exacare-Ai",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intel",
+        "id": "32d98dd4-d531-4242-960e-4d03372a0fe9",
+        "title": "TD Memory Quality and Reliability Engineer",
+        "active": true,
+        "date_updated": 1797898006,
+        "date_posted": 1797811200,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/TD-memory-Quality-and-Reliability-Engineer_JR0290032",
+        "locations": [
+            "Santa Clara, CA",
+            "Hillsboro, OR",
+            "Folsom, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NVIDIA",
+        "id": "4b20627d-0c8a-4e6a-8091-a9907c2cb6bb",
+        "title": "Postdoctoral Researcher New Grad - Quantum Simulation and AI Research",
+        "active": true,
+        "date_updated": 1797897802,
+        "date_posted": 1797811200,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089",
+        "locations": [
+            "Austin, TX",
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Yunex Traffic",
+        "id": "585dacf2-b1f5-4a50-be35-f9d62be4aa79",
+        "title": "Graduate Production Data Engineer",
+        "active": true,
+        "date_updated": 1797897611,
+        "date_posted": 1797897446,
+        "url": "https://jobs.yunextraffic.com/job/Dorset-Graduate-Production-Data-Engineer-BH23-6BU/1376906557/?ats=successfactors",
+        "locations": [
+            "Dorset, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Yunex-Traffic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
