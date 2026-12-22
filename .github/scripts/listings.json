@@ -330277,7 +330277,7 @@
         "company_name": "Weekday AI",
         "id": "640d60ae-93db-4f49-b271-4fcade3a7d7a",
         "title": "AI Data Contributor",
-        "active": true,
+        "active": false,
         "date_updated": 1795592714,
         "date_posted": 1795592527,
         "url": "https://apply.workable.com/weekday-1/j/FE232C4F67/apply",
@@ -351897,7 +351897,7 @@
         "company_name": "Akamai Technologies",
         "id": "503e3f75-9fdd-4c49-bd76-34f0ea352c65",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797329342,
         "date_posted": 1797329264,
         "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505",
@@ -356473,7 +356473,7 @@
         "company_name": "SpaceX",
         "id": "3cae020e-5d8b-4b14-a4f7-64ce3f29433c",
         "title": "AI Tutor \u2013 Maltese",
-        "active": true,
+        "active": false,
         "date_updated": 1797562081,
         "date_posted": 1797559885,
         "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8991346002",
@@ -359382,5 +359382,41 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Zurich Insurance",
+        "id": "54793fd0-ae70-4f51-96ae-2615d1a0a68b",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1797932532,
+        "date_posted": 1797881549,
+        "url": "https://www.careers.zurich.com/job/Bristol-Associate-Software-Engineer-GB-B/1380755857/?ats=successfactors",
+        "locations": [
+            "Bristol, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Zurich-Insurance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SpaceX",
+        "id": "6e0e913e-20e2-4241-bd4a-543aecbe41ce",
+        "title": "AI Tutor - Irish",
+        "active": true,
+        "date_updated": 1797933295,
+        "date_posted": 1797559882,
+        "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8991293002",
+        "locations": [
+            "Remote in UK"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
