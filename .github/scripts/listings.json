@@ -359742,5 +359742,83 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Pennsylvania State University",
+        "id": "34f32049-2374-433d-b2ee-0b284deebc99",
+        "title": "Chemical Engineering Research Assistant",
+        "active": true,
+        "date_updated": 1797968898,
+        "date_posted": 1797897600,
+        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Chemical-Engineering-Research-Assistant_REQ_0000085248-1",
+        "locations": [
+            "University Park, State College, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "ccc52ef8-ea4c-4073-a469-c0b0705e9545",
+        "title": "Associate Integration and Test Engineer",
+        "active": true,
+        "date_updated": 1797968012,
+        "date_posted": 1797967904,
+        "url": "https://jobs.l3harris.com/job/Palm-Bay-Associate,-Integration-&-Test-Engineer-FL-32905/1460770100/?ats=successfactors",
+        "locations": [
+            "Palm Bay, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "PNC Financial Services",
+        "id": "24489238-a3f5-4f65-8bc0-159951e35c2d",
+        "title": "Software Engineer Associate - Multiple Teams",
+        "active": true,
+        "date_updated": 1797967884,
+        "date_posted": 1797897600,
+        "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/PNC-Financial-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cast & Crew",
+        "id": "4491cdd3-5cf1-4d83-91f3-1203313519a3",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1797967822,
+        "date_posted": 1797897600,
+        "url": "https://castandcrew.wd503.myworkdayjobs.com/CastandCrew/job/California/Junior-Software-Engineer_JR100785-1",
+        "locations": [
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/Cast-And-Crew",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
