@@ -103325,7 +103325,7 @@
         "company_name": "Rhoda AI",
         "id": "774ac260-ffd1-4911-a1dc-51cc4512de83",
         "title": "Electrical Hardware Engineer Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1783981500,
         "date_posted": 1783980718,
         "url": "https://jobs.ashbyhq.com/rhoda-ai/70677a34-7232-45c1-bdcc-e12801ccfef3/application",
@@ -358393,7 +358393,7 @@
         "company_name": "GlobalFoundries",
         "id": "99ba63b9-2823-44be-b8bb-3b9871d73e2e",
         "title": "New Product Development Test Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1797867226,
         "date_posted": 1797811200,
         "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141",
@@ -359155,6 +359155,130 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lasting Change",
+        "id": "a82dc909-49e0-42a7-b73e-88253574710e",
+        "title": "AI Applications Developer",
+        "active": true,
+        "date_updated": 1797906254,
+        "date_posted": 1794252478,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650554",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Lasting-Change",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lasting Change",
+        "id": "a4fc1736-e338-4898-afef-b59d3801a174",
+        "title": "Data Solutions Associate",
+        "active": true,
+        "date_updated": 1797906254,
+        "date_posted": 1797706468,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746570",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Lasting-Change",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Seagate Technology",
+        "id": "2bfd2002-e066-40eb-95b8-631efd3caa12",
+        "title": "Senior Engineer - Materials Science & Machine Learning",
+        "active": true,
+        "date_updated": 1797905782,
+        "date_posted": 1797905655,
+        "url": "https://seagatecareers.com/job/Fremont-Senior-Engineer,-Materials-Science-&-Machine-Learning-(Early-Career)-CA-94536/1451764500/?ats=successfactors",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Seagate-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Seagate Technology",
+        "id": "396ab914-9b03-4da6-9f29-96e4d098af1a",
+        "title": "Embedded Software Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1797905718,
+        "date_posted": 1797905619,
+        "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors",
+        "locations": [
+            "Shakopee, MN",
+            "Longmont, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Seagate-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Seagate Technology",
+        "id": "afdd29c4-2d4a-49ca-8265-578608c41416",
+        "title": "Embedded Software Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1797905718,
+        "date_posted": 1797905621,
+        "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Master's-Level,-Early-Career)-CO-80501/1437729300/?ats=successfactors",
+        "locations": [
+            "Shakopee, MN",
+            "Longmont, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Seagate-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Seagate Technology",
+        "id": "7318422d-42da-4f8a-8144-95e27d485c1f",
+        "title": "Test Infrastructure Software Engineer",
+        "active": true,
+        "date_updated": 1797905749,
+        "date_posted": 1797905652,
+        "url": "https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors",
+        "locations": [
+            "Shakopee, MN",
+            "Longmont, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Seagate-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
