@@ -322323,7 +322323,7 @@
         "company_name": "Welo Global",
         "id": "7b824aee-b73d-4d17-a5b0-eba4689344dc",
         "title": "Video and Audio Raters - English",
-        "active": true,
+        "active": false,
         "date_updated": 1794911437,
         "date_posted": 1794911230,
         "url": "https://jobs.lever.co/weloglobal/d78f3ff9-8d1d-452b-9981-2a6302c46b3b/apply",
@@ -359418,5 +359418,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Broad Institute",
+        "id": "8d02c926-6569-44c7-b8dd-56be760c5850",
+        "title": "Computational Associate 1",
+        "active": true,
+        "date_updated": 1797934353,
+        "date_posted": 1789683718,
+        "url": "https://broadinstitute.avature.net/en_US/careers/JobDetail/22548",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Broad-Institute",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
