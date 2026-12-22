@@ -359820,5 +359820,110 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lawrence Livermore National Laboratory (LLNL)",
+        "id": "a3aaac34-990e-41b5-8e86-a32a0b3beae0",
+        "title": "HPC Resource Scheduling Postdoctoral Researcher",
+        "active": true,
+        "date_updated": 1797970351,
+        "date_posted": 1797967253,
+        "url": "https://jobs.smartrecruiters.com/LLNL/3743990017592661",
+        "locations": [
+            "Livermore, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/LLNL",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Analog Devices",
+        "id": "79b945b9-37c0-4926-b9f5-82c1ad484059",
+        "title": "Product Applications",
+        "active": true,
+        "date_updated": 1797970322,
+        "date_posted": 1797897600,
+        "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications_R266643",
+        "locations": [
+            "San Jose, CA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Analog-Devices",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Motorola Solutions",
+        "id": "15fd35b6-a340-4822-9530-1fc5433e1515",
+        "title": "Product Owner",
+        "active": true,
+        "date_updated": 1797970143,
+        "date_posted": 1797897600,
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Illinois-US-Offsite/Product-Owner---Remote_R71731",
+        "locations": [
+            "Texas",
+            "New Hampshire",
+            "Utah",
+            "Massachusetts",
+            "Illinois"
+        ],
+        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Motorola Solutions",
+        "id": "394d14b2-d8de-41bf-8a9e-e9e632bb857e",
+        "title": "Junior Product Owner - Command Center Voice Software",
+        "active": true,
+        "date_updated": 1797970143,
+        "date_posted": 1797897600,
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/UK-Scotland-OFFSITE/Junior-Product-Owner---Command-Center-Voice-Software_R69198",
+        "locations": [
+            "London, UK",
+            "Scotland, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Centific",
+        "id": "18f3841b-5bd8-4be8-b929-03b488ce7a10",
+        "title": "AI Research & Development Trainee",
+        "active": true,
+        "date_updated": 1797970143,
+        "date_posted": 1797897600,
+        "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Centific",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
