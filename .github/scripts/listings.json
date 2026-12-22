@@ -359925,5 +359925,151 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Centene",
+        "id": "c2acfb07-e37f-4305-9836-d698d698550d",
+        "title": "Data Analyst 1 Healthcare Analytics",
+        "active": true,
+        "date_updated": 1797982041,
+        "date_posted": 1797897600,
+        "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1",
+        "locations": [
+            "Florida",
+            "Remote in USA",
+            "North Carolina",
+            "Missouri"
+        ],
+        "company_url": "https://simplify.jobs/c/Centene",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NVIDIA",
+        "id": "d7f77a23-ce75-47a4-8cf4-c9f143a06fc4",
+        "title": "Software Engineer New Grad - Full Stack",
+        "active": true,
+        "date_updated": 1797981878,
+        "date_posted": 1797897600,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Walmart",
+        "id": "b149d489-dd14-464b-8780-d1906992e426",
+        "title": "Analyst 1 - Business Analysis and Insights, Health and Wellness Non-Store Operations",
+        "active": true,
+        "date_updated": 1797981696,
+        "date_posted": 1797897600,
+        "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-ORLANDO-05315-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--Analyst-I--Business-Analysis-and-Insights---Health-and-Wellness-Non-Store-Operations--On-site---Call-Center--_R-2745635",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Walmart",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Illinois Secretary of State",
+        "id": "9ed945b6-055b-4873-8eb3-156220c1c1c0",
+        "title": "Information Systems Technician 1",
+        "active": true,
+        "date_updated": 1797981141,
+        "date_posted": 1797980985,
+        "url": "https://ilsos.applytojob.com/apply/HssYxrGboH/Information-Systems-Technician-I",
+        "locations": [
+            "Springfield, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Illinois-Secretary-Of-State",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Steigerwaldt Land Services",
+        "id": "a2be2dd7-154d-4f9c-92b2-3d232cc5f2ad",
+        "title": "Forest Inventory Technician",
+        "active": true,
+        "date_updated": 1797980766,
+        "date_posted": 1797980675,
+        "url": "https://steigerwaldt.bamboohr.com/careers/328/",
+        "locations": [
+            "Tomahawk, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Steigerwaldt-Land-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "f611ea58-154b-46b4-b432-75ce50130362",
+        "title": "Software Engineer Early Career - AWS Data Services",
+        "active": true,
+        "date_updated": 1797980851,
+        "date_posted": 1797980619,
+        "url": "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+        "locations": [
+            "Boston, MA",
+            "Seattle, WA",
+            "Austin, TX",
+            "Arlington County, Arlington, VA",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "cbd375d7-0821-4daa-b2e7-8a8fbbe05a40",
+        "title": "Electrical Engineer - Optical Inter-Satellite Link",
+        "active": true,
+        "date_updated": 1797980766,
+        "date_posted": 1797980652,
+        "url": "https://amazon.jobs/en/jobs/10635439/electrical-engineer-amazon-leo-optical-inter-satellite-link",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
