@@ -331601,7 +331601,7 @@
         "company_name": "algo1",
         "id": "f4969341-a56d-4a94-a7ef-4d56814dd36f",
         "title": "Graduate Machine Learning Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795823462,
         "date_posted": 1795737600,
         "url": "https://jobs.ashbyhq.com/algo1/72ab70ec-fd98-44e5-97fc-a18588c88a04/application?embed=true",
@@ -359459,6 +359459,45 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Affirm",
+        "id": "f6f90c25-af0d-4612-bf8c-1dcfcfc782e5",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797937953,
+        "date_posted": 1797936775,
+        "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
+        "locations": [
+            "Remote in Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Affirm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "UBS",
+        "id": "87ac220d-4bfd-4c5e-8cc9-6987aa2bb630",
+        "title": "GM Distribution - Quantitative Analyst/Engineer",
+        "active": true,
+        "date_updated": 1797937749,
+        "date_posted": 1797937655,
+        "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=352648",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/UBS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
