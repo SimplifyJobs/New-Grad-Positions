@@ -359557,5 +359557,61 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mindy Support",
+        "id": "f2f4378d-6e3b-41f9-8bca-82e008f46022",
+        "title": "Data Annotator / Reviewer - Aerial Drone Imagery",
+        "active": true,
+        "date_updated": 1797954842,
+        "date_posted": 1797954816,
+        "url": "https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Mindy-Support",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Electronic Arts",
+        "id": "2cae69b1-f021-4633-a067-14a8b20dff27",
+        "title": "Rendering VFX Software Engineer",
+        "active": true,
+        "date_updated": 1797954026,
+        "date_posted": 1797953910,
+        "url": "https://jobs.ea.com/en_US/careers/JobDetail/Rendering-VFX-Software-Engineer-EA-SPORTS-Formula-1/216762",
+        "locations": [
+            "Birmingham, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Electronic-Arts",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Connor, Clark & Lunn Financial Group",
+        "id": "fa0a6b67-fd67-48d1-8296-f24597116d30",
+        "title": "Data Engineer - Private Markets",
+        "active": true,
+        "date_updated": 1797953426,
+        "date_posted": 1797952490,
+        "url": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Connor-Clark-Lunn-Financial-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
