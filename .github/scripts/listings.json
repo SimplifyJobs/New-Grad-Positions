@@ -351249,7 +351249,7 @@
         "company_name": "Clark Construction",
         "id": "56e1ed86-f260-4b15-bfa7-0a8c09d4a8d5",
         "title": "Construction Schedule Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797297433,
         "date_posted": 1795478400,
         "url": "https://clark.wd503.myworkdayjobs.com/clarkexternal/job/San-Diego-CA/Construction-Scheduling-Analyst_R5024712",
@@ -351270,7 +351270,7 @@
         "company_name": "Clark Construction",
         "id": "87d3fa6c-c3b3-412c-b47d-1d5859feb12e",
         "title": "Construction Scheduling Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797297302,
         "date_posted": 1795478400,
         "url": "https://clark.wd503.myworkdayjobs.com/clarkexternal/job/Los-Angeles-CA/Construction-Scheduling-Analyst_R5024710-1",
@@ -360287,6 +360287,27 @@
             "Bridgend, UK"
         ],
         "company_url": "https://simplify.jobs/c/Grayce",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Dow Chemical Company",
+        "id": "f857f94a-8bfe-408c-9cf1-f827965c587d",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1798031701,
+        "date_posted": 1797897600,
+        "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479",
+        "locations": [
+            "Houston, TX",
+            "Midland, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Dow-Chemical-Company",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
