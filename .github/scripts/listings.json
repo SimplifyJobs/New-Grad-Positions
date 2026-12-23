@@ -1,47 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "RTX",
-        "id": "778db0b1-5a54-43fe-9d59-fb02905f19ab",
-        "title": "Software Engineer 1",
-        "active": false,
-        "date_updated": 1777269249,
-        "date_posted": 1777266706,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-FULTON-8170--8170-Maple-Lawn-Blvd--MAPLE-LAWN-Ste-190-200--300/Software-Engineer-I--Onsite-_01840846",
-        "locations": [
-            "Fulton, MD"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "KLA",
-        "id": "35c18a82-b472-47bb-85a9-013652def5d6",
-        "title": "Senior AI Engineer",
-        "active": false,
-        "date_updated": 1777268881,
-        "date_posted": 1777266660,
-        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Senior-AI-Engineer_2636323",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "KLA Corporation",
         "id": "762d4d8e-9069-433c-8141-069ac4e97de1",
@@ -60,26 +19,6 @@
             "Bachelor's",
             "Master's",
             "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Uber",
-        "id": "d62d3de7-401c-47a8-bbe7-6f823a9466d9",
-        "title": "Software Engineer 2",
-        "active": false,
-        "date_updated": 1777269357,
-        "date_posted": 1777266573,
-        "url": "https://www.uber.com/global/en/careers/list/158888/",
-        "locations": [
-            "Sunnyvale, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -53056,7 +52995,7 @@
         "company_name": "Tesla",
         "id": "bec609da-553d-44eb-86bf-8d2ed96264de",
         "title": "Data Collection Operator - Optimus",
-        "active": true,
+        "active": false,
         "date_updated": 1780824369,
         "date_posted": 1780824026,
         "url": "https://www.tesla.com/careers/search/job/271843",
@@ -298564,7 +298503,7 @@
         "company_name": "S&P Global",
         "id": "2598ba6a-238d-4150-9ce0-3d34ef2fb37f",
         "title": "Investment Reporting Specialist - Quantitative Analysis",
-        "active": true,
+        "active": false,
         "date_updated": 1793237652,
         "date_posted": 1793232000,
         "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Guernsey-GG/Specialist--Quantitative-Analysis_332357-1",
@@ -327632,7 +327571,7 @@
         "company_name": "Tesla",
         "id": "8a87ec30-d332-4788-beaf-d8fe3b0ef037",
         "title": "Data Collection Operator - Optimus",
-        "active": true,
+        "active": false,
         "date_updated": 1795228743,
         "date_posted": 1795228676,
         "url": "https://www.tesla.com/careers/search/job/266837",
@@ -330074,7 +330013,7 @@
         "company_name": "Dell Technologies",
         "id": "2565567e-75a7-4ed1-9ff8-0a0d63006997",
         "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-        "active": true,
+        "active": false,
         "date_updated": 1795567880,
         "date_posted": 1795567731,
         "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999",
