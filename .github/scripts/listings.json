@@ -118204,7 +118204,7 @@
         "company_name": "Micron Technology",
         "id": "b4491de9-ac4b-4bf6-9bfe-caf49b9c53a0",
         "title": "HBM Product Manager \u2013 New College Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1784615584,
         "date_posted": 1783166153,
         "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/HBM-Product-Manager--New-College-Grad-_JR102001",
@@ -305382,7 +305382,7 @@
         "company_name": "AeroVironment",
         "id": "eb9b2d2e-3c96-4060-80d9-7281b0e9ad15",
         "title": "Test Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793719802,
         "date_posted": 1793664000,
         "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Test-Engineer---Multiple-Levels_9293",
@@ -360272,5 +360272,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Grayce",
+        "id": "dba9449a-a882-46e5-aa03-ccde8756be41",
+        "title": "Graduate Software Engineer",
+        "active": true,
+        "date_updated": 1798029184,
+        "date_posted": 1798029054,
+        "url": "https://apply.workable.com/grayce/j/2C18AA5625/apply",
+        "locations": [
+            "Bridgend, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Grayce",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
