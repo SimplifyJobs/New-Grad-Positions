@@ -219113,7 +219113,7 @@
         "company_name": "Amentum",
         "id": "91b64c72-1312-4c2f-96f2-67f6b6e0be9e",
         "title": "Entry Level Radiation Test Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1788449052,
         "date_posted": 1788393600,
         "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Entry-Level-Radiation-Test-Engineer_R0169716",
@@ -358688,7 +358688,7 @@
         "company_name": "Affirm",
         "id": "f6f90c25-af0d-4612-bf8c-1dcfcfc782e5",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797937953,
         "date_posted": 1797936775,
         "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
@@ -359729,6 +359729,65 @@
             "Bentonville, AR"
         ],
         "company_url": "https://simplify.jobs/c/Walmart",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cyber B.A.T.",
+        "id": "5d96db82-93d0-4ac6-b4f8-93318f39406a",
+        "title": "Entry CNO Analyst/Programmer",
+        "active": true,
+        "date_updated": 1798039306,
+        "date_posted": 1798039105,
+        "url": "https://jobs.jobvite.com/cyberbatinc/job/oC6lAfwn?nl=1&nl=1&fr=false",
+        "locations": [
+            "Maryland"
+        ],
+        "company_url": "https://simplify.jobs/c/Cyber-BAT",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SAIC",
+        "id": "2f66008b-5fe7-41ca-9a08-a7bde2bf61eb",
+        "title": "CAC2S Integration Technician",
+        "active": true,
+        "date_updated": 1798039082,
+        "date_posted": 1798038931,
+        "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620267",
+        "locations": [
+            "Hanahan, SC",
+            "North Charleston, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/SAIC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Honda",
+        "id": "60016c44-c064-44ac-acb7-3fcc7df877af",
+        "title": "Mechatronics Test Engineer",
+        "active": true,
+        "date_updated": 1798038187,
+        "date_posted": 1798038080,
+        "url": "https://careers.honda.com/us/en/job/13419",
+        "locations": [
+            "Haw River, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Honda",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
