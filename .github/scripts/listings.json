@@ -360188,5 +360188,47 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "GreatAmerica Financial Services",
+        "id": "3ceff15f-0648-481f-9be7-345057341b40",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798056929,
+        "date_posted": 1797984000,
+        "url": "https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/GreatAmerica",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "National Interstate Insurance",
+        "id": "7c4d8e89-a77d-47fd-85d4-251fe7d41106",
+        "title": "Associate Data Scientist - Graduate Development Program",
+        "active": true,
+        "date_updated": 1798056380,
+        "date_posted": 1797984000,
+        "url": "https://gaig.wd1.myworkdayjobs.com/National_Interstate_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019",
+        "locations": [
+            "Richfield, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/National-Interstate-Insurance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
     }
 ]
