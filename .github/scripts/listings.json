@@ -360071,5 +360071,131 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tangram Flex",
+        "id": "6c4b22ee-51ba-421a-9de9-085ca84deb26",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797983823,
+        "date_posted": 1797983788,
+        "url": "https://tangramflex.bamboohr.com/careers/157/",
+        "locations": [
+            "Dayton, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Tangram-Flex",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SciTec",
+        "id": "bab3adb2-92e5-4b4f-a7bd-3a93d56322c1",
+        "title": "Associate / Staff Analyst for Mission Data Processing",
+        "active": true,
+        "date_updated": 1797983101,
+        "date_posted": 1797983079,
+        "url": "https://apply.workable.com/scitec/j/F84DC847F6/apply",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/SciTec",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASRC Federal",
+        "id": "55bf01fc-9cca-4f3d-bfe8-15aff8bb8efe",
+        "title": "Geospatial Technician 1",
+        "active": true,
+        "date_updated": 1797982977,
+        "date_posted": 1797915600,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33185",
+        "locations": [
+            "Suitland-Silver Hill, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASRC Federal",
+        "id": "bc724f3c-03ba-464e-95c5-7b014d9e12f1",
+        "title": "Geospatial Technician 1",
+        "active": true,
+        "date_updated": 1797982978,
+        "date_posted": 1797915600,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33181",
+        "locations": [
+            "Suitland-Silver Hill, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WPP Media",
+        "id": "917b05e8-828a-49c8-84b4-72a01f742df5",
+        "title": "Analyst \u2013 Marketing Science & Analytics",
+        "active": true,
+        "date_updated": 1797982382,
+        "date_posted": 1797979686,
+        "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5171231008",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/WPP-Media",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Medicus Economics",
+        "id": "3c1aa662-1da8-43e9-8e8b-693c81c854a6",
+        "title": "Early-Career Health Data Analyst Using R",
+        "active": true,
+        "date_updated": 1797982220,
+        "date_posted": 1797982098,
+        "url": "https://medicuseconomics.bamboohr.com/careers/66/",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Medicus-Economics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
