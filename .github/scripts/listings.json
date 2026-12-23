@@ -3989,27 +3989,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Teledyne",
-        "id": "a27b810d-be84-46d3-b2bb-d1b1a89cce7f",
-        "title": "Engineering Technician",
-        "active": false,
-        "date_updated": 1777621141,
-        "date_posted": 1777330854,
-        "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Hawthorne-CA-TDY/Engineering-Technician_REQ34019",
-        "locations": [
-            "West Athens, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/199b3c43-379a-408c-a6a8-980e79183038",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Expedia Group",
         "id": "36203047-d486-4a93-98b0-89068df2d3e2",
@@ -188714,7 +188693,7 @@
         "company_name": "Analog Devices",
         "id": "9dd2d074-1b3b-40e8-8722-db75083e64d1",
         "title": "Associate Mixed Signal Design Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1787322241,
         "date_posted": 1787270400,
         "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Mixed-Signal-Design-Engineer_R265312",
@@ -252976,7 +252955,7 @@
         "company_name": "Micron Technology",
         "id": "9f8d956a-d347-446a-8bce-af7f346d0960",
         "title": "Design Validation Product Engineer New Grad - Engineering - HIG HBM PSE Design Validation",
-        "active": true,
+        "active": false,
         "date_updated": 1790807381,
         "date_posted": 1790726400,
         "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENG--HIG-HBM-PSE-Design-Validation_JR112995",
@@ -352309,7 +352288,7 @@
         "company_name": "Leidos",
         "id": "c739e894-6ffd-43af-aacb-2d0373e0239f",
         "title": "Entry-Level Computer Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1797451042,
         "date_posted": 1797379200,
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Computer-Scientist_R-00198985",
