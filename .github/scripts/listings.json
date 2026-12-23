@@ -330787,7 +330787,7 @@
         "company_name": "Dell Technologies",
         "id": "aa031ee1-e663-49f6-9e69-d617595a1032",
         "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-        "active": true,
+        "active": false,
         "date_updated": 1795651388,
         "date_posted": 1795651363,
         "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003",
@@ -355561,7 +355561,7 @@
         "company_name": "Triumph Labs",
         "id": "a15b6e96-3a8e-4d57-ae65-d6b0d5c6f178",
         "title": "Data Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797534726,
         "date_posted": 1797465600,
         "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
@@ -360092,6 +360092,26 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Sophos",
+        "id": "b2d16db5-2dd9-4d5d-a8fb-b486277fd6ff",
+        "title": "Graduate Software Developer - IT Services",
+        "active": true,
+        "date_updated": 1798020732,
+        "date_posted": 1797984000,
+        "url": "https://jobs.ashbyhq.com/sophos/9cda058b-8b04-4214-b2f8-a38794985b64/application?embed=true",
+        "locations": [
+            "Remote in UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Sophos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
