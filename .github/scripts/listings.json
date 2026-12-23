@@ -359734,7 +359734,7 @@
         "company_name": "Centific",
         "id": "18f3841b-5bd8-4be8-b929-03b488ce7a10",
         "title": "AI Research & Development Trainee",
-        "active": true,
+        "active": false,
         "date_updated": 1797970143,
         "date_posted": 1797897600,
         "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1",
@@ -360053,5 +360053,45 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Potomac",
+        "id": "31f19b9c-c5dc-470e-adbb-3ac3efed182c",
+        "title": "Investment Analyst - Quantitative Research",
+        "active": true,
+        "date_updated": 1798018224,
+        "date_posted": 1797968793,
+        "url": "https://ats.rippling.com/potomac/jobs/e943be00-d3f7-4c71-b9a1-4ddecc9d0e95",
+        "locations": [
+            "Bethesda, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Potomac",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ByteDance",
+        "id": "56c56225-9bfe-4b36-952b-d2b4a874a11e",
+        "title": "Software Development Engineer - AI/LLM Network, Global Frontier Tech Research Program",
+        "active": true,
+        "date_updated": 1788496921,
+        "date_posted": 1780438062,
+        "url": "https://jobs.bytedance.com/en/position/7631372899367340293/detail",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
