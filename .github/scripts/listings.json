@@ -303549,7 +303549,7 @@
         "company_name": "Verisk",
         "id": "f8132bd9-b6f0-40a3-8199-b5d339caac61",
         "title": "Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1793456112,
         "date_posted": 1793455981,
         "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5093",
@@ -335931,7 +335931,7 @@
         "company_name": "Accenture",
         "id": "c89eb3ca-bd92-42a4-b24b-5ffe309b0502",
         "title": "Technology Apprentice",
-        "active": true,
+        "active": false,
         "date_updated": 1796122300,
         "date_posted": 1795519726,
         "url": "https://accenture.pinpointhq.com/en/postings/ba12d56d-e651-4a3c-8b47-06a2cdc5bff2?ats=pinpointhq",
@@ -344488,7 +344488,7 @@
         "company_name": "Nucleus Group",
         "id": "b6c18d2d-c2ba-420b-b9c4-1f782f24f759",
         "title": "Junior Business Consultant",
-        "active": true,
+        "active": false,
         "date_updated": 1796774041,
         "date_posted": 1796746933,
         "url": "https://nucleusfinancial.careers.hibob.com/jobs/2eed5224-ce13-470f-9949-1d13ce9905e6",
@@ -354974,7 +354974,7 @@
         "company_name": "Nucleus Group",
         "id": "ba49b242-a429-4b5a-afa0-9d88a14961d6",
         "title": "Junior AI Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1797506652,
         "date_posted": 1797504227,
         "url": "https://nucleusfinancial.careers.hibob.com/jobs/df7847b0-a4a1-4e11-b860-4337769f73a9",
@@ -360108,6 +360108,67 @@
             "Remote in UK"
         ],
         "company_url": "https://simplify.jobs/c/Sophos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Aflac",
+        "id": "3bb9d1f0-efc9-44ab-8adb-f47d192cad84",
+        "title": "IT Data Engineer 1 - AI/LLM",
+        "active": true,
+        "date_updated": 1798022227,
+        "date_posted": 1798022144,
+        "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors",
+        "locations": [
+            "Remote in USA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Aflac",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Immersion Consulting",
+        "id": "82de73f2-2156-4192-b53f-44970cc9da4c",
+        "title": "Analyst \u2013 Junior Software Engineer",
+        "active": true,
+        "date_updated": 1798021863,
+        "date_posted": 1797460061,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154",
+        "locations": [
+            "Annapolis, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Immersion-Consulting",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Fortinet",
+        "id": "b8aedef3-6ea7-4b2b-a4d3-44a04d7b2974",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798021859,
+        "date_posted": 1793312961,
+        "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24582",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Fortinet",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
