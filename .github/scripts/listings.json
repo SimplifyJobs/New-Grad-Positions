@@ -359793,5 +359793,107 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Starbucks",
+        "id": "8e0dafd5-3711-43fa-bbe8-8856ce9d0c60",
+        "title": "Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering",
+        "active": true,
+        "date_updated": 1798040745,
+        "date_posted": 1798040597,
+        "url": "https://starbucks.eightfold.ai/careers/job/481082499488",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Starbucks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "175d7794-7e37-441f-a394-9ad2414eba99",
+        "title": "Associate Test Engineer 2",
+        "active": true,
+        "date_updated": 1798040754,
+        "date_posted": 1797984000,
+        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Engr--Assoc-Test-2_2644481",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Chobani",
+        "id": "9ffc26c3-757a-41ee-b07f-3e39bf41e984",
+        "title": "Data Analytics Associate",
+        "active": true,
+        "date_updated": 1798040531,
+        "date_posted": 1798040528,
+        "url": "https://careers.chobani.com/job/New-York-Data-Analytics-Associate-NY-10001/1460995500/?ats=successfactors",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Chobani",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Consumer Direct Care Network",
+        "id": "fea0962a-f41a-4ce0-96bb-cba68396ff4b",
+        "title": "IT Data Engineer 1",
+        "active": true,
+        "date_updated": 1798040569,
+        "date_posted": 1798040435,
+        "url": "https://cdcn.avature.net/careers/JobDetail/10148",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Consumer-Direct-Care-Network",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Argonne National Laboratory",
+        "id": "44b4c193-6f2d-46bf-bc00-a6f5740683fc",
+        "title": "Assistant Software Engineer - Data Systems",
+        "active": true,
+        "date_updated": 1798039816,
+        "date_posted": 1797984000,
+        "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1",
+        "locations": [
+            "Lemont, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Argonne-National-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
