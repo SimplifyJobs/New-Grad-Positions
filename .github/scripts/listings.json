@@ -1,164 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Mirage",
-        "id": "af5452e3-4340-4d84-894b-cd012345a560",
-        "title": "Software Engineer \u2013 Early Career",
-        "active": false,
-        "date_updated": 1777298941,
-        "date_posted": 1777298909,
-        "url": "https://jobs.ashbyhq.com/mirage/cbf278fd-84ec-48d9-8052-b76abb035ac7/application",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Mirage",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Cisco",
-        "id": "094b7d42-a00f-4c92-9d91-1fbd9b3e0e18",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1777299408,
-        "date_posted": 1777298907,
-        "url": "https://careers.cisco.com/global/en/job/2013361",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Cisco",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Carnegie Mellon University",
-        "id": "c3e72271-d3a0-4a3f-b9fa-d3f88514e741",
-        "title": "Research Associate 1 - Research Associate I",
-        "active": false,
-        "date_updated": 1777299452,
-        "date_posted": 1777298884,
-        "url": "https://cmu.wd5.myworkdayjobs.com/cmu/job/Pittsburgh-PA/ROB---TRAVERS---Research-Associate-I_2024458",
-        "locations": [
-            "Pittsburgh, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Carnegie-Mellon-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "JP Morgan Chase",
-        "id": "8b9eb41a-09e3-4008-8715-6ab05997ecfd",
-        "title": "Trading Services Associate",
-        "active": false,
-        "date_updated": 1777298941,
-        "date_posted": 1777298906,
-        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210726518",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/JP-Morgan-Chase",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "JP Morgan Chase",
-        "id": "4c9bab09-16cf-4d9a-a679-a8263a8d1b74",
-        "title": "Client Data Analyst",
-        "active": false,
-        "date_updated": 1777299121,
-        "date_posted": 1777298977,
-        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210740918",
-        "locations": [
-            "Edinburgh, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/JP-Morgan-Chase",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Gulfstream",
-        "id": "3d046953-29f4-46a3-b4e8-7901e9f07ec0",
-        "title": "Reporting Developer 1 - Power BI Developer",
-        "active": false,
-        "date_updated": 1777299155,
-        "date_posted": 1777298691,
-        "url": "https://careers.gulfstream.com/job/Savannah-Reporting-Developer-I-Power-BI-Developer-GA-31401/1385672000/?ats=successfactors",
-        "locations": [
-            "Savannah, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Gulfstream",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "University of Chicago",
-        "id": "95e5afae-4715-4385-8de7-da407d9dd3fa",
-        "title": "Data Analyst 1",
-        "active": false,
-        "date_updated": 1777298761,
-        "date_posted": 1777298674,
-        "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/950-East-61st-Street/Data-Analyst-1_JR33437-1",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Chicago",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Cox",
-        "id": "67435917-80f4-437a-ae3c-58fe514d4c74",
-        "title": "Software Engineer 1",
-        "active": false,
-        "date_updated": 1777299487,
-        "date_posted": 1777298874,
-        "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Software-Engineer-I_R202676259",
-        "locations": [
-            "Austin, TX",
-            "Burlington, VT",
-            "Atlanta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Cox",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "NewYork-Presbyterian",
         "id": "1f46bf0c-38c6-441f-893d-48c0026ac852",
@@ -2801,24 +2643,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Motorola",
-        "id": "e0ff9c5a-7674-4cb1-97f3-f803968a130e",
-        "title": "Junior Software Engineer",
-        "active": false,
-        "date_updated": 1777298941,
-        "date_posted": 1777298825,
-        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Uxbridge-UK-ZUK131/Junior-Software-Engineer_R57369",
-        "locations": [
-            "Uxbridge, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Verisk",
         "id": "1e186e9f-f8a4-41e1-b3e2-49d4d293fd9f",
@@ -3825,24 +3649,6 @@
             "Edinburgh, UK"
         ],
         "company_url": "https://simplify.jobs/c/The-University-Of-Edinburgh",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Red Hat",
-        "id": "4f8eafbb-a571-4b95-b298-e7646cc7e0fc",
-        "title": "Associate Software Engineer - Content Service",
-        "active": false,
-        "date_updated": 1777538922,
-        "date_posted": 1777298916,
-        "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Associate-Software-Engineer---Content-Service_R-055870",
-        "locations": [
-            "Raleigh, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/Red-Hat",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
@@ -5070,47 +4876,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Abnormal Security",
-        "id": "4dc85fe6-a85e-4116-850e-878a22e8eafd",
-        "title": "Software Engineer 1 - Dev Accelerator",
-        "active": false,
-        "date_updated": 1777620961,
-        "date_posted": 1777299274,
-        "url": "https://abnormal.ai/careers/jobs/7697216003?gh_jid=7697216003",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Abnormal-Security",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Athena Health",
-        "id": "3311b668-9122-4fc9-9f14-6e3dfca3b83e",
-        "title": "Enrollment Configuration Associate",
-        "active": false,
-        "date_updated": 1777620961,
-        "date_posted": 1777298812,
-        "url": "https://athenahealth.wd1.myworkdayjobs.com/en-US/External/job/Belfast-ME/Enrollment-Configuration-Associate_R14933-1",
-        "locations": [
-            "Boston, MA",
-            "Bangor, ME"
-        ],
-        "company_url": "https://simplify.jobs/c/e955406a-7989-4ed8-aff1-01032b96e141",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -35861,24 +35626,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "e03373d5-4e12-4466-bfdd-b4ad5a3b13f5",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1779829562,
-        "date_posted": 1777298688,
-        "url": "https://jobs.lever.co/tsmg/b80e56d1-2580-435a-9d07-d4a0ef1bb36f/apply",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Cirrus Logic",
         "id": "0ac2b277-353d-4c9d-a5d0-d0080ed5b18f",
@@ -55153,28 +54900,6 @@
         "degrees": [
             "Bachelor's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Amazon",
-        "id": "fe5b2da0-4337-401a-8eec-9b01686ff883",
-        "title": "Infra Delivery Install Technician",
-        "active": false,
-        "date_updated": 1780999201,
-        "date_posted": 1777298882,
-        "url": "https://amazon.jobs/en/jobs/3169910/network-install-technician",
-        "locations": [
-            "Fredericksburg, VA",
-            "Ashburn, VA",
-            "Manassas, VA",
-            "Reston, VA",
-            "Dulles, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/Amazon",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -225886,330 +225611,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "225f844f-5dbc-4dbb-80ac-b9894d32eef2",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298688,
-        "url": "https://jobs.lever.co/tsmg/c13cdaad-aca2-4371-8e4e-7cb31de3a704/apply",
-        "locations": [
-            "Jackson, MS"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "82788a49-c262-4db8-9129-04c9850e4618",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298687,
-        "url": "https://jobs.lever.co/tsmg/839fe24e-01d2-4a40-b941-a0c77371d54a/apply",
-        "locations": [
-            "Columbia, SC"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "703c5429-a8cf-4e97-a452-dc7dc488fea4",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298690,
-        "url": "https://jobs.lever.co/tsmg/f85b0f7f-a94a-4a07-a52f-c0f87f9f074c/apply",
-        "locations": [
-            "Columbia, SC"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "48606e7e-749d-4bb5-a400-cde013e7d671",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298695,
-        "url": "https://jobs.lever.co/tsmg/c9d05fa2-69a2-4742-bf53-dc31c351ce18/apply",
-        "locations": [
-            "Birmingham, AL"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "18ba4a82-61a3-43d2-b095-4bc32de8bac1",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298686,
-        "url": "https://jobs.lever.co/tsmg/70e2bc0e-551a-4ec4-a3dd-9601f3b19239/apply",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "ea0f814d-a64e-4b73-b0d6-6b05c0bc2cd9",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298690,
-        "url": "https://jobs.lever.co/tsmg/e016f1c8-963a-4125-b4ec-46de2feaeef4/apply",
-        "locations": [
-            "Jackson, MS"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "aa695e3b-1f90-4a50-9d71-e88d0d3404d3",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298687,
-        "url": "https://jobs.lever.co/tsmg/b4b0b415-7b2f-4e8d-a84f-fae1a77179fe/apply",
-        "locations": [
-            "Columbia, SC"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "f0e0277b-cbca-4b93-b910-b7e4c259e9e5",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298686,
-        "url": "https://jobs.lever.co/tsmg/5bfba953-b65d-417c-8641-da24a9846aad/apply",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "e1733d33-a89c-4d24-90d5-ee103811daad",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298690,
-        "url": "https://jobs.lever.co/tsmg/e8be46cc-28ed-458c-889c-dba89798f2b0/apply",
-        "locations": [
-            "LA"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "577e1c3c-dafd-4268-9660-8670e4e6bc03",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298687,
-        "url": "https://jobs.lever.co/tsmg/96e79e8c-0ff9-472d-ab98-acf805aebd7f/apply",
-        "locations": [
-            "Jackson, MS"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "f660160f-9241-4266-872c-b6b8b814ab45",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298689,
-        "url": "https://jobs.lever.co/tsmg/de70c40e-55dc-43a8-a86f-f32f0495a524/apply",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "ed052b50-8ba8-4e8b-8a71-6d2bae29bef3",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298690,
-        "url": "https://jobs.lever.co/tsmg/e4935321-a771-42d5-bf4e-00e948f90c99/apply",
-        "locations": [
-            "New Orleans, LA"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "95d20308-2035-46e5-8d82-3bbc080b0b4e",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298688,
-        "url": "https://jobs.lever.co/tsmg/c49b8f14-2f2e-4c56-9261-eca4619b6997/apply",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "7e479a9e-fa2f-4bb2-b90b-6cfe1bbfca41",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298690,
-        "url": "https://jobs.lever.co/tsmg/f3dea37e-6cbf-4acc-bac8-37646c469681/apply",
-        "locations": [
-            "LA"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "1da0c234-194c-4440-8fac-7c4f58251b2c",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298688,
-        "url": "https://jobs.lever.co/tsmg/d238afc4-2921-4232-9aa7-80ed6dff08eb/apply",
-        "locations": [
-            "Columbia, SC"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "e5c8e999-ff8a-4550-9474-216f1fdd9054",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298686,
-        "url": "https://jobs.lever.co/tsmg/5350901e-f041-4e2f-9704-190e98d6ab1c/apply",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "2a8876ac-f946-41c2-b85c-da2288a06309",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298689,
-        "url": "https://jobs.lever.co/tsmg/cd20c304-7f85-4f95-954b-fae59b2a6329/apply",
-        "locations": [
-            "New Orleans, LA"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TSMG",
-        "id": "13e6db3c-28ef-4a17-b384-e5c29d6f5bbc",
-        "title": "AI/ML Data Contributor - Data Labeling - Content Evaluation",
-        "active": false,
-        "date_updated": 1788499081,
-        "date_posted": 1777298688,
-        "url": "https://jobs.lever.co/tsmg/c20b5577-6319-4650-a288-c2875d6e92db/apply",
-        "locations": [
-            "New Orleans, LA"
-        ],
-        "company_url": "https://simplify.jobs/c/TSMG",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "University of Louisville",
         "id": "6c412113-b6b1-4729-a5ec-e020b336f571",
         "title": "Institutional Research Analyst 1",
@@ -271608,7 +271009,7 @@
         "company_name": "GlobalFoundries",
         "id": "6bdfd3bb-ca26-48aa-9237-cfcf4c1d5315",
         "title": "Design Manual Publishing & Ground Rule Validation Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1791585379,
         "date_posted": 1791504000,
         "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Design-Manual-Publishing---Ground-Rule-Validation-Engineer--2027-New-College-Graduate-_JR-2604294",
@@ -292597,7 +291998,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "a0c17b00-9652-4dff-9a53-aca766a04cf8",
         "title": "Cleanroom & Device Test Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1793052776,
         "date_posted": 1792972800,
         "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Cleanroom---Device-Test-Associate_R016983",
@@ -343509,7 +342910,7 @@
         "company_name": "Ocado Group",
         "id": "75ce3bd7-eca2-4474-ae65-5f54e102d8cb",
         "title": "Software Engineering Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1796716465,
         "date_posted": 1793699553,
         "url": "https://job-boards.eu.greenhouse.io/ocadograduate/jobs/5025637101",
@@ -360308,6 +359709,26 @@
             "Midland, MI"
         ],
         "company_url": "https://simplify.jobs/c/Dow-Chemical-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Walmart",
+        "id": "ad2b1131-c4ce-4633-a2a5-276399662127",
+        "title": "Software Engineer 2",
+        "active": true,
+        "date_updated": 1798035683,
+        "date_posted": 1797984000,
+        "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2",
+        "locations": [
+            "Bentonville, AR"
+        ],
+        "company_url": "https://simplify.jobs/c/Walmart",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
