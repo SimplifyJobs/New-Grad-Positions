@@ -356865,7 +356865,7 @@
         "company_name": "Danaher",
         "id": "b0427b98-41a8-4f01-aa47-2a9dc0dc0af4",
         "title": "Intermediate Engineering Technologist",
-        "active": true,
+        "active": false,
         "date_updated": 1797621121,
         "date_posted": 1797552000,
         "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Concord-Ontario-Canada/Intermediate-Engineering-Technologist_R1323936",
@@ -359422,7 +359422,7 @@
         "company_name": "Connor, Clark & Lunn Financial Group",
         "id": "fa0a6b67-fd67-48d1-8296-f24597116d30",
         "title": "Data Engineer - Private Markets",
-        "active": true,
+        "active": false,
         "date_updated": 1797953426,
         "date_posted": 1797952490,
         "url": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009",
@@ -359752,7 +359752,7 @@
         "company_name": "Centene",
         "id": "c2acfb07-e37f-4305-9836-d698d698550d",
         "title": "Data Analyst 1 Healthcare Analytics",
-        "active": true,
+        "active": false,
         "date_updated": 1797982041,
         "date_posted": 1797897600,
         "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1",
@@ -360174,5 +360174,103 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Frontier Economics",
+        "id": "4d2728dd-a3a4-406c-adca-0e4a77ff8979",
+        "title": "Junior Applied AI Engineer",
+        "active": true,
+        "date_updated": 1798024331,
+        "date_posted": 1797984000,
+        "url": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/Junior-Applied-AI-Engineer_JR10264",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Frontier-Economics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Optical Engines",
+        "id": "28ce5f45-a6c7-4935-b4d6-44260f36114a",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1798023789,
+        "date_posted": 1794460034,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4660221",
+        "locations": [
+            "Colorado Springs, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Optical-Engines",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Optical Engines",
+        "id": "b323e142-911a-4435-9704-b35786e2438d",
+        "title": "Software/Firmware Engineer 1",
+        "active": true,
+        "date_updated": 1798023820,
+        "date_posted": 1797659298,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713867",
+        "locations": [
+            "Colorado Springs, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Optical-Engines",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nokia Federal Solutions",
+        "id": "1aed3017-5705-4524-a1c8-62c4ef3f9685",
+        "title": "Software Engineer 1 - AI/ML",
+        "active": true,
+        "date_updated": 1798023662,
+        "date_posted": 1794953681,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4429904",
+        "locations": [
+            "Chantilly, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Nokia-Federal-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Ironsite",
+        "id": "ef269186-5a1d-4348-a86b-69ec8c963dc3",
+        "title": "Forward Deployed Engineer - Hardware",
+        "active": true,
+        "date_updated": 1798023789,
+        "date_posted": 1796947200,
+        "url": "https://jobs.ashbyhq.com/ironsite/f02e8191-5d15-4a38-a9eb-d3e764a366c9/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Ironsite",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
