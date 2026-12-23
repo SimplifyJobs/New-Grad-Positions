@@ -2,170 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Leidos",
-        "id": "cf6a95a5-407f-4d7a-8cab-0511178874ef",
-        "title": "Project Engineer - Electrical Focus",
-        "active": false,
-        "date_updated": 1777331824,
-        "date_posted": 1777330958,
-        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Long-Beach-MS/Project-Engineer--Electrical-Focus-_R-00181799",
-        "locations": [
-            "Long Beach, MS"
-        ],
-        "company_url": "https://simplify.jobs/c/Leidos",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Applied Materials",
-        "id": "1ff0cb28-4e9c-4b33-87ae-32feca16eff1",
-        "title": "Technical Product Support",
-        "active": false,
-        "date_updated": 1777331881,
-        "date_posted": 1777331029,
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Technical-Product-Support--TPS--Engineer-1_R2616802",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Applied-Materials",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "DV Trading",
-        "id": "b02527df-5697-4fd8-9620-ce2525d50591",
-        "title": "Software Developer",
-        "active": false,
-        "date_updated": 1777331161,
-        "date_posted": 1777331132,
-        "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4687398005",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/DV-Trading",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Major League Baseball",
-        "id": "867ae6e2-184d-4c9f-947a-7af657510d2c",
-        "title": "Associate Software Engineer",
-        "active": false,
-        "date_updated": 1777331521,
-        "date_posted": 1777331356,
-        "url": "https://www.mlb.com/careers/opportunities?gh_jid=7842178",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/MLB",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "DV Trading",
-        "id": "25f5a2d7-43cb-4507-ade5-7b114bcb5b86",
-        "title": "Software Developer",
-        "active": false,
-        "date_updated": 1777331161,
-        "date_posted": 1777331131,
-        "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4687462005",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/DV-Trading",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Civis Analytics",
-        "id": "041e7acb-b3b1-4d6b-8181-c1b03a0fe8f7",
-        "title": "Applied Data Scientist",
-        "active": false,
-        "date_updated": 1777331341,
-        "date_posted": 1777331261,
-        "url": "https://job-boards.greenhouse.io/civisanalytics/jobs/7858970",
-        "locations": [
-            "Pennsylvania",
-            "Washington, DC",
-            "Vermont",
-            "Texas",
-            "Florida",
-            "Virginia",
-            "NYC",
-            "Maryland",
-            "North Carolina",
-            "Michigan",
-            "Illinois"
-        ],
-        "company_url": "https://simplify.jobs/c/Civis-Analytics",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Brain Corp",
-        "id": "0048597d-b88e-49a3-9335-a951045650d5",
-        "title": "Software Engineer 1 - Manufacturing",
-        "active": false,
-        "date_updated": 1777331969,
-        "date_posted": 1777331492,
-        "url": "https://braincorp.com/open-positions?gh_jid=8525580002",
-        "locations": [
-            "San Diego, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Brain-Corp",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Bank of America",
-        "id": "0a758de1-dfd1-489c-ae47-ce65a7efce81",
-        "title": "Data Scientist 1",
-        "active": false,
-        "date_updated": 1777331918,
-        "date_posted": 1777331022,
-        "url": "https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Charlotte/Data-Scientist-I_26015015-1",
-        "locations": [
-            "Plano, TX",
-            "Charlotte, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/Bank-Of-America",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Brain Corp",
         "id": "a51db4a5-9f9a-4b44-9b3e-d93bd3ed3338",
         "title": "Software Engineer 1 - Firmware",
@@ -3970,25 +3806,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "StubHub",
-        "id": "0bdd66d4-eea0-44c1-89f3-b4339d5a0e44",
-        "title": "Product Manager - International Fulfillment",
-        "active": false,
-        "date_updated": 1777621141,
-        "date_posted": 1777331515,
-        "url": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/4852092101",
-        "locations": [
-            "Culver City, CA",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/StubHub",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Expedia Group",
         "id": "36203047-d486-4a93-98b0-89068df2d3e2",
@@ -4006,86 +3823,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Northrop Grumman",
-        "id": "d18df712-a105-4c52-9b16-98131eb8e706",
-        "title": "Full Stack Web Developer - Aht",
-        "active": false,
-        "date_updated": 1777621141,
-        "date_posted": 1777330959,
-        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Beavercreek/Full-Stack-Web-Developer--AHT-_R10231048",
-        "locations": [
-            "Beavercreek, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "StubHub",
-        "id": "8cbc90d5-72b9-40b1-9062-9186bd4dfb16",
-        "title": "Senior Product Manager - International Fulfillment",
-        "active": false,
-        "date_updated": 1777621141,
-        "date_posted": 1777331518,
-        "url": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/4852100101",
-        "locations": [
-            "Culver City, CA",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/StubHub",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "StubHub",
-        "id": "ac239c23-e4b8-4e58-8b69-b5a6f41592c2",
-        "title": "Senior Product Manager - International Fulfillment",
-        "active": false,
-        "date_updated": 1777621141,
-        "date_posted": 1777331517,
-        "url": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/4852099101",
-        "locations": [
-            "Culver City, CA",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/StubHub",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Dairyland Power Cooperative",
-        "id": "39ca7707-c444-432c-b2aa-9f6d2957fe52",
-        "title": "GIS Specialist 1",
-        "active": false,
-        "date_updated": 1777621141,
-        "date_posted": 1777331003,
-        "url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/GIS-Specialist-I_JR100947",
-        "locations": [
-            "Winona, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/Dairyland-Power-Cooperative",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
         ]
     },
     {
@@ -29148,44 +28885,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Bandwidth",
-        "id": "d50b566f-b99d-4180-a746-c2c74b0be873",
-        "title": "Product Analyst",
-        "active": false,
-        "date_updated": 1779820021,
-        "date_posted": 1777331325,
-        "url": "https://job-boards.greenhouse.io/bandwidth/jobs/7857957",
-        "locations": [
-            "Raleigh, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/Bandwidth",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "DV Trading",
-        "id": "6346c7d2-e95c-4f8a-af78-7db73a790bd6",
-        "title": "Quantitative Trader - Equities",
-        "active": false,
-        "date_updated": 1779820021,
-        "date_posted": 1777331130,
-        "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4687460005",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/DV-Trading",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Micron Technology",
         "id": "e4ea94ed-a991-4cf8-b715-cf5785404776",
@@ -46489,26 +46188,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Advanced Technology Services",
-        "id": "24510c03-3b39-4878-a00a-748b18799aea",
-        "title": "Calibration - Metrology Technician l",
-        "active": false,
-        "date_updated": 1780524913,
-        "date_posted": 1777331482,
-        "url": "https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4675951006",
-        "locations": [
-            "Flanagan, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Advanced-Technology-Services",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
         ]
     },
     {
@@ -113660,7 +113339,7 @@
         "company_name": "Feathery",
         "id": "ec7a9307-14d3-42ca-8b60-1691f82c9dd0",
         "title": "Full Stack Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1784597261,
         "date_posted": 1784596416,
         "url": "https://jobs.ashbyhq.com/feathery/0814d62d-2742-454a-b8f4-7e302fdf5a24/application?embed=true",
@@ -136462,27 +136141,6 @@
             "Palo Alto, CA"
         ],
         "company_url": "https://simplify.jobs/c/23andme",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Reltio",
-        "id": "939a6215-c585-4039-ae27-5bd6c2def8cc",
-        "title": "Customer Engineer Associate",
-        "active": false,
-        "date_updated": 1785279669,
-        "date_posted": 1777331009,
-        "url": "https://job-boards.greenhouse.io/reltio/jobs/5576245004",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Reltio",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -255752,7 +255410,7 @@
         "company_name": "Broadridge",
         "id": "9e5ef9f4-bd8a-4306-96d9-b33a23effac7",
         "title": "Junior Full Stack Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1790979503,
         "date_posted": 1790899200,
         "url": "https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Full-Stack-Software-Engineer--Hybrid-_JR1086388",
@@ -353266,7 +352924,7 @@
         "company_name": "PGTEK",
         "id": "d3d44629-14c0-4dfb-97dc-30047be3ae86",
         "title": "Data Center Hardware Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797505029,
         "date_posted": 1797359802,
         "url": "https://apply.workable.com/pgtek/j/A9F74F00E6/apply",
@@ -353792,7 +353450,7 @@
         "company_name": "Booz Allen",
         "id": "f1b1c661-0809-4889-88e9-c4621b017968",
         "title": "AI/ML Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797527537,
         "date_posted": 1797465600,
         "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1",
@@ -358894,7 +358552,7 @@
         "company_name": "Vanguard",
         "id": "e407ebe7-e89d-4adc-bbbf-239ed8bea3bd",
         "title": "Application Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1798053694,
         "date_posted": 1797984000,
         "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Application-Engineer---I_184851",
@@ -359199,6 +358857,72 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Genuine Parts Company",
+        "id": "ff8a0e8f-352d-4cc4-938c-b9973e245bef",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798067391,
+        "date_posted": 1797984000,
+        "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860",
+        "locations": [
+            "Birmingham, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Genuine-Parts-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mistral AI",
+        "id": "26d20056-8b66-4b1e-b0b4-1256b43a122a",
+        "title": "Applied Scientist",
+        "active": true,
+        "date_updated": 1798067163,
+        "date_posted": 1797984000,
+        "url": "https://jobs.ashbyhq.com/mistral.ai/538da5e5-3f09-4eeb-8df2-07667a4161dd/application?embed=true",
+        "locations": [
+            "London, UK",
+            "\u00cele-de-France, France"
+        ],
+        "company_url": "https://simplify.jobs/c/Mistral-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Frost",
+        "id": "e80e6f22-7750-46f3-b9ac-e060d2647519",
+        "title": "Software Engineer 1 - Financial Crimes",
+        "active": true,
+        "date_updated": 1798067254,
+        "date_posted": 1797984000,
+        "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568",
+        "locations": [
+            "Houston, TX",
+            "Austin, TX",
+            "Dallas, TX",
+            "San Antonio, TX",
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Frost",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
