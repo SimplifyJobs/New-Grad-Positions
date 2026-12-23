@@ -1,66 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "KLA Corporation",
-        "id": "762d4d8e-9069-433c-8141-069ac4e97de1",
-        "title": "Product Development Engineer",
-        "active": false,
-        "date_updated": 1777270285,
-        "date_posted": 1777270081,
-        "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Product-development-engineer_2636373",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA-Corporation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "General Dynamics Information Technology",
-        "id": "23bf381e-4c11-4dee-8207-b78c0b8d6085",
-        "title": "Data Engineer-Junior",
-        "active": false,
-        "date_updated": 1777270141,
-        "date_posted": 1777270132,
-        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-HI-Camp-Smith/Data-Engineer-Junior_RQ218784-1",
-        "locations": [
-            "Honolulu, HI"
-        ],
-        "company_url": "https://simplify.jobs/c/GDIT",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Latitude AI",
-        "id": "866ad457-8c6f-4882-b796-e00e6cdcc1fc",
-        "title": "GIS Production Analyst - Contractor",
-        "active": false,
-        "date_updated": 1777269961,
-        "date_posted": 1777269945,
-        "url": "https://job-boards.greenhouse.io/latitude/jobs/7854215",
-        "locations": [
-            "Pittsburgh, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/LatitudeAI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Entrust",
         "id": "6aa6f3b7-7266-4868-9ce6-06a515fdf757",
@@ -94091,7 +94031,7 @@
         "company_name": "Arista Networks",
         "id": "a00b7601-6b3c-4061-8d26-d11a5a7aca37",
         "title": "Software Engineer - Network Systems",
-        "active": true,
+        "active": false,
         "date_updated": 1783433881,
         "date_posted": 1783433133,
         "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000136204119",
@@ -184986,7 +184926,7 @@
         "company_name": "Anduril",
         "id": "62751ae8-bd05-4fa8-8629-d50f034fcc04",
         "title": "Software Engineer - Tracking",
-        "active": true,
+        "active": false,
         "date_updated": 1787103181,
         "date_posted": 1787103087,
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5215629007",
@@ -251146,7 +251086,7 @@
         "company_name": "Booz Allen",
         "id": "628819fc-d652-4fd1-9a14-5c20d1960230",
         "title": "Software Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1790375025,
         "date_posted": 1790294400,
         "url": "https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University--Software-Developer_R0250368",
@@ -341788,7 +341728,7 @@
         "company_name": "Invesco",
         "id": "6928373d-a803-4768-8002-eccfe408b430",
         "title": "Early Career Analyst - Real Estate - Data Science",
-        "active": true,
+        "active": false,
         "date_updated": 1796438006,
         "date_posted": 1796342400,
         "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2",
@@ -354471,7 +354411,7 @@
         "company_name": "Meta",
         "id": "73badf81-a323-4043-82c1-8053f950ff9c",
         "title": "ASIC Engineer - Performance Architecture and Modeling",
-        "active": true,
+        "active": false,
         "date_updated": 1797464901,
         "date_posted": 1797464768,
         "url": "https://www.metacareers.com/jobs/1182958034123806",
@@ -358351,7 +358291,7 @@
         "company_name": "Texas A&M University System",
         "id": "80442171-1715-4bbd-bacd-1a4a0d6ccb04",
         "title": "Software Applications Developer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797869820,
         "date_posted": 1797811200,
         "url": "https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1",
