@@ -1,44 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "Entrust",
-        "id": "6aa6f3b7-7266-4868-9ce6-06a515fdf757",
-        "title": "Product Manager",
-        "active": false,
-        "date_updated": 1777281301,
-        "date_posted": 1777281300,
-        "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-Kingdom---London-Onfido/Product-Manager_R004113",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Entrust",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "ByteDance",
-        "id": "56c56225-9bfe-4b36-952b-d2b4a874a11e",
-        "title": "Software Development Engineer - Multiple Teams",
-        "active": true,
-        "date_updated": 1777280942,
-        "date_posted": 1777280818,
-        "url": "https://jobs.bytedance.com/en/position/7631372899367340293/detail",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/ByteDance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Mirage",
         "id": "af5452e3-4340-4d84-894b-cd012345a560",
