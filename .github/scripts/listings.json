@@ -39958,7 +39958,7 @@
         "company_name": "Virtu Financial",
         "id": "f65657ff-9f42-4256-ac69-c3a4b36628ea",
         "title": "Software Engineer - Desktop Frontend Developer - C#/Winforms",
-        "active": false,
+        "active": true,
         "date_updated": 1779948920,
         "date_posted": 1777932683,
         "url": "https://job-boards.greenhouse.io/virtu/jobs/8516902002",
@@ -360197,5 +360197,41 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Zendrop",
+        "id": "d66cd60d-b39a-4db1-a633-63220427b693",
+        "title": "AI-First Fullstack Developer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1797984002,
+        "date_posted": 1797983988,
+        "url": "https://zendrop.bamboohr.com/careers/53/",
+        "locations": [
+            "West Palm Beach, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Zendrop",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Iowa State University",
+        "id": "18acb3ba-d391-4e79-9cb3-69d162301d5a",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1797984040,
+        "date_posted": 1797897600,
+        "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451",
+        "locations": [
+            "Ames, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Iowa-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
