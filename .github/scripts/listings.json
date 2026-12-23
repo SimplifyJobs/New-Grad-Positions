@@ -314544,7 +314544,7 @@
         "company_name": "Shield AI",
         "id": "ef376430-19cd-41b4-baa8-322fc5fcf45a",
         "title": "Engineer 1 New Grad - Software - Perception",
-        "active": true,
+        "active": false,
         "date_updated": 1794362935,
         "date_posted": 1794096000,
         "url": "https://jobs.ashbyhq.com/shield/e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7/application?embed=true",
@@ -356344,7 +356344,7 @@
         "company_name": "Milliman",
         "id": "ed6427b5-ce1d-40c7-ade5-a4f361df4d5a",
         "title": "Quantitative Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797623641,
         "date_posted": 1797623465,
         "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d0934886-8cd2-4117-8cff-bc5ba177aec1",
@@ -359861,7 +359861,7 @@
         "company_name": "Consumer Direct Care Network",
         "id": "fea0962a-f41a-4ce0-96bb-cba68396ff4b",
         "title": "IT Data Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1798040569,
         "date_posted": 1798040435,
         "url": "https://cdcn.avature.net/careers/JobDetail/10148",
@@ -359894,6 +359894,96 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Great American Insurance Company",
+        "id": "fab278e9-3c24-41b6-8508-51356b68b6de",
+        "title": "Associate Data Scientist - Graduate Development Program",
+        "active": true,
+        "date_updated": 1798054048,
+        "date_posted": 1797984000,
+        "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1",
+        "locations": [
+            "Richfield, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Great-American-Insurance-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Vanguard",
+        "id": "e407ebe7-e89d-4adc-bbbf-239ed8bea3bd",
+        "title": "Application Engineer 1",
+        "active": true,
+        "date_updated": 1798053694,
+        "date_posted": 1797984000,
+        "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Application-Engineer---I_184851",
+        "locations": [
+            "Malvern, PA",
+            "Charlotte, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Vanguard",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "BDO Canada",
+        "id": "dd91b26b-0cd8-4162-88aa-fb86be0af8d3",
+        "title": "Business Analyst New Grad - Data & Analytics",
+        "active": true,
+        "date_updated": 1798053694,
+        "date_posted": 1797984000,
+        "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560",
+        "locations": [
+            "Toronto, ON, Canada",
+            "Calgary, AB, Canada",
+            "Oakville, ON, Canada",
+            "Ottawa, ON, Canada",
+            "Vancouver, BC, Canada",
+            "Halifax Regional Municipality, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BDO-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "5766048d-a362-4cec-98be-e313e4e6a838",
+        "title": "Software Engineer - C++ / Digital Logic Design",
+        "active": true,
+        "date_updated": 1798053121,
+        "date_posted": 1798052966,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/534061",
+        "locations": [
+            "Burlington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
