@@ -322056,7 +322056,7 @@
         "company_name": "E.ON Next",
         "id": "8894cd4e-a3f7-4c90-a0ae-9e561bec531d",
         "title": "Technical Development Technician",
-        "active": false,
+        "active": true,
         "date_updated": 1795074306,
         "date_posted": 1794960000,
         "url": "https://eonnext.wd3.myworkdayjobs.com/EON_Next_Careers/job/Wednesbury-Depot/Technical-Development-Technician_JR104291-2",
@@ -359010,6 +359010,26 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Dynamics Information Technology",
+        "id": "0c071038-d579-49bb-b55c-ab016f9cf005",
+        "title": "Software Engineer Junior",
+        "active": true,
+        "date_updated": 1798113263,
+        "date_posted": 1798070400,
+        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/GDIT",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
