@@ -358446,5 +358446,227 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "f6d54aca-6632-406e-abdf-4a81a54b7b22",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798142276,
+        "date_posted": 1798070400,
+        "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CareBridge",
+        "id": "94e7c647-34b8-4895-aaf0-ee2f377d3673",
+        "title": "Engineer 1",
+        "active": true,
+        "date_updated": 1798142258,
+        "date_posted": 1798070400,
+        "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-NORFOLK-5800-NORTHAMPTON-BLVD/Engineer-I--US-_JR213326",
+        "locations": [
+            "Norfolk, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/CareBridge",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "b4eb3690-1952-4c20-aa5d-0a7c9598b57c",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798142078,
+        "date_posted": 1798070400,
+        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Norfolk State University",
+        "id": "9314b138-5e35-4d26-bd38-19706295697b",
+        "title": "Utility Data Analysis - Energy & Sustainability, Work-Study",
+        "active": true,
+        "date_updated": 1798142041,
+        "date_posted": 1789689600,
+        "url": "https://nsu.wd501.myworkdayjobs.com/nsu/job/Main-Campus/Utility-Data-Analysis---Energy---Sustainability---Work-Study_JR100302",
+        "locations": [
+            "Norfolk, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Norfolk-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "0914b43b-29c6-489d-848f-3782886769c3",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798141200,
+        "date_posted": 1798070400,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "f6654a77-b51c-496f-b98b-f9864688b6a7",
+        "title": "Software Development Engineer - Machine Learning/Automated Reasoning",
+        "active": true,
+        "date_updated": 1798140827,
+        "date_posted": 1798140723,
+        "url": "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+        "locations": [
+            "Seattle, WA",
+            "Arlington County, Arlington, VA",
+            "NYC",
+            "Bellevue, WA",
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Gainwell Technologies",
+        "id": "7df3ba23-2ac5-42a3-ba7d-cba1d73cec41",
+        "title": "Associate Professional Application Designer",
+        "active": true,
+        "date_updated": 1798140781,
+        "date_posted": 1798140609,
+        "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Professional-Application-Designer-(Hybrid-Gold-River,-CA)-CA-99999/1447619000/?ats=successfactors",
+        "locations": [
+            "Gold River, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Gainwell-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Electronic Arts",
+        "id": "3abd3bd5-083c-4dc3-86b1-e1af174f33f1",
+        "title": "Software Engineer Academy",
+        "active": true,
+        "date_updated": 1798140817,
+        "date_posted": 1798140768,
+        "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-EA-SPORTS-Academy/216981",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Electronic-Arts",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Gainwell Technologies",
+        "id": "d1a1fbb9-6a31-4696-a611-118747c6cc36",
+        "title": "Early Career Business Analyst",
+        "active": true,
+        "date_updated": 1798140601,
+        "date_posted": 1798140595,
+        "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Gainwell-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Gainwell Technologies",
+        "id": "42a06841-fb86-40b0-8e14-39d18fd989ca",
+        "title": "Associate Software Developer",
+        "active": true,
+        "date_updated": 1798140601,
+        "date_posted": 1798140599,
+        "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Gainwell-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Gainwell Technologies",
+        "id": "2d9efac5-2cba-499c-88a8-94d66e3665cd",
+        "title": "Associate Professional Programmer Analyst",
+        "active": true,
+        "date_updated": 1798140601,
+        "date_posted": 1798140578,
+        "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Professional-Programmer-Analyst-TX-99999/1459296800/?ats=successfactors",
+        "locations": [
+            "Texas"
+        ],
+        "company_url": "https://simplify.jobs/c/Gainwell-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
