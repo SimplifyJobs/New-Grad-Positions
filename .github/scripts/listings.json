@@ -358335,7 +358335,7 @@
         "company_name": "Q2",
         "id": "cf7f0af9-72b1-4a8f-92de-4ae2cf082a07",
         "title": "Software Engineer - Fraud Detection",
-        "active": true,
+        "active": false,
         "date_updated": 1798126022,
         "date_posted": 1798070400,
         "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161",
@@ -358347,6 +358347,104 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "GlobalFoundries",
+        "id": "399b3b34-cbc2-43dc-9cbf-c538919f2868",
+        "title": "Data Systems and Automation Analyst",
+        "active": true,
+        "date_updated": 1798139905,
+        "date_posted": 1798070400,
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/GlobalFoundries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Brixmor Property Group",
+        "id": "4d50ab84-2e27-449b-92e4-a7f9c6de56a2",
+        "title": "AI Automation Engineer",
+        "active": true,
+        "date_updated": 1798139784,
+        "date_posted": 1795392000,
+        "url": "https://brixmor.wd504.myworkdayjobs.com/External_Career/job/Conshohocken-PA/AI-Automation-Engineer_JR100001",
+        "locations": [
+            "Conshohocken, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Brixmor-Property-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "North Mississippi Health Services",
+        "id": "144aa142-28be-49d2-8eb8-00423dab0aab",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1798139750,
+        "date_posted": 1796688000,
+        "url": "https://nmhs.wd108.myworkdayjobs.com/NMHS/job/NMMC---Tupelo/ANALYST--DATA_JR101430-1",
+        "locations": [
+            "Tupelo, MS"
+        ],
+        "company_url": "https://simplify.jobs/c/North-Mississippi-Health-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "PL Marketing",
+        "id": "303c1941-f966-4e5d-9703-a4b909e05680",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798139341,
+        "date_posted": 1795564800,
+        "url": "https://plmarketing.wd12.myworkdayjobs.com/plm/job/Corporate-Office-Newport/Software-Engineer_JR104830",
+        "locations": [
+            "Newport, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/PL-Marketing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Becton Dickinson",
+        "id": "e9c53504-1955-4eb3-8a88-a5d2ff408aad",
+        "title": "Senior Engineer - Applied ML/AI Algorithms R&D for Advanced Patient Monitoring",
+        "active": true,
+        "date_updated": 1798139341,
+        "date_posted": 1798070400,
+        "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-CA---Irvine-Laguna-Canyon/Senior-Engineer---Applied-ML-AI-Algorithms-R-D-for-Advanced-Patient-Monitoring_R-562322-1",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Becton-Dickinson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
