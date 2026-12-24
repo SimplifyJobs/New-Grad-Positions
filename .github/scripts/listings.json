@@ -357534,5 +357534,45 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Luther Seminary",
+        "id": "d5e28ecd-9c69-4b25-a50d-6e1fdaa0b9a2",
+        "title": "Institutional Research Analyst",
+        "active": true,
+        "date_updated": 1798154675,
+        "date_posted": 1798154603,
+        "url": "https://ats.rippling.com/luther-seminary-job-board/jobs/f254d252-0b86-4a62-8e92-ba5e12ec41f3",
+        "locations": [
+            "St Paul, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Luther-Seminary",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Welocalize",
+        "id": "8a5f28f3-5805-4926-a38d-c8343643d7b5",
+        "title": "Robotics Teleoperator",
+        "active": true,
+        "date_updated": 1798153779,
+        "date_posted": 1798070400,
+        "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008165",
+        "locations": [
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/Welocalize",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
