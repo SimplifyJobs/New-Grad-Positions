@@ -358463,7 +358463,7 @@
         "company_name": "Deluxe Media",
         "id": "48492c99-6a59-4491-973b-9f28775b9494",
         "title": "Junior Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1798054418,
         "date_posted": 1797984000,
         "url": "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016578",
@@ -358881,6 +358881,91 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lilac Solutions",
+        "id": "17ab38bf-40f6-40f0-be3f-313e9c8c4654",
+        "title": "Applied AI Engineer",
+        "active": true,
+        "date_updated": 1798106993,
+        "date_posted": 1798106801,
+        "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
+        "locations": [
+            "Berkeley, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lilac-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "9b2f86a1-f316-46c9-a13f-5878390ee0e0",
+        "title": "Software Engineer 1 - Commerce",
+        "active": true,
+        "date_updated": 1798107870,
+        "date_posted": 1794365327,
+        "url": "https://amazon.jobs/en/jobs/10599912/software-engineer-i-commerce",
+        "locations": [
+            "Seattle, WA",
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "8878ddd1-1e49-42ed-bfb2-82a00cd15970",
+        "title": "ASIC Engineer 1",
+        "active": true,
+        "date_updated": 1798107326,
+        "date_posted": 1792720222,
+        "url": "https://amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027",
+        "locations": [
+            "Seattle, WA",
+            "Austin, TX",
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Nimble Robotics",
+        "id": "6c797693-8552-44a6-9b4b-f5c7b9ac34f9",
+        "title": "Forward Deployed Robotics Engineer",
+        "active": true,
+        "date_updated": 1798106434,
+        "date_posted": 1792101854,
+        "url": "https://nimble.ai/careers?gh_jid=4453394009",
+        "locations": [
+            "Cypress, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Nimble-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
