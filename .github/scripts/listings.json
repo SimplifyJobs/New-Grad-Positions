@@ -287355,7 +287355,7 @@
         "company_name": "Ema",
         "id": "119fc4cb-f9b7-4e2f-b40e-0a1885e0aa33",
         "title": "AI Resident",
-        "active": true,
+        "active": false,
         "date_updated": 1792766470,
         "date_posted": 1790893309,
         "url": "https://jobs.ashbyhq.com/ema/c6ec72b0-dce1-422c-895f-9f22c4762a76/application?embed=true",
@@ -359052,6 +359052,28 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Micron Technology",
+        "id": "f97c26b5-b723-4fbb-b602-917e105569cf",
+        "title": "Engineer New Grad - Advanced Packaging Development, Design Enablement & Layout",
+        "active": true,
+        "date_updated": 1798118299,
+        "date_posted": 1796256000,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Engineer--Advanced-Packaging-Development---Design-Enablement---Layout_JR119541-1",
+        "locations": [
+            "Boise, ID"
+        ],
+        "company_url": "https://simplify.jobs/c/Micron-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
