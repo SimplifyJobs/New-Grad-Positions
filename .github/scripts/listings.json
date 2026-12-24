@@ -1,126 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Brain Corp",
-        "id": "a51db4a5-9f9a-4b44-9b3e-d93bd3ed3338",
-        "title": "Software Engineer 1 - Firmware",
-        "active": false,
-        "date_updated": 1777339344,
-        "date_posted": 1777339179,
-        "url": "https://braincorp.com/open-positions?gh_jid=8502582002",
-        "locations": [
-            "San Diego, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Brain-Corp",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Amentum",
-        "id": "d5d13d37-bdf3-4439-a4fd-7c688e49e307",
-        "title": "Entry Level Software Engineer",
-        "active": false,
-        "date_updated": 1777338542,
-        "date_posted": 1777338400,
-        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0160036",
-        "locations": [
-            "Fredericksburg, VA",
-            "Dahlgren, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/Amentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Amentum",
-        "id": "94ba517c-471e-4089-95cd-031d8ad425aa",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1777338542,
-        "date_posted": 1777338399,
-        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Fredericksburg/Software-Engineer_R0160034-1",
-        "locations": [
-            "Fredericksburg, VA",
-            "Dahlgren, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/Amentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software Engineering",
-        "company_name": "Amentum",
-        "id": "0b420eb4-440c-4490-ac3c-95fbc4dc6959",
-        "title": "Entry Level Software Engineer",
-        "active": false,
-        "date_updated": 1777386450,
-        "date_posted": 1777338399,
-        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0160035",
-        "locations": [
-            "Dahlgren, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/Amentum",
-        "is_visible": true,
-        "sponsorship": "U.S. Citizenship is Required",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Applied Materials",
-        "id": "ed300ea4-02ed-4c67-bf93-bbe7c322bcb2",
-        "title": "Hardware - Hw - Qualification and Development Support Team",
-        "active": false,
-        "date_updated": 1777338786,
-        "date_posted": 1777338542,
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Hardware--HW--Qualification-and-Development-Support-Team--DST--Engineer-I_R2616611-1",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Applied-Materials",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "60decibelsinc",
-        "id": "562f520b-505f-44ef-945f-b1754e4794ed",
-        "title": "Product Associate",
-        "active": false,
-        "date_updated": 1777338721,
-        "date_posted": 1777338568,
-        "url": "https://job-boards.greenhouse.io/60decibelsinc/jobs/4674526006",
-        "locations": [
-            "Africa",
-            "Remote in UK",
-            "Bengaluru, Karnataka, India",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/60decibels",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Comcast",
         "id": "c3a225c7-2966-4c42-9728-1f5f55f47aca",
@@ -3781,27 +3661,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "KLA",
-        "id": "f1423916-5779-4671-b492-b9d1730988c0",
-        "title": "Algorithm Engineer - Deep Learning",
-        "active": false,
-        "date_updated": 1777621141,
-        "date_posted": 1777338408,
-        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineer---Deep-Learning_2636294",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
         ]
     },
     {
@@ -17798,26 +17657,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "Veeva Systems",
-        "id": "59882688-f37f-4664-bba8-fd1c9b781086",
-        "title": "Associate Product Manager - Vault CRM Suite",
-        "active": false,
-        "date_updated": 1778748301,
-        "date_posted": 1777338339,
-        "url": "https://jobs.lever.co/veeva/6bcc8228-5b43-43e5-b96b-d62679b8c64a/apply",
-        "locations": [
-            "Boston, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Veeva-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "NASA Jet Propulsion Laboratory (JPL)",
         "id": "b176a732-21f7-4ba4-87eb-a989e9b4b782",
@@ -17873,26 +17712,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Veeva Systems",
-        "id": "c96fb54a-ddd5-4c45-82e2-cbf6bb2427e7",
-        "title": "Associate Product Manager - Vault CRM Suite",
-        "active": false,
-        "date_updated": 1778751361,
-        "date_posted": 1777338340,
-        "url": "https://jobs.lever.co/veeva/9a6eaa9b-0d86-4fd7-a687-17e70add8961/apply",
-        "locations": [
-            "Boston, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Veeva-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
@@ -224582,26 +224401,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "024920d7-fddd-42bd-938a-7a1bb3622415",
-        "title": "Research Scientist Graduate - Intelligent Editing and AI Agent - Multimodality",
-        "active": true,
-        "date_updated": 1788508261,
-        "date_posted": 1777338618,
-        "url": "https://lifeattiktok.com/search/7631002754433665333",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Intel",
         "id": "040e15ef-bc1f-4476-981f-c2b51ee1c0ea",
@@ -292737,7 +292536,7 @@
         "company_name": "Generate Capital",
         "id": "23773bfd-0553-4838-b39f-c60292f77807",
         "title": "Software Engineer - Data",
-        "active": true,
+        "active": false,
         "date_updated": 1793140927,
         "date_posted": 1793059200,
         "url": "https://jobs.ashbyhq.com/generate/91d20c40-c3e8-46f2-bea8-a42b565e31c8/application?embed=true",
