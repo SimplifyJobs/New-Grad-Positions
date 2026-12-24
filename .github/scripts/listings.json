@@ -2,42 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Robert Bosch Venture Capital",
-        "id": "d17783fb-2544-49fb-abf7-1a6a27b2d4d6",
-        "title": "Data Solutions / Business Improvements Analyst \u2013 Graduate",
-        "active": false,
-        "date_updated": 1777367161,
-        "date_posted": 1777366992,
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123365870",
-        "locations": [
-            "Stratford-upon-Avon, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Bosch",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Vertiv",
-        "id": "3dbda926-b53b-4b5e-8a8b-c761918d7bba",
-        "title": "Test Team Operative/Technician",
-        "active": false,
-        "date_updated": 1777367161,
-        "date_posted": 1777367033,
-        "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20271143",
-        "locations": [
-            "Londonderry, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Vertiv",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Andrew Morgan",
         "id": "9848f0dc-e23b-461b-b8c7-e80f7ff1f624",
         "title": "Data Analyst",
@@ -313140,7 +313104,7 @@
         "company_name": "Shield AI",
         "id": "0c74a352-4296-467a-9bcb-81c9ed7c8465",
         "title": "Engineer 1 New Grad - Software Integration",
-        "active": true,
+        "active": false,
         "date_updated": 1794362890,
         "date_posted": 1793750400,
         "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true",
