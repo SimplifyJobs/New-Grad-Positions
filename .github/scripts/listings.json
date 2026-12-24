@@ -349278,7 +349278,7 @@
         "company_name": "Clark Construction",
         "id": "56e1ed86-f260-4b15-bfa7-0a8c09d4a8d5",
         "title": "Construction Schedule Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1797297433,
         "date_posted": 1795478400,
         "url": "https://clark.wd503.myworkdayjobs.com/clarkexternal/job/San-Diego-CA/Construction-Scheduling-Analyst_R5024712",
@@ -349299,7 +349299,7 @@
         "company_name": "Clark Construction",
         "id": "87d3fa6c-c3b3-412c-b47d-1d5859feb12e",
         "title": "Construction Scheduling Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1797297302,
         "date_posted": 1795478400,
         "url": "https://clark.wd503.myworkdayjobs.com/clarkexternal/job/Los-Angeles-CA/Construction-Scheduling-Analyst_R5024710-1",
@@ -358919,6 +358919,103 @@
             "Fort Worth, TX"
         ],
         "company_url": "https://simplify.jobs/c/Frost",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Civitech",
+        "id": "c33157ef-8b70-4080-b5c6-d41d29458606",
+        "title": "Researcher",
+        "active": true,
+        "date_updated": 1798070222,
+        "date_posted": 1797360391,
+        "url": "https://job-boards.greenhouse.io/civitech/jobs/4531059009",
+        "locations": [
+            "Austin, TX",
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Civitech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "AFL",
+        "id": "86494a15-0a2a-4edd-91d3-e46f7f493ca4",
+        "title": "Business Intelligence Developer",
+        "active": true,
+        "date_updated": 1798070222,
+        "date_posted": 1798070055,
+        "url": "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c",
+        "locations": [
+            "Duncan, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/AFL",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IST Precision",
+        "id": "de9a072a-921d-4142-a213-649f4035627b",
+        "title": "Field-Programmable Gate Arrays Engineer",
+        "active": true,
+        "date_updated": 1798068962,
+        "date_posted": 1798068916,
+        "url": "https://apply.workable.com/ist-precision/j/7A4819A2BD/apply",
+        "locations": [
+            "Mooresville, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/IST-Precision",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Soleo Health",
+        "id": "beab905f-2ef4-480a-a1f0-38fa811746f4",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1798068962,
+        "date_posted": 1798068916,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796",
+        "locations": [
+            "Chesterfield, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Soleo-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Emerson Electric",
+        "id": "b072091b-ec2b-4d1c-8843-a5e0c180c3c9",
+        "title": "Analog & Embedded Hardware Design Engineer",
+        "active": true,
+        "date_updated": 1798068962,
+        "date_posted": 1798068869,
+        "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119",
+        "locations": [
+            "Shakopee, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Emerson-Electric",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
