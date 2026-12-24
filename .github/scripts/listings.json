@@ -145828,26 +145828,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Storage Solutions",
-        "id": "f10c1379-0b00-4d27-9fac-9387dafbd7df",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1785680282,
-        "date_posted": 1777339946,
-        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4078621",
-        "locations": [
-            "Erlanger, KY"
-        ],
-        "company_url": "https://simplify.jobs/c/Storage-Solutions",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Lightfield",
         "id": "e3cfe515-6df5-4847-9b31-0a9b950a8524",
         "title": "Early Career Infrastructure Software Engineer",
@@ -302520,7 +302500,7 @@
         "company_name": "Fortinet",
         "id": "28dcb8c6-54eb-4643-b3a1-3e88e95fd009",
         "title": "Embedded Software Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1793663200,
         "date_posted": 1793663099,
         "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24852",
@@ -355020,7 +355000,7 @@
         "company_name": "Mastercard",
         "id": "311a9a70-671d-44bf-9890-9e6d4b163d4c",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797624233,
         "date_posted": 1797552000,
         "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
