@@ -238414,7 +238414,7 @@
         "company_name": "Clearwater Analytics",
         "id": "b8a8c60e-843f-4e33-88f1-b3c9b63aa1f9",
         "title": "Quantitative Financial Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1789511753,
         "date_posted": 1789430400,
         "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Quantitative-Financial-Analyst-I_R12181",
@@ -302819,7 +302819,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "a10a11b6-dfda-4529-8ca8-ec9f8cd50756",
         "title": "Electronics Technology Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1793673575,
         "date_posted": 1793577600,
         "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/Electronics-Technology-Specialist-PMP_R017093",
@@ -358879,5 +358879,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "United Mailing Services",
+        "id": "98f06715-3a66-4524-87d6-d2052e8ca9df",
+        "title": "Entry-Level Data Analyst",
+        "active": true,
+        "date_updated": 1798079941,
+        "date_posted": 1798079898,
+        "url": "https://unitedmailingservices.bamboohr.com/careers/48/",
+        "locations": [
+            "Brookfield, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/United-Mailing-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
