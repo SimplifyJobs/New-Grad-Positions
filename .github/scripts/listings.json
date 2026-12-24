@@ -358899,5 +358899,65 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Axos Bank",
+        "id": "bfb95fdf-8a36-4810-819a-5d319dc47a82",
+        "title": "AI Engineer",
+        "active": true,
+        "date_updated": 1798081921,
+        "date_posted": 1797984000,
+        "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer_JR6032-1",
+        "locations": [
+            "Irvine, CA",
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Axos-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Dulo",
+        "id": "97bc312e-0688-43f5-ae19-feaee3963f4e",
+        "title": "AI/ML Engineer",
+        "active": true,
+        "date_updated": 1798081921,
+        "date_posted": 1797379200,
+        "url": "https://jobs.ashbyhq.com/dulo-technologies/7fdbbb66-e55d-4dce-855f-bc62398dc003/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Dulo",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Axos Bank",
+        "id": "1299ea67-9d01-45e7-8a79-050b247c9fdc",
+        "title": "AI Engineer",
+        "active": true,
+        "date_updated": 1798081921,
+        "date_posted": 1797984000,
+        "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/AI-Engineer---Securities_JR6035",
+        "locations": [
+            "Centennial, CO",
+            "Omaha, NE"
+        ],
+        "company_url": "https://simplify.jobs/c/Axos-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
