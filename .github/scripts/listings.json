@@ -353568,7 +353568,7 @@
         "company_name": "Nike",
         "id": "70f915b6-6bbc-41e0-b080-0c87d71f27b3",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797537652,
         "date_posted": 1797465600,
         "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041",
@@ -358463,7 +358463,7 @@
         "company_name": "Deluxe Media",
         "id": "48492c99-6a59-4491-973b-9f28775b9494",
         "title": "Junior Data Scientist",
-        "active": false,
+        "active": true,
         "date_updated": 1798054418,
         "date_posted": 1797984000,
         "url": "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016578",
@@ -359026,6 +359026,28 @@
             "Tampa, FL"
         ],
         "company_url": "https://simplify.jobs/c/GDIT",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Deluxe Media",
+        "id": "2810c644-a759-4d73-83c3-e04f2baf4ea1",
+        "title": "Junior Data Scientist",
+        "active": true,
+        "date_updated": 1798115064,
+        "date_posted": 1798070400,
+        "url": "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016580",
+        "locations": [
+            "London, UK",
+            "Germany",
+            "United Kingdom"
+        ],
+        "company_url": "https://simplify.jobs/c/Deluxe-Media",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
