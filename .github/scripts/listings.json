@@ -312816,7 +312816,7 @@
         "company_name": "Shield AI",
         "id": "a30d1d5c-8782-400c-b224-073781eec8ae",
         "title": "Engineer 1 New Grad - Electrical Integration & Test",
-        "active": false,
+        "active": true,
         "date_updated": 1794362946,
         "date_posted": 1792540800,
         "url": "https://jobs.ashbyhq.com/shield/278bdf33-85f0-49ab-a448-567e7e362ca2/application?embed=true",
@@ -338276,7 +338276,7 @@
         "company_name": "Etched",
         "id": "a514620e-895d-4d1e-82ac-dc7b3541f517",
         "title": "Lab Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796380562,
         "date_posted": 1785979133,
         "url": "https://jobs.ashbyhq.com/etched/7349bab7-ab3a-4943-8e78-645148304b0e/application?embed=true",
@@ -347577,7 +347577,7 @@
         "company_name": "Boskalis",
         "id": "c84653b9-1f84-41a8-8a97-13ced87bec67",
         "title": "Workshop Technician - Electronics",
-        "active": true,
+        "active": false,
         "date_updated": 1797262742,
         "date_posted": 1797260112,
         "url": "https://jobs.smartrecruiters.com/Boskalis/744000166969579",
@@ -358961,6 +358961,50 @@
             "Cypress, TX"
         ],
         "company_url": "https://simplify.jobs/c/Nimble-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "b0151780-3626-4e59-8346-81bd39748cda",
+        "title": "Systems Development Engineer",
+        "active": true,
+        "date_updated": 1798108410,
+        "date_posted": 1797030792,
+        "url": "https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+        "locations": [
+            "Seattle, WA",
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "ClearSpace",
+        "id": "b3bd372a-d89e-445a-80f6-3ecdc12ef078",
+        "title": "Associate Electrical System Engineer",
+        "active": true,
+        "date_updated": 1798108741,
+        "date_posted": 1796122931,
+        "url": "https://clearspace.bamboohr.com/careers/109/",
+        "locations": [
+            "Luxembourg",
+            "Switzerland",
+            "United Kingdom"
+        ],
+        "company_url": "https://simplify.jobs/c/ClearSpace-Today",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
