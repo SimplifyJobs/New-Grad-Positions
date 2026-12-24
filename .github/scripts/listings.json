@@ -358820,5 +358820,64 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CHS",
+        "id": "d3316079-b533-4939-9fde-e6eeb4302d9a",
+        "title": "Data Engineer - Associate",
+        "active": true,
+        "date_updated": 1798079222,
+        "date_posted": 1798079121,
+        "url": "https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors",
+        "locations": [
+            "Inver Grove Heights, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/CHS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Emerson Electric",
+        "id": "cced2221-201e-421c-8438-3b28aa656aa6",
+        "title": "Software Developer - C#/.NET",
+        "active": true,
+        "date_updated": 1798079222,
+        "date_posted": 1798079070,
+        "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844",
+        "locations": [
+            "Round Rock, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Emerson-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Life Time",
+        "id": "26037a89-11e0-4356-b7b1-e1fa59115565",
+        "title": "Sports Statistician",
+        "active": true,
+        "date_updated": 1798078681,
+        "date_posted": 1797984000,
+        "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Missouri-City/Sports-Statistician_R-179838",
+        "locations": [
+            "Missouri City, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Life-Time",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
