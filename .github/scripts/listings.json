@@ -357634,5 +357634,45 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyeton",
+        "id": "7de77e2e-f66a-4c7d-b1b9-55f9dd376d67",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798157193,
+        "date_posted": 1798157080,
+        "url": "https://ats.rippling.com/skyeton-inc/jobs/e15ed58f-43d0-4db7-93ee-fbcddb80af6c",
+        "locations": [
+            "Fayetteville, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyeton",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Robertson, Anschutz, Schneid, Crane & Partners",
+        "id": "b5cf47bb-c128-4437-ba97-5f20a61c250f",
+        "title": "Entry Level Operations Support",
+        "active": true,
+        "date_updated": 1798157175,
+        "date_posted": 1798156995,
+        "url": "https://ats.rippling.com/raslegalgroup/jobs/4a31e9e5-93fa-41aa-831d-07a188939df0",
+        "locations": [
+            "Westbury, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Robertson-Anschutz-Schneid-Crane-Partners",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
