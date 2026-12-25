@@ -345601,7 +345601,7 @@
         "company_name": "ASRC Federal",
         "id": "e63c2b25-2105-4c7d-aba5-f39fff2626ec",
         "title": "Associate Research Analyst - Supporting U.S. Space Force",
-        "active": true,
+        "active": false,
         "date_updated": 1797272830,
         "date_posted": 1795410000,
         "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32015",
@@ -357506,5 +357506,65 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "HITT Contracting",
+        "id": "a48bb0cc-b89a-419a-8488-3405fb9c864a",
+        "title": "Senior Associate - Technical Product Manager",
+        "active": true,
+        "date_updated": 1798212243,
+        "date_posted": 1793145600,
+        "url": "https://hitt.wd503.myworkdayjobs.com/hitt/job/Falls-Church-VA/Senior-Associate--Technical-Product-Manager_JR103004-1",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/HITT-Contracting",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "HMSA",
+        "id": "e1037ac0-adae-40b8-81cd-18dea73adbc3",
+        "title": "Associate Technical Product Manager",
+        "active": true,
+        "date_updated": 1798211532,
+        "date_posted": 1798211478,
+        "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001239989406",
+        "locations": [
+            "Honolulu, HI"
+        ],
+        "company_url": "https://simplify.jobs/c/HMSA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Genuine Parts Company",
+        "id": "c649691d-feec-49b4-ac5d-10a40947c3a4",
+        "title": "PIM Data Analyst",
+        "active": true,
+        "date_updated": 1798211350,
+        "date_posted": 1798211207,
+        "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/PIM-Data-Analyst_R26_0000004892",
+        "locations": [
+            "Birmingham, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Genuine-Parts-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
