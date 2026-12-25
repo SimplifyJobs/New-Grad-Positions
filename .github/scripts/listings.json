@@ -357611,5 +357611,25 @@
             "Bachelor's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Inovonics",
+        "id": "e59971d5-7451-4672-95e6-6ff02e0dece8",
+        "title": "Manufacturing Test Engineer",
+        "active": true,
+        "date_updated": 1798164958,
+        "date_posted": 1798164818,
+        "url": "https://recruiting.ultipro.com/rop1001roper/JobBoard/c816fd0e-4c92-4fcf-bf2a-68a0fb087430/OpportunityDetail?opportunityId=6cbe35ce-442e-4d9d-93dc-77fd578d6c23",
+        "locations": [
+            "Westminster, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Inovonics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
