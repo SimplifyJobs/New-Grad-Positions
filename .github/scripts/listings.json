@@ -358450,5 +358450,246 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of Arizona",
+        "id": "9c3631e2-f8ce-499c-a0cb-c79509bee6fa",
+        "title": "Research Analyst - Radiology & Imaging Sci",
+        "active": true,
+        "date_updated": 1798226837,
+        "date_posted": 1798226670,
+        "url": "https://arizona.csod.com/ux/ats/careersite/4/requisition/27242/application?c=arizona",
+        "locations": [
+            "Tucson, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Arizona",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Securitas Technology",
+        "id": "a7b62bf2-5de1-4c89-abc6-5d006dd847eb",
+        "title": "Application Engineer - Robotics",
+        "active": true,
+        "date_updated": 1798226125,
+        "date_posted": 1798226027,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&jobId=9201260679474_605&requisitionId=9201260679474_605",
+        "locations": [
+            "Uniontown, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Securitas-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Curinos",
+        "id": "e46ceaa5-e16d-4dc2-a8d7-a94c4b861445",
+        "title": "Data Analyst - Technical Success",
+        "active": true,
+        "date_updated": 1798225999,
+        "date_posted": 1798225897,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d6d36b1-bedf-4c57-88e7-3817e50bbf21&jobId=9202280454211_1&requisitionId=9202280454211_1",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Curinos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CleanSlate Technology Group",
+        "id": "ed4c478b-2e20-454c-86be-b6f89d9a1731",
+        "title": "Associate Data Engineer",
+        "active": true,
+        "date_updated": 1798225753,
+        "date_posted": 1793140780,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4618996",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CleanSlate-Technology-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ultium Cells",
+        "id": "f28580c8-2371-4c18-9fdb-114a37fb1ce1",
+        "title": "Vision Systems Engineer",
+        "active": true,
+        "date_updated": 1798225823,
+        "date_posted": 1798225596,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aada650-9516-4fad-a8af-527c53c40e64&jobId=9201879700997_35&requisitionId=9201879700997_35",
+        "locations": [
+            "Warren, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Ultium-Cells",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "OPEX",
+        "id": "2d026822-f952-431a-983d-291911b64c11",
+        "title": "Electronic Technician 1",
+        "active": true,
+        "date_updated": 1798225815,
+        "date_posted": 1798225578,
+        "url": "https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2659",
+        "locations": [
+            "Moorestown, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/OPEX-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CleanSlate Technology Group",
+        "id": "2d60140d-7e78-4561-acef-c841b716e3e0",
+        "title": "Associate AI/Machine Learning Engineer",
+        "active": true,
+        "date_updated": 1798225818,
+        "date_posted": 1793055766,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4615513",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CleanSlate-Technology-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "OPEX",
+        "id": "747ca4bb-c5f2-4100-a2af-79f079465b9a",
+        "title": "Unreal Engine C++ Developer - Warehouse Automation",
+        "active": true,
+        "date_updated": 1798225753,
+        "date_posted": 1798225580,
+        "url": "https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504",
+        "locations": [
+            "Moorestown, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/OPEX-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lam Research",
+        "id": "8bd7e59b-0e46-46fb-a796-89ed2b39d179",
+        "title": "Process Engineer 4 - Engineering/Technology",
+        "active": true,
+        "date_updated": 1798225567,
+        "date_posted": 1798225549,
+        "url": "https://lamresearch.eightfold.ai/careers/job/1099556169800",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lam-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lam Research",
+        "id": "7596ae19-c51e-41df-b6a1-17b4cedb3243",
+        "title": "Electrical Engineer 1 - Electrical Engineering",
+        "active": true,
+        "date_updated": 1798225567,
+        "date_posted": 1798225543,
+        "url": "https://lamresearch.eightfold.ai/careers/job/1099556271141",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lam-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lam Research",
+        "id": "63056013-cc00-4e0f-a656-1b03443171d9",
+        "title": "Engineering Technician 4 - Engineering/Technology",
+        "active": true,
+        "date_updated": 1798225567,
+        "date_posted": 1798225548,
+        "url": "https://lamresearch.eightfold.ai/careers/job/1099556480043",
+        "locations": [
+            "Tualatin, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Lam-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lam Research",
+        "id": "19363d26-cb01-4ae6-97a5-ce0e9b589ae4",
+        "title": "Engineering Technician 4",
+        "active": true,
+        "date_updated": 1798225567,
+        "date_posted": 1798225498,
+        "url": "https://lamresearch.eightfold.ai/careers/job/1099557365580",
+        "locations": [
+            "Tualatin, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Lam-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
     }
 ]
