@@ -298565,7 +298565,7 @@
         "company_name": "Analog Devices",
         "id": "59e492d8-9a78-49f0-9711-2eb8ffbc14b3",
         "title": "Analog Design Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793426762,
         "date_posted": 1793404800,
         "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Dallas-Tollway/Analog-Design-Engineer_R266775",
@@ -358411,5 +358411,44 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Accenture",
+        "id": "46eef8df-8435-4ee8-95da-4145b38ab7d1",
+        "title": "Data & AI Engineer",
+        "active": true,
+        "date_updated": 1798220881,
+        "date_posted": 1795392000,
+        "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Glasgow/Data---AI-Engineer_R00374265",
+        "locations": [
+            "Glasgow, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Accenture-FS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Accenture",
+        "id": "2a62e81c-634d-4414-88a2-a0c937853020",
+        "title": "Data Engineer with AI Knowledge - Associate Manager",
+        "active": true,
+        "date_updated": 1798220172,
+        "date_posted": 1798220152,
+        "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London/Data-Engineer_R00323198",
+        "locations": [
+            "London, UK",
+            "Bristol, UK",
+            "Birmingham, UK",
+            "Manchester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Accenture-FS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
