@@ -357566,5 +357566,850 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "8c0ff163-fc63-40d8-be3b-d20fc7d4f491",
+        "title": "Numerical Software Engineer",
+        "active": true,
+        "date_updated": 1798214093,
+        "date_posted": 1798213879,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532012",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ipsos",
+        "id": "e1f5843a-198d-4989-888c-57a06d63984b",
+        "title": "Research Analyst - Online Communities",
+        "active": true,
+        "date_updated": 1798213861,
+        "date_posted": 1798213839,
+        "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9682",
+        "locations": [
+            "Chicago, IL",
+            "NYC",
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Ipsos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ipsos",
+        "id": "f6d401be-69be-4b1a-8831-faa41d81fe6d",
+        "title": "Research Analyst - Global Modeling Unit",
+        "active": true,
+        "date_updated": 1798213861,
+        "date_posted": 1798213845,
+        "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9409",
+        "locations": [
+            "Chicago, IL",
+            "Culver City, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Ipsos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ipsos",
+        "id": "c595e701-87d4-4315-a87c-20c02a7ab7f8",
+        "title": "Research Analyst",
+        "active": true,
+        "date_updated": 1798213861,
+        "date_posted": 1798213811,
+        "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10325",
+        "locations": [
+            "Washington, DC",
+            "Chicago, IL",
+            "Troy, MI",
+            "Norwalk, CT",
+            "NYC",
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Ipsos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ipsos",
+        "id": "52240a77-d570-440d-8e9f-5f6223311296",
+        "title": "Research Analyst - Channel Performance",
+        "active": true,
+        "date_updated": 1798213976,
+        "date_posted": 1798213805,
+        "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9483",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Ipsos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "ec550811-96d6-4699-8647-9e87c207e2ce",
+        "title": "Associate Data Engineer - AI & Analytics",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213377,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129429",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "bd8c20f3-42a2-44da-9571-e2db4dd86201",
+        "title": "Associate SAP Data and Analytics Specialist",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213379,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149356",
+        "locations": [
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "df00a400-0c90-467b-8007-5191931414d6",
+        "title": "Associate Application Developer IBM Tech & Red Hat",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213371,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128806",
+        "locations": [
+            "Baton Rouge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "d3342a94-dae3-44ee-9b1d-9a9f00676599",
+        "title": "Entry Level Software Engineer",
+        "active": true,
+        "date_updated": 1798213574,
+        "date_posted": 1798213372,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "05d3b956-3606-4f2b-bda3-9ffaf7b1842a",
+        "title": "Associate Application Developer - Application Modernization",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213368,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148090",
+        "locations": [
+            "Calgary, AB, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "b6736005-59c0-4d41-a4ff-0b347f266b04",
+        "title": "Entry Level Hardware Developer",
+        "active": true,
+        "date_updated": 1798213580,
+        "date_posted": 1798213363,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130874",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "62f23f34-7c65-409b-b5cb-847b63f7bfec",
+        "title": "Programmer Analyst",
+        "active": true,
+        "date_updated": 1798213568,
+        "date_posted": 1798213363,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=140477",
+        "locations": [
+            "Bromont, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "PennEngineering",
+        "id": "591b010c-76d7-436e-b8c3-1105e662609b",
+        "title": "AI and Data Rotational Engineer - AI & Data",
+        "active": true,
+        "date_updated": 1798213591,
+        "date_posted": 1798213385,
+        "url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001228682906",
+        "locations": [
+            "Danboro, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/PennEngineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "2801e548-2307-4e1b-abdd-751e1e126dba",
+        "title": "Global Mobility Data & Reporting Analyst",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213367,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=135558",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "1af104fe-e41a-48ef-ba8a-f6cf98b4942f",
+        "title": "Entry Level Hardware Developer",
+        "active": true,
+        "date_updated": 1798213566,
+        "date_posted": 1798213362,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130784",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "d7904c72-5bea-4f5a-841d-2269a0f991b2",
+        "title": "Associate Application Developer - Java and Web Technologies",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213362,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148053",
+        "locations": [
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "c44d9d00-8db0-4a54-91ac-811ae59fb1f7",
+        "title": "Electrical Engineer - WSI",
+        "active": true,
+        "date_updated": 1798213564,
+        "date_posted": 1798213364,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148119",
+        "locations": [
+            "Bromont, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "98411f9a-0832-4250-a1e2-bdea65545a23",
+        "title": "Associate Application Developer - Contact Centre Solutions",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213362,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146956",
+        "locations": [
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "95c7e765-dbb2-45b6-bfa6-252b2d1b60a5",
+        "title": "Data Engineering Specialist",
+        "active": true,
+        "date_updated": 1798213533,
+        "date_posted": 1798213338,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138980",
+        "locations": [
+            "Bromont, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "b5a3319f-3a58-4f86-9442-714f6c764ab1",
+        "title": "Quantum Demonstration Experimentalist",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213361,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136009",
+        "locations": [
+            "Cambridge, MA",
+            "San Jose, CA",
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "0c48a208-71c9-4ec1-9fa6-038d9ed6ff13",
+        "title": "Associate Data Engineer - Data Integration",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213360,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148099",
+        "locations": [
+            "Calgary, AB, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "f8f0e29d-a784-42cb-9bc0-e3d1245c432b",
+        "title": "Entry Level Hardware Developer",
+        "active": true,
+        "date_updated": 1798213541,
+        "date_posted": 1798213348,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136985",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "9d550a03-7d42-47b0-b6c3-6f93eed15f8b",
+        "title": "Research Scientist",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213339,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149735",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "9695ec5e-ce53-4edf-b01e-57cb4074008b",
+        "title": "Data Scientist & AI",
+        "active": true,
+        "date_updated": 1798213536,
+        "date_posted": 1798213341,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132703",
+        "locations": [
+            "Research Triangle Park, Durham, NC",
+            "Durham, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "7d94dfdb-d375-456d-a9d2-926729a2d48b",
+        "title": "Entry Level Hardware Developer",
+        "active": true,
+        "date_updated": 1798213531,
+        "date_posted": 1798213336,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131201",
+        "locations": [
+            "Hopewell Junction, NY",
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "1497d7bc-4b3a-44ef-99c1-fd6227101929",
+        "title": "Associate Applied AI Specialist - Front-End Development",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213332,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=150442",
+        "locations": [
+            "Calgary, AB, Canada",
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "6da63201-7f8e-4100-9960-d8c0c03bdb11",
+        "title": "Entry Level Hardware Developer",
+        "active": true,
+        "date_updated": 1798213534,
+        "date_posted": 1798213341,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149759",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "23177b02-0d36-4ccf-ab9d-a6ba098ff791",
+        "title": "Quantum Algorithm Engineer",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213354,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=143389",
+        "locations": [
+            "Boston, MA",
+            "Research Triangle Park, Durham, NC",
+            "San Jose, CA",
+            "Chicago, IL",
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "07df24cb-9a6e-4d88-a3d8-d64a88ac512f",
+        "title": "Associate Applied AI Specialist - Cloud Full Stack Development",
+        "active": true,
+        "date_updated": 1798213508,
+        "date_posted": 1798213355,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=150444",
+        "locations": [
+            "Calgary, AB, Canada",
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "bc377ca7-01f1-4ea8-b013-1823229ac2ac",
+        "title": "Associate Application Developer - Hybrid Cloud",
+        "active": true,
+        "date_updated": 1798213328,
+        "date_posted": 1798213304,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148050",
+        "locations": [
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "95d0cf2d-9cbc-47cc-9262-b169a1ccce0f",
+        "title": "IT Lab Technician Apprentice",
+        "active": true,
+        "date_updated": 1798213453,
+        "date_posted": 1798213315,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147826",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "25dc3b6b-70ca-46d8-9c35-046bc4d3b551",
+        "title": "Microsoft Agentic AI Engineer Associate",
+        "active": true,
+        "date_updated": 1798213328,
+        "date_posted": 1798213304,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148597",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "8971f2a6-9bfe-4671-bdc4-f2006c2c2a98",
+        "title": "Entry Level Hardware Developer",
+        "active": true,
+        "date_updated": 1798213448,
+        "date_posted": 1798213307,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=139842",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "de670afb-1168-4396-a4fd-0c86b7f5b1d6",
+        "title": "Mainframe System Verification Tester Apprentice",
+        "active": true,
+        "date_updated": 1798213328,
+        "date_posted": 1798213226,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142049",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "ef5777f6-cc90-4792-ba83-a9cd7af7ba1e",
+        "title": "Entry Level Hardware Developer",
+        "active": true,
+        "date_updated": 1798213442,
+        "date_posted": 1798213299,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138602",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "d07ef26a-a384-4037-8679-db8b775437c3",
+        "title": "Entry Level Back End Developer",
+        "active": true,
+        "date_updated": 1798213425,
+        "date_posted": 1798213277,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=73787",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "IBM",
+        "id": "d002057b-9dd3-4606-8234-9daf9897a820",
+        "title": "Entry Level Product Management",
+        "active": true,
+        "date_updated": 1798213405,
+        "date_posted": 1798213243,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130794",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "6d193b65-abb3-423c-867d-b902c70b7621",
+        "title": "Entry Level Hardware Developer",
+        "active": true,
+        "date_updated": 1798213413,
+        "date_posted": 1798213253,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130106",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "3e0e9fc6-e74a-4bc9-a927-a7f64345aa33",
+        "title": "Qubit Characterization Engineer",
+        "active": true,
+        "date_updated": 1798213328,
+        "date_posted": 1798213294,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137704",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "6355d57b-bcf2-49d3-9abb-464ba0cc6a29",
+        "title": "CPI \u2013 D\u00e9veloppement Test",
+        "active": true,
+        "date_updated": 1798213377,
+        "date_posted": 1798213188,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=145293",
+        "locations": [
+            "Bromont, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Veregy",
+        "id": "bdeba13b-aa8d-4af7-abf8-aef3f32af4df",
+        "title": "Energy Engineer",
+        "active": true,
+        "date_updated": 1798213170,
+        "date_posted": 1798213142,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5bf927d-75b0-4e6e-8d59-de5517866227&jobId=9201302533317_48&requisitionId=9201302533317_48",
+        "locations": [
+            "Hoffman Estates, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Veregy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "The Manitowoc Company",
+        "id": "ce933a53-ef90-4535-b521-39c440a0476b",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798213009,
+        "date_posted": 1798212945,
+        "url": "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3369",
+        "locations": [
+            "Shady Grove, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Manitowoc-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
