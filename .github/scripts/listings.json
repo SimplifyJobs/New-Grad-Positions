@@ -359436,5 +359436,493 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Deloitte",
+        "id": "0c826f79-32bd-4085-b9fb-00d588f882a0",
+        "title": "Tech & Transformation New Grad - Engineering",
+        "active": true,
+        "date_updated": 1798229567,
+        "date_posted": 1798229466,
+        "url": "https://careers.deloitte.ca/job/Toronto,-ON-Tech-&-Transformation-Engineering-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1455672100/?ats=successfactors",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Toronto, ON, Canada",
+            "Ottawa, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Deloitte",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Deloitte",
+        "id": "2748bdc6-7cac-44e8-b3c9-dbc0a093a621",
+        "title": "Engineering New Grad - EAI&D",
+        "active": true,
+        "date_updated": 1798229566,
+        "date_posted": 1798229466,
+        "url": "https://careers.deloitte.ca/job/Toronto,-ON-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-1-ON-M5H-0A9/1455672200/?ats=successfactors",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Toronto, ON, Canada",
+            "Ottawa, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Deloitte",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Sterling Computers",
+        "id": "aea3bd1b-cc77-46cb-9160-1daeb9cfb950",
+        "title": "Backend ML Engineer",
+        "active": true,
+        "date_updated": 1798229541,
+        "date_posted": 1798229359,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da76a366-c959-4b2c-a12e-7c294e0c1658&jobId=9201451717624_1&requisitionId=9201451717624_1",
+        "locations": [
+            "North Sioux City, SD"
+        ],
+        "company_url": "https://simplify.jobs/c/Sterling-Computers",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Pike Corporation",
+        "id": "60b7e936-d233-46e1-9b3d-e3e28c8b51f8",
+        "title": "GIS Technician 1",
+        "active": true,
+        "date_updated": 1798229446,
+        "date_posted": 1798229338,
+        "url": "https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004079",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Pike-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "J.W. Speaker",
+        "id": "66a1d6b2-c15c-4b0e-a2bf-b9cf5efde5db",
+        "title": "Electronic Engineering Technician",
+        "active": true,
+        "date_updated": 1798229161,
+        "date_posted": 1798229006,
+        "url": "https://recruiting.ultipro.com/JWS1000/JobBoard/3f2cb93c-c041-b65a-1edb-09573a51de1a/OpportunityDetail?opportunityId=b041cfef-68c1-4751-ae9b-24cbe9fa3045",
+        "locations": [
+            "Germantown, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/JW-Speaker",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "JANSON",
+        "id": "ed8bed54-bf13-4504-a65b-a69b2b6924c7",
+        "title": "Junior Data Analyst/Developer",
+        "active": true,
+        "date_updated": 1798229161,
+        "date_posted": 1796080905,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3920699",
+        "locations": [
+            "Killeen, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Janson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lockheed Martin",
+        "id": "7c7ae2b5-88c5-4aff-8081-7d7069e5e104",
+        "title": "Sustainment Engineer",
+        "active": true,
+        "date_updated": 1798228981,
+        "date_posted": 1798228939,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996476188280",
+        "locations": [
+            "Owego, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Aret\u00e9 Associates",
+        "id": "57790e4d-ca86-4c91-a75f-827055fa6f7a",
+        "title": "Software Engineer - Scientific Computing",
+        "active": true,
+        "date_updated": 1798229017,
+        "date_posted": 1798228874,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079639196_1&requisitionId=9201079639196_1",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Arete-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "a1e65ccc-8c4c-417d-97c5-347345ba166f",
+        "title": "Early Career Software Engineer - F35 Displays Applications",
+        "active": true,
+        "date_updated": 1798229006,
+        "date_posted": 1798228846,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996476225665",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Aret\u00e9 Associates",
+        "id": "4ef9aa66-6d09-4da6-8194-5074aab0e643",
+        "title": "New Product Introduction Test Engineer New Grad",
+        "active": true,
+        "date_updated": 1798229019,
+        "date_posted": 1798228876,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201064605575_1&requisitionId=9201064605575_1",
+        "locations": [
+            "Healdsburg, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Arete-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Aret\u00e9 Associates",
+        "id": "82b2d0a7-f227-4170-a197-dbb29a2b9fb2",
+        "title": "Software Engineer - Scientific Computing",
+        "active": true,
+        "date_updated": 1798229019,
+        "date_posted": 1798228869,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201078586948_1&requisitionId=9201078586948_1",
+        "locations": [
+            "Northridge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Arete-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Aret\u00e9 Associates",
+        "id": "98fa26a4-09cc-49e8-acfd-7a55d1e0721d",
+        "title": "Signal and Image Processing Scientist",
+        "active": true,
+        "date_updated": 1798229016,
+        "date_posted": 1798228870,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201096460749_86&requisitionId=9201096460749_86",
+        "locations": [
+            "Northridge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Arete-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lockheed Martin",
+        "id": "28623845-45a4-48d8-b837-f73c706601dc",
+        "title": "DevSecOps Software Engineer - RMS Core",
+        "active": true,
+        "date_updated": 1798229017,
+        "date_posted": 1798228882,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996476521323",
+        "locations": [
+            "Mt Laurel Township, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "499ad4cc-e845-4fe0-b322-6be13c657f39",
+        "title": "Electronics Engineer 2 - Space",
+        "active": true,
+        "date_updated": 1798229014,
+        "date_posted": 1798228853,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996476939595",
+        "locations": [
+            "Cape Canaveral, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Aret\u00e9 Associates",
+        "id": "054da04d-ea85-44dd-91f1-24a5aa93bc5a",
+        "title": "Scientist \u2013 Data Analytics",
+        "active": true,
+        "date_updated": 1798229017,
+        "date_posted": 1798228869,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201096460749_173&requisitionId=9201096460749_173",
+        "locations": [
+            "Northridge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Arete-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "59821940-26c2-49fc-9b98-9f3e3e939376",
+        "title": "Entry-Level Test Engineer - Missile/Sensor Systems",
+        "active": true,
+        "date_updated": 1798228817,
+        "date_posted": 1798228738,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477565007",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "93e9d67b-38db-432c-9cc9-19063377e231",
+        "title": "Engineering Aide Specialist",
+        "active": true,
+        "date_updated": 1798228836,
+        "date_posted": 1798228647,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478037617",
+        "locations": [
+            "Ocala, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "70d534f6-17e9-4d90-adc3-7dcc940dedca",
+        "title": "Embedded Software Engineer Associate",
+        "active": true,
+        "date_updated": 1798228828,
+        "date_posted": 1798228636,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478151819",
+        "locations": [
+            "Grand Prairie, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "c82558d0-b26d-4ac0-a3d5-35964092c6f8",
+        "title": "Component Engineer Associate",
+        "active": true,
+        "date_updated": 1798228843,
+        "date_posted": 1798228671,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477701621",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lockheed Martin",
+        "id": "3b10814e-767c-43f1-9b1e-62bb4837ad5a",
+        "title": "A/AI Machine Learning Engineer - Enterprise Business Services",
+        "active": true,
+        "date_updated": 1798228842,
+        "date_posted": 1798228644,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477966218",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "93c2418e-0e06-49af-b78e-da0a5a99b7ed",
+        "title": "System Integration and Test Associate Engineer",
+        "active": true,
+        "date_updated": 1798228817,
+        "date_posted": 1798228675,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477828957",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "30102191-94b7-45ad-9592-48e9255f3d60",
+        "title": "Systems Integration/Test Engineer Associate",
+        "active": true,
+        "date_updated": 1798228847,
+        "date_posted": 1798228676,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477826172",
+        "locations": [
+            "Dartmouth, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "4afa9cea-0ac3-4aa6-a7da-2361217ebeda",
+        "title": "Systems Integration & Test Engineer",
+        "active": true,
+        "date_updated": 1798228817,
+        "date_posted": 1798228713,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477757847",
+        "locations": [
+            "Chelmsford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "a3adb301-44c4-4081-8147-79c213a6c4cc",
+        "title": "Hardware Engineer Associate",
+        "active": true,
+        "date_updated": 1798228817,
+        "date_posted": 1798228645,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477933319",
+        "locations": [
+            "Hanover, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
