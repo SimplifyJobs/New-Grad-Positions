@@ -277619,7 +277619,7 @@
         "company_name": "Magna",
         "id": "a864bebf-e087-4574-860e-29229283a0fd",
         "title": "Junior AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792505920,
         "date_posted": 1792454400,
         "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Troy-Michigan-US/Junior-AI-Enigneer_R00266828-1",
@@ -357626,6 +357626,26 @@
             "Westminster, CO"
         ],
         "company_url": "https://simplify.jobs/c/Inovonics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Hilco Vision",
+        "id": "39849732-de6e-4626-a82a-febc885cf4cb",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1798167421,
+        "date_posted": 1798167378,
+        "url": "https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad",
+        "locations": [
+            "Mansfield, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hilco-Vision",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
