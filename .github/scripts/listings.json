@@ -321960,7 +321960,7 @@
         "company_name": "Apple",
         "id": "eeb8a3d8-a05a-4abf-b269-e5682537a216",
         "title": "Engineer New Grad - Evolve - An Apple Services Rotation Program",
-        "active": true,
+        "active": false,
         "date_updated": 1795216391,
         "date_posted": 1795216305,
         "url": "https://jobs.apple.com/en-us/details/200695965",
@@ -357650,6 +357650,26 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cattron",
+        "id": "ba1f5719-7fd3-4cd2-a1e6-8dd46bd58c18",
+        "title": "Electronic Service Technician",
+        "active": true,
+        "date_updated": 1798168323,
+        "date_posted": 1798168205,
+        "url": "https://recruiting.ultipro.com/LAI1003LCHI/JobBoard/3be07688-9bb4-488e-8dea-28c399b45530/OpportunityDetail?opportunityId=5f7df86a-f359-49c6-8ee7-405407c502ac",
+        "locations": [
+            "Warren, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Cattron",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
         ]
     }
 ]
