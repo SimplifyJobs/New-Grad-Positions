@@ -167861,7 +167861,7 @@
         "company_name": "TikTok",
         "id": "ae31bcf5-3524-4c9f-8b9e-361d60f9fa17",
         "title": "Backend Software Engineer New Grad - Creator Strategy",
-        "active": true,
+        "active": false,
         "date_updated": 1786583453,
         "date_posted": 1786583338,
         "url": "https://lifeattiktok.com/search/7672976491146004741",
@@ -357569,6 +357569,26 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Atlantic Bay Mortgage Group",
+        "id": "8e07e3cb-d68c-4970-9f6e-7ad7f27dacb7",
+        "title": "AI Solutions Consultant",
+        "active": true,
+        "date_updated": 1798193344,
+        "date_posted": 1798193267,
+        "url": "https://abmgrp.rec.pro.ukg.net/ATL1013ABMG/JobBoard/011a3f2d-a5cb-41dd-9381-960336b9c020/OpportunityDetail?opportunityId=1d021dde-3802-409e-b5ed-fbecbde9a7a0",
+        "locations": [
+            "Virginia Beach, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Atlantic-Bay-Mortgage-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
