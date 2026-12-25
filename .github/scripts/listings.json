@@ -358949,5 +358949,43 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Britebound",
+        "id": "9210cf1f-6213-4b01-abb0-cb8369ea8af3",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1798241042,
+        "date_posted": 1798240948,
+        "url": "https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Britebound",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Klein Tools",
+        "id": "0e861db8-6b4c-4345-aa6f-386b660499bc",
+        "title": "Leadership Program - Product Management",
+        "active": true,
+        "date_updated": 1798240699,
+        "date_posted": 1788501600,
+        "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13397",
+        "locations": [
+            "Mansfield, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Klein-Tools",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
