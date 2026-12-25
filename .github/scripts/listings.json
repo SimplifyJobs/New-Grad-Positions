@@ -1,27 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "Fireworks AI",
-        "id": "6460dfb3-ab86-4757-b345-032cebc6e1a8",
-        "title": "Associate Product Manager",
-        "active": false,
-        "date_updated": 1777443302,
-        "date_posted": 1777443286,
-        "url": "https://job-boards.greenhouse.io/fireworksai/jobs/4235059009",
-        "locations": [
-            "San Mateo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Fireworks-AI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Welocalize",
         "id": "0f13303e-f2f1-4e7f-b71c-15603aa14803",
@@ -99643,24 +99622,6 @@
             "Master's",
             "PhD"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "xAI",
-        "id": "e447124e-8631-4087-b1be-9c4e9c72a118",
-        "title": "AI Tutor Russian",
-        "active": false,
-        "date_updated": 1783981583,
-        "date_posted": 1777442701,
-        "url": "https://job-boards.greenhouse.io/xai/jobs/5123528007",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/XAI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
