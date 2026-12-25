@@ -1,69 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "ICF International",
-        "id": "7f60e73c-5f31-4924-bd49-5be38f1c9bf9",
-        "title": "Associate Salesforce Help Desk Analyst",
-        "active": false,
-        "date_updated": 1777424761,
-        "date_posted": 1777424705,
-        "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Associate-Salesforce-Help-Desk-Analyst--Remote--TT_R2601492",
-        "locations": [
-            "Reston, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/ICF-International",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Akuna Capital University",
-        "id": "fabc45c2-5cc5-4891-bb61-145cdd6b0c7e",
-        "title": "Junior Quantitative Researcher - Prediction Markets",
-        "active": false,
-        "date_updated": 1777424761,
-        "date_posted": 1777424759,
-        "url": "https://www.akunacapital.com/careers/job/7863348/?gh_jid=7863348",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Akuna-Capital-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Intertek",
-        "id": "829121e5-c71f-4554-b55b-d96ddf392c78",
-        "title": "Engineer - Electrical Safety",
-        "active": false,
-        "date_updated": 1777425086,
-        "date_posted": 1777424755,
-        "url": "https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/14627",
-        "locations": [
-            "Plano, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Intertek",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Fireworks AI",
         "id": "6460dfb3-ab86-4757-b345-032cebc6e1a8",
@@ -2461,27 +2398,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "ce48ddb5-e8b7-4b5f-a82f-62cc7945f2b7",
-        "title": "Research Scientist - Tiktok Recommendation - Nextgen LLM",
-        "active": true,
-        "date_updated": 1777622221,
-        "date_posted": 1777425028,
-        "url": "https://lifeattiktok.com/search/7633605978976520453",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "PhD"
         ]
     },
     {
@@ -340845,7 +340761,7 @@
         "company_name": "MetroStar",
         "id": "16d15172-a33e-465c-8d23-095d0910da42",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796772601,
         "date_posted": 1796759063,
         "url": "https://metrostar.com/job-post/?gh_jid=8228702003",
