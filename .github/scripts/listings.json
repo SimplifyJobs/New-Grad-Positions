@@ -357590,5 +357590,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "ce48ddb5-e8b7-4b5f-a82f-62cc7945f2b7",
+        "title": "Research Scientist - Tiktok Recommendation, Nextgen LLM, Global Frontier Tech Recruitment Program, 2027 Start, PhD",
+        "active": true,
+        "date_updated": 1796976362,
+        "date_posted": 1781503903,
+        "url": "https://lifeattiktok.com/search/7633605978976520453",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "PhD"
+        ]
     }
 ]
