@@ -357590,5 +357590,84 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Deaconess Health System",
+        "id": "0a63f714-9241-4569-8a09-b1c20f72f33e",
+        "title": "Practice Coordinator - Benefit Solutions",
+        "active": true,
+        "date_updated": 1798197727,
+        "date_posted": 1798197569,
+        "url": "https://deaconess.rec.pro.ukg.net/DEA1005DEAC/JobBoard/a1f943e7-8d4d-4348-bf5e-4664f78d3abb/OpportunityDetail?opportunityId=f51d2eb2-53f5-4c7e-8a38-92e412e064c8",
+        "locations": [
+            "Evansville, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Deaconess-Health-System",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Stanford University",
+        "id": "7dc6ab08-3495-478a-91db-dd599e37b704",
+        "title": "Predoctoral Research Fellow",
+        "active": true,
+        "date_updated": 1798197488,
+        "date_posted": 1798197415,
+        "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201190",
+        "locations": [
+            "Stanford, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stanford-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stanford University",
+        "id": "41c8c5bb-c67f-4195-b2bc-2ff49f502a20",
+        "title": "Research Data Analyst",
+        "active": true,
+        "date_updated": 1798197488,
+        "date_posted": 1798197411,
+        "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819",
+        "locations": [
+            "Washington, DC",
+            "Stanford, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stanford-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of Redlands",
+        "id": "b834bb52-72c2-420b-a033-e2403b06f83a",
+        "title": "Data Analyst - Inland Empire Mental Health Training & Integration Center",
+        "active": true,
+        "date_updated": 1798196581,
+        "date_posted": 1798196503,
+        "url": "https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c",
+        "locations": [
+            "Redlands, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Redlands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
