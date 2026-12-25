@@ -357574,5 +357574,65 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nova Biomedical",
+        "id": "508b2abd-c90b-447f-8804-f3826e073ed2",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798156126,
+        "date_posted": 1797957037,
+        "url": "https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/NovaBiomedical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tepa",
+        "id": "cb14e7cf-055b-4eff-9e10-ec0e6f3ef684",
+        "title": "Application Developer",
+        "active": true,
+        "date_updated": 1798155902,
+        "date_posted": 1797379200,
+        "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340",
+        "locations": [
+            "Alexandria, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tepa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Decision Technologies",
+        "id": "c09a7d6a-caaa-4820-98b7-82469a8a1b19",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1798155925,
+        "date_posted": 1798155822,
+        "url": "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/Decision-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
