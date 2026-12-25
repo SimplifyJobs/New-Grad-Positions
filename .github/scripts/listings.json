@@ -358691,5 +358691,750 @@
             "Bachelor's",
             "Associate's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lockheed Martin",
+        "id": "a5631234-0f85-4ae4-9354-052664dc0f8e",
+        "title": "Software Engineer - RMS Core",
+        "active": true,
+        "date_updated": 1798228622,
+        "date_posted": 1798228605,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477956490",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lockheed Martin",
+        "id": "3fb43d08-483b-4aec-b07f-16975660b4e3",
+        "title": "Software Engineer - Modeling & Simulation, RMS Core",
+        "active": true,
+        "date_updated": 1798228622,
+        "date_posted": 1798228596,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478247901",
+        "locations": [
+            "Mt Laurel Township, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "488496a3-f2ec-4dad-a034-1d4900ed9180",
+        "title": "Associate Systems Integration Engineer",
+        "active": true,
+        "date_updated": 1798228622,
+        "date_posted": 1798228581,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477828960",
+        "locations": [
+            "Grand Prairie, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "8678a0e2-7c87-4b34-97e1-b4a781fe4a5d",
+        "title": "Systems Integration and Test Engineer",
+        "active": true,
+        "date_updated": 1798228622,
+        "date_posted": 1798228596,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996476323616",
+        "locations": [
+            "Grand Prairie, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lockheed Martin",
+        "id": "b7a61548-f060-43ea-9a4c-8a239c11d33b",
+        "title": "Software Engineer Associate - RMS Core",
+        "active": true,
+        "date_updated": 1798228639,
+        "date_posted": 1798228489,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478597866",
+        "locations": [
+            "Owego, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lockheed Martin",
+        "id": "6a2fc117-8ac5-4c65-a08b-da70770c5031",
+        "title": "Software Engineer Early Career",
+        "active": true,
+        "date_updated": 1798228634,
+        "date_posted": 1798228477,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478132136",
+        "locations": [
+            "King of Prussia, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "5e0d376e-e59c-4311-9d13-a4e69d2b98e1",
+        "title": "Electrical Engineer Level 2",
+        "active": true,
+        "date_updated": 1798228685,
+        "date_posted": 1798228564,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478263162",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lockheed Martin",
+        "id": "d55286fa-0956-4193-a9e3-61f41aac1687",
+        "title": "AI Machine Learning Engineering Asc - Space",
+        "active": true,
+        "date_updated": 1798228634,
+        "date_posted": 1798228479,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304546",
+        "locations": [
+            "Littleton, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "83ac316d-2b8d-47db-95d1-95815b9b71c5",
+        "title": "Systems Integration/Test Engineer",
+        "active": true,
+        "date_updated": 1798228622,
+        "date_posted": 1798228567,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478385026",
+        "locations": [
+            "Camden, AR"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lockheed Martin",
+        "id": "c25be901-0050-4a54-832c-fc93bc9eaa2d",
+        "title": "Data Analyst Early Career - GRS/Core-LMLS Aero Segment",
+        "active": true,
+        "date_updated": 1798228653,
+        "date_posted": 1798228523,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012796",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lockheed Martin",
+        "id": "b2c976b2-7753-4159-94f9-00cc6b62d289",
+        "title": "Data Scientist Asc \u2013 Early Career",
+        "active": true,
+        "date_updated": 1798228622,
+        "date_posted": 1798228523,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477990513",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lockheed Martin",
+        "id": "98731328-40bc-46f2-9223-b5a3f90d84f0",
+        "title": "Data Analyst Early Career",
+        "active": true,
+        "date_updated": 1798228653,
+        "date_posted": 1798228524,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012766",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "f69bc68d-4cf6-4171-a007-56620c6537da",
+        "title": "Component Engineer Associate Early Career - Space",
+        "active": true,
+        "date_updated": 1798228652,
+        "date_posted": 1798228521,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477853198",
+        "locations": [
+            "Littleton, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lockheed Martin",
+        "id": "c5589ee5-b3d8-4fe6-a7d3-ed502610c6a6",
+        "title": "Software Engineer \u2013 Early Career - Space",
+        "active": true,
+        "date_updated": 1798228622,
+        "date_posted": 1798228485,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477384815",
+        "locations": [
+            "Littleton, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "ab40637c-dd97-4ddd-9559-8ce7366a044c",
+        "title": "Software Engineer \u2013 Early Career - Space",
+        "active": true,
+        "date_updated": 1798228622,
+        "date_posted": 1798228525,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477413305",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "4db10285-66b0-40f7-a6d6-64640408a04c",
+        "title": "Electrical Engineer Early Career - RMS Core",
+        "active": true,
+        "date_updated": 1798228661,
+        "date_posted": 1798228523,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477784508",
+        "locations": [
+            "Owego, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lockheed Martin",
+        "id": "28c9ad11-c524-400c-a923-30ef55704eac",
+        "title": "Artificial Intelligence Machine Learning Engineering \u2013 Early Career - Space",
+        "active": true,
+        "date_updated": 1798228636,
+        "date_posted": 1798228483,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304747",
+        "locations": [
+            "Littleton, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lockheed Martin",
+        "id": "61d0007d-fa7f-4c94-b0d9-d843a3436234",
+        "title": "Machine Learning Engineer Associate \u2013 Early Career - Space",
+        "active": true,
+        "date_updated": 1798228633,
+        "date_posted": 1798228478,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477266627",
+        "locations": [
+            "Littleton, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lockheed Martin",
+        "id": "924c69b1-4cf1-44aa-a2d1-f58ebe0b6e90",
+        "title": "Software Engineer \u2013 Early Career - Space",
+        "active": true,
+        "date_updated": 1798228622,
+        "date_posted": 1798228523,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477413298",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "PHI Aviation",
+        "id": "06688316-6740-4285-8399-d479a6effc9b",
+        "title": "Associate AI Engineer",
+        "active": true,
+        "date_updated": 1798228622,
+        "date_posted": 1795996800,
+        "url": "https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559",
+        "locations": [
+            "Lafayette, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/PHI-Aviation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Baptist Memorial Health Care",
+        "id": "85f89d76-04b6-433e-a9c4-65ef04e72a48",
+        "title": "Workforce Engineer Entry Level",
+        "active": true,
+        "date_updated": 1798228533,
+        "date_posted": 1798228409,
+        "url": "https://fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35748",
+        "locations": [
+            "Memphis, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Baptist-Memorial-Health-Care",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Oceaneering",
+        "id": "835356ef-4129-410b-98ac-4b26d113a525",
+        "title": "Navigation Analyst 1",
+        "active": true,
+        "date_updated": 1798228497,
+        "date_posted": 1798228334,
+        "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12123",
+        "locations": [
+            "Suitland-Silver Hill, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Oceaneering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Oceaneering",
+        "id": "82c0990a-8a85-4096-ba6c-adf2671b8552",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798228502,
+        "date_posted": 1798228338,
+        "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11710",
+        "locations": [
+            "Hanover, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Oceaneering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Spatial Front",
+        "id": "6dfe2966-2f53-4655-997f-7261f5a16948",
+        "title": "Associate Software Developer",
+        "active": true,
+        "date_updated": 1798228303,
+        "date_posted": 1798228188,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Spatial-Front",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "VSolvit",
+        "id": "9fb6abdc-8189-45b8-bdb7-fbb4e5545afe",
+        "title": "Junior Full Stack Developer",
+        "active": true,
+        "date_updated": 1798228131,
+        "date_posted": 1798228078,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206175511905_1&requisitionId=9206175511905_1",
+        "locations": [
+            "Norco, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/VSolvit",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "VSolvit",
+        "id": "48f9ae42-dab7-48a1-8091-979ceb91b1c8",
+        "title": "Business Data Analyst 1",
+        "active": true,
+        "date_updated": 1798228135,
+        "date_posted": 1798228075,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206594335396_1&requisitionId=9206594335396_1",
+        "locations": [
+            "Norco, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/VSolvit",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "VSolvit",
+        "id": "3051ba06-94ad-462b-a71d-970b0c43a3b7",
+        "title": "Data Scientist 1-Financial & Time Series Forecasting",
+        "active": true,
+        "date_updated": 1798228139,
+        "date_posted": 1798228074,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206740623670_1&requisitionId=9206740623670_1",
+        "locations": [
+            "Norco, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/VSolvit",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "VSolvit",
+        "id": "38b59e45-2ce7-4998-bd0c-0b592b06e12f",
+        "title": "Junior Software Developer - C++",
+        "active": true,
+        "date_updated": 1798228132,
+        "date_posted": 1798228078,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206357871975_1&requisitionId=9206357871975_1",
+        "locations": [
+            "Norco, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/VSolvit",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "PlanetiQ",
+        "id": "8d5be8d7-866b-4b0c-9b00-bf207e7057e1",
+        "title": "Entry-Level Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1798227901,
+        "date_posted": 1798227860,
+        "url": "https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply",
+        "locations": [
+            "Golden, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/PlanetiQ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "PlanetiQ",
+        "id": "c8f2d555-087d-4da9-9929-71b287516660",
+        "title": "Entry-Level Full-Stack Software Engineer",
+        "active": true,
+        "date_updated": 1798227901,
+        "date_posted": 1798227861,
+        "url": "https://planetiq.breezy.hr/p/5df2cc644ea5/apply",
+        "locations": [
+            "Golden, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/PlanetiQ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Hidden Level",
+        "id": "6e256e47-f43b-4ccc-a222-910cf82a7621",
+        "title": "Electrical Engineer - Digital Hardware",
+        "active": true,
+        "date_updated": 1798227910,
+        "date_posted": 1798227742,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201484147374_1&requisitionId=9201484147374_1",
+        "locations": [
+            "Syracuse, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Hidden-Level",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Southern Farm Bureau Casualty Insurance Company",
+        "id": "9f4c0b4a-6dba-48ef-9934-ac7715ae29a9",
+        "title": "Software Developer Associate",
+        "active": true,
+        "date_updated": 1798227737,
+        "date_posted": 1798227556,
+        "url": "https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=4ce62745-fe0b-4bf5-a030-1d41c0240722",
+        "locations": [
+            "Cayce, SC",
+            "Little Rock, AR",
+            "Baton Rouge, LA",
+            "Ridgeland, MS"
+        ],
+        "company_url": "https://simplify.jobs/c/Southern-Farm-Bureau-Casualty-Insurance-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Southern Farm Bureau Casualty Insurance Company",
+        "id": "6704e15c-6161-42cf-8aae-65ff90853a42",
+        "title": "Software Developer, Associate",
+        "active": true,
+        "date_updated": 1798227736,
+        "date_posted": 1798227556,
+        "url": "https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=27a95c75-d839-4734-810d-dae09bbb8237",
+        "locations": [
+            "Little Rock, AR",
+            "Baton Rouge, LA",
+            "Columbia, SC",
+            "Ridgeland, MS"
+        ],
+        "company_url": "https://simplify.jobs/c/Southern-Farm-Bureau-Casualty-Insurance-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "New York Life Insurance Company",
+        "id": "073c6d0f-7da7-4706-a47e-e624ad971aab",
+        "title": "Quantitative Research Analyst Senior Associate",
+        "active": true,
+        "date_updated": 1798227380,
+        "date_posted": 1798227254,
+        "url": "https://newyorklife.eightfold.ai/careers/job/45759905",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/New-York-Life-Insurance-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Minth Group",
+        "id": "734c39f2-7d63-4b86-96d4-360e9e709360",
+        "title": "AI Engineer - Embedded Enablement & Agentic AI",
+        "active": true,
+        "date_updated": 1798227406,
+        "date_posted": 1798227340,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7",
+        "locations": [
+            "Wixom, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Minth-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "Associate's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "GM Performance Power Units",
+        "id": "94f867fa-b042-4cd7-a266-f52c1d0941a1",
+        "title": "Embedded Software Engineer - Energy Recovery System",
+        "active": true,
+        "date_updated": 1798227182,
+        "date_posted": 1781496000,
+        "url": "https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/887",
+        "locations": [
+            "Concord, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/GM-Performance-Power-Units",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Fresh Start Foods",
+        "id": "8f9f4603-2171-4073-aa48-2f97a090928e",
+        "title": "Cook",
+        "active": true,
+        "date_updated": 1798227004,
+        "date_posted": 1793836800,
+        "url": "https://gfs.wd5.myworkdayjobs.com/freshstartfoods/job/Milton-Ontario/Cook_R-59661",
+        "locations": [
+            "Milton, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Fresh-Start-Foods",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
