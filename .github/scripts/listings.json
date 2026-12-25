@@ -1,48 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Welocalize",
-        "id": "0f13303e-f2f1-4e7f-b71c-15603aa14803",
-        "title": "Data Labeling Associate",
-        "active": false,
-        "date_updated": 1777453921,
-        "date_posted": 1777453889,
-        "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Data-Labeling-Associate_R0007638",
-        "locations": [
-            "SF",
-            "Remote in USA",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Welocalize",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "MBDA",
-        "id": "7e87997e-37e9-4dd0-a92d-8538385b6870",
-        "title": "Electronics Technician - Calibration & Maintenance",
-        "active": false,
-        "date_updated": 1777454101,
-        "date_posted": 1777454051,
-        "url": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Stevenage/Electronics-Technician---Calibration---Maintenance_R35819",
-        "locations": [
-            "Letchworth Garden City, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/MBDA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "BlueCross BlueShield of South Carolina",
         "id": "0ffd31fb-7064-498f-a880-95c4cb17d90b",
@@ -27403,26 +27361,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Quest Global",
-        "id": "9ad95b14-c800-46b1-bb2b-13564a60d514",
-        "title": "Process Engineering Technician",
-        "active": false,
-        "date_updated": 1779829562,
-        "date_posted": 1777453685,
-        "url": "https://careers.quest-global.com/global/en/job/P-118226",
-        "locations": [
-            "Derby, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Quest-Global",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
