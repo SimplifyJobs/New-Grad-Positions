@@ -363310,5 +363310,50 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Fulton County, Georgia",
+        "id": "9e256c90-be07-421b-aa50-49e981a34337",
+        "title": "Geospatial Systems Analyst 1",
+        "active": true,
+        "date_updated": 1798313075,
+        "date_posted": 1797829200,
+        "url": "https://www.governmentjobs.com/careers/fulton/jobs/5587689-0",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Fulton-County-Georgia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "W\u00fcrth Industry USA",
+        "id": "ada0b833-7590-4dab-8d07-1e1c567d68a4",
+        "title": "Article Control Specialist",
+        "active": true,
+        "date_updated": 1798312501,
+        "date_posted": 1798312347,
+        "url": "https://recruiting.ultipro.com/wur1001wgna/JobBoard/34e6b3d9-3d90-4d17-8e3f-b817be812748/OpportunityDetail?opportunityId=0c4a6f37-2750-48d9-b86b-55cf43d955de",
+        "locations": [
+            "Bondurant, IA",
+            "Greenwood, IN",
+            "Sanford, FL",
+            "Brooklyn Park, MN",
+            "Roanoke, VA",
+            "Gainesville, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Wurth-Industry-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
