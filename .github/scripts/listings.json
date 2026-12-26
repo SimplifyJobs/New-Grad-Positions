@@ -324698,7 +324698,7 @@
         "company_name": "Capgemini",
         "id": "44325c51-6951-4d2c-99a0-dce267a3de41",
         "title": "AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795620251,
         "date_posted": 1795620087,
         "url": "https://careers.capgemini.com/job/London-AI-Engineer/1460584633/?ats=successfactors",
@@ -358941,6 +358941,26 @@
             "Remote in USA"
         ],
         "company_url": "https://simplify.jobs/c/Career-Certified",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Leader Bank",
+        "id": "8beaef2a-df88-4b26-93d9-43c4b47f627d",
+        "title": "AI & Automation Engineer",
+        "active": true,
+        "date_updated": 1798251123,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/2d0660f048d1577553c84da2e7e542e0/jobs/236917",
+        "locations": [
+            "Arlington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Leader-Bank",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
