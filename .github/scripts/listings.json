@@ -349381,7 +349381,7 @@
         "company_name": "EVgo",
         "id": "d69f5e42-6b56-4fdf-921c-f0d31e3f73db",
         "title": "Hardware Laboratory Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1797505221,
         "date_posted": 1785547419,
         "url": "https://ats.rippling.com/evgo-careers/jobs/2edc6085-0204-43f3-88de-8aebf0997c58",
@@ -356035,7 +356035,7 @@
         "company_name": "Luther Seminary",
         "id": "d5e28ecd-9c69-4b25-a50d-6e1fdaa0b9a2",
         "title": "Institutional Research Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1798154675,
         "date_posted": 1798154603,
         "url": "https://ats.rippling.com/luther-seminary-job-board/jobs/f254d252-0b86-4a62-8e92-ba5e12ec41f3",
@@ -359803,6 +359803,725 @@
             "Tyler, TX"
         ],
         "company_url": "https://simplify.jobs/c/Texas-Democratic-Party",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ayar Labs",
+        "id": "6c1f511d-dda9-4874-858e-cd15140a2cda",
+        "title": "AI Automation - HR and Global Operations",
+        "active": true,
+        "date_updated": 1798284421,
+        "date_posted": 1798284304,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa2397f4601a27b997c45066a",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Ayar-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Salute",
+        "id": "e331193c-f405-462c-b9f9-0e85e6a262a1",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1798284283,
+        "date_posted": 1798284075,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&jobId=9203188216758_133&requisitionId=9203188216758_133",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Salute",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MACOM",
+        "id": "b375a069-8249-4d17-b016-7f6f10358c70",
+        "title": "Product Engineer 1 - RF/Microwave Module Products",
+        "active": true,
+        "date_updated": 1798284247,
+        "date_posted": 1798284139,
+        "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3576/application?c=macomtech",
+        "locations": [
+            "Nashua, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/MACOM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MACOM",
+        "id": "926d11ae-4cb0-47ca-a900-f34b0dbc6e19",
+        "title": "Diode Integration Engineer",
+        "active": true,
+        "date_updated": 1798284247,
+        "date_posted": 1798284141,
+        "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/2991/application?c=macomtech",
+        "locations": [
+            "Lowell, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MACOM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MACOM",
+        "id": "5b52e3fd-7383-4f3b-b968-edae37198579",
+        "title": "Product Engineer",
+        "active": true,
+        "date_updated": 1798284247,
+        "date_posted": 1798284141,
+        "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3392/application?c=macomtech",
+        "locations": [
+            "Lowell, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MACOM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MACOM",
+        "id": "488b60c9-e304-43a5-8ed7-1f4f112b280b",
+        "title": "IC Layout Drafter",
+        "active": true,
+        "date_updated": 1798284247,
+        "date_posted": 1798284136,
+        "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3935/application?c=macomtech",
+        "locations": [
+            "Lowell, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MACOM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MACOM",
+        "id": "49b37a2a-82b3-4b33-a4ca-57892f02200b",
+        "title": "Electronic Design Engineer 1",
+        "active": true,
+        "date_updated": 1798284247,
+        "date_posted": 1798284137,
+        "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3895/application?c=macomtech",
+        "locations": [
+            "Northampton, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MACOM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MACOM",
+        "id": "54bc8d6d-379d-4fa0-b179-4376f9bafa46",
+        "title": "Product Engineer - RF/MMIC",
+        "active": true,
+        "date_updated": 1798284247,
+        "date_posted": 1798284139,
+        "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3579/application?c=macomtech",
+        "locations": [
+            "Lowell, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MACOM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Visa",
+        "id": "dad40b8f-df3f-42c8-9f98-0735ed2f52c2",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1798284097,
+        "date_posted": 1786233600,
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Austin-TX/SW-Engineer_REF086510W",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Visa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Visa",
+        "id": "afc94aa9-cdbe-460e-935b-a5a0259d7438",
+        "title": "Software Engineer - Operations and Infrastructure",
+        "active": true,
+        "date_updated": 1798284097,
+        "date_posted": 1791244800,
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Austin-TX/Software-Engineer--Operations-and-Infrastructure_REF082600W-2",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Visa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Visa",
+        "id": "4a82ccc4-e154-4968-9e67-1b1c6ead068f",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1798284096,
+        "date_posted": 1786233600,
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Austin-TX/SW-Engineer_REF086522W",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Visa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Stock Yards Bank & Trust",
+        "id": "0b5ce110-fbaa-4fab-a908-08fe8f960801",
+        "title": "Enterprise Automation Engineer 1",
+        "active": true,
+        "date_updated": 1798283747,
+        "date_posted": 1796101200,
+        "url": "https://jobs.dayforcehcm.com/en-US/sybt/CANDIDATEPORTAL/jobs/2393",
+        "locations": [
+            "Louisville, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/Stock-Yards-Bank-Trust",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "FiberLight",
+        "id": "604aae3d-c04b-4be2-8e91-4e71d24cf60b",
+        "title": "GIS Technician",
+        "active": true,
+        "date_updated": 1798283701,
+        "date_posted": 1798067499,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753984",
+        "locations": [
+            "Allen, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/FiberLight",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Davey Tree Expert Company",
+        "id": "251528ce-378c-4157-b802-a5bebc67ea21",
+        "title": "Traveling Field Technician",
+        "active": true,
+        "date_updated": 1798283529,
+        "date_posted": 1798283488,
+        "url": "https://jobs.davey.com/job/Charlotte-Traveling-Field-Technician-NC-28205/1133050100/?ats=successfactors",
+        "locations": [
+            "North Carolina"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Davey-Tree-Expert-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Daimler Truck",
+        "id": "eb3714c9-4082-4fc9-a150-773b345c90f7",
+        "title": "Vehicle Control and Upfit Engineer",
+        "active": true,
+        "date_updated": 1798283529,
+        "date_posted": 1797552000,
+        "url": "https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Vehicle-Control-and-Upfit-Engineer_DT-21066-2",
+        "locations": [
+            "Portland, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Daimler-Truck",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lanteris Space Systems",
+        "id": "1f157731-4fe3-42cc-9738-faf55385e0bf",
+        "title": "Simulation Software Engineer",
+        "active": true,
+        "date_updated": 1798283342,
+        "date_posted": 1795564800,
+        "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Simulation-Software-Engineer_R24263",
+        "locations": [
+            "San Jose, CA",
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lanteris-Space-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SEACORP",
+        "id": "e1d0b849-bf7d-4fe9-964e-726d704b320c",
+        "title": "System Engineer 1 - Platforms",
+        "active": true,
+        "date_updated": 1798283399,
+        "date_posted": 1798283295,
+        "url": "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1999/application?c=seacorp",
+        "locations": [
+            "Newport, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/SEACORP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SEACORP",
+        "id": "f15f5006-682a-46aa-b0e5-95114d380ba7",
+        "title": "Software Engineer - Data Analytics",
+        "active": true,
+        "date_updated": 1798283399,
+        "date_posted": 1798283296,
+        "url": "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1997/application?c=seacorp",
+        "locations": [
+            "Manassas, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/SEACORP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SEACORP",
+        "id": "d4519f24-4d76-4da1-9120-e2d81fa34ed1",
+        "title": "Systems Engineer 2",
+        "active": true,
+        "date_updated": 1798283402,
+        "date_posted": 1798283297,
+        "url": "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1977/application?c=seacorp",
+        "locations": [
+            "Middletown, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/SEACORP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SEACORP",
+        "id": "2e04a71d-51ab-4a1f-8def-aae9f28717c9",
+        "title": "Software Engineer 1 - 4, Tactical Navigation Systems",
+        "active": true,
+        "date_updated": 1798283402,
+        "date_posted": 1798283298,
+        "url": "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1775/application?c=seacorp",
+        "locations": [
+            "Norfolk, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/SEACORP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SEACORP",
+        "id": "444a4431-9f97-420b-9892-c2a2fe1f4522",
+        "title": "Test and Evaluation Technician 1 - II, III, IV",
+        "active": true,
+        "date_updated": 1798283403,
+        "date_posted": 1798283297,
+        "url": "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1782/application?c=seacorp",
+        "locations": [
+            "Norfolk, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/SEACORP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SEACORP",
+        "id": "3308ea97-bd01-4a1d-aafd-646a200d85c0",
+        "title": "Systems Engineer 1 - Electronic Warfare",
+        "active": true,
+        "date_updated": 1798283401,
+        "date_posted": 1798283297,
+        "url": "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1871/application?c=seacorp",
+        "locations": [
+            "Middletown, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/SEACORP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SEACORP",
+        "id": "505a25e4-90ce-4c55-82ae-c3f3f68d998a",
+        "title": "Software Engineer 1 - Combat Systems Development - Combat Systems Development",
+        "active": true,
+        "date_updated": 1798283400,
+        "date_posted": 1798283296,
+        "url": "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1963/application?c=seacorp",
+        "locations": [
+            "Middletown, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/SEACORP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SEACORP",
+        "id": "02078f49-acab-4cb2-b9b8-2bc610f4b8da",
+        "title": "Software Engineer - Data Platforms",
+        "active": true,
+        "date_updated": 1798283399,
+        "date_posted": 1798283295,
+        "url": "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1995/application?c=seacorp",
+        "locations": [
+            "Manassas, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/SEACORP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SEACORP",
+        "id": "3ad925eb-577a-49b7-a1d5-889f7c37a046",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798283399,
+        "date_posted": 1798283296,
+        "url": "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1935/application?c=seacorp",
+        "locations": [
+            "Newport, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/SEACORP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CNA",
+        "id": "c6528fdf-5056-4766-96ea-3dc897f92359",
+        "title": "Research Specialist - Geospatial/Stats",
+        "active": true,
+        "date_updated": 1798283161,
+        "date_posted": 1787889600,
+        "url": "https://jobs.dayforcehcm.com/en-US/cna/CANDIDATEPORTAL/jobs/7134",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CNA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Ingalls Industries",
+        "id": "dd6dd3fd-6f13-4fbb-b58b-e9d5363e65f2",
+        "title": "Early Career Software Engineer",
+        "active": true,
+        "date_updated": 1798282982,
+        "date_posted": 1798282962,
+        "url": "https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors",
+        "locations": [
+            "Annapolis Junction, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Ingalls-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Huntington Ingalls Industries",
+        "id": "d8374cb4-8326-4afd-a13b-17fbc1b4e47e",
+        "title": "Systems Engineer 1 - Navy Training Systems",
+        "active": true,
+        "date_updated": 1798283047,
+        "date_posted": 1798282961,
+        "url": "https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors",
+        "locations": [
+            "Virginia Beach, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Ingalls-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Huntington Ingalls Industries",
+        "id": "ec2a86f6-d3b6-4b5d-ad72-ced2aec87737",
+        "title": "Radio Frequency / Electronics Technician",
+        "active": true,
+        "date_updated": 1798283047,
+        "date_posted": 1798282961,
+        "url": "https://jobs.hii-tsd.com/job/Dayton-Wright-Patterson-AFB,-O-RF-Electronics-Technician-Secret-Clearance-WPAFB-31262-Ohio/1453497400/?ats=successfactors",
+        "locations": [
+            "Dayton, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Ingalls-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Huntington Ingalls Industries",
+        "id": "7aa3f1e7-75fa-46c3-a654-3c8677b6eb05",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798282982,
+        "date_posted": 1798282967,
+        "url": "https://jobs.hii-tsd.com/job/Pocasset,-MA-Software-Engineer-30476-Mass/1435413100/?ats=successfactors",
+        "locations": [
+            "Pocasset, Bourne, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Ingalls-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD",
+            "JD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Huntington Ingalls Industries",
+        "id": "4a6b002b-0c0e-4381-aa67-217a2f3c6ee9",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "date_updated": 1798283049,
+        "date_posted": 1798282962,
+        "url": "https://jobs.hii-tsd.com/job/Augusta,-GA-Data-Engineer-(Skillbridge-Intern)-28499-Geor/1390994800/?ats=successfactors",
+        "locations": [
+            "Augusta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Ingalls-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Ingalls Industries",
+        "id": "8cfa9946-db7d-430a-b0d7-0944b7376ba0",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1798283040,
+        "date_posted": 1798282955,
+        "url": "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-(Engineer-Software-1)-31585-Mary/1460423800/?ats=successfactors",
+        "locations": [
+            "Columbia, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Ingalls-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Forj Medical",
+        "id": "daed1447-eca6-41c2-a9e5-5922b4e7b5c0",
+        "title": "Software Engineer 2",
+        "active": true,
+        "date_updated": 1798282851,
+        "date_posted": 1797318000,
+        "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1031",
+        "locations": [
+            "St Paul, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Forj-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Citylogix",
+        "id": "d335f05d-e120-4736-912b-3dec3d56229e",
+        "title": "Field Data Collection Technician",
+        "active": true,
+        "date_updated": 1798283161,
+        "date_posted": 1796398681,
+        "url": "https://ats.rippling.com/citylogix/jobs/ab7a03bd-4f77-4b57-a2ae-68e1e81544f3",
+        "locations": [
+            "Seattle, WA",
+            "Dallas, TX",
+            "East Lansing, MI",
+            "Gainesville, FL",
+            "Hammond, LA",
+            "Wakefield, MA",
+            "Columbus, OH",
+            "Bellevue, WA",
+            "Denver, CO",
+            "Alabaster, AL",
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Citylogix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "CodeHS",
+        "id": "de79c81e-e357-4eca-be05-20596f262ad7",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1798283701,
+        "date_posted": 1792448179,
+        "url": "https://ats.rippling.com/codehs/jobs/26051a07-467a-46e4-8ab3-da3019bc0199",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/CodeHS",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
