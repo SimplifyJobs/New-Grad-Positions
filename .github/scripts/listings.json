@@ -363049,5 +363049,266 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "9fc5a186-9473-47ea-b131-06a67046f733",
+        "title": "Digital Design Engineer - Ipsys, Digital Design Front-End",
+        "active": true,
+        "date_updated": 1798301910,
+        "date_posted": 1798301775,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173821033",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Fulgent Therapeutics",
+        "id": "3321ff58-32a8-4109-99e6-fd22bf1c7ad7",
+        "title": "Solutions/Software Analyst/Scientist/Engineer - Workflow",
+        "active": true,
+        "date_updated": 1798301881,
+        "date_posted": 1790121600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e86d60edaf14f62bd0b3f719f912c645/jobs/423885",
+        "locations": [
+            "El Monte, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Fulgent-Therapeutics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TetraMem",
+        "id": "87ebb9e4-267e-4b9c-a928-cfc331afa5ad",
+        "title": "Software Engineer 1 - Compiler & Runtime",
+        "active": true,
+        "date_updated": 1798301762,
+        "date_posted": 1798301659,
+        "url": "https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TetraMem",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "State of Wyoming",
+        "id": "84c5ba5a-bd80-4872-a043-7e9d8203a7ea",
+        "title": "HCBS Data Analyst",
+        "active": true,
+        "date_updated": 1798301746,
+        "date_posted": 1794294000,
+        "url": "https://www.governmentjobs.com/careers/wyoming/jobs/5545958-0",
+        "locations": [
+            "Cheyenne, WY"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Wyoming",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "State of Wyoming",
+        "id": "59b0a7cf-1166-48d6-a223-89f5682379d8",
+        "title": "Records and Data Analyst",
+        "active": true,
+        "date_updated": 1798301750,
+        "date_posted": 1795503600,
+        "url": "https://www.governmentjobs.com/careers/wyoming/jobs/5559409-0",
+        "locations": [
+            "Cheyenne, WY"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Wyoming",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wilson Daniels",
+        "id": "94b678d9-2028-4be3-8f24-483ab9545329",
+        "title": "BI Analyst",
+        "active": true,
+        "date_updated": 1798301701,
+        "date_posted": 1798301539,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68fe538780190088d7efd0b19&id=8a7885aca1f5f45201a232efe60734c0",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Wilson-Daniels",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "United Airlines",
+        "id": "b8618412-ff44-4704-879f-31df3bdeb61e",
+        "title": "Associate Analyst - Operations Performance & Analytics",
+        "active": true,
+        "date_updated": 1798301161,
+        "date_posted": 1797206400,
+        "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/United-Airlines",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Skysong Innovations",
+        "id": "51070415-df53-4c1a-b554-2ac4f948206b",
+        "title": "Student Marketing Analyst",
+        "active": true,
+        "date_updated": 1798301161,
+        "date_posted": 1797811200,
+        "url": "https://asuep.wd5.myworkdayjobs.com/skysonginnovations/job/Scottsdale-AZ/Student-Marketing-Analyst_R1615",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Skysong-Innovations",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lumen Technologies",
+        "id": "f0c6d0cf-c580-4ef0-a4a4-3930cf685e1a",
+        "title": "Software Engineer 2",
+        "active": true,
+        "date_updated": 1798300990,
+        "date_posted": 1798300803,
+        "url": "https://lumen.eightfold.ai/careers/job/1133917584274",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lumen-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Houston Rockets",
+        "id": "3202d339-5750-4f17-849b-9f9bca3bcd8c",
+        "title": "Analyst",
+        "active": true,
+        "date_updated": 1798300981,
+        "date_posted": 1798300851,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c689b7fbd50189ffa65b61208d&id=8a78839ea1ccddec01a1d5c2726b1dad",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Houston-Rockets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wayne State University",
+        "id": "375f49e6-c19e-40b8-903c-5b386c967675",
+        "title": "Research Assistant - Dept. Ophthalmology, Visual and Anatomical Sciences",
+        "active": true,
+        "date_updated": 1798300998,
+        "date_posted": 1798300808,
+        "url": "https://waynetalent.csod.com/ux/ats/careersite/2/requisition/3621/application?c=waynetalent",
+        "locations": [
+            "Detroit, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Wayne-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lumen Technologies",
+        "id": "239f47b2-00ac-41d1-b7a7-e7c8f9b28daf",
+        "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+        "active": true,
+        "date_updated": 1798300993,
+        "date_posted": 1798300803,
+        "url": "https://lumen.eightfold.ai/careers/job/1133917583857",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lumen-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Booyah",
+        "id": "07a6dadf-9fcd-4962-9091-51e272747dc6",
+        "title": "Junior Data Analyst",
+        "active": true,
+        "date_updated": 1798300801,
+        "date_posted": 1796860800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/fd6a67236d41488f8977cbded09126d2/jobs/149836",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Booyah",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
