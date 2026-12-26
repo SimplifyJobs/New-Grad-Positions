@@ -363471,5 +363471,25 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Isuzu North America Corporation",
+        "id": "c64223fa-b4dd-471a-822a-6dd2cccd085e",
+        "title": "Automotive Diagnostic Software Engineer",
+        "active": true,
+        "date_updated": 1798315743,
+        "date_posted": 1785369600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236",
+        "locations": [
+            "Anaheim, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Isuzu-North-America-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
