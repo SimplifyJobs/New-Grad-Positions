@@ -358844,5 +358844,48 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Perle",
+        "id": "5fd8fe86-198c-4a92-81ae-3a674d6e9c7f",
+        "title": "Egocentric Video Data Contributor",
+        "active": true,
+        "date_updated": 1798279025,
+        "date_posted": 1779401280,
+        "url": "https://ats.rippling.com/perle/jobs/52a3f5ca-3d2e-41ef-b407-9fdd16015f2c",
+        "locations": [
+            "Remote in USA",
+            "Remote in Peru",
+            "Remote in Colombia",
+            "Remote in Argentina",
+            "Remote in Canada",
+            "Remote in Brazil"
+        ],
+        "company_url": "https://simplify.jobs/c/Perle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Culper Technology",
+        "id": "3ee48d85-e4c7-4a66-8d13-f70156ac7043",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798277941,
+        "date_posted": 1798154278,
+        "url": "https://ats.rippling.com/culpertechnology/jobs/26553180-3df3-4311-af38-b9d5044c95b6",
+        "locations": [
+            "Annapolis Junction, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Culper-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
