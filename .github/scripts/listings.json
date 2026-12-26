@@ -307803,7 +307803,7 @@
         "company_name": "Eagle Wireless",
         "id": "65eb132a-d750-44a0-a879-2007c75bc010",
         "title": "Test Automation Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794296760,
         "date_posted": 1794296658,
         "url": "https://ats.rippling.com/eagle-wireless/jobs/ada461d3-5a62-4dcf-bf3f-c561bc264c38",
@@ -349183,7 +349183,7 @@
         "company_name": "Fogsphere",
         "id": "87946142-e726-4425-9df1-b131bf574a1c",
         "title": "Junior Software Engineer - With Site Reliability Engineering Influences",
-        "active": true,
+        "active": false,
         "date_updated": 1797502347,
         "date_posted": 1784596589,
         "url": "https://ats.rippling.com/fogsphere/jobs/0adaa747-0dd7-49ba-8514-7cd01438c5f5",
@@ -356135,7 +356135,7 @@
         "company_name": "Skyeton",
         "id": "7de77e2e-f66a-4c7d-b1b9-55f9dd376d67",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798157193,
         "date_posted": 1798157080,
         "url": "https://ats.rippling.com/skyeton-inc/jobs/e15ed58f-43d0-4db7-93ee-fbcddb80af6c",
@@ -358882,6 +358882,397 @@
             "Annapolis Junction, MD"
         ],
         "company_url": "https://simplify.jobs/c/Culper-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "bf9c64b0-4eb3-4ffa-a3ac-fd05bc0c75fd",
+        "title": "Data Analysts",
+        "active": true,
+        "date_updated": 1798280651,
+        "date_posted": 1798280607,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Data-Analysts-MA-02420/1447775200/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "bd25539b-08ec-4f4e-814e-5b5cb732e3cc",
+        "title": "Robotics and Autonomy Assistant Staff",
+        "active": true,
+        "date_updated": 1798280723,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Robotics-and-Autonomy-Assistant-Staff-MA-02420/1448148800/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "57de6ed7-8d4c-40f0-916c-3c2de622f012",
+        "title": "Systems Analyst - Assistant Staff",
+        "active": true,
+        "date_updated": 1798280723,
+        "date_posted": 1798280605,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-Assistant-Staff-MA-02420/1456323800/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "276d43d8-a9a6-48f1-bba1-7ac632e79a05",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1798280651,
+        "date_posted": 1798280610,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Electrical-Engineer-MA-02420/1451608300/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "4ea5243d-579a-42a5-ade8-c7c4a666e99e",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1798280651,
+        "date_posted": 1798280609,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "29fbd5ed-c7cd-4987-b712-bf8dce33126d",
+        "title": "Assistant Technical Staff - Programming",
+        "active": true,
+        "date_updated": 1798280719,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Westford-Assistant-Staff-12-Programming-(LSSC)-MA-01886/1451869400/?ats=successfactors",
+        "locations": [
+            "Westford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "ca3fc030-839a-4824-adc3-e213f744e363",
+        "title": "Electronics and Test Engineer - Electronics, Circuits & Test Engineer",
+        "active": true,
+        "date_updated": 1798280721,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Electronics,-Circuits-&-Test-Engineer-MA-02420/1453686000/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "9df86238-d991-4d7f-8932-6afae295b497",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798280651,
+        "date_posted": 1798280609,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Software-Engineer-MA-02420/1451122700/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "iManage",
+        "id": "fe96e955-5c8f-4119-b20e-11e0135840cc",
+        "title": "Applied AI Engineer",
+        "active": true,
+        "date_updated": 1798280739,
+        "date_posted": 1797369856,
+        "url": "https://job-boards.greenhouse.io/imanage/jobs/4551677009",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/IManage",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "e06b75a6-9e44-4cbf-b56f-5bc907416257",
+        "title": "Communications and Networks Software Development Engineer Assistant Staff",
+        "active": true,
+        "date_updated": 1798280723,
+        "date_posted": 1798280607,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Communications-and-Networks-Software-Development-Engineer-Assistant-Staff-MA-02420/1451789000/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Worldpac",
+        "id": "0e72c607-1d54-45ca-8777-09096e396013",
+        "title": "Associate AI Engineer",
+        "active": true,
+        "date_updated": 1798280651,
+        "date_posted": 1796083200,
+        "url": "https://worldpac.wd108.myworkdayjobs.com/worldpac_careers/job/Oakbrook-IL/Associate-AI-Engineer_R-0002820-1",
+        "locations": [
+            "Oak Brook, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Worldpac",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "0123371d-e556-4901-a4c9-62e28487c3e3",
+        "title": "Technician A - Electronic",
+        "active": true,
+        "date_updated": 1798280718,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Lexington-G94-Technician-A-(Electronic)-MA-02420/1432873200/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lloyds Bank",
+        "id": "cd66658c-8034-4eca-bc3b-edf7f73931d8",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1798280162,
+        "date_posted": 1796947200,
+        "url": "https://lbg.wd3.myworkdayjobs.com/Graduate_careers/job/Halifax/Software-Engineer-Graduate-Scheme--Halifax-_163376-1",
+        "locations": [
+            "Halifax, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Lloyds-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lloyds Bank",
+        "id": "ef4af465-6d29-4274-8e27-47ab2aed3393",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1798280161,
+        "date_posted": 1796947200,
+        "url": "https://lbg.wd3.myworkdayjobs.com/Graduate_careers/job/Leeds/Software-Engineer-Graduate-Scheme--Leeds-_163381-1",
+        "locations": [
+            "Leeds, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Lloyds-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lloyds Bank",
+        "id": "b2b599fb-9ed0-4089-89f5-67b894a5b803",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1798280162,
+        "date_posted": 1796947200,
+        "url": "https://lbg.wd3.myworkdayjobs.com/Graduate_careers/job/Edinburgh/Software-Engineer-Graduate-Scheme--Edinburgh-_163366-1",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Lloyds-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "TSMC",
+        "id": "aceaa8b9-395e-4d06-bee0-c9b07cb59f93",
+        "title": "AI Hardware Research Engineer",
+        "active": true,
+        "date_updated": 1798280148,
+        "date_posted": 1798279947,
+        "url": "https://ro.careers.tsmc.com/job/San-Jose-Principal-Engineer,-AI-Hardware-Research-Engineer-(7870)-CA-95101/1366373766/?ats=successfactors",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TSMC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lloyds Bank",
+        "id": "3dc5ad29-1968-4b1d-bc44-77ed1483edcf",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1798280161,
+        "date_posted": 1796947200,
+        "url": "https://lbg.wd3.myworkdayjobs.com/Graduate_careers/job/Bristol/Software-Engineer-Graduate-Scheme--Bristol-_163325-1",
+        "locations": [
+            "Bristol, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Lloyds-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TSMC",
+        "id": "863abfef-10be-430a-ae97-2bf97c4ad1e9",
+        "title": "AI Forward Deployed Engineer",
+        "active": true,
+        "date_updated": 1798280109,
+        "date_posted": 1798279945,
+        "url": "https://ro.careers.tsmc.com/job/Phoenix-AI-Forward-Deployed-Engineer-AZ-85083/1367547866/?ats=successfactors",
+        "locations": [
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/TSMC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Forterra",
+        "id": "78a38cc6-7c5d-4d9f-b389-68c1ade3d437",
+        "title": "Engineering Technician",
+        "active": true,
+        "date_updated": 1798279944,
+        "date_posted": 1783991455,
+        "url": "https://ats.rippling.com/forterra/jobs/a3027b40-503e-4d33-86a8-6de66e0405f4",
+        "locations": [
+            "Clarksburg, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Forterra",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Menarini Group",
+        "id": "fd1bb802-457e-4e0b-a38d-0a2c4468dd67",
+        "title": "Associate Insights Analyst - US Medical Affairs",
+        "active": true,
+        "date_updated": 1798279807,
+        "date_posted": 1795996800,
+        "url": "https://menarini.wd103.myworkdayjobs.com/Menarini_Global_Careers/job/Remote-Field-Medical---Bridgewater-New-Jersey-USA/Associate--Insights-Analyst--US-Medical-Affairs_JR100134",
+        "locations": [
+            "Bridgewater, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Menarini-Group",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
