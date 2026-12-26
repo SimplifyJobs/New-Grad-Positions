@@ -363355,5 +363355,121 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Navitas Semiconductor",
+        "id": "30b62bb4-6edd-4fa9-8f89-903843031442",
+        "title": "Power Management IC Designer",
+        "active": true,
+        "date_updated": 1798314841,
+        "date_posted": 1794268800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/367539",
+        "locations": [
+            "Torrance, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Navitas-Semiconductor",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "People, Technology and Processes",
+        "id": "e6c2365c-4774-4f7d-acce-78707f23bcae",
+        "title": "Web Developer / Graphics Design Specialist",
+        "active": true,
+        "date_updated": 1798314301,
+        "date_posted": 1790208000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103",
+        "locations": [
+            "New Mexico",
+            "Fort Cavazos, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/People-Technology-And-Processes",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "People, Technology and Processes",
+        "id": "b022b520-bfd3-423b-b5e9-2ac7f4be4067",
+        "title": "Web Developer / Graphics Design Specialist",
+        "active": true,
+        "date_updated": 1798314301,
+        "date_posted": 1790208000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291223",
+        "locations": [
+            "Aberdeen Proving Ground, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/People-Technology-And-Processes",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "People, Technology and Processes",
+        "id": "1f098c56-7434-4296-ba16-b8c768271188",
+        "title": "GIS Analyst",
+        "active": true,
+        "date_updated": 1798314301,
+        "date_posted": 1790208000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291113",
+        "locations": [
+            "White Sands Missile Range, NM"
+        ],
+        "company_url": "https://simplify.jobs/c/People-Technology-And-Processes",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Marketlab",
+        "id": "92c1516d-a643-452b-8c15-95bd06aa6250",
+        "title": "Product Management Specialist - New Product Development",
+        "active": true,
+        "date_updated": 1798313761,
+        "date_posted": 1798313729,
+        "url": "https://recruiting.ultipro.com/WIN1014WINDQ/JobBoard/712ad02c-e865-4454-b2bd-4169a9068265/OpportunityDetail?opportunityId=27aff6e8-cf66-45f2-989a-00f90f210f97",
+        "locations": [
+            "Caledonia, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Marketlab",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Matador Resources",
+        "id": "40898c96-4d33-4996-9b32-8a14a5e6c14c",
+        "title": "GIS Technician",
+        "active": true,
+        "date_updated": 1798313761,
+        "date_posted": 1794268800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/345479c1b33987c13e5badc16ed76d20/jobs/361358",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Matador-Resources",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
