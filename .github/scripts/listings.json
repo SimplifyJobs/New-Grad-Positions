@@ -358987,5 +358987,25 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Career Certified",
+        "id": "d00a25b0-5322-4d59-bb8e-025e2645e61f",
+        "title": "Business Intelligence Analyst - Real Estate",
+        "active": true,
+        "date_updated": 1798241941,
+        "date_posted": 1790316000,
+        "url": "https://jobs.dayforcehcm.com/en-US/ccertified/CANDIDATEPORTAL/jobs/1210",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Career-Certified",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
