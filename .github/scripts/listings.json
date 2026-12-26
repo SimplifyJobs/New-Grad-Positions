@@ -336686,7 +336686,7 @@
         "company_name": "Bank of Montreal",
         "id": "7220608c-eedb-40b9-a70d-b17591a65f3d",
         "title": "Business and Process Analyst New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1796686089,
         "date_posted": 1796601600,
         "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809",
@@ -360525,5 +360525,426 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rush University System for Health",
+        "id": "bfbb96be-b3cc-41a9-87a3-775510672b5c",
+        "title": "Forward Deployed Engineer - AI & Healthcare Technology",
+        "active": true,
+        "date_updated": 1798285145,
+        "date_posted": 1797552000,
+        "url": "https://rush.wd501.myworkdayjobs.com/JoinRush/job/Chicago-Triangle-Office-Building-TOB/Forward-Deployed-Engineer_27108-1",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Rush-University-System-For-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Aero Simulation",
+        "id": "ab0a9461-28f0-4e77-b99e-e83e2ebdcb23",
+        "title": "Computer Systems Engineer - Maritime",
+        "active": true,
+        "date_updated": 1798284962,
+        "date_posted": 1796870795,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722176",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Aero-Simulation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Aero Simulation",
+        "id": "a31a4e9f-6011-454d-8124-ca7cd05ffc27",
+        "title": "Computer Systems Engineer",
+        "active": true,
+        "date_updated": 1798284962,
+        "date_posted": 1797235087,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3912274",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Aero-Simulation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Aero Simulation",
+        "id": "6dd80c1c-f198-4537-a36f-c02b49f957a6",
+        "title": "Systems Engineer - Maritime",
+        "active": true,
+        "date_updated": 1798284962,
+        "date_posted": 1796861406,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722001",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Aero-Simulation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Aero Simulation",
+        "id": "952112cd-2198-4636-808a-38d361447ec4",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798284962,
+        "date_posted": 1793742409,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4636107",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Aero-Simulation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "QinetiQ",
+        "id": "a27067b5-3194-48ef-a257-bcb80c735b26",
+        "title": "Data Scientist Apprentice - UKI",
+        "active": true,
+        "date_updated": 1798284980,
+        "date_posted": 1798284805,
+        "url": "https://careers.qinetiq.com/job/Lincoln-Data-Scientist-Apprenticeship-Level-6-UKI-2027-Engl/1466763733/?ats=successfactors",
+        "locations": [
+            "Lincolnshire, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/QinetiQ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "QinetiQ",
+        "id": "91d16c48-d7fd-492f-b92c-b73316e0b753",
+        "title": "Synthetic Environments & Simulation New Grad",
+        "active": true,
+        "date_updated": 1798284986,
+        "date_posted": 1798284807,
+        "url": "https://careers.qinetiq.com/job/Farnborough-Synthetic-Environments-&-Simulation-Graduate-UKI-2027-Engl/1466775533/?ats=successfactors",
+        "locations": [
+            "Farnborough, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/QinetiQ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "QinetiQ",
+        "id": "f0865086-dd8e-4b5d-89b7-6ead60de17f3",
+        "title": "Graduate Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1798284988,
+        "date_posted": 1798284806,
+        "url": "https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Graduate-UKI-2027-Engl/1466757733/?ats=successfactors",
+        "locations": [
+            "Malvern, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/QinetiQ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "QinetiQ",
+        "id": "c8929ccf-e118-4fd5-85b0-be05c2764220",
+        "title": "Data Scientist Graduate",
+        "active": true,
+        "date_updated": 1798284988,
+        "date_posted": 1798284825,
+        "url": "https://careers.qinetiq.com/job/Farnborough-Data-Science-Graduate,-Farnborough-or-Malvern-UKI-2027-Engl/1466762933/?ats=successfactors",
+        "locations": [
+            "Malvern, UK",
+            "Farnborough, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/QinetiQ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Southwire",
+        "id": "a866bf62-4290-4a01-8286-299815612ce8",
+        "title": "PT Professional",
+        "active": true,
+        "date_updated": 1798284962,
+        "date_posted": 1798284898,
+        "url": "https://careers.southwire.com/job/RemoteOther-PT-Professional-Remo-RemoteOth/1460855400/?ats=successfactors",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Southwire",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CACI",
+        "id": "51242fc9-2cf3-4853-8fb8-30da743f9d4d",
+        "title": "Graduate Software Engineer - National Security",
+        "active": true,
+        "date_updated": 1798284962,
+        "date_posted": 1794790800,
+        "url": "https://jobs.dayforcehcm.com/en-GB/caciltd/CANDIDATEPORTAL/jobs/3317",
+        "locations": [
+            "Bristol, UK",
+            "Cheltenham, UK",
+            "Manchester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/CACI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "QinetiQ",
+        "id": "66279891-b279-4d6e-9494-8f952cdb284b",
+        "title": "Graduate Mission Systems Engineer",
+        "active": true,
+        "date_updated": 1798284981,
+        "date_posted": 1798284805,
+        "url": "https://careers.qinetiq.com/job/Malvern-Mission-Systems-Graduate-Malvern-or-Lincoln-UKI-2027-Engl/1466759733/?ats=successfactors",
+        "locations": [
+            "Malvern, UK",
+            "Lincolnshire, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/QinetiQ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "QinetiQ",
+        "id": "6d65a97e-dae7-4ea1-b14b-6f102799d70e",
+        "title": "Software Engineering Apprentice Level 6",
+        "active": true,
+        "date_updated": 1798284981,
+        "date_posted": 1798284805,
+        "url": "https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1466781533/?ats=successfactors",
+        "locations": [
+            "Farnborough, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/QinetiQ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Constellium",
+        "id": "ed9d7dcf-c1bf-4631-aac2-ded98746686e",
+        "title": "Software Engineer Manufacturing Systems",
+        "active": true,
+        "date_updated": 1798284866,
+        "date_posted": 1798284713,
+        "url": "https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors",
+        "locations": [
+            "Ravenswood, WV"
+        ],
+        "company_url": "https://simplify.jobs/c/Constellium",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Auria",
+        "id": "cdb52af0-30c5-484c-8232-d7438318d803",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1798284782,
+        "date_posted": 1798284702,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839ea2397fdc01a29afa9201675d",
+        "locations": [
+            "Colorado Springs, CO",
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Auria",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Auria",
+        "id": "d472abc8-d90c-44ef-ab19-dbc4eee8665f",
+        "title": "Junior Software Developer",
+        "active": true,
+        "date_updated": 1798284782,
+        "date_posted": 1798284702,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef",
+        "locations": [
+            "Colorado Springs, CO",
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Auria",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Auria",
+        "id": "54dd45eb-01de-42be-9798-b18c78227e80",
+        "title": "UI/UX Developer",
+        "active": true,
+        "date_updated": 1798284782,
+        "date_posted": 1798284702,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29ae86b4e1682",
+        "locations": [
+            "Colorado Springs, CO",
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Auria",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Colas",
+        "id": "3fe2545b-f1e1-431a-b90d-f08f7cbf9f9e",
+        "title": "Business Intelligence Developer",
+        "active": true,
+        "date_updated": 1798284782,
+        "date_posted": 1798284665,
+        "url": "https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors",
+        "locations": [
+            "Morristown, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Colas",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Evri",
+        "id": "06868183-d444-4893-aab2-c047800e2558",
+        "title": "Operations Intelligence Data Analyst New Grad - Operations Intelligence",
+        "active": true,
+        "date_updated": 1798284735,
+        "date_posted": 1797901200,
+        "url": "https://jobs.dayforcehcm.com/en-GB/evri/CANDIDATEPORTAL/jobs/11884",
+        "locations": [
+            "Morley, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Evri",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Alstom",
+        "id": "308605e6-7b5c-4db8-a5fd-80e5a29d4fce",
+        "title": "Transit Tech",
+        "active": true,
+        "date_updated": 1798284611,
+        "date_posted": 1798284592,
+        "url": "https://jobsearch.alstom.com/job/Atlanta-Transit-Tech-GA-30301/1460375333/?ats=successfactors",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Alstom",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Millennial Software Solutions",
+        "id": "4f5ded9e-aef3-4c23-8c8f-9cca2070dba9",
+        "title": "Entry Level Full Stack Developer",
+        "active": true,
+        "date_updated": 1798284684,
+        "date_posted": 1794974733,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507528",
+        "locations": [
+            "Chantilly, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Millennial-Software-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
