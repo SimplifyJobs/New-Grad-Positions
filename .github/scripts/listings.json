@@ -362370,5 +362370,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Brewer Science",
+        "id": "2ef21775-ab13-4abd-a33c-3bfbb4d5d18f",
+        "title": "Data Scientist 1, 2, Or 3",
+        "active": true,
+        "date_updated": 1798326441,
+        "date_posted": 1798326199,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a78839fa2397dff01a264f6738f1cb7",
+        "locations": [
+            "Rolla, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Brewer-Science",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
