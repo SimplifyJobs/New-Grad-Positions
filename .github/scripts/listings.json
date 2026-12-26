@@ -348761,7 +348761,7 @@
         "company_name": "Disco",
         "id": "baef8b2c-850e-41b9-9ad7-16d5f1f5bc0b",
         "title": "Junior AI Product Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797464378,
         "date_posted": 1797464287,
         "url": "https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288",
@@ -356155,7 +356155,7 @@
         "company_name": "Robertson, Anschutz, Schneid, Crane & Partners",
         "id": "b5cf47bb-c128-4437-ba97-5f20a61c250f",
         "title": "Entry Level Operations Support",
-        "active": true,
+        "active": false,
         "date_updated": 1798157175,
         "date_posted": 1798156995,
         "url": "https://ats.rippling.com/raslegalgroup/jobs/4a31e9e5-93fa-41aa-831d-07a188939df0",
@@ -359278,5 +359278,533 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Zones",
+        "id": "3d0ee9d8-3ce3-4d2c-a4e3-3fd44b0c61b9",
+        "title": "ITAD Technician",
+        "active": true,
+        "date_updated": 1798282621,
+        "date_posted": 1798282620,
+        "url": "https://jobs.jobvite.com/zones/job/onGcBfwA?nl=1&nl=1&fr=false",
+        "locations": [
+            "Carol Stream, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Zones",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Quevera",
+        "id": "dac5dafe-cacc-4f6d-89a7-f82d52c302f5",
+        "title": "Python API Developer - Software Engineer 0",
+        "active": true,
+        "date_updated": 1798282645,
+        "date_posted": 1798282462,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9200752546061_1&requisitionId=9200752546061_1",
+        "locations": [
+            "Annapolis Junction, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Quevera",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Quevera",
+        "id": "83c652a5-05e7-4a0e-ab04-0f0763e29962",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1798282642,
+        "date_posted": 1798282460,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72",
+        "locations": [
+            "Odenton, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Quevera",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CRH",
+        "id": "d7274729-5952-4101-974b-95bb4b2844b2",
+        "title": "Hydrometrist",
+        "active": true,
+        "date_updated": 1798282453,
+        "date_posted": 1798282434,
+        "url": "https://jobs.crh.com/job/Theale-Hydrometrist-Theale-WBK/1466209633/?ats=successfactors",
+        "locations": [
+            "Theale, Reading, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/CRH",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Fitch Group",
+        "id": "07050c37-2c59-4d86-acff-ad3e4618bfe5",
+        "title": "Analytics Engineer",
+        "active": true,
+        "date_updated": 1798282453,
+        "date_posted": 1798282411,
+        "url": "https://careers.fitch.group/job/London-Analytics-Engineer/1387439533/?ats=successfactors",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Fitch-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Guerbet",
+        "id": "f7dfd906-b10d-4fad-a391-59ddbc832a48",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798282478,
+        "date_posted": 1798282268,
+        "url": "https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Guerbet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Brillient Corporation",
+        "id": "cccedc78-108f-45ce-99bc-9c59c9c96887",
+        "title": "Software Engineer/AI Developer",
+        "active": true,
+        "date_updated": 1798282453,
+        "date_posted": 1796860800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/80ef43593980fecedceb9296e2c34af5/jobs/396088",
+        "locations": [
+            "Reston, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Brillient-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Landis+Gyr",
+        "id": "707ed5dc-6192-4ca5-a554-0bd0ec3ee69f",
+        "title": "Product Manager",
+        "active": true,
+        "date_updated": 1798282453,
+        "date_posted": 1798282290,
+        "url": "https://careers.landisgyr.com/job/United-States-(Remote)-Product-Manager/1440735933/?ats=successfactors",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Landis-Gyr",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Valley National Bank",
+        "id": "431ae146-51f6-4027-85f5-77523ca2b6fd",
+        "title": "Data and Transformation Associate",
+        "active": true,
+        "date_updated": 1798282453,
+        "date_posted": 1798282396,
+        "url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001243467900",
+        "locations": [
+            "Morristown, NJ",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Valley-National-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Safari Circuits",
+        "id": "fa3903bb-95ee-42db-b796-8a6db36d62ee",
+        "title": "Web Application Developer 1 - Army Logistics",
+        "active": true,
+        "date_updated": 1798282362,
+        "date_posted": 1798282245,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5330343c-20f8-4939-818b-05c605dedc1e&jobId=9201019023796_112&requisitionId=9201019023796_112",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Safari-Circuits",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Fairwinds Technologies",
+        "id": "a78b90d5-cb09-4143-8d6c-974e312cc119",
+        "title": "Entry Level Front End Software Engineer",
+        "active": true,
+        "date_updated": 1798281844,
+        "date_posted": 1798281666,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1",
+        "locations": [
+            "Middletown, DE",
+            "Aberdeen Proving Ground, MD",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Fairwinds-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Energy Transfer Partners",
+        "id": "4be51eef-a530-4577-9124-66eb8fc5b580",
+        "title": "Engineer \u2013 Data Initiatives",
+        "active": true,
+        "date_updated": 1798281734,
+        "date_posted": 1797552000,
+        "url": "https://energytransfer.wd503.myworkdayjobs.com/ET/job/Houston-Texas/Engineer---Data-Initiatives_JR_2610003747-1",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Energy-Transfer-Partners",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "London Computer Systems",
+        "id": "4615d228-d005-4f9e-ba72-3d7baadcf0a1",
+        "title": "Website Designer/Developer",
+        "active": true,
+        "date_updated": 1798281758,
+        "date_posted": 1798281562,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202094977426_35&requisitionId=9202094977426_35",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/London-Computer-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Engrain",
+        "id": "a5f0ee27-0022-4c8c-80bd-2b26bc3a4c56",
+        "title": "Junior Software Developer",
+        "active": true,
+        "date_updated": 1798281630,
+        "date_posted": 1797468333,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474",
+        "locations": [
+            "Greenwood Village, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Engrain",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Savage Services",
+        "id": "c9871580-8bba-4fdf-a4a8-3a4507a8c1a9",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798281541,
+        "date_posted": 1797584400,
+        "url": "https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47424",
+        "locations": [
+            "Midvale, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Savage-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lam Research",
+        "id": "853a3c04-bfe4-4ad8-80f2-1dbaccda3fcd",
+        "title": "Process Engineer 2",
+        "active": true,
+        "date_updated": 1798281541,
+        "date_posted": 1798281366,
+        "url": "https://opportunities.lamresearch.com/job/Tualatin-Process-Engineer-2-OR-97062/1430408000/?ats=successfactors",
+        "locations": [
+            "Tualatin, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Lam-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lam Research",
+        "id": "eec52ed2-0e7d-4946-93e1-14fe3bb2fff5",
+        "title": "Engineering Technician 4",
+        "active": true,
+        "date_updated": 1798281363,
+        "date_posted": 1798281361,
+        "url": "https://opportunities.lamresearch.com/job/Tualatin-Engineering-Technician-4-OR-97062/1453273200/?ats=successfactors",
+        "locations": [
+            "Tualatin, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Lam-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "College Board",
+        "id": "d09cb782-230b-4c84-a59e-da984bc17b1d",
+        "title": "Software Engineer 1 New Grad",
+        "active": true,
+        "date_updated": 1798281432,
+        "date_posted": 1792368000,
+        "url": "https://collegeboard.wd1.myworkdayjobs.com/CBCareers/job/Remote---USA/Software-Engineer-I--New-Grad-_REQ002974-1",
+        "locations": [
+            "Remote in USA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/College-Board",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "College Board",
+        "id": "3958494b-6174-48f4-9364-b7401314676c",
+        "title": "Software Engineer 1 New Grad - Technology",
+        "active": true,
+        "date_updated": 1798281432,
+        "date_posted": 1783641600,
+        "url": "https://collegeboard.wd1.myworkdayjobs.com/CBCareers/job/Remote---USA/Engineer-I_REQ002494",
+        "locations": [
+            "Remote in USA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/College-Board",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kinetik",
+        "id": "76a8e8d6-8079-41c7-a6e3-77db9575d431",
+        "title": "Financial Systems & Analytics Analyst",
+        "active": true,
+        "date_updated": 1798281363,
+        "date_posted": 1781589600,
+        "url": "https://jobs.dayforcehcm.com/en-US/kinetik/CANDIDATEPORTAL/jobs/1941",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Kinetik",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Ultra Maritime",
+        "id": "bff645fc-eaaa-4de5-8fde-78acc162c1b4",
+        "title": "Test Engineer",
+        "active": true,
+        "date_updated": 1798281262,
+        "date_posted": 1791936000,
+        "url": "https://ultra.wd3.myworkdayjobs.com/um-careers/job/Dartmouth-NS-Canada/Test-Engineer_REQ-12377",
+        "locations": [
+            "Dartmouth, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Ultra-Maritime",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ultra Maritime",
+        "id": "48eefee6-9ce1-4c25-a4b6-4b09828d2f45",
+        "title": "Graduate Software Engineer",
+        "active": true,
+        "date_updated": 1798281183,
+        "date_posted": 1796688000,
+        "url": "https://ultra.wd3.myworkdayjobs.com/um-careers/job/Loudwater-Buckinghamshire-England-UK/Graduate-Software-Engineer_REQ-12751-1",
+        "locations": [
+            "Loudwater, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Ultra-Maritime",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ultra Maritime",
+        "id": "10f5fd43-4988-40c8-95cc-8a787012cdd9",
+        "title": "Graduate Software Engineer",
+        "active": true,
+        "date_updated": 1798281183,
+        "date_posted": 1796688000,
+        "url": "https://ultra.wd3.myworkdayjobs.com/um-careers/job/Greenford-Greater-London-England-UK/Graduate-Software-Engineer_REQ-12748-1",
+        "locations": [
+            "Greenford, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Ultra-Maritime",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City of San Jose",
+        "id": "f5047d11-0a08-4655-b183-c6e490acbf2f",
+        "title": "Associate Energy Specialist - Customer Programs, Energy Department",
+        "active": true,
+        "date_updated": 1798281005,
+        "date_posted": 1798012800,
+        "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5590763-0",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/City-Of-San-Jose",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Texas Democratic Party",
+        "id": "a7e0c332-bbef-48e1-981e-d990108f80e0",
+        "title": "GOTV Data Associate",
+        "active": true,
+        "date_updated": 1798281541,
+        "date_posted": 1794295544,
+        "url": "https://ats.rippling.com/texas-democratic-party/jobs/24442774-3178-44e0-96d5-1610f63a330d",
+        "locations": [
+            "Beaumont, TX",
+            "Midland, TX",
+            "Houston, TX",
+            "Denton, TX",
+            "Lubbock, TX",
+            "El Paso, TX",
+            "Austin, TX",
+            "Corpus Christi, TX",
+            "Arlington, TX",
+            "Harlingen, TX",
+            "Brownsville, TX",
+            "Dallas, TX",
+            "Waco, TX",
+            "Plano, TX",
+            "Eagle Pass, TX",
+            "San Antonio, TX",
+            "Fort Worth, TX",
+            "Round Rock, TX",
+            "Laredo, TX",
+            "Killeen, TX",
+            "Edinburg, TX",
+            "Amarillo, TX",
+            "College Station, TX",
+            "Georgetown, TX",
+            "McAllen, TX",
+            "Tyler, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Texas-Democratic-Party",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
