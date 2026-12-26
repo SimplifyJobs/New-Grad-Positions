@@ -360770,5 +360770,556 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Vertex Education",
+        "id": "d2722e35-112c-4bc8-b5d1-992eb3c98563",
+        "title": "PIMS Specialist",
+        "active": true,
+        "date_updated": 1798298821,
+        "date_posted": 1797379200,
+        "url": "https://vertexeducation.wd1.myworkdayjobs.com/vertexcareers/job/Glenside-PA/PIMS-Specialist_R12770",
+        "locations": [
+            "Glenside, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Vertex-Education",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "imec",
+        "id": "a33367ae-452d-49ec-b8a8-959f436c03a9",
+        "title": "Test Engineer for Superconducting Electronics",
+        "active": true,
+        "date_updated": 1798298641,
+        "date_posted": 1798298521,
+        "url": "https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec",
+        "locations": [
+            "Kissimmee, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Imec",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "9b2081d8-c1a7-4e77-ba2d-07e144090436",
+        "title": "Hardware Verification Engineer",
+        "active": true,
+        "date_updated": 1798298641,
+        "date_posted": 1798298512,
+        "url": "https://jobs.teradyne.com/Teradyne/job/Deer-Park-Hardware-Verification-Engineer-(Teradyne,-Deer-Park,-IL)-IL/1459961700/?ats=successfactors",
+        "locations": [
+            "Deer Park, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "1486d04b-1e69-4a05-a759-0c58137504c5",
+        "title": "Factory Applications Engineer New Grad",
+        "active": true,
+        "date_updated": 1798298670,
+        "date_posted": 1798298537,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1459187400/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "051ca827-dbb6-4bda-8a2f-5ea582f0baf0",
+        "title": "Hardware Verification Engineer New Grad",
+        "active": true,
+        "date_updated": 1798298668,
+        "date_posted": 1798298548,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1440199500/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "a2dbc93c-5122-44eb-97e1-02221f7b4849",
+        "title": "Hardware Verification Engineer New Grad",
+        "active": true,
+        "date_updated": 1798298679,
+        "date_posted": 1798298557,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1439675600/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Teradyne",
+        "id": "24cd92c7-7fc7-4a69-a0c9-1a9c147cd9d1",
+        "title": "Automated Test Applications Engineer - Software Development, System Design & Integration",
+        "active": true,
+        "date_updated": 1798298641,
+        "date_posted": 1798298549,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA)-MA/1437994700/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "1e126057-b64d-49a8-8f35-f046e158deaa",
+        "title": "Hardware Verification Engineer New Grad",
+        "active": true,
+        "date_updated": 1798298671,
+        "date_posted": 1798298523,
+        "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1441953400/?ats=successfactors",
+        "locations": [
+            "Agoura Hills, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Teradyne",
+        "id": "8473e2b9-85c1-4cfa-ad12-04a173985b73",
+        "title": "Automated Test Applications Engineer - Software Development, System Design & Integration",
+        "active": true,
+        "date_updated": 1798298641,
+        "date_posted": 1798298529,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA))-MA/1433994500/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Baltimore County",
+        "id": "862e8f9c-50cc-44d1-a0b3-fff55b9f9046",
+        "title": "Geographic Information System Specialist 1",
+        "active": true,
+        "date_updated": 1798298496,
+        "date_posted": 1796706000,
+        "url": "https://www.governmentjobs.com/careers/baltimorecounty/jobs/5572438-0",
+        "locations": [
+            "Towson, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Baltimore-County",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "State of South Carolina",
+        "id": "2bec36e3-f49c-40c5-94c3-a8f5faba5943",
+        "title": "IT Web Developer and Support Specialist",
+        "active": true,
+        "date_updated": 1798298367,
+        "date_posted": 1795410000,
+        "url": "https://www.governmentjobs.com/careers/sc/jobs/5558464-0",
+        "locations": [
+            "South Carolina"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-South-Carolina",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mitsubishi Electric Research Laboratories",
+        "id": "6a0fb102-a16f-43b2-84b7-521b01afcb14",
+        "title": "Postdoctoral Research Fellow - Quantum Technologies",
+        "active": true,
+        "date_updated": 1798298372,
+        "date_posted": 1798298264,
+        "url": "https://merl.clearcompany.com/careers/jobs/02e5b948-2d83-668a-abec-bac02b2a4b45/apply",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Red Cat Holdings",
+        "id": "a2e22a29-2636-435e-9d72-0b78b169d6a6",
+        "title": "Junior Autonomy and Applied AI Software Engineer",
+        "active": true,
+        "date_updated": 1798298338,
+        "date_posted": 1797379200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464",
+        "locations": [
+            "Fort Pierce, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Red-Cat-Holdings",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GSMS",
+        "id": "8df81a87-3e1a-4f82-8020-9fdc6e62680e",
+        "title": "Pricing Analyst",
+        "active": true,
+        "date_updated": 1798297921,
+        "date_posted": 1798297769,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195f28e86970a5a&id=8a78879ea2397f4701a25c2d39b044ef",
+        "locations": [
+            "Camarillo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/GSMS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rocketdyne",
+        "id": "aca026ba-80fe-42a0-b876-222b1de60bd1",
+        "title": "Associate Electrical Test Systems Engineer",
+        "active": true,
+        "date_updated": 1798297968,
+        "date_posted": 1798297885,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=66057892_1&requisitionId=66057892_1",
+        "locations": [
+            "Mason, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocketdyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "State of Louisiana",
+        "id": "8125600f-5405-4c08-9674-1a4c8757c6ed",
+        "title": "Education Research Analyst 1",
+        "active": true,
+        "date_updated": 1798297921,
+        "date_posted": 1797400800,
+        "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5578192-0",
+        "locations": [
+            "Baton Rouge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Louisiana",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "3 Reasons Consulting",
+        "id": "5a05cc45-71ba-48be-97eb-860141b0fc18",
+        "title": "Data Analyst - Military Health",
+        "active": true,
+        "date_updated": 1798297921,
+        "date_posted": 1798297758,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67e50c172017e7373b0a509cd&id=8a78839ea2397fdc01a28b0eb5316c8b",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/3-Reasons-Consulting",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rocketdyne",
+        "id": "35d1e5b0-cc11-49b2-abfb-114518da0a35",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1798297961,
+        "date_posted": 1798297877,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=96807983_44&requisitionId=96807983_44",
+        "locations": [
+            "Mason, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocketdyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rocketdyne",
+        "id": "0d16f813-2715-4b55-81a2-85314d5fb692",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1798297963,
+        "date_posted": 1798297878,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=96807983_78&requisitionId=96807983_78",
+        "locations": [
+            "Mason, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocketdyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NEP Group",
+        "id": "e5091725-9c06-4865-8c2e-dcd3f945b95a",
+        "title": "Broadcast Systems Technician",
+        "active": true,
+        "date_updated": 1798297897,
+        "date_posted": 1798297693,
+        "url": "https://nepgroup.clearcompany.com/careers/jobs/f3d36a75-8d89-384a-986c-4bb25c0214a8/apply",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/NEP-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Systems, LLC",
+        "id": "5cfd0deb-e277-4eb9-b0d0-4fa42d668923",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798297741,
+        "date_posted": 1796774400,
+        "url": "https://chamberlain.wd1.myworkdayjobs.com/Systems_LLC/job/Germantown-WI/Electrical-Engineer-1_JR31825-1",
+        "locations": [
+            "Germantown, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Systems-LLC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NEP Group",
+        "id": "bd65c199-77e4-4ac3-b095-4e1724309b3d",
+        "title": "Integration Technician",
+        "active": true,
+        "date_updated": 1798297896,
+        "date_posted": 1798297693,
+        "url": "https://nepgroup.clearcompany.com/careers/jobs/3066d65b-16ea-c263-8cfa-0f8062fb7e5d/apply",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/NEP-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NEP Group",
+        "id": "73cf3c70-008d-427e-ab25-7a45216141d7",
+        "title": "Integration Technician",
+        "active": true,
+        "date_updated": 1798297895,
+        "date_posted": 1798297693,
+        "url": "https://nepgroup.clearcompany.com/careers/jobs/e6363588-f9a6-6eee-c9fa-432345e3b9c4/apply",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/NEP-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Identity Digital",
+        "id": "ebaabe2c-e6e3-42c7-9ac9-95445a48a7b4",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798297810,
+        "date_posted": 1798297506,
+        "url": "https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Identity-Digital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Identity Digital",
+        "id": "d6553aec-7196-4d07-b45b-9877ffaa0574",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1798297830,
+        "date_posted": 1798297505,
+        "url": "https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Identity-Digital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Identity Digital",
+        "id": "34fc10fd-9c22-48fa-abc2-76a49f697f46",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798297807,
+        "date_posted": 1798297504,
+        "url": "https://identitydigital.clearcompany.com/careers/jobs/e2007734-a12a-ac58-b89e-f705b0b20f1b/apply",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Identity-Digital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Donald Danforth Plant Science Center",
+        "id": "5af562f0-6c01-44e2-8480-1f8bfb54acee",
+        "title": "Data Scientist 1 - Research Software Developer",
+        "active": true,
+        "date_updated": 1798297774,
+        "date_posted": 1797811200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Donald-Danforth-Plant-Science-Center",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
