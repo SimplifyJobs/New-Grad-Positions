@@ -1,30 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Uline",
-        "id": "635e3ff0-5511-4cd7-9c99-2e32c6631ed1",
-        "title": "Associate Business Systems Analyst",
-        "active": false,
-        "date_updated": 1777540501,
-        "date_posted": 1777540357,
-        "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Associate-Business-Systems-Analyst_R263591-2",
-        "locations": [
-            "Waukegan, IL",
-            "Milwaukee, WI",
-            "Pleasant Prairie, WI",
-            "Morton Grove, IL",
-            "Kenosha, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Uline",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "General Dynamics",
         "id": "c39b4286-d0fb-470b-ae4f-c07fe8b80e01",
@@ -182509,7 +182485,7 @@
         "company_name": "StudyFetch",
         "id": "179e11a1-a541-4256-a6c3-e36544663802",
         "title": "AI Research Assistant - Machine Learning & AI",
-        "active": false,
+        "active": true,
         "date_updated": 1787215748,
         "date_posted": 1787186853,
         "url": "https://ats.rippling.com/studyfetch/jobs/ae12be8f-32a4-469f-8d71-452c8409a92a",
@@ -340030,7 +340006,7 @@
         "company_name": "Intelliguard",
         "id": "146560a0-ab5f-40a4-b7b6-15892b8682f9",
         "title": "Front-End Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1796830427,
         "date_posted": 1796830306,
         "url": "https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb",
