@@ -1,26 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Expedia Group",
-        "id": "36203047-d486-4a93-98b0-89068df2d3e2",
-        "title": "Data Scientist 1 - Analytics",
-        "active": false,
-        "date_updated": 1777626788,
-        "date_posted": 1777626650,
-        "url": "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Data-Scientist-I--Analytics_R-105457",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Expedia-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "date_updated": 1779101419,
         "sponsorship": "Other",
         "active": false,
@@ -362631,6 +362610,26 @@
             "Ann Arbor, MI"
         ],
         "company_url": "https://simplify.jobs/c/Dominos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "1b762872-ce53-47b9-a032-b549472eabfa",
+        "title": "Data Analyst 1",
+        "active": true,
+        "date_updated": 1798363488,
+        "date_posted": 1798280213,
+        "url": "https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors",
+        "locations": [
+            "Iowa City, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
