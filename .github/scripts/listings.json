@@ -362656,5 +362656,27 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Numberly",
+        "id": "6c5e3ece-d5bf-432f-8948-ccbbc02353bb",
+        "title": "Forward Deployed Engineer - AI & Data Analyst",
+        "active": true,
+        "date_updated": 1798340221,
+        "date_posted": 1786960429,
+        "url": "https://joinus.numberly.com/jobs/8228011-forward-deployed-engineer-ai-data-analyst-vie-new-york?ats=teamtailor",
+        "locations": [
+            "Paris, France",
+            "Brooklyn, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Numberly",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
