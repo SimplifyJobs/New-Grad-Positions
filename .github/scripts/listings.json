@@ -106546,27 +106546,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Pierre Fabre",
-        "id": "cc405aa1-7c6d-473f-8adf-3bd7354528d5",
-        "title": "Data Engineer",
-        "active": false,
-        "date_updated": 1784337326,
-        "date_posted": 1777593600,
-        "url": "https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site/job/USA---Secaucus/Data-Engineer_JR112468",
-        "locations": [
-            "Union City, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Pierre-Fabre",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Comcast",
         "id": "93ee2a52-ab38-49dc-8fdb-327a42940329",
@@ -362391,5 +362370,80 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City of Columbia",
+        "id": "9ae15ba6-1811-4728-9fcd-1a5459abea86",
+        "title": "Digital Data Technician",
+        "active": true,
+        "date_updated": 1798329241,
+        "date_posted": 1796706000,
+        "url": "https://www.governmentjobs.com/careers/columbiasc/jobs/5474941-0",
+        "locations": [
+            "Columbia, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/City-Of-Columbia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rochester Electronics",
+        "id": "2d220da6-e5d7-4211-aea6-e84345f2b26e",
+        "title": "Electronic Tester 1",
+        "active": true,
+        "date_updated": 1798329248,
+        "date_posted": 1798329066,
+        "url": "https://workatrochester.csod.com/ux/ats/careersite/1/requisition/1047/application?c=workatrochester",
+        "locations": [
+            "Newburyport, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rochester-Electronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Liquid Technology",
+        "id": "d8dd6e80-015c-48ee-ba98-805d6da69327",
+        "title": "Level 1 Computer Hardware Technician",
+        "active": true,
+        "date_updated": 1798329081,
+        "date_posted": 1798328895,
+        "url": "https://liquid8.clearcompany.com/careers/jobs/07e101bd-027d-0db0-bbde-0d4d67526bd9/apply",
+        "locations": [
+            "Brooklyn, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Liquid-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Liquid Technology",
+        "id": "67016db8-0255-4fb7-8575-dce6c5699622",
+        "title": "Computer Technician",
+        "active": true,
+        "date_updated": 1798329081,
+        "date_posted": 1798328895,
+        "url": "https://liquid8.clearcompany.com/careers/jobs/a30fc3b5-5b7e-abf1-c271-319bf03b1951/apply",
+        "locations": [
+            "Bensenville, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Liquid-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
