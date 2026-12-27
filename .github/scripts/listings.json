@@ -108,26 +108,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Brock University",
-        "id": "0bd41fd2-2f2c-4b93-81be-fbc40a8e4293",
-        "title": "Electronics Instrument Technologist",
-        "active": false,
-        "date_updated": 1777644181,
-        "date_posted": 1777644041,
-        "url": "https://brocku.wd3.myworkdayjobs.com/brocku_careers/job/St-Catharines-Main-Campus/Electronics-Instrument-Technologist_JR-1023360",
-        "locations": [
-            "Niagara Falls, NY"
-        ],
-        "company_url": "https://simplify.jobs/c/Brock-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Huntington Ingalls Industries",
         "id": "5568ee53-5adb-45df-aedb-440371ec861b",
