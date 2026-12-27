@@ -1,109 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Toyota",
-        "id": "2b1da2b7-0072-4663-8a55-3cac24d45b59",
-        "title": "Engineer - Quality Data Analyst",
-        "active": false,
-        "date_updated": 1777597767,
-        "date_posted": 1777597428,
-        "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/San-Antonio-Texas/Engineer---Quality-Data-Analyst_10326261-1",
-        "locations": [
-            "San Antonio, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Toyota",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Paramount Global",
-        "id": "35633281-14b8-4fd4-b3a0-3eaef550b95a",
-        "title": "Associate Product Manager",
-        "active": false,
-        "date_updated": 1777597561,
-        "date_posted": 1777597559,
-        "url": "https://careers.paramount.com/job/Burbank-Associate-Product-Manager-CA-91505/1387218700/?ats=successfactors",
-        "locations": [
-            "Burbank, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Paramount-Global",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "IXL Learning",
-        "id": "9754aa29-a86b-42ee-912b-e70711d5baeb",
-        "title": "Software Engineer \u2013 New Grad",
-        "active": false,
-        "date_updated": 1777598101,
-        "date_posted": 1777598090,
-        "url": "https://www.ixl.com/company/jobs?gh_jid=8530389002",
-        "locations": [
-            "San Mateo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/IXL-Learning",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "IXL Learning",
-        "id": "26ce0bf7-c175-40e7-bcf9-1a6687b47be8",
-        "title": "Software Engineer \u2013 New Grad",
-        "active": false,
-        "date_updated": 1777598101,
-        "date_posted": 1777598090,
-        "url": "https://www.ixl.com/company/jobs?gh_jid=8530542002",
-        "locations": [
-            "Raleigh, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/IXL-Learning",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Intuit",
-        "id": "e072da77-d297-47c5-97d7-7953cd9282ed",
-        "title": "Software Developer 1",
-        "active": false,
-        "date_updated": 1777597972,
-        "date_posted": 1777597654,
-        "url": "https://jobs.intuit.com/job/toronto/software-developer-1/27595/94575574432",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Intuit",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "The Boeing Company",
         "id": "de59bb61-5c92-4d57-ab6e-70681f137572",
@@ -293,26 +190,6 @@
         "date_posted": 1777636661,
         "company_url": "",
         "is_visible": true
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Varda Space",
-        "id": "4344044d-fc5f-4cb2-a65c-d2b70b8c3bfb",
-        "title": "Mechanisms Engineer - Payloads",
-        "active": false,
-        "date_updated": 1777624202,
-        "date_posted": 1777597854,
-        "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7721557003",
-        "locations": [
-            "El Segundo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Varda-Space",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
     },
     {
         "source": "Simplify",
