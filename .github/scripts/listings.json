@@ -362445,5 +362445,319 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "OpenBots",
+        "id": "70afa913-db89-4628-8864-09665fd6e0af",
+        "title": "Junior AI Engineer",
+        "active": true,
+        "date_updated": 1798330690,
+        "date_posted": 1798330520,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454",
+        "locations": [
+            "Sunrise, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/OpenBots",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BOOST LLC",
+        "id": "f2a1e927-c441-408c-813f-f69537e25f9b",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1798330354,
+        "date_posted": 1798330180,
+        "url": "https://boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply",
+        "locations": [
+            "Maryland"
+        ],
+        "company_url": "https://simplify.jobs/c/BOOST-LLC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "f00ba83c-5d00-42cc-b1e9-c3d8b41f49b7",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330203,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5074/application?c=statsperformacademy",
+        "locations": [
+            "Stranraer, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "54c121e1-409d-4558-a2a8-3880f85cd8ed",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330203,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5349/application?c=statsperformacademy",
+        "locations": [
+            "Dalbeattie, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "3afaf3dd-923c-4440-8685-d6b446c86cbd",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330203,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5394/application?c=statsperformacademy",
+        "locations": [
+            "Wrexham, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "28a7e0bd-0383-492d-a4a1-94cc30071c8c",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330202,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5352/application?c=statsperformacademy",
+        "locations": [
+            "Isle of Skye, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "c77f8420-7208-4029-9150-e1ddeb5131b2",
+        "title": "Soccer In-Stadium Analyst",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330199,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5557/application?c=statsperformacademy",
+        "locations": [
+            "Sunderland, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "aa428437-002e-4c26-84f7-2b65d92231cd",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330203,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5132/application?c=statsperformacademy",
+        "locations": [
+            "Inverness, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "89272695-78e7-4486-b393-3d56a9b96da8",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330202,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5353/application?c=statsperformacademy",
+        "locations": [
+            "Rothes, Aberlour, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "b8b9b587-b5f4-408f-b309-454ddb7b530d",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330202,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5354/application?c=statsperformacademy",
+        "locations": [
+            "Grantown-on-Spey, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "a5636420-53ec-4fa7-9f65-7dad52501a62",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330200,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5443/application?c=statsperformacademy",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "9b4a5f88-6170-4ed3-91d9-04475a3c2857",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330203,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5350/application?c=statsperformacademy",
+        "locations": [
+            "Scotland, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "2cf7da49-f371-4a5b-9a65-6cd393ddf515",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330203,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5351/application?c=statsperformacademy",
+        "locations": [
+            "Dundee, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stats Perform",
+        "id": "25f5e76c-7caa-4cc3-918a-15383036a3d5",
+        "title": "Soccer In-Ground Correspondent",
+        "active": true,
+        "date_updated": 1798330322,
+        "date_posted": 1798330203,
+        "url": "https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5347/application?c=statsperformacademy",
+        "locations": [
+            "Scotland, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Stats-Perform",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Baldwin County",
+        "id": "6e40c27b-e61d-4173-82e5-e039bf4eb8a7",
+        "title": "Mapper 1",
+        "active": true,
+        "date_updated": 1798330037,
+        "date_posted": 1796882400,
+        "url": "https://www.governmentjobs.com/careers/baldwincountyal/jobs/5576179-0",
+        "locations": [
+            "Bay Minette, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Baldwin-County",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "RealCold",
+        "id": "80041309-8172-42d8-b57f-1a2ab9fbe826",
+        "title": "Associate Integration Developer",
+        "active": true,
+        "date_updated": 1798329820,
+        "date_posted": 1793577600,
+        "url": "https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply",
+        "locations": [
+            "Polk City, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/RealCold",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Mobility Ideal Health",
+        "id": "8e242020-2d94-4220-851a-85be8755a785",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798329654,
+        "date_posted": 1798329514,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073",
+        "locations": [
+            "Edison, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Mobility-Ideal-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
