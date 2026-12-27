@@ -281565,7 +281565,7 @@
         "company_name": "Jampack AI",
         "id": "431420ae-6573-4299-8147-1fd42ede8b56",
         "title": "Founding Product Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792760944,
         "date_posted": 1789568367,
         "url": "https://jobs.ashbyhq.com/jampack-ai/8668f920-0640-42b9-8bb4-d322c14e97a9/application?embed=true",
@@ -362635,5 +362635,41 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bask Health",
+        "id": "50de9d82-3adc-4b62-a776-8edf256d186d",
+        "title": "Junior Backend Engineer - Platform",
+        "active": true,
+        "date_updated": 1798365961,
+        "date_posted": 1794438468,
+        "url": "https://apply.workable.com/bask-health-1/j/1A2C5E6D86/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bask-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bask Health",
+        "id": "96e4f19b-57ef-4034-bd52-1a226f2996bd",
+        "title": "Junior Backend Engineer",
+        "active": true,
+        "date_updated": 1798369022,
+        "date_posted": 1794438468,
+        "url": "https://apply.workable.com/bask-health-1/j/007CBE9F1D/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bask-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
