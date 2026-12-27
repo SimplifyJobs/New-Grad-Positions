@@ -362635,5 +362635,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "fc11b1ba-e30d-40df-98fc-5e93802147b0",
+        "title": "Software Engineer Early Career - Space",
+        "active": true,
+        "date_updated": 1798374148,
+        "date_posted": 1798373977,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477505006",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
