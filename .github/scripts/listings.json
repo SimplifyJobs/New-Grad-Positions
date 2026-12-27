@@ -362678,5 +362678,43 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "MarginEdge",
+        "id": "9a932bfe-90b8-4d9b-b6d2-54e115b17785",
+        "title": "Product Owner - Payments",
+        "active": true,
+        "date_updated": 1798340402,
+        "date_posted": 1796244669,
+        "url": "https://careers.marginedge.com/jobs/751911-product-owner-payments?ats=teamtailor",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/MarginEdge",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Domino's",
+        "id": "466fb522-b3d0-4055-ba43-527bfc401302",
+        "title": "Research Scientist - Experience Intelligence",
+        "active": true,
+        "date_updated": 1798340402,
+        "date_posted": 1798334329,
+        "url": "https://jobs.smartrecruiters.com/Dominos/744000169020283",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Dominos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
