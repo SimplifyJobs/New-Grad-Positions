@@ -362636,5 +362636,25 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Transdev",
+        "id": "04f2cf6d-b01c-4770-a9ce-3cfed21abe28",
+        "title": "Data Analyst VIE",
+        "active": true,
+        "date_updated": 1798338314,
+        "date_posted": 1798338121,
+        "url": "https://transdev.csod.com/ux/ats/careersite/1/requisition/10957/application?c=transdev",
+        "locations": [
+            "Harrogate, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Transdev",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
