@@ -1,118 +1,5 @@
 [
     {
-        "date_updated": 1779101419,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://job-boards.greenhouse.io/speechify/jobs/5981069004",
-        "company_name": "Speechify",
-        "title": "Software Engineer, iOS Core Product",
-        "locations": [
-            "College Park, MD"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "c109d478-186a-4027-93fe-6fc8d1e7c5fb",
-        "date_posted": 1777635482,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780659485,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://job-boards.greenhouse.io/speechify/jobs/5981193004",
-        "company_name": "Speechify",
-        "title": "Software Engineer, iOS Core Product",
-        "locations": [
-            "College Park, MD"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "4f368409-d414-41d3-9ebc-1508359dce7b",
-        "date_posted": 1777635608,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780659485,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://job-boards.greenhouse.io/speechify/jobs/5981223004",
-        "company_name": "Speechify",
-        "title": "Software Engineer, iOS Core Product",
-        "locations": [
-            "College Park, MD"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "99193ca8-e088-4764-8b1b-c519dfecaa18",
-        "date_posted": 1777636152,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777968480,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://alliedsolutions.wd501.myworkdayjobs.com/en-US/allied_external/job/Carmel-IN/Junior-Software-Engineer--On-Site--IN-_R-010763",
-        "company_name": "Allied Solutions",
-        "title": "Junior Software Engineer",
-        "locations": [
-            "Carmel, IN"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "afc19666-f28b-42b2-b162-4bf5830cf1bc",
-        "date_posted": 1777636540,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777636575,
-        "sponsorship": "Other",
-        "active": true,
-        "degrees": [
-            "Master's"
-        ],
-        "url": "https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004",
-        "company_name": "Figma",
-        "title": "Data Scientist, Core Data",
-        "locations": [
-            "New York, NY",
-            "San Francisco, CA"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "c924c806-5fa8-4f1d-9765-da6d89a05dc7",
-        "date_posted": 1777636575,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780659485,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Master's"
-        ],
-        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Deep-Learning-Architect--LLM-Inference---New-College-Grad-2026_JR2016950",
-        "company_name": "NVIDIA",
-        "title": "Deep Learning Architect, LLM Inference",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "7f5f8bbd-6624-45f7-96a3-391a373138c8",
-        "date_posted": 1777636661,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Vinik Sports Group",
@@ -362702,6 +362589,45 @@
         "date_updated": 1798369923,
         "date_posted": 1794438467,
         "url": "https://apply.workable.com/bask-health-1/j/A48E0F40EA/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bask-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "LG Energy Solution",
+        "id": "db113000-3723-471f-b155-58369f70308f",
+        "title": "Engineer 1 - ESS Development",
+        "active": true,
+        "date_updated": 1798372293,
+        "date_posted": 1798372178,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdd81bde-c04d-4821-8470-4bfe169d4493&jobId=9201818811749_1&requisitionId=9201818811749_1",
+        "locations": [
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/LG-Energy-Solution",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Bask Health",
+        "id": "d20e60f0-621e-42c4-8e0c-5668d3439eef",
+        "title": "Junior Product Manager - Patient Experience",
+        "active": true,
+        "date_updated": 1798371181,
+        "date_posted": 1794362779,
+        "url": "https://apply.workable.com/bask-health-1/j/B2F5B4A286/apply",
         "locations": [
             "Remote in USA"
         ],
