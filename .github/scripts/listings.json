@@ -361542,5 +361542,23 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CPI Electron Device Business",
+        "id": "6277fd71-04fc-4abc-b79d-e4fb18a234f1",
+        "title": "Electronic Tester",
+        "active": true,
+        "date_updated": 1798413841,
+        "date_posted": 1798413816,
+        "url": "https://myjobs.adp.com/cpiedb/cx/job-details?reqId=5001236322806",
+        "locations": [
+            "Beverly, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/CPI-Electron-Device-Business",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
