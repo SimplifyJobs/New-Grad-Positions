@@ -362488,5 +362488,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Pioneering Evolution",
+        "id": "15f44fe3-53a7-40ff-933f-753f8442c1b9",
+        "title": "Junior Software Engineer - .NET/Angular",
+        "active": true,
+        "date_updated": 1798385050,
+        "date_posted": 1798384902,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Pioneering-Evolution",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
