@@ -1,64 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "de59bb61-5c92-4d57-ab6e-70681f137572",
-        "title": "Test & Evaluation Engineer",
-        "active": false,
-        "date_updated": 1777615763,
-        "date_posted": 1777615644,
-        "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Test---Evaluation-Engineer--Associate-or-Experienced-_JR2026505691",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "1c569cbf-e9bf-4514-aa8b-d32fcfd3b4aa",
-        "title": "Test & Evaluation Engineer",
-        "active": false,
-        "date_updated": 1777615763,
-        "date_posted": 1777615648,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Test---Evaluation-Engineer--Associate-or-Experienced-_JR2026505691-1",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Microchip Technology",
-        "id": "2bed3329-194e-42eb-a12b-f21de9248198",
-        "title": "Engineer 1-Packaging",
-        "active": false,
-        "date_updated": 1777616015,
-        "date_posted": 1777615584,
-        "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I--Packaging_R1879-26",
-        "locations": [
-            "Chandler, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/Microchip-Technology",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Expedia Group",
         "id": "36203047-d486-4a93-98b0-89068df2d3e2",
@@ -24959,28 +24901,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Metron",
-        "id": "01b1fe38-d404-4392-86f9-606d3d33cb4a",
-        "title": "Signal and Information Processing Research Scientist",
-        "active": false,
-        "date_updated": 1779829562,
-        "date_posted": 1777615676,
-        "url": "https://job-boards.greenhouse.io/metron/jobs/5125956007",
-        "locations": [
-            "Reston, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/22c7fd64-5419-4c19-8f0b-c4e2b6620614",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
         ]
     },
     {
@@ -348207,7 +348127,7 @@
         "company_name": "Sherwin-Williams",
         "id": "76fa624a-2b6a-498f-97a9-93961a5be77a",
         "title": "Associate Full Stack Application Developer - Industrial Automation",
-        "active": true,
+        "active": false,
         "date_updated": 1797527888,
         "date_posted": 1797527802,
         "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559",
@@ -351040,7 +350960,7 @@
         "company_name": "Eversource Energy",
         "id": "900a098e-2016-4938-984d-6caff310beab",
         "title": "Associate Analyst - Project Controls, Risk Management",
-        "active": true,
+        "active": false,
         "date_updated": 1797868261,
         "date_posted": 1797811200,
         "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010",
