@@ -362671,5 +362671,43 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "FedWriters",
+        "id": "06ab8185-decc-4de6-bcec-c5ff55188aae",
+        "title": "Data Engineer",
+        "active": true,
+        "date_updated": 1798369923,
+        "date_posted": 1798125284,
+        "url": "https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/FedWriters",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bask Health",
+        "id": "ab0ff825-4776-4c80-804f-5dc624143d56",
+        "title": "Junior Full Stack Engineer - Merchant Tools",
+        "active": true,
+        "date_updated": 1798369923,
+        "date_posted": 1794438467,
+        "url": "https://apply.workable.com/bask-health-1/j/A48E0F40EA/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bask-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
