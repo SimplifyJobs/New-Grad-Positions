@@ -2,68 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "NVIDIA",
-        "id": "ae5192ab-5b33-474f-b52a-660a64e80529",
-        "title": "GPU Power Architect New Grad",
-        "active": false,
-        "date_updated": 1777684501,
-        "date_posted": 1777684077,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-Power-Architect---New-College-Grad-2026_JR2017169",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/NVIDIA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Applied Materials",
-        "id": "94f15a5c-8a74-4e99-b345-21e27c56015e",
-        "title": "Field Service Engineer",
-        "active": false,
-        "date_updated": 1777684141,
-        "date_posted": 1777683984,
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/ManassasVA/Field-Service-Engineer_R2616781",
-        "locations": [
-            "Manassas, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/Applied-Materials",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Trimble",
-        "id": "5f444d76-30b9-4f3c-b59d-02b87278a169",
-        "title": "Embedded Software Engineer",
-        "active": false,
-        "date_updated": 1777684141,
-        "date_posted": 1777684062,
-        "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Embedded-Software-Engineer_R55888",
-        "locations": [
-            "Westminster, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/Trimble",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Sierra Space",
         "id": "6ab0d328-1937-4a42-ad73-0a1646a78506",
         "title": "Mechanical Technician 1",
