@@ -172027,7 +172027,7 @@
         "company_name": "Vanguard",
         "id": "88c08f29-0736-4562-8871-7fad9401e0b4",
         "title": "Technology Leadership Program - Application Development",
-        "active": true,
+        "active": false,
         "date_updated": 1787004902,
         "date_posted": 1786924800,
         "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Application-Development--PA-_181454",
@@ -172130,7 +172130,7 @@
         "company_name": "Vanguard",
         "id": "5826f2da-52b2-4a82-9ff2-34f7b3be2d6c",
         "title": "Technology Leadership Program - Application Development",
-        "active": true,
+        "active": false,
         "date_updated": 1787005442,
         "date_posted": 1786924800,
         "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Application-Development--NC-_180082",
@@ -323916,7 +323916,7 @@
         "company_name": "Fiserv",
         "id": "110829df-10c7-436a-8641-6a53adc4d02e",
         "title": "Product Support Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1795828645,
         "date_posted": 1795392000,
         "url": "https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Software-Development-Engineering---Professional-II_R-10407127",
@@ -341519,7 +341519,7 @@
         "company_name": "Qnity",
         "id": "8130b2f7-b103-4c23-a883-a1b7756a898b",
         "title": "AI Productivity and Engineering Specialist",
-        "active": false,
+        "active": true,
         "date_updated": 1797290651,
         "date_posted": 1797206400,
         "url": "https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/AI-Productivity-and-Engineering-Specialist_254363W-1",
@@ -344922,7 +344922,7 @@
         "company_name": "Trimble",
         "id": "afeb94cf-496d-4745-9e0c-1de13cc40b03",
         "title": "AI Agentic Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797449222,
         "date_posted": 1797379200,
         "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806",
@@ -348006,7 +348006,7 @@
         "company_name": "Rosendin",
         "id": "e10641b6-2287-447f-873a-9d249492cc1b",
         "title": "Pursuits Data Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1797621349,
         "date_posted": 1797552000,
         "url": "https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621",
@@ -361372,7 +361372,7 @@
         "company_name": "Oceaneering",
         "id": "5cbdc8e2-653d-431c-9f38-6c7274bcb52c",
         "title": "Electrical Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1798426842,
         "date_posted": 1798426684,
         "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218",
@@ -361520,5 +361520,262 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "1five",
+        "id": "8d3ae2d5-4ecb-486b-8e2d-c38d8fee2be3",
+        "title": "Machine Learning Tech Lead",
+        "active": true,
+        "date_updated": 1798486022,
+        "date_posted": 1796601600,
+        "url": "https://jobs.ashbyhq.com/1five/0ecfb889-92fb-472c-83a1-5f21aa13a70c/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/1five",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Charles River Laboratories International",
+        "id": "f5cf8ed0-d1fc-4d43-930d-4053208b953a",
+        "title": "Electronic Technician",
+        "active": true,
+        "date_updated": 1798485849,
+        "date_posted": 1798485776,
+        "url": "https://careers.criver.com/job/Charleston-Electronic-Technician-SC-29407/1459509700/?ats=successfactors",
+        "locations": [
+            "Charleston, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Charles-River-Laboratories-International",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Leonardo DRS",
+        "id": "69f0c12c-4393-4851-9504-8919becb47e3",
+        "title": "Product Engineer New Grad",
+        "active": true,
+        "date_updated": 1798485731,
+        "date_posted": 1798485656,
+        "url": "https://careers.leonardodrs.com/job/Dallas-Product-Engineer-New-Grad-TX-75243/1449792200/?ats=successfactors",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Leonardo-DRS-Inc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Leonardo DRS",
+        "id": "2579978c-a69a-470a-b051-122660172107",
+        "title": "Product Engineer",
+        "active": true,
+        "date_updated": 1798485661,
+        "date_posted": 1798485651,
+        "url": "https://careers.leonardodrs.com/job/Dallas-Product-Engineer-TX-75243/1404212500/?ats=successfactors",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Leonardo-DRS-Inc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Leonardo DRS",
+        "id": "06cd5099-948e-497f-972b-3bb118fe078a",
+        "title": "Test Engineer 1 New Grad",
+        "active": true,
+        "date_updated": 1798485727,
+        "date_posted": 1798485648,
+        "url": "https://careers.leonardodrs.com/job/Danbury-Test-Engineer-I-2027-New-Grad-Opportunity-CT-06810-8147/1458454500/?ats=successfactors",
+        "locations": [
+            "Danbury, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Leonardo-DRS-Inc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Leonardo DRS",
+        "id": "31d91250-a356-4fc3-ac3e-e09052e0d112",
+        "title": "Software Engineer 1/2 - Radar Software",
+        "active": true,
+        "date_updated": 1798485726,
+        "date_posted": 1798485648,
+        "url": "https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors",
+        "locations": [
+            "Germantown, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Leonardo-DRS-Inc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Grupo Bimbo",
+        "id": "d2ab195f-008f-4726-96bb-007b789d46bf",
+        "title": "Marketing Analyst",
+        "active": true,
+        "date_updated": 1798485661,
+        "date_posted": 1798485540,
+        "url": "https://grupobimbo.eightfold.ai/careers/job/790319851002",
+        "locations": [
+            "Irving, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Grupo-Bimbo",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wash U",
+        "id": "61fadc99-6f96-4e9f-85fa-70222348d8c9",
+        "title": "Data Analyst - Nephrology",
+        "active": true,
+        "date_updated": 1798485342,
+        "date_posted": 1798416000,
+        "url": "https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Wash-U",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "NIKSUN",
+        "id": "e989dc62-f94f-47a8-822d-3e2b95a23e54",
+        "title": "Junior Engineer, Product Management",
+        "active": true,
+        "date_updated": 1798485140,
+        "date_posted": 1798485034,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207477132141_4&requisitionId=9207477132141_4",
+        "locations": [
+            "Princeton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/NIKSUN",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IMP Group",
+        "id": "e6fa2cce-d024-405c-8ae0-1027746316c3",
+        "title": "IT Systems Developer/Analyst",
+        "active": true,
+        "date_updated": 1798485124,
+        "date_posted": 1798485122,
+        "url": "https://careers.impgroup.com/Aerospace/job/Halifax-IT-Systems-DeveloperAnalyst-Nova/607301017/?ats=successfactors",
+        "locations": [
+            "Halifax Regional Municipality, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IMP-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MTSI",
+        "id": "9d9abf7d-5b13-4e95-b646-da3dcce296c3",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798485124,
+        "date_posted": 1798485043,
+        "url": "https://mtsi-va.eightfold.ai/careers/job/1133916401127",
+        "locations": [
+            "Annapolis Junction, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/MTSI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Vodafone",
+        "id": "ef7aaf7a-b30f-4eb0-aa89-b541da176876",
+        "title": "Graduate Finance Programme - Customer & Commercial Analytics",
+        "active": true,
+        "date_updated": 1798485035,
+        "date_posted": 1798484768,
+        "url": "https://vodafone.eightfold.ai/careers/job/563018698281017",
+        "locations": [
+            "Newbury, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Vodafone",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Vodafone",
+        "id": "2290428a-97b1-4f85-ac4e-a8a60ef0e2ba",
+        "title": "Level 6 Software Engineer Apprentice",
+        "active": true,
+        "date_updated": 1798485022,
+        "date_posted": 1798484769,
+        "url": "https://vodafone.eightfold.ai/careers/job/563018698591567",
+        "locations": [
+            "London, UK",
+            "Newbury, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Vodafone",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
