@@ -235061,7 +235061,7 @@
         "company_name": "CACI",
         "id": "fef5772b-caf8-4e02-886a-183a43294ad4",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1789684029,
         "date_posted": 1789603200,
         "url": "https://caci.wd1.myworkdayjobs.com/external/job/Lisle-IL-US/Software-Engineer_332202",
@@ -361422,6 +361422,24 @@
             "Fort Meade, MD"
         ],
         "company_url": "https://simplify.jobs/c/DigiFlight",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "cd720946-63c7-46fd-8359-1d238781646c",
+        "title": "Research Scientist - AI foundations",
+        "active": true,
+        "date_updated": 1798472521,
+        "date_posted": 1798472414,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
