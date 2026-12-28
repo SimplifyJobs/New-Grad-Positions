@@ -361662,5 +361662,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Oceaneering",
+        "id": "5cbdc8e2-653d-431c-9f38-6c7274bcb52c",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798426842,
+        "date_posted": 1798426684,
+        "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12218",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Oceaneering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
