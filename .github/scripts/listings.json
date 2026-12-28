@@ -308592,7 +308592,7 @@
         "company_name": "Kiss Products",
         "id": "9e08d513-6fd3-4fcf-9469-d60967dbff52",
         "title": "Product Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1794485168,
         "date_posted": 1787011200,
         "url": "https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-NY-Port-Washington-HQ/Assistant-Product-Developer_R3951",
@@ -325536,7 +325536,7 @@
         "company_name": "Perplexity AI",
         "id": "5a82b32e-ad48-4cee-9768-d32b98646db0",
         "title": "Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives",
-        "active": true,
+        "active": false,
         "date_updated": 1796024387,
         "date_posted": 1795996800,
         "url": "https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application?embed=true",
@@ -336194,7 +336194,7 @@
         "company_name": "MetroStar",
         "id": "16d15172-a33e-465c-8d23-095d0910da42",
         "title": "Associate Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1796772601,
         "date_posted": 1796759063,
         "url": "https://metrostar.com/job-post/?gh_jid=8228702003",
@@ -339350,7 +339350,7 @@
         "company_name": "Emerson Electric",
         "id": "bebdbd38-d7a0-4bd8-8716-60e4301087d8",
         "title": "Electrical Design Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1797003726,
         "date_posted": 1797003660,
         "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015088",
@@ -344922,7 +344922,7 @@
         "company_name": "Trimble",
         "id": "afeb94cf-496d-4745-9e0c-1de13cc40b03",
         "title": "AI Agentic Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1797449222,
         "date_posted": 1797379200,
         "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806",
@@ -348658,7 +348658,7 @@
         "company_name": "Jack Henry",
         "id": "54b21254-9142-4483-9c6d-a0186697bf7f",
         "title": "Software Engineer Early Career",
-        "active": true,
+        "active": false,
         "date_updated": 1797637384,
         "date_posted": 1797637277,
         "url": "https://jackhenry.avature.net/careers/JobDetail/17462",
@@ -353715,7 +353715,7 @@
         "company_name": "IBM",
         "id": "9d550a03-7d42-47b0-b6c3-6f93eed15f8b",
         "title": "Research Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1798213508,
         "date_posted": 1798213339,
         "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149735",
@@ -356810,7 +356810,7 @@
         "company_name": "MACOM",
         "id": "54bc8d6d-379d-4fa0-b179-4376f9bafa46",
         "title": "Product Engineer - RF/MMIC",
-        "active": true,
+        "active": false,
         "date_updated": 1798284247,
         "date_posted": 1798284139,
         "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3579/application?c=macomtech",
@@ -359285,7 +359285,7 @@
         "company_name": "SMS InfoComm",
         "id": "895251f9-0da8-4abb-bdaa-0247cd53c1b6",
         "title": "Tester \u2013 Server Motherboard",
-        "active": true,
+        "active": false,
         "date_updated": 1798299206,
         "date_posted": 1794873600,
         "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/624253",
@@ -361777,5 +361777,439 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Lendable",
+        "id": "86f08943-721e-4df8-b762-ac04bcfbdcc1",
+        "title": "Graduate Analyst",
+        "active": true,
+        "date_updated": 1798487821,
+        "date_posted": 1787875200,
+        "url": "https://jobs.ashbyhq.com/zable/a0ed2d2c-1c24-4d53-8ab4-af7e7ac06e20/application?embed=true",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Lendable",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "9b1f9a0f-f3c7-4e7d-aca7-4787526f4fb1",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798487854,
+        "date_posted": 1798487754,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Boehringer Ingelheim",
+        "id": "0bbb1835-5ae7-4caf-a2e9-14e850eef9a8",
+        "title": "Postdoctoral Research Fellow - Applied Biostatistics, Clinical Trial Simulation",
+        "active": true,
+        "date_updated": 1798487682,
+        "date_posted": 1798487510,
+        "url": "https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Post-Doctoral-Medical-Fellow-Applied-Biostatistics,-Clinical-Trial-Simulation-Unit/1372307233/?ats=successfactors",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boehringer-Ingelheim",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "UK Civil Aviation Authority",
+        "id": "fe0076d7-f8ea-4a6b-a77f-8d4db46ccf25",
+        "title": "Graduate Software Engineer",
+        "active": true,
+        "date_updated": 1798487486,
+        "date_posted": 1798487309,
+        "url": "https://careers.caa.co.uk/job/Gatwick-Graduate-Software-Engineering/1465200533/?ats=successfactors",
+        "locations": [
+            "Gatwick, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/UK-Civil-Aviation-Authority",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infineon Technologies",
+        "id": "f214d744-acbb-41db-b402-c77bc565e021",
+        "title": "Graduate Unit Test Engineer",
+        "active": true,
+        "date_updated": 1798487474,
+        "date_posted": 1798487294,
+        "url": "https://infineon.eightfold.ai/careers/job/563808971993995",
+        "locations": [
+            "Leominster, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infineon Technologies",
+        "id": "caddbeb0-0b1c-44c0-9d47-85e8ee7f7c04",
+        "title": "Senior Systems Engineer New Grad",
+        "active": true,
+        "date_updated": 1798487482,
+        "date_posted": 1798487304,
+        "url": "https://infineon.eightfold.ai/careers/job/563808969469814",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "ASRC Federal",
+        "id": "c09d183c-4270-4eb3-ac67-f553e0008d2a",
+        "title": "Technician Apprentice",
+        "active": true,
+        "date_updated": 1798487372,
+        "date_posted": 1798434000,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33272",
+        "locations": [
+            "Florida"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infineon Technologies",
+        "id": "17c22624-ef00-425d-9d92-9c5585ec7cd6",
+        "title": "Graduate Digital Design Engineer",
+        "active": true,
+        "date_updated": 1798487356,
+        "date_posted": 1798487265,
+        "url": "https://infineon.eightfold.ai/careers/job/563808972366947",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infineon Technologies",
+        "id": "597c4e81-e480-4fc7-94d7-cbe637491a26",
+        "title": "Graduate Radiation Test Engineer",
+        "active": true,
+        "date_updated": 1798487371,
+        "date_posted": 1798487274,
+        "url": "https://infineon.eightfold.ai/careers/job/563808972103694",
+        "locations": [
+            "Leominster, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infineon Technologies",
+        "id": "5398ad5e-ae2b-4d78-8d5d-3be32afb909e",
+        "title": "Senior Engineer Digital Design New Grad",
+        "active": true,
+        "date_updated": 1798487361,
+        "date_posted": 1798487268,
+        "url": "https://infineon.eightfold.ai/careers/job/563808972366951",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infineon Technologies",
+        "id": "9de94334-cacd-40af-acf9-1955cd6f963b",
+        "title": "Senior Engineer Digital IC Design",
+        "active": true,
+        "date_updated": 1798487325,
+        "date_posted": 1798487220,
+        "url": "https://infineon.eightfold.ai/careers/job/563808961561769",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infineon Technologies",
+        "id": "7e89cc0d-5365-4f39-ae74-e8af5d7d50b1",
+        "title": "Graduate Test Development Engineer",
+        "active": true,
+        "date_updated": 1798487329,
+        "date_posted": 1798487220,
+        "url": "https://infineon.eightfold.ai/careers/job/563808972414360",
+        "locations": [
+            "Leominster, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infineon Technologies",
+        "id": "af29cc39-151d-4af0-926a-a126fb8c84d3",
+        "title": "Lab Technician",
+        "active": true,
+        "date_updated": 1798487281,
+        "date_posted": 1798487217,
+        "url": "https://infineon.eightfold.ai/careers/job/563808972376778",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infineon Technologies",
+        "id": "01aaacb1-871f-46df-9b23-08b22a8ba613",
+        "title": "Design/Verification Engineering Trainee",
+        "active": true,
+        "date_updated": 1798487281,
+        "date_posted": 1798487218,
+        "url": "https://infineon.eightfold.ai/careers/job/563808972452713",
+        "locations": [
+            "Bristol, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Texas Health and Human Services",
+        "id": "1cf65dd6-d5bc-47ea-a7b2-3b4095ae33e6",
+        "title": "Quality Assurance Specialist",
+        "active": true,
+        "date_updated": 1798487101,
+        "date_posted": 1798486923,
+        "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Quality-Assurance-Specialist-TX-78756/1460546100/?ats=successfactors",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Texas-Health-And-Human-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Texas Health and Human Services",
+        "id": "3e805774-7e12-4e9a-88a3-48c7c1b8acd7",
+        "title": "Reimbursement Analyst 1",
+        "active": true,
+        "date_updated": 1798487119,
+        "date_posted": 1798486928,
+        "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Reimbursement-Analyst-I-TX-78751/1425940000/?ats=successfactors",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Texas-Health-And-Human-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Newtson Industries",
+        "id": "57629762-e063-4b1e-8112-76ba97377508",
+        "title": "Founding Software Engineer",
+        "active": true,
+        "date_updated": 1798486741,
+        "date_posted": 1796947200,
+        "url": "https://jobs.ashbyhq.com/newtson/831eded6-d4f6-4e18-ae3c-d98cc0ca28d6/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Newtson-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Perplexity AI",
+        "id": "6239fc69-2809-4147-b669-18f77755d8b9",
+        "title": "Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiatives",
+        "active": true,
+        "date_updated": 1798486419,
+        "date_posted": 1798416000,
+        "url": "https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725/application?embed=true",
+        "locations": [
+            "Washington, DC",
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/PerplexityAI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "National Grid",
+        "id": "750513b1-117d-432f-a645-70e5598b7516",
+        "title": "Graduate Reporting Analyst",
+        "active": true,
+        "date_updated": 1798486203,
+        "date_posted": 1798486073,
+        "url": "https://jobs-ats.nationalgrid.com/job/Warwick-Graduate-Reporting-Analyst,-Strategic-Infrastructure,-Warwick-CV34-6DA/1449014500/?ats=successfactors",
+        "locations": [
+            "Warwick, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/National-Grid",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "National Grid",
+        "id": "1194310f-d7eb-4def-9b5c-5713fa3c87fd",
+        "title": "Data & Digital Higher Apprentice - Customer Network Design",
+        "active": true,
+        "date_updated": 1798486203,
+        "date_posted": 1798486077,
+        "url": "https://jobs-ats.nationalgrid.com/job/Warwick-Data-&-Digital-Higher-Apprentice,-Customer-Network-Design-,-Warwick-CV34-6DA/1448852200/?ats=successfactors",
+        "locations": [
+            "Warwick, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/National-Grid",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "National Grid",
+        "id": "3facbcb6-0e93-41be-b123-f721da15ce29",
+        "title": "Asset Health Engineers",
+        "active": true,
+        "date_updated": 1798486203,
+        "date_posted": 1798486067,
+        "url": "https://jobs-ats.nationalgrid.com/job/Warwick-Asset-Health-Engineers-CV34-6DA/1460658200/?ats=successfactors",
+        "locations": [
+            "Warwick, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/National-Grid",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "ceccfb7b-29b9-4511-8837-7cc151084331",
+        "title": "Associate Systems Engineer",
+        "active": true,
+        "date_updated": 1798486638,
+        "date_posted": 1794352173,
+        "url": "https://jobs.l3harris.com/job/Carlsbad-Associate,-Systems-Engineer-CA-92009/1449623600/?ats=successfactors",
+        "locations": [
+            "Carlsbad, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
