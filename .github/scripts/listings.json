@@ -361560,5 +361560,107 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NIKSUN",
+        "id": "3035bb7a-a69e-4f16-b82f-d199f18e4d59",
+        "title": "Senior Engineer Product Platform Hardware",
+        "active": true,
+        "date_updated": 1798415668,
+        "date_posted": 1798415578,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207187390811_1&requisitionId=9207187390811_1",
+        "locations": [
+            "Princeton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/NIKSUN",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NIKSUN",
+        "id": "69111ce7-003b-471b-ac27-5daf3fcce344",
+        "title": "Junior Engineer - Products, Python",
+        "active": true,
+        "date_updated": 1798415676,
+        "date_posted": 1798415579,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1",
+        "locations": [
+            "Princeton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/NIKSUN",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Toyota Automated Logistics",
+        "id": "64ac7dd6-2579-4c8b-a5dc-991753a57fca",
+        "title": "Software Developer",
+        "active": true,
+        "date_updated": 1798415314,
+        "date_posted": 1798415217,
+        "url": "https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500",
+        "locations": [
+            "Noblesville, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Toyota-Automated-Logistics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Advantest",
+        "id": "feeffa07-f0ca-4e5e-b96f-c807a6f78f74",
+        "title": "AI Automation/Applications Engineer - EDA to ATE Conversion",
+        "active": true,
+        "date_updated": 1798414921,
+        "date_posted": 1798414818,
+        "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Advantest",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Advantest",
+        "id": "39d03917-39fc-4ab6-925c-389c446b01ec",
+        "title": "Entry-Level Application Engineer - Semiconductor Test",
+        "active": true,
+        "date_updated": 1798414921,
+        "date_posted": 1798414817,
+        "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001236529100",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Advantest",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
