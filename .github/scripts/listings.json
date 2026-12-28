@@ -361640,5 +361640,27 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Phoenix Group",
+        "id": "259f4e40-69b6-492e-a593-1ce66fab06c1",
+        "title": "Junior HR AI Solutions Engineer",
+        "active": true,
+        "date_updated": 1798424461,
+        "date_posted": 1798424456,
+        "url": "https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21580",
+        "locations": [
+            "London, UK",
+            "Edinburgh, UK",
+            "Birmingham, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Phoenix-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
