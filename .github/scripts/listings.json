@@ -341771,7 +341771,7 @@
         "company_name": "Pekin Insurance",
         "id": "7d09d6b7-8e44-4532-a634-d53d9d9c7d0d",
         "title": "Data Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1797292672,
         "date_posted": 1797292495,
         "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a",
@@ -361443,5 +361443,82 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Xylem",
+        "id": "ed68ec3b-f9cf-43bc-95aa-15327234cd96",
+        "title": "AI and Automation Solutions Analyst - Entry Level",
+        "active": true,
+        "date_updated": 1798474903,
+        "date_posted": 1798416000,
+        "url": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250",
+        "locations": [
+            "Clackamas County, OR",
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Xylem",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Meow",
+        "id": "f9868592-9d71-4849-8838-060d666eea76",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798474350,
+        "date_posted": 1798416000,
+        "url": "https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Meow",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "e2f",
+        "id": "6980ba21-27ac-430e-ac6b-81efaa9d85d8",
+        "title": "Audio Preference Evaluation Annotator - Swedish",
+        "active": true,
+        "date_updated": 1798473632,
+        "date_posted": 1798473428,
+        "url": "https://e2finc.clearcompany.com/careers/jobs/155f1a02-a6fd-959d-fb17-002d9bf22737/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/E2f",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "New Eagle",
+        "id": "4869176a-d3d4-400f-a977-81197a138bcb",
+        "title": "Hardware Test Engineer",
+        "active": true,
+        "date_updated": 1798473622,
+        "date_posted": 1798473446,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/New-Eagle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
