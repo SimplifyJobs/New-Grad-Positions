@@ -362413,5 +362413,87 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "AAA Northeast",
+        "id": "728b4a21-cf12-475c-89a7-3b69f5c529b0",
+        "title": "Google Dialogflow Developer 1",
+        "active": true,
+        "date_updated": 1798500084,
+        "date_posted": 1794949194,
+        "url": "https://aaanortheast.pinpointhq.com/en/postings/6487a980-4b9c-4b35-96f7-e8c3c0194162?ats=pinpointhq",
+        "locations": [
+            "Providence, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/AAA-Northeast",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TransPerfect",
+        "id": "85303f86-e206-4663-9b55-b2099d963f90",
+        "title": "Litigation Support Analyst",
+        "active": true,
+        "date_updated": 1798499936,
+        "date_posted": 1791397712,
+        "url": "https://transperfect.recruitee.com/o/litigation-support-analyst-toronto-3",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/TransPerfect",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "United Airlines",
+        "id": "a65f6baf-17a2-4352-b9da-cc9071534345",
+        "title": "Junior Full Stack Developer",
+        "active": true,
+        "date_updated": 1798499161,
+        "date_posted": 1798499123,
+        "url": "https://careers.united.com/us/en/job/WHQ00027118",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/United-Airlines",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "United Airlines",
+        "id": "eba259a3-0909-41e5-8491-e4fede983234",
+        "title": "Junior Full Stack Developer",
+        "active": true,
+        "date_updated": 1798499161,
+        "date_posted": 1798416000,
+        "url": "https://united.wd108.myworkdayjobs.com/United_Airlines/job/WHQ---Corporate-Support-Center-Willis-Tower/Junior-Full-Stack-Developer_WHQ00027118-1",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/United-Airlines",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
     }
 ]
