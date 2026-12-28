@@ -2,24 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Sierra Space",
-        "id": "6ab0d328-1937-4a42-ad73-0a1646a78506",
-        "title": "Mechanical Technician 1",
-        "active": false,
-        "date_updated": 1777713783,
-        "date_posted": 1777713258,
-        "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Englewood-CO/Mechanical-Technician-II_R25603",
-        "locations": [
-            "Cherry Hills Village, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/Sierra-Space",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "RTX",
         "id": "6faf144d-6d33-484b-85e8-6820b53627b9",
         "title": "Systems Engineer 2",
@@ -35,26 +17,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "CoStar Group",
-        "id": "d36f8484-ae42-463f-be8c-029a9dbeeeeb",
-        "title": "Software Engineer 1 - C#/.NET/Database",
-        "active": false,
-        "date_updated": 1777713742,
-        "date_posted": 1777713202,
-        "url": "https://costar.wd1.myworkdayjobs.com/en-US/CoStarCareers/job/Orange-County---CA/Apartmentscom---Software-Engineer-I--C--NET-Database-_R38698",
-        "locations": [
-            "Irvine, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/CoStar",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -112,27 +74,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "University of Miami",
-        "id": "5765157f-9d69-416f-a2d0-015c7461ad27",
-        "title": "Post Doctoral Associate",
-        "active": false,
-        "date_updated": 1777716901,
-        "date_posted": 1777713749,
-        "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Gables-FL/Post-Doctoral-Associate_R100096854",
-        "locations": [
-            "Coral Gables, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Miami",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD",
-            "MD"
-        ]
     },
     {
         "source": "Simplify",
@@ -1520,27 +1461,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "CACI",
-        "id": "72707ef5-a7ae-4137-8e41-f180e58ac4b3",
-        "title": "UAS Red Team Pilot",
-        "active": false,
-        "date_updated": 1777971962,
-        "date_posted": 1777714025,
-        "url": "https://caci.wd1.myworkdayjobs.com/external/job/US-MD-Aberdeen-Proving-Ground/UAS-Red-Team-Pilot--PTOC-_325399",
-        "locations": [
-            "Aberdeen, MD"
-        ],
-        "company_url": "https://simplify.jobs/c/CACI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "Squarepoint Capital",
         "id": "9eae2f4c-8306-416b-93fa-07c53f37cdef",
@@ -1555,27 +1475,6 @@
             "NYC"
         ],
         "company_url": "https://simplify.jobs/c/Squarepoint-Capital",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "AeroVironment",
-        "id": "ca201bf7-84fa-4e4b-9fd4-030f87a6b3a1",
-        "title": "Machine Learning Engineer 2",
-        "active": false,
-        "date_updated": 1777974878,
-        "date_posted": 1777712667,
-        "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Centreville-VA/Machine-Learning-Engineer_7437",
-        "locations": [
-            "Centreville, VA",
-            "Minneapolis, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/AeroVironment",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -3141,48 +3040,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Columbia Sportswear Company",
-        "id": "7cae1f9f-9366-41d1-9b13-08f11ba842bc",
-        "title": "Product Line Management Specialist 1",
-        "active": false,
-        "date_updated": 1778058898,
-        "date_posted": 1777712509,
-        "url": "https://columbiasportswearcompany.wd5.myworkdayjobs.com/Columbia_Career_Site/job/Portland-Oregon-United-States-of-America/Product-Merchandising-Coordinator_R-020435-1",
-        "locations": [
-            "Portland, OR"
-        ],
-        "company_url": "https://simplify.jobs/c/Columbia-Sportswear-Company",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Certificate"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Columbia Sportswear Company",
-        "id": "97c985e7-9a2d-4bfd-84c2-51d8d60e56dc",
-        "title": "Product Line Management Specialist 1",
-        "active": false,
-        "date_updated": 1778059687,
-        "date_posted": 1777712551,
-        "url": "https://columbiasportswearcompany.wd5.myworkdayjobs.com/en-US/CSC_Careers/job/Portland-Oregon-United-States-of-America/Product-Merchandising-Coordinator_R-020435-2",
-        "locations": [
-            "Portland, OR"
-        ],
-        "company_url": "https://simplify.jobs/c/Columbia-Sportswear-Company",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Certificate"
         ]
     },
     {
@@ -12749,24 +12606,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Applied Materials",
-        "id": "6b5b4470-dfc0-4c79-948e-56b204c3a363",
-        "title": "Global Product Support",
-        "active": false,
-        "date_updated": 1778749381,
-        "date_posted": 1777713569,
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Global-Product-Support_R2616208",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Applied-Materials",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Prudential Financial",
         "id": "0cf20c09-6b96-455a-950c-558cfcbdee44",
@@ -14444,28 +14283,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Crane Co.",
-        "id": "7329d8e9-b828-458f-a85d-0a03844c0bd6",
-        "title": "Senior Product Manager",
-        "active": false,
-        "date_updated": 1778836002,
-        "date_posted": 1777714001,
-        "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Piqua-Ohio/Product-Sales-Manager_JR100393",
-        "locations": [
-            "Vandalia, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/Crane-Co",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "MBA"
         ]
     },
     {
