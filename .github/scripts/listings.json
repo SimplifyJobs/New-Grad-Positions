@@ -203131,7 +203131,7 @@
         "company_name": "Amentum",
         "id": "ec0efca9-ba6b-47eb-9826-7864eb3520bc",
         "title": "Component Lab Computer Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1788410704,
         "date_posted": 1788307200,
         "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Component-Lab-Computer-Engineer_R0169438",
@@ -352041,7 +352041,7 @@
         "company_name": "Frost",
         "id": "e80e6f22-7750-46f3-b9ac-e060d2647519",
         "title": "Software Engineer 1 - Financial Crimes",
-        "active": true,
+        "active": false,
         "date_updated": 1798067254,
         "date_posted": 1797984000,
         "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568",
@@ -361386,5 +361386,44 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amentum",
+        "id": "a5683c1d-d97d-42eb-975b-5da70cb8f437",
+        "title": "Component Lab Computer Engineer",
+        "active": true,
+        "date_updated": 1798471630,
+        "date_posted": 1798416000,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234",
+        "locations": [
+            "Crane, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DigiFlight",
+        "id": "1520551c-d6ef-4e15-8ace-7c47804f39d7",
+        "title": "Software Engineer L1",
+        "active": true,
+        "date_updated": 1798470455,
+        "date_posted": 1798470313,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1",
+        "locations": [
+            "Fort Meade, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/DigiFlight",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
