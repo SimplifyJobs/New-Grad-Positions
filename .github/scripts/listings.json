@@ -361662,5 +361662,45 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Petmate",
+        "id": "559ad78d-1a15-4a24-a691-124b434752c0",
+        "title": "Associate Product Manager - Consumer Goods",
+        "active": true,
+        "date_updated": 1798416390,
+        "date_posted": 1798416228,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1",
+        "locations": [
+            "Arlington, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Petmate",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Tacony",
+        "id": "0b4e8ed3-329f-4900-a4f7-c43edf6ab08e",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1798416020,
+        "date_posted": 1798415865,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94",
+        "locations": [
+            "Fenton, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Tacony",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
