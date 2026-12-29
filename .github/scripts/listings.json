@@ -1,46 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Testlio",
-        "id": "cd218df1-f792-49c8-a221-64af3ff15f82",
-        "title": "Freelancer Software Tester - Android TV",
-        "active": false,
-        "date_updated": 1777846861,
-        "date_posted": 1777846711,
-        "url": "https://job-boards.greenhouse.io/testlio/jobs/7868772",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Testlio",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Enbridge",
-        "id": "a16b92cc-70eb-4894-b73a-79073b23ed57",
-        "title": "Engineer in Training 1 - Data Intelligence & Decision Support",
-        "active": false,
-        "date_updated": 1777846138,
-        "date_posted": 1777845890,
-        "url": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Houston-TX-USA/Engineer-in-Training-I_71266-1",
-        "locations": [
-            "Houston, TX",
-            "Calgary, AB, Canada",
-            "Edmonton, AB, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Enbridge",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Amgen",
         "id": "dc8c54fe-dddb-4a44-8859-3f98f0dfa076",
@@ -284586,7 +284546,7 @@
         "company_name": "NVIDIA",
         "id": "4f557cdc-194d-48d6-9112-3394703e806f",
         "title": "ASIC Design Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793064800,
         "date_posted": 1790553600,
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Design-Engineer---New-College-Grad-2027_JR2026277",
@@ -358776,7 +358736,7 @@
         "company_name": "SMS InfoComm",
         "id": "6f95de30-ad15-49b5-92b4-ff31b4cca75d",
         "title": "Server Repair Technician 3 - Department",
-        "active": true,
+        "active": false,
         "date_updated": 1798299212,
         "date_posted": 1797465600,
         "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/661012",
