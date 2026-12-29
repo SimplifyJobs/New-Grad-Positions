@@ -363887,5 +363887,25 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "State of Hawaii",
+        "id": "82fe2de8-10a0-4d73-8cf5-cef53b904efc",
+        "title": "Programmer - Band A",
+        "active": true,
+        "date_updated": 1798544026,
+        "date_posted": 1798538400,
+        "url": "https://www.governmentjobs.com/careers/hawaii/jobs/5589651-0",
+        "locations": [
+            "Hawaii"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Hawaii",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
