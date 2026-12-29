@@ -152196,7 +152196,7 @@
         "company_name": "Luminance",
         "id": "acf611ac-2d78-4818-8fa6-d72f92d4cb99",
         "title": "Applications Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1786083481,
         "date_posted": 1786083473,
         "url": "https://apply.workable.com/luminance-1/j/6415D21465/apply",
@@ -358630,7 +358630,7 @@
         "company_name": "SMS InfoComm",
         "id": "bb11985e-89c5-443e-bfc9-fd8de3167097",
         "title": "Server Repair Technician 1 - Dept. VIII",
-        "active": true,
+        "active": false,
         "date_updated": 1798299204,
         "date_posted": 1793145600,
         "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/596662",
@@ -360981,7 +360981,7 @@
         "company_name": "MarginEdge",
         "id": "9a932bfe-90b8-4d9b-b6d2-54e115b17785",
         "title": "Product Owner - Payments",
-        "active": true,
+        "active": false,
         "date_updated": 1798340402,
         "date_posted": 1796244669,
         "url": "https://careers.marginedge.com/jobs/751911-product-owner-payments?ats=teamtailor",
@@ -363943,6 +363943,27 @@
             "London, UK"
         ],
         "company_url": "https://simplify.jobs/c/Snap",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Techary",
+        "id": "9862ee40-e851-403e-b724-8c49d070d6e7",
+        "title": "Graduate Developer",
+        "active": true,
+        "date_updated": 1798559642,
+        "date_posted": 1798549471,
+        "url": "https://job-boards.eu.greenhouse.io/techary/jobs/5015838101",
+        "locations": [
+            "Orpington, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Techary",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
