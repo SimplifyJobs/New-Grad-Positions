@@ -334375,7 +334375,7 @@
         "company_name": "Deluxe",
         "id": "c36a93cb-1d62-4d09-8c75-624edc803b38",
         "title": "Associate Data Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796688060,
         "date_posted": 1796601600,
         "url": "https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD",
@@ -346842,7 +346842,7 @@
         "company_name": "SciPlay",
         "id": "d6d265ee-40e8-4c6a-9ef5-bc9a75927b7f",
         "title": "Associate Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1797536717,
         "date_posted": 1797536648,
         "url": "https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871",
@@ -358536,7 +358536,7 @@
         "company_name": "SMS InfoComm",
         "id": "d6b8af8f-16c4-43d0-83a4-51c01bf87138",
         "title": "Server Repair Technician Level 1",
-        "active": true,
+        "active": false,
         "date_updated": 1798299212,
         "date_posted": 1797465600,
         "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/663953",
@@ -364247,6 +364247,67 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "StoneTurn",
+        "id": "74493633-31eb-4313-bafa-7d8c5676bd44",
+        "title": "Data Analyst - Restructuring",
+        "active": true,
+        "date_updated": 1798586657,
+        "date_posted": 1798586471,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8f429b49-bae5-4749-b26e-36df29852d8d&jobId=9205262190310_37&requisitionId=9205262190310_37",
+        "locations": [
+            "LA"
+        ],
+        "company_url": "https://simplify.jobs/c/StoneTurn",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Foxconn Industrial Internet",
+        "id": "583d2e99-ef67-442d-add5-ca849dc903b9",
+        "title": "Debug Technician",
+        "active": true,
+        "date_updated": 1798586105,
+        "date_posted": 1798580067,
+        "url": "https://foxconnwi.pinpointhq.com/en/postings/6ee58894-9c32-408a-9d4b-e848c85dd738?ats=pinpointhq",
+        "locations": [
+            "Mt Pleasant, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Foxconn-Industrial-Internet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bealls",
+        "id": "9ebbeb01-9c5f-4f30-8a35-940ddff07999",
+        "title": "AI Specialist",
+        "active": true,
+        "date_updated": 1798585921,
+        "date_posted": 1798585749,
+        "url": "https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000JT",
+        "locations": [
+            "Bradenton, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Bealls",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
