@@ -364267,5 +364267,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rocket Lab Corporation",
+        "id": "7e5f087e-d321-4eac-b17f-f3355e9cf5b6",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798575687,
+        "date_posted": 1798560334,
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241866003",
+        "locations": [
+            "Long Beach, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocket-Lab-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
