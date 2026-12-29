@@ -311921,7 +311921,7 @@
         "company_name": "Liberty Blume",
         "id": "2f1fbfff-cf0b-467f-b51c-776ec922737c",
         "title": "Technology Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1794726364,
         "date_posted": 1790812800,
         "url": "https://libertyglobal.wd3.myworkdayjobs.com/Liberty_Global_Blume/job/Leeds/Technology-Graduate_REQ_00038717",
@@ -363846,6 +363846,26 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Symbotic",
+        "id": "353696a5-0e76-4669-9781-9eb9aa5ddd0f",
+        "title": "Robotics Controls Engineer New Grad",
+        "active": true,
+        "date_updated": 1798540039,
+        "date_posted": 1797724800,
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807",
+        "locations": [
+            "Wilmington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Symbotic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
         ]
     }
 ]
