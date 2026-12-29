@@ -362495,5 +362495,26 @@
             "Bachelor's",
             "Associate's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wellmark",
+        "id": "6eec42d7-d7d8-4945-aa8c-76cff52c3f0b",
+        "title": "Data Wrangler",
+        "active": true,
+        "date_updated": 1798503661,
+        "date_posted": 1798491393,
+        "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000169171599",
+        "locations": [
+            "Des Moines, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Wellmark",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
