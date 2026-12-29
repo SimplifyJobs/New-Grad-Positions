@@ -363970,5 +363970,43 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BNY",
+        "id": "4df9725a-ec43-49ab-8c3c-6f32fb995c9c",
+        "title": "Associate Full-Stack Engineer",
+        "active": true,
+        "date_updated": 1798561294,
+        "date_posted": 1798561223,
+        "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/BNY",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Washington Nationals",
+        "id": "8bbc1e7e-41ea-4609-aa18-525ea80f01d1",
+        "title": "Junior Analyst - Game Strategy",
+        "active": true,
+        "date_updated": 1798560183,
+        "date_posted": 1798560122,
+        "url": "https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=528ea71d-673a-4aae-af91-5817eace29ec",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/Washington-Nationals",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
