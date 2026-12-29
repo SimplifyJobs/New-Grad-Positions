@@ -272947,7 +272947,7 @@
         "company_name": "Saalex",
         "id": "fa86f83b-d953-4b1c-96dd-dfd4c96de55b",
         "title": "Junior Data Integrity Engineer - Avionics Software & Data Analysis",
-        "active": true,
+        "active": false,
         "date_updated": 1792489861,
         "date_posted": 1785979077,
         "url": "https://apply.workable.com/saalex/j/2D1B9D4A3C/apply",
@@ -353071,7 +353071,7 @@
         "company_name": "Hilco Vision",
         "id": "39849732-de6e-4626-a82a-febc885cf4cb",
         "title": "Associate Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1798167421,
         "date_posted": 1798167378,
         "url": "https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad",
@@ -364069,6 +364069,203 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Netcompany",
+        "id": "36b37620-c75e-4aff-8209-6e5934a46076",
+        "title": "Software Developer - .NET",
+        "active": true,
+        "date_updated": 1798574222,
+        "date_posted": 1798565039,
+        "url": "https://jobs.smartrecruiters.com/Netcompany1/744000169263186",
+        "locations": [
+            "Leeds, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Netcompany",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "a6c4199d-2ef8-486f-be5a-4bec3bdb61d4",
+        "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+        "active": true,
+        "date_updated": 1798573893,
+        "date_posted": 1798502400,
+        "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "5be85b1e-bea2-480d-84e9-2c7cee51976d",
+        "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+        "active": true,
+        "date_updated": 1798573892,
+        "date_posted": 1798502400,
+        "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Parsons",
+        "id": "bf001633-cf95-4fb3-8264-5726499b82e7",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798573698,
+        "date_posted": 1798502400,
+        "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027",
+        "locations": [
+            "Centreville, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Parsons",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Duravant",
+        "id": "c870b787-9a57-44ff-9211-a90e581797a6",
+        "title": "Technical Product Manager",
+        "active": true,
+        "date_updated": 1798573698,
+        "date_posted": 1797897600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1b9eb1b245fa27e0bb863025ec5d59f2/jobs/145652",
+        "locations": [
+            "Wood Dale, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Duravant",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lindy",
+        "id": "a3fbe24c-94a3-4fa0-a788-91e0d9347ee5",
+        "title": "Full Stack Software Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1798573334,
+        "date_posted": 1778993670,
+        "url": "https://careers.lindy.ai/jobs/613760-full-stack-software-engineer-early-career?ats=teamtailor",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Lindy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "QuidelOrtho",
+        "id": "c0b85c47-a87f-4b0d-9c70-0b7a6563e245",
+        "title": "Informatics Solution Engineer",
+        "active": true,
+        "date_updated": 1798572963,
+        "date_posted": 1798502400,
+        "url": "https://orthoclinical.wd1.myworkdayjobs.com/Search/job/US---Texas/Informatics-Solution-Engineer_R0017196",
+        "locations": [
+            "Texas"
+        ],
+        "company_url": "https://simplify.jobs/c/QuidelOrtho",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "M&T Bank",
+        "id": "d5722036-e300-4d38-b1a6-664e5af63a5f",
+        "title": "Management Development Program - Consumer Deposit Products",
+        "active": true,
+        "date_updated": 1798572804,
+        "date_posted": 1798502400,
+        "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Consumer-Deposit-Products_R89226",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/M-And-T-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "d16501c4-53dc-4487-86ec-85031e4e25ce",
+        "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+        "active": true,
+        "date_updated": 1798572804,
+        "date_posted": 1798502400,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "8d771f2f-8f5b-4171-b168-c1781a808b9a",
+        "title": "Data Science Analyst New Grad - Audit AI & Analytics",
+        "active": true,
+        "date_updated": 1798572806,
+        "date_posted": 1798502400,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
