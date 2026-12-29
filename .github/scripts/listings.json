@@ -274356,7 +274356,7 @@
         "company_name": "NVIDIA",
         "id": "5f2478e7-cb53-4cf3-821d-9acf12aa4f9a",
         "title": "Power Architect",
-        "active": true,
+        "active": false,
         "date_updated": 1792545148,
         "date_posted": 1792454400,
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Power-Architect---New-College-Grad-2027_JR2027718",
@@ -348415,7 +348415,7 @@
         "company_name": "Axios",
         "id": "50163875-710f-4175-b51e-5913f6b1a425",
         "title": "Revenue Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797635367,
         "date_posted": 1797628254,
         "url": "https://job-boards.greenhouse.io/axios/jobs/8502237",
@@ -363662,6 +363662,146 @@
             "Redmond, WA"
         ],
         "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Infinite Computer Solutions",
+        "id": "509ff67d-e77c-4c21-b8b6-1c323ddfd7a1",
+        "title": "Junior Product Manager",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510138,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=59100",
+        "locations": [
+            "Georgia"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "95434f15-877d-4f5c-a510-dcbc2aad06f4",
+        "title": "Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510125,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62603",
+        "locations": [
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "8384da0b-f76b-4b6c-a9c5-b37b80f85cd0",
+        "title": "Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510132,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=63087",
+        "locations": [
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "3db7b227-f92e-409c-aebf-c44952a077ea",
+        "title": "Associate Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510137,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58714",
+        "locations": [
+            "Indiana"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "1079e84b-fdbe-4c7a-8806-866105e3755e",
+        "title": "Associate Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510126,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58715",
+        "locations": [
+            "Indiana"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "0d723402-2297-4398-a016-7248bf63348e",
+        "title": "Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510128,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62300",
+        "locations": [
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "105ab918-6e38-4eeb-bbe3-9fbd5c1f3852",
+        "title": "Associate Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510126,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58713",
+        "locations": [
+            "Indiana"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
