@@ -363807,5 +363807,45 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Autonomous Solutions",
+        "id": "2a440a6a-3de2-4d55-b552-e30bfc51c175",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798537015,
+        "date_posted": 1796444103,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4550558",
+        "locations": [
+            "Mendon, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Autonomous-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "American Bankers Association",
+        "id": "239162b3-cd21-4999-8ea1-7ff861415e75",
+        "title": "Economic Research Associate",
+        "active": true,
+        "date_updated": 1798538221,
+        "date_posted": 1797292800,
+        "url": "https://aba.wd1.myworkdayjobs.com/aba/job/US-DC-Main-Office/Economic-Research-Associate_R642",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/American-Bankers-Association",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
