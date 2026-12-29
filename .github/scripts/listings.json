@@ -171276,7 +171276,7 @@
         "company_name": "Parsons",
         "id": "2e2c0e4f-cc59-4c29-a9fb-d9908fcc7e06",
         "title": "Software Engineer TS",
-        "active": true,
+        "active": false,
         "date_updated": 1784608383,
         "date_posted": 1782956964,
         "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer_R175644-1",
@@ -364008,5 +364008,67 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City of Seattle",
+        "id": "b15dd65f-2233-40b4-90fd-c867f65c35c5",
+        "title": "Network GIS Assistant 1",
+        "active": true,
+        "date_updated": 1798572264,
+        "date_posted": 1797926400,
+        "url": "https://www.governmentjobs.com/careers/seattle/jobs/5589579-0",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/City-Of-Seattle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Alstom",
+        "id": "6f8ca952-3513-4c9e-9c58-d878dbf47d69",
+        "title": "Engineering Data Analyst",
+        "active": true,
+        "date_updated": 1798571882,
+        "date_posted": 1798571760,
+        "url": "https://jobsearch.alstom.com/job/Toronto-Engineering-Data-Analyst-ON/1469682233/?ats=successfactors",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Alstom",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "GlobalFoundries",
+        "id": "78ffbe83-d10b-42f0-b68b-e79745882fc0",
+        "title": "CPU IP Design Engineer New Grad",
+        "active": true,
+        "date_updated": 1798571725,
+        "date_posted": 1798502400,
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/CPU-IP-Design-Engineer--2027-New-College-Graduate-_JR-2604077",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/GlobalFoundries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
