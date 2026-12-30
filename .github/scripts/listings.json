@@ -334297,7 +334297,7 @@
         "company_name": "Qualcomm",
         "id": "105ffe38-1a8e-4f2b-aeb8-0c75834781bd",
         "title": "Engineering Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796686202,
         "date_posted": 1796686070,
         "url": "https://qualcomm.eightfold.ai/careers/job/446722544428",
@@ -345900,7 +345900,7 @@
         "company_name": "Gournay Consulting",
         "id": "1922449e-efc0-42cd-83fd-e1adfaae6a14",
         "title": "Systems Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797502199,
         "date_posted": 1797502144,
         "url": "https://ats.rippling.com/gournay-consulting/jobs/1e56ca8d-f574-445f-96c6-a318c30c1cfc",
@@ -354396,7 +354396,7 @@
         "company_name": "Lockheed Martin",
         "id": "488496a3-f2ec-4dad-a034-1d4900ed9180",
         "title": "Associate Systems Integration Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798228622,
         "date_posted": 1798228581,
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477828960",
@@ -361625,7 +361625,7 @@
         "company_name": "Wash U",
         "id": "61fadc99-6f96-4e9f-85fa-70222348d8c9",
         "title": "Data Analyst - Nephrology",
-        "active": true,
+        "active": false,
         "date_updated": 1798485342,
         "date_posted": 1798416000,
         "url": "https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270",
@@ -364430,6 +364430,26 @@
         "degrees": [
             "Bachelor's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Motorola Solutions",
+        "id": "cb90361d-a1d8-4fa3-9c25-99866a88701a",
+        "title": "Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1798599603,
+        "date_posted": 1798502400,
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451",
+        "locations": [
+            "Allen, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
