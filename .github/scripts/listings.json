@@ -18328,28 +18328,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Uber",
-        "id": "fe4fe997-8c78-4f75-ab2a-12a87066a43d",
-        "title": "Graduate PhD Scientist 2",
-        "active": false,
-        "date_updated": 1779271446,
-        "date_posted": 1777885543,
-        "url": "https://www.uber.com/global/en/careers/list/158984/",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Dow Jones",
         "id": "0df8a57d-7582-4400-8873-8d6ce76250d1",
@@ -352261,7 +352239,7 @@
         "company_name": "Lilac Solutions",
         "id": "17ab38bf-40f6-40f0-be3f-313e9c8c4654",
         "title": "Applied AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798106993,
         "date_posted": 1798106801,
         "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
