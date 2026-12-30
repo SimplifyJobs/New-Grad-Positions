@@ -236315,7 +236315,7 @@
         "company_name": "Together AI",
         "id": "af76c7bd-9c7f-4bb7-8258-217044808327",
         "title": "Software Engineer New Grad",
-        "active": false,
+        "active": true,
         "date_updated": 1789771178,
         "date_posted": 1789770003,
         "url": "https://job-boards.greenhouse.io/togetherai/jobs/5211582007",
@@ -310583,7 +310583,7 @@
         "company_name": "Elevate Semiconductor",
         "id": "5e9df01a-d55d-4ecc-97ce-5359748122fa",
         "title": "Analog Design Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1794611538,
         "date_posted": 1794611451,
         "url": "https://apply.workable.com/elevate-semiconductor/j/1A8827A74E/apply",
@@ -327812,7 +327812,7 @@
         "company_name": "Cone Health",
         "id": "e3f7090b-9f2f-4c66-9d27-3f153e2f353f",
         "title": "Data Analyst HeartCare",
-        "active": true,
+        "active": false,
         "date_updated": 1796166756,
         "date_posted": 1796083200,
         "url": "https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Professional-Fee-Billing/Cone-Health-HeartCare-Data-Analyst_JR157595-1",
@@ -333458,7 +333458,7 @@
         "company_name": "Elevate Semiconductor",
         "id": "5fef64d6-275c-416b-a532-48a0785c64f7",
         "title": "Product Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1796679183,
         "date_posted": 1796674554,
         "url": "https://apply.workable.com/elevate-semiconductor/j/B3BB5C4982/apply",
@@ -359318,7 +359318,7 @@
         "company_name": "SMS InfoComm",
         "id": "6550667d-3d55-4cad-9eed-45b9be98d436",
         "title": "Server Repair Technician L1",
-        "active": true,
+        "active": false,
         "date_updated": 1798299204,
         "date_posted": 1794355200,
         "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/616519",
@@ -362219,7 +362219,7 @@
         "company_name": "CDW",
         "id": "ebbf77ca-fffe-472a-a3dd-3e3a84b67abc",
         "title": "Configurations Technician Level 1",
-        "active": true,
+        "active": false,
         "date_updated": 1798488918,
         "date_posted": 1798416000,
         "url": "https://cdw.wd5.myworkdayjobs.com/careers/job/Vernon-Hills--200---IL/Configurations-Tech-Level-I_R26_00003828",
@@ -364304,6 +364304,46 @@
             "Bradenton, FL"
         ],
         "company_url": "https://simplify.jobs/c/Bealls",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Milliman",
+        "id": "fca9781b-bda8-4455-bf7c-1634b95f82b3",
+        "title": "Product Analyst",
+        "active": true,
+        "date_updated": 1798587903,
+        "date_posted": 1798587902,
+        "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=67852ad1-5091-46b7-83d2-159410a2e9d7",
+        "locations": [
+            "Brookfield, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Milliman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ventura Foods",
+        "id": "de42d279-b3e2-46ae-a6a7-dd89840f4eba",
+        "title": "Associate AI Engineer",
+        "active": true,
+        "date_updated": 1798587722,
+        "date_posted": 1798587712,
+        "url": "https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Ventura-Foods",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
