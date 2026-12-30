@@ -361035,7 +361035,7 @@
         "company_name": "FedWriters",
         "id": "06ab8185-decc-4de6-bcec-c5ff55188aae",
         "title": "Data Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798369923,
         "date_posted": 1798125284,
         "url": "https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009",
@@ -364368,6 +364368,27 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ohio State University",
+        "id": "079b536b-4708-457d-9dfd-55d2feb3944c",
+        "title": "Research Administration Management Analyst - Cancer Trials",
+        "active": true,
+        "date_updated": 1798596361,
+        "date_posted": 1798502400,
+        "url": "https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Research-Administration-Management-Analyst---Cancer-Trials_R164937-2",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Ohio-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
