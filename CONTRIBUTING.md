@@ -35,7 +35,7 @@ with open(".github/scripts/listings.json", encoding="utf-8") as f:
     rows = json.load(f)
 
 seen = {row["url"] for row in rows}
-grad = re.compile(r"\b(?:new grad(?:uate)?s?|recent graduates?|graduate program|class of 2027)\b", re.I)
+grad = re.compile(r"\b(?:(?:new|recent)[ -](?:college[ -])?grad(?:uate)?s?|graduate program|class of 20\d{2})\b", re.I)
 tech = re.compile(r"\b(?:software|data|product|quant|hardware|developer|engineer|analytics)\b", re.I)
 params = {"limit": 100}
 for _ in range(5):
