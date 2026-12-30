@@ -303374,7 +303374,7 @@
         "company_name": "AO Globe Life",
         "id": "3412319c-9c56-4b35-8b4a-d636b3b258b0",
         "title": "Business Insights Assistant \u2013 Entry Level - Start Your Career",
-        "active": true,
+        "active": false,
         "date_updated": 1794266700,
         "date_posted": 1794266560,
         "url": "https://aoglobelifebrittmarieyarian.applytojob.com/apply/3xbEH2HrCY/---------------------------------Remote-Business-Insights-Assistant-Entry-Level-Start-Your-Career",
@@ -341198,7 +341198,7 @@
         "company_name": "Security Benefit",
         "id": "2bbbab72-50bc-458f-a512-8154513c64b6",
         "title": "Associate Business Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797272642,
         "date_posted": 1791266400,
         "url": "https://jobs.dayforcehcm.com/en-US/hcmportal/CANDIDATEPORTAL/jobs/3088",
@@ -349780,7 +349780,7 @@
         "company_name": "JSL Technologies",
         "id": "4b07c92d-573c-4050-93ff-af4e2063ce2e",
         "title": "Entry Level Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797895622,
         "date_posted": 1796252092,
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662",
@@ -352776,7 +352776,7 @@
         "company_name": "Gainwell Technologies",
         "id": "42a06841-fb86-40b0-8e14-39d18fd989ca",
         "title": "Associate Software Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1798140601,
         "date_posted": 1798140599,
         "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors",
@@ -364389,6 +364389,47 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualis",
+        "id": "a7356883-dca6-4a9d-9897-e0de62085ef3",
+        "title": "Early Career Electrical Design Engineer",
+        "active": true,
+        "date_updated": 1798598721,
+        "date_posted": 1798598597,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&jobId=9201050578101_98&requisitionId=9201050578101_98",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SpaceX",
+        "id": "71185ac4-908b-49e9-a0cd-fc1c4a9ef15d",
+        "title": "AI Tutor \u2013 Humanities",
+        "active": true,
+        "date_updated": 1798597815,
+        "date_posted": 1796113100,
+        "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946343002",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "PhD"
         ]
     }
 ]
