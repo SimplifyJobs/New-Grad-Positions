@@ -242272,7 +242272,7 @@
         "company_name": "TSC",
         "id": "792e817b-1338-4f44-9ec4-56c90fffb455",
         "title": "Embedded Software Engineer - Product Solutions",
-        "active": false,
+        "active": true,
         "date_updated": 1790374861,
         "date_posted": 1787702400,
         "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Huntsville-AL-Discovery/Junior-Embedded-Software-Engineer_JR2741",
@@ -301190,7 +301190,7 @@
         "company_name": "TikTok",
         "id": "8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
         "title": "Research Engineer - Agentic Video Editing",
-        "active": false,
+        "active": true,
         "date_updated": 1793950220,
         "date_posted": 1793950131,
         "url": "https://lifeattiktok.com/search/7704036750285867269",
@@ -357890,7 +357890,7 @@
         "company_name": "State of Louisiana",
         "id": "8125600f-5405-4c08-9674-1a4c8757c6ed",
         "title": "Education Research Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1798297921,
         "date_posted": 1797400800,
         "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5578192-0",
@@ -364265,6 +364265,27 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "8e4eb854-b702-4698-9cd0-87b64dd00cba",
+        "title": "SoC Power Design Engineer - ASICS Engineering",
+        "active": true,
+        "date_updated": 1798628221,
+        "date_posted": 1798628201,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446721658131",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
