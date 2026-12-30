@@ -50695,7 +50695,7 @@
         "company_name": "Innodata",
         "id": "87309ee8-c550-4d3b-b531-a13a9f1a45a2",
         "title": "Generative AI Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1781170923,
         "date_posted": 1781169536,
         "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248763009",
@@ -150946,7 +150946,7 @@
         "company_name": "Luminance",
         "id": "7585e74f-2916-4691-b493-97166fd23c38",
         "title": "Machine Learning Research Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1786083481,
         "date_posted": 1786083472,
         "url": "https://apply.workable.com/luminance-1/j/9C39B34AB3/apply",
@@ -205995,7 +205995,7 @@
         "company_name": "Innodata",
         "id": "8898d940-bd69-4e8c-a9a1-5d44e8e8dbea",
         "title": "Robotics Data Collection Tester",
-        "active": true,
+        "active": false,
         "date_updated": 1786728601,
         "date_posted": 1786678866,
         "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4369593009",
@@ -334864,7 +334864,7 @@
         "company_name": "Rocket Lab Corporation",
         "id": "80088410-af92-4bfe-b13f-8aa47db2cf8e",
         "title": "Flight Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796772835,
         "date_posted": 1796759199,
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003",
@@ -358033,7 +358033,7 @@
         "company_name": "SMS InfoComm",
         "id": "77153fef-daf8-4ebb-8e2e-214b3ad30169",
         "title": "Server Repair Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1798299208,
         "date_posted": 1797465600,
         "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/658183",
@@ -358562,7 +358562,7 @@
         "company_name": "SMS InfoComm",
         "id": "7298ef7d-a416-4a4b-abd5-7ee5d0ebf2c6",
         "title": "Server Repair Technician 1",
-        "active": false,
+        "active": true,
         "date_updated": 1798299205,
         "date_posted": 1792627200,
         "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/585898",
@@ -362623,7 +362623,7 @@
         "company_name": "State of Hawaii",
         "id": "82fe2de8-10a0-4d73-8cf5-cef53b904efc",
         "title": "Programmer - Band A",
-        "active": true,
+        "active": false,
         "date_updated": 1798544026,
         "date_posted": 1798538400,
         "url": "https://www.governmentjobs.com/careers/hawaii/jobs/5589651-0",
@@ -363609,6 +363609,329 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MITRE",
+        "id": "fff880f2-bb8c-4b22-a03a-2fa572d35b55",
+        "title": "Associate Modeling and Simulation / Operations Research Analyst",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672717,
+        "url": "https://careers.mitre.org/us/en/job/R117949",
+        "locations": [
+            "Colorado Springs, CO",
+            "McLean, VA",
+            "Bedford, MA",
+            "Fairborn, OH",
+            "Bellevue, NE"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MITRE",
+        "id": "4eeaec9b-6e67-4acc-b88e-75aedf35ad8d",
+        "title": "Modeling and Simulation Engineer - Associate",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672720,
+        "url": "https://careers.mitre.org/us/en/job/R118190",
+        "locations": [
+            "McLean, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MITRE",
+        "id": "31d5bea8-3e17-4532-882c-fdfe8bdc6018",
+        "title": "Associate Generative AI Engineer",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672715,
+        "url": "https://careers.mitre.org/us/en/job/R117797",
+        "locations": [
+            "McLean, VA",
+            "Bedford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MITRE",
+        "id": "20288627-8272-4a06-bd69-5b2e1ef65722",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672720,
+        "url": "https://careers.mitre.org/us/en/job/R118031",
+        "locations": [
+            "McLean, VA",
+            "Bedford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MITRE",
+        "id": "df1b40b1-f626-4b8e-8cf5-239bf367303c",
+        "title": "Intermediate Complex Systems Modeler",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672717,
+        "url": "https://careers.mitre.org/us/en/job/R117762",
+        "locations": [
+            "McLean, VA",
+            "Bedford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MITRE",
+        "id": "d72b56d4-3141-4779-a8ab-44236439f7f2",
+        "title": "Associate Microelectronics Process Technician",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672726,
+        "url": "https://careers.mitre.org/us/en/job/R118270",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MITRE",
+        "id": "8d9523c5-d857-4f1a-9b01-16e76fb95239",
+        "title": "Operations Research Analyst",
+        "active": true,
+        "date_updated": 1798672892,
+        "date_posted": 1798672723,
+        "url": "https://careers.mitre.org/us/en/job/R117763",
+        "locations": [
+            "Colorado Springs, CO",
+            "McLean, VA",
+            "Bedford, MA",
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MITRE",
+        "id": "8a9c420a-dbfe-45f1-80ed-569791ba5bf2",
+        "title": "Associate Cloud Developer",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672723,
+        "url": "https://careers.mitre.org/us/en/job/R117424",
+        "locations": [
+            "McLean, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MITRE",
+        "id": "57b7a1cf-af7a-4a2e-8c88-cc8149d4e314",
+        "title": "Associate Complex Systems Modeler",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672717,
+        "url": "https://careers.mitre.org/us/en/job/R117506",
+        "locations": [
+            "McLean, VA",
+            "Bedford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MITRE",
+        "id": "3c66aa22-d595-4ffc-9de6-5da40e272f5c",
+        "title": "Associate Systems Engineer",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672719,
+        "url": "https://careers.mitre.org/us/en/job/R118084",
+        "locations": [
+            "McLean, VA",
+            "Bedford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MITRE",
+        "id": "bb0716d2-2de2-4bbc-96d7-d626bfcf5d24",
+        "title": "Associate Data Scientist",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672721,
+        "url": "https://careers.mitre.org/us/en/job/R117471",
+        "locations": [
+            "McLean, VA",
+            "Bedford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MITRE",
+        "id": "5dfaeaba-d665-4145-aabf-bc172c63f05a",
+        "title": "Associate FIB-SEM Engineer",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672723,
+        "url": "https://careers.mitre.org/us/en/job/R117799",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MITRE",
+        "id": "44f23c4b-9353-4710-9f44-d3de8efa8046",
+        "title": "Associate Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672717,
+        "url": "https://careers.mitre.org/us/en/job/R117606",
+        "locations": [
+            "Bedford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MITRE",
+        "id": "0ede2cd3-8184-4d14-958a-6cacb045505d",
+        "title": "Associate Data Scientist",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672718,
+        "url": "https://careers.mitre.org/us/en/job/R118007",
+        "locations": [
+            "Colorado Springs, CO",
+            "McLean, VA",
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MITRE",
+        "id": "0de2294c-6eba-407c-9371-88999d9598f0",
+        "title": "Associate FPGA / ASIC Design Engineer",
+        "active": true,
+        "date_updated": 1798672861,
+        "date_posted": 1798672717,
+        "url": "https://careers.mitre.org/us/en/job/R117605",
+        "locations": [
+            "Bedford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
