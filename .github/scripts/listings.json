@@ -251645,7 +251645,7 @@
         "company_name": "Fortell",
         "id": "6beaa42f-5647-4dfb-9167-9f08ad867fd3",
         "title": "Engineering Technician",
-        "active": false,
+        "active": true,
         "date_updated": 1791117901,
         "date_posted": 1789597459,
         "url": "https://jobs.ashbyhq.com/fortell/6c815b26-8815-47bc-8514-38bb8406f4b1/application?embed=true",
@@ -309839,7 +309839,7 @@
         "company_name": "Procter & Gamble",
         "id": "66b5f868-e23e-4db7-a1bc-da9f545cd01a",
         "title": "Data Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794583627,
         "date_posted": 1794528000,
         "url": "https://pg.wd5.myworkdayjobs.com/1000/job/Weybridge/Data-Engineer_R000162789",
@@ -364233,5 +364233,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Achievers",
+        "id": "be798287-4eb9-4c3c-a176-10728f3795c4",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1798644781,
+        "date_posted": 1798644767,
+        "url": "https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed/apply",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Achievers",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
