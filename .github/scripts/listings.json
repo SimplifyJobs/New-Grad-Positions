@@ -330249,7 +330249,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "e96d30ff-bc2e-4065-8036-36eca88feaca",
         "title": "Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1796302084,
         "date_posted": 1791936000,
         "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485-1",
@@ -364150,5 +364150,88 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Loop",
+        "id": "9a14fd93-fd38-4aef-b16a-1ab877ceb461",
+        "title": "AI Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1798644451,
+        "date_posted": 1798644346,
+        "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Loop",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Loop",
+        "id": "49c90d69-2644-4296-82a1-3983564973b7",
+        "title": "AI Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1798644453,
+        "date_posted": 1798644346,
+        "url": "https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Loop",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Loop",
+        "id": "27871362-11f9-4c55-9985-92178f11b1a3",
+        "title": "AI Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1798644451,
+        "date_posted": 1798644346,
+        "url": "https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Loop",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Westat",
+        "id": "7cf54d94-bbed-4254-8ad2-096b48f03d5c",
+        "title": "Full Stack AI Engineer - AWS",
+        "active": true,
+        "date_updated": 1798644061,
+        "date_posted": 1798643957,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891",
+        "locations": [
+            "Bethesda, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Westat",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
