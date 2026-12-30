@@ -226768,7 +226768,7 @@
         "company_name": "DV Trading",
         "id": "b483492c-4377-4ca0-8ace-db324a2d7bca",
         "title": "Quantitative Trader Graduate - DV Equities",
-        "active": true,
+        "active": false,
         "date_updated": 1789166035,
         "date_posted": 1789165751,
         "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719106005",
@@ -293512,7 +293512,7 @@
         "company_name": "Analog Devices",
         "id": "a86f94cf-9381-44f6-84df-089b94fc0e65",
         "title": "Associate Design Evaluation Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793399602,
         "date_posted": 1793318400,
         "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Design-Evaluation-Engineer_R268367",
@@ -324435,7 +324435,7 @@
         "company_name": "Boyd",
         "id": "c8502331-a639-4a0d-b57b-f1f2ea59ee28",
         "title": "Associate Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1795830123,
         "date_posted": 1795478400,
         "url": "https://boydcorp.wd12.myworkdayjobs.com/Boyd_Careers/job/Lancaster/Associate-Technician_R-103692",
@@ -333078,7 +333078,7 @@
         "company_name": "TTM Technologies",
         "id": "09fd1df0-fdbc-4720-b4e5-c994000379f3",
         "title": "Electrical Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796659246,
         "date_posted": 1796601600,
         "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Electrical-Engineer-I_R19469",
@@ -344266,7 +344266,7 @@
         "company_name": "RWS",
         "id": "47bdc65b-c598-43db-a06e-0797a767ff76",
         "title": "AI Data Quality Rater",
-        "active": false,
+        "active": true,
         "date_updated": 1797413941,
         "date_posted": 1793807098,
         "url": "https://jobs.lever.co/rws/b9b1b466-3df3-4ed8-9c6c-9fd894ce2369/apply",
@@ -357007,7 +357007,7 @@
         "company_name": "Rush University System for Health",
         "id": "bfbb96be-b3cc-41a9-87a3-775510672b5c",
         "title": "Forward Deployed Engineer - AI & Healthcare Technology",
-        "active": true,
+        "active": false,
         "date_updated": 1798285145,
         "date_posted": 1797552000,
         "url": "https://rush.wd501.myworkdayjobs.com/JoinRush/job/Chicago-Triangle-Office-Building-TOB/Forward-Deployed-Engineer_27108-1",
@@ -359140,7 +359140,7 @@
         "company_name": "SMS InfoComm",
         "id": "f8c69ad6-8e7d-457d-869c-d51bae2cfdad",
         "title": "Server Repair Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1798299212,
         "date_posted": 1797465600,
         "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664064",
@@ -364287,6 +364287,95 @@
             "St Rose, LA"
         ],
         "company_url": "https://simplify.jobs/c/Pace-Analytical-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Fortress Information Security",
+        "id": "94fe7be0-ad1f-4738-baf4-177c9d13b7ef",
+        "title": "Fastlane Product Associate",
+        "active": true,
+        "date_updated": 1798660442,
+        "date_posted": 1798660273,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c677ac64aa0177dac431a71b29&id=8a78839ea0f4259801a121d2ab1a47dd",
+        "locations": [
+            "Florida"
+        ],
+        "company_url": "https://simplify.jobs/c/Fortress-Information-Security",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Q2",
+        "id": "fe34787e-74ec-469e-b5e5-06409210c67f",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798659903,
+        "date_posted": 1798588800,
+        "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280",
+        "locations": [
+            "Austin, TX",
+            "Lincoln, NE"
+        ],
+        "company_url": "https://simplify.jobs/c/Q2Software",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "RWS",
+        "id": "af02021b-7220-4054-a1b3-4db74eabb1ad",
+        "title": "AI Data Specialist - Maltese",
+        "active": true,
+        "date_updated": 1798659541,
+        "date_posted": 1798659538,
+        "url": "https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489/apply",
+        "locations": [
+            "London, UK",
+            "Birkirkara, Malta",
+            "Sliema, Malta",
+            "SF",
+            "Detroit, MI",
+            "Brussels, Belgium",
+            "Rome, Metropolitan City of Rome Capital, Italy",
+            "Melbourne VIC, Australia",
+            "NYC",
+            "Berlin, Germany",
+            "Valletta, Malta"
+        ],
+        "company_url": "https://simplify.jobs/c/RWS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NielsenIQ",
+        "id": "9b004247-16ab-46ed-91b4-9c617ed9fa7f",
+        "title": "Insights Analyst",
+        "active": true,
+        "date_updated": 1798659016,
+        "date_posted": 1798644567,
+        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169410589",
+        "locations": [
+            "Ohio"
+        ],
+        "company_url": "https://simplify.jobs/c/NielsenIQ",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
