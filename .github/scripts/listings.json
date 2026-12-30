@@ -364381,5 +364381,125 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "JB Harris Group",
+        "id": "1c9a95f3-9922-4703-a24f-3b8da92709f9",
+        "title": "Junior Business & Data Analyst",
+        "active": true,
+        "date_updated": 1798662061,
+        "date_posted": 1798662048,
+        "url": "https://jbh.bamboohr.com/careers/265/",
+        "locations": [
+            "Newnan, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/JB-Harris-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Visa",
+        "id": "66c3d1f6-6f0e-4cc7-8fac-6bbe8c6e8b8a",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798661940,
+        "date_posted": 1798588800,
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Visa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Hyve Solutions",
+        "id": "ee798be4-422b-40dd-95f2-98081f8c9271",
+        "title": "System Engineer",
+        "active": true,
+        "date_updated": 1798661708,
+        "date_posted": 1798588800,
+        "url": "https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59408",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hyve-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Hyve Solutions",
+        "id": "c8adc728-129d-4f5c-99ac-a67175f5f6f0",
+        "title": "System Engineer",
+        "active": true,
+        "date_updated": 1798661708,
+        "date_posted": 1798588800,
+        "url": "https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59352-1",
+        "locations": [
+            "Oregon",
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hyve-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lansing Board of Water & Light",
+        "id": "bc60f068-c2c8-4f92-bfa7-d0d351a4d1d4",
+        "title": "Data Analyst 1 - Strategic Planning",
+        "active": true,
+        "date_updated": 1798661723,
+        "date_posted": 1798588800,
+        "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591",
+        "locations": [
+            "Lansing, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Lansing-Board-Of-Water-And-Light",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Hyve Solutions",
+        "id": "ae6bcea3-e63b-406e-8113-215a377d8a57",
+        "title": "System Engineer",
+        "active": true,
+        "date_updated": 1798661708,
+        "date_posted": 1798588800,
+        "url": "https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59354",
+        "locations": [
+            "Oregon",
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hyve-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
