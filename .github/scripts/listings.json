@@ -226587,7 +226587,7 @@
         "company_name": "Garner Health",
         "id": "ed0a9aef-23a9-42d0-8f18-6c2724a49021",
         "title": "Associate Applied Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1789164542,
         "date_posted": 1789164426,
         "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6174213004",
@@ -290123,7 +290123,7 @@
         "company_name": "Analog Devices",
         "id": "dca9592e-b1b7-46c3-8d13-f62684d3eaea",
         "title": "Associate Test Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793284924,
         "date_posted": 1793232000,
         "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Associate-Test-Engineer_R268237",
@@ -318042,7 +318042,7 @@
         "company_name": "TransCore",
         "id": "7752d5d7-f2e3-41e1-97f6-3db5eabe12c1",
         "title": "Associate Product Manager",
-        "active": false,
+        "active": true,
         "date_updated": 1795219221,
         "date_posted": 1795219109,
         "url": "https://recruiting2.ultipro.com/TRA1034TNSC/JobBoard/0885e26f-46c3-45cc-8f3a-b849c09d3bdd/OpportunityDetail?opportunityId=55e32159-4c95-48ea-bb03-01dbca8391c3",
@@ -347626,7 +347626,7 @@
         "company_name": "Rosendin",
         "id": "e10641b6-2287-447f-873a-9d249492cc1b",
         "title": "Pursuits Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797621349,
         "date_posted": 1797552000,
         "url": "https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621",
@@ -352870,7 +352870,7 @@
         "company_name": "Genuine Parts Company",
         "id": "c649691d-feec-49b4-ac5d-10a40947c3a4",
         "title": "PIM Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1798211350,
         "date_posted": 1798211207,
         "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/PIM-Data-Analyst_R26_0000004892",
@@ -354865,7 +354865,7 @@
         "company_name": "JANSON",
         "id": "ed8bed54-bf13-4504-a65b-a69b2b6924c7",
         "title": "Junior Data Analyst/Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1798229161,
         "date_posted": 1796080905,
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3920699",
@@ -363996,7 +363996,7 @@
         "company_name": "Ventura Foods",
         "id": "de42d279-b3e2-46ae-a6a7-dd89840f4eba",
         "title": "Associate AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798587722,
         "date_posted": 1798587712,
         "url": "https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors",
@@ -364251,5 +364251,46 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "The Jackson Laboratory",
+        "id": "16e494cd-c3f9-4295-afc1-d865bbfac7e0",
+        "title": "Associate Scientific Software Engineer",
+        "active": true,
+        "date_updated": 1798658643,
+        "date_posted": 1798588800,
+        "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495",
+        "locations": [
+            "Bar Harbor, ME",
+            "Farmington, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Jackson-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Pace Analytical Services",
+        "id": "0e377f74-d7e1-48b9-9e18-c5b084115f35",
+        "title": "Scientist 1",
+        "active": true,
+        "date_updated": 1798657462,
+        "date_posted": 1798588800,
+        "url": "https://pacelabs.wd108.myworkdayjobs.com/Careers/job/Saint-Rose-LA/Scientist-1_JR263496",
+        "locations": [
+            "St Rose, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Pace-Analytical-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
