@@ -346056,7 +346056,7 @@
         "company_name": "Cyngyn",
         "id": "db4b8fb7-217a-4f0e-99f9-bbad029d2ecf",
         "title": "Software Engineer - Multiple Teams",
-        "active": false,
+        "active": true,
         "date_updated": 1797506745,
         "date_posted": 1797506576,
         "url": "https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a",
@@ -363575,7 +363575,7 @@
         "company_name": "Bitdeer",
         "id": "a6494f89-b792-4e21-a940-91bcdf3e72e4",
         "title": "Site Reliability Engineer Monitoring Platform Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798508395,
         "date_posted": 1798508205,
         "url": "https://bitdeer.breezy.hr/p/ed6314823d0c/apply",
@@ -364344,6 +364344,26 @@
             "Irvine, CA"
         ],
         "company_url": "https://simplify.jobs/c/Ventura-Foods",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "64ef8b1a-e8d3-473b-965e-817ff23e1568",
+        "title": "Associate Data Engineer - AI & Analytics",
+        "active": true,
+        "date_updated": 1798590061,
+        "date_posted": 1798589965,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114",
+        "locations": [
+            "Monroe, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
