@@ -364287,5 +364287,23 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Innodata",
+        "id": "c08c4d5c-0487-4b0f-9829-6851e062f4b9",
+        "title": "GIS Specialist - Agriculture, Project Based",
+        "active": true,
+        "date_updated": 1798628401,
+        "date_posted": 1797628221,
+        "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4560658009",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Innodata",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
