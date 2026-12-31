@@ -293017,7 +293017,7 @@
         "company_name": "Proper Voltage",
         "id": "41e4e680-e101-406a-ad9b-be764e2504b5",
         "title": "Associate Electrical Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793662267,
         "date_posted": 1793662196,
         "url": "https://ats.rippling.com/proper-voltage/jobs/7d272a91-31f4-4532-ba1d-9bbdc54672b4",
@@ -332254,7 +332254,7 @@
         "company_name": "Canal Barge",
         "id": "d957a857-79b7-40df-9e36-1c9953383b07",
         "title": "Financial Management Analyst",
-        "active": false,
+        "active": true,
         "date_updated": 1796771701,
         "date_posted": 1796688000,
         "url": "https://canalbarge.wd5.myworkdayjobs.com/cbc/job/New-Orleans-LA/Financial-Managment-Analyst_R835",
@@ -362728,6 +362728,46 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "AMETEK",
+        "id": "4e648930-915c-4ba3-845f-d0aa7f09d830",
+        "title": "Junior Applications Development Engineer",
+        "active": true,
+        "date_updated": 1798758916,
+        "date_posted": 1798758870,
+        "url": "https://jobs.ametek.com/job/Wayne-Junior-Applications-Development-Engineer-NJ-07470/1462084900/?ats=successfactors",
+        "locations": [
+            "Wayne, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/AMETEK",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "HMSA",
+        "id": "d01c76b4-234e-46df-b428-6158d345c91d",
+        "title": "Associate AI Engineer",
+        "active": true,
+        "date_updated": 1798758722,
+        "date_posted": 1798758633,
+        "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006",
+        "locations": [
+            "Honolulu, HI"
+        ],
+        "company_url": "https://simplify.jobs/c/HMSA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
