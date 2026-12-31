@@ -237055,7 +237055,7 @@
         "company_name": "Collinear AI",
         "id": "aeda0a5f-5116-46cc-90f7-be360c96a46c",
         "title": "Mts Research - Cybersecurity",
-        "active": true,
+        "active": false,
         "date_updated": 1790117690,
         "date_posted": 1790115912,
         "url": "https://jobs.ashbyhq.com/collinear-ai/06258760-3ac3-4cee-9ffc-f4ef021731aa/application?embed=true",
@@ -252578,7 +252578,7 @@
         "company_name": "RTX",
         "id": "533c61a8-206e-4efb-ae0b-3b35b73da31d",
         "title": "Electrical Engineer 2 - Hardware Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1791240289,
         "date_posted": 1791158400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-928--1151-E-Hermans-Rd--MULTI-PURPOSE-FAC-928/Electrical-Engineer-II---Hardware-Engineering_01879517",
@@ -348868,7 +348868,7 @@
         "company_name": "Mindy Support",
         "id": "f2f4378d-6e3b-41f9-8bca-82e008f46022",
         "title": "Data Annotator / Reviewer - Aerial Drone Imagery",
-        "active": true,
+        "active": false,
         "date_updated": 1797954842,
         "date_posted": 1797954816,
         "url": "https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply",
@@ -363862,6 +363862,66 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Betty",
+        "id": "0cf77fed-3c34-4add-918b-069d7a20bee6",
+        "title": "Junior Insights Analyst",
+        "active": true,
+        "date_updated": 1798715910,
+        "date_posted": 1798710692,
+        "url": "https://job-boards.greenhouse.io/bettyjobboard/jobs/5341484007",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Betty",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Karman Space & Defense",
+        "id": "e165d995-0e7e-4b45-bc5d-c046f6db1f4c",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798715372,
+        "date_posted": 1795038282,
+        "url": "https://job-boards.greenhouse.io/karmanspacedefense/jobs/4513581009",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Karman-Space-Defense",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mass General Brigham",
+        "id": "55e31092-70d3-4295-b4aa-999b80b2ae8b",
+        "title": "Postdoctoral Research Fellowship - Medical Artificial Intelligence",
+        "active": true,
+        "date_updated": 1798715886,
+        "date_posted": 1792540800,
+        "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Postdoctoral-Research-Fellowship---Medical-Artificial-Intelligence_RQ4083804",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Mass-General-Brigham",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD",
+            "MD"
         ]
     }
 ]
