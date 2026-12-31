@@ -50291,7 +50291,7 @@
         "company_name": "Innodata",
         "id": "a8d72e67-23cb-4de7-badf-ecdebeb47df8",
         "title": "Generative AI Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1781170202,
         "date_posted": 1781169537,
         "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248774009",
@@ -50673,7 +50673,7 @@
         "company_name": "Innodata",
         "id": "ab08b8a3-1f08-433f-b8b6-7ea9fef7b8b3",
         "title": "Generative AI Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1781170923,
         "date_posted": 1781169537,
         "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248787009",
@@ -50843,7 +50843,7 @@
         "company_name": "Innodata",
         "id": "3ebd8261-b428-4c0f-8794-2815d0b1eb75",
         "title": "Generative AI Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1781170202,
         "date_posted": 1781169537,
         "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248749009",
@@ -353185,7 +353185,7 @@
         "company_name": "Lockheed Martin",
         "id": "8678a0e2-7c87-4b34-97e1-b4a781fe4a5d",
         "title": "Systems Integration and Test Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798228622,
         "date_posted": 1798228596,
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996476323616",
@@ -358796,7 +358796,7 @@
         "company_name": "Maverick Power",
         "id": "461f2ed7-f3ab-43bd-bd78-bdbcd15fbc76",
         "title": "Junior Software Developer - Research and Development",
-        "active": true,
+        "active": false,
         "date_updated": 1798299026,
         "date_posted": 1793750400,
         "url": "https://maverickpwr.clearcompany.com/careers/jobs/3f3e4e71-0ad2-6320-60e6-8cef4d2c4a6d/apply",
@@ -363927,6 +363927,207 @@
             "Bedford, MA"
         ],
         "company_url": "https://simplify.jobs/c/MITRE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Watlow",
+        "id": "e3c12fc1-f138-48ce-97a2-a6e2e30acf05",
+        "title": "Rotational Engineer-AI Champion",
+        "active": true,
+        "date_updated": 1798674841,
+        "date_posted": 1798614000,
+        "url": "https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20363",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Watlow",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Benecard",
+        "id": "7937da3b-dc28-4352-8e34-19d549ce2081",
+        "title": "Business Intelligence Analyst",
+        "active": true,
+        "date_updated": 1798674555,
+        "date_posted": 1798674463,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a72298ea-3808-4935-a1ac-07d4d323bbbc&jobId=9205807884963_3&requisitionId=9205807884963_3",
+        "locations": [
+            "Nashville, TN",
+            "Clifton, NJ",
+            "Bonita Springs, FL",
+            "Mechanicsburg, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Benecard",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Battelle",
+        "id": "5b6e2124-9587-4766-b570-31fafadd1c0b",
+        "title": "Laboratory Data Processing Technician",
+        "active": true,
+        "date_updated": 1798674481,
+        "date_posted": 1798674311,
+        "url": "https://jobs.battelle.org/us/en/job/76668",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Battelle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stuller",
+        "id": "c7cbc413-c681-4625-b050-0b97b8a774f0",
+        "title": "Business Analyst",
+        "active": true,
+        "date_updated": 1798674481,
+        "date_posted": 1798674342,
+        "url": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090817160&lang=en-US",
+        "locations": [
+            "Lafayette, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stuller",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "687ee27f-f6d1-4105-a773-f6d8cf21bca7",
+        "title": "Systems Engineer - Energy Service Tooling",
+        "active": true,
+        "date_updated": 1798674481,
+        "date_posted": 1798674311,
+        "url": "https://www.tesla.com/careers/search/job/293904",
+        "locations": [
+            "Hayward, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TrustFlight",
+        "id": "119c979f-e367-499f-8087-1f0560038889",
+        "title": "AI and Digital Solutions Engineer",
+        "active": true,
+        "date_updated": 1798674121,
+        "date_posted": 1782204839,
+        "url": "https://trustflight.recruitee.com/o/ai-and-digital-solutions-engineer",
+        "locations": [
+            "Bracknell, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/TrustFlight",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Idaho National Laboratory",
+        "id": "5f48a01d-df5b-40da-9a1c-434f2ec77944",
+        "title": "Early Career Researcher - Radiation-Hardened Resilient Instrumentation and Control for Space Nuclear Power",
+        "active": true,
+        "date_updated": 1798673941,
+        "date_posted": 1798673878,
+        "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2551",
+        "locations": [
+            "Idaho Falls, ID"
+        ],
+        "company_url": "https://simplify.jobs/c/Idaho-National-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Flex",
+        "id": "fb0444e9-fd8e-4acd-8f79-f88ed6283d55",
+        "title": "Debug Technician",
+        "active": true,
+        "date_updated": 1798673680,
+        "date_posted": 1796947200,
+        "url": "https://flextronics.wd1.myworkdayjobs.com/AXIOM_Careers/job/USA-TX-Austin/Debug-Technician_WD236022",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Flex",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "StoneTurn",
+        "id": "79e01e9d-33a0-4ee5-9355-df3f31039116",
+        "title": "Data Analyst - Restructuring",
+        "active": true,
+        "date_updated": 1798673678,
+        "date_posted": 1798673542,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8f429b49-bae5-4749-b26e-36df29852d8d&jobId=9205262190345_81&requisitionId=9205262190345_81",
+        "locations": [
+            "LA"
+        ],
+        "company_url": "https://simplify.jobs/c/StoneTurn",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Phenom People",
+        "id": "da046f58-4304-4048-b4ae-46640efc18df",
+        "title": "Product Development Engineer 1 - AI-Native",
+        "active": true,
+        "date_updated": 1798673614,
+        "date_posted": 1798673437,
+        "url": "https://careers.phenom.com/global/en/job/P-104781",
+        "locations": [
+            "Horsham, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Phenom-People",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
