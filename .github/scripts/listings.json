@@ -101,30 +101,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Eversource Energy",
-        "id": "ee574ff4-1d26-4c6c-adba-4abdd636c94c",
-        "title": "Associate Analyst - AMI Exception Management",
-        "active": false,
-        "date_updated": 1778018581,
-        "date_posted": 1778018458,
-        "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/Associate-Analyst--AMI-Exception-Management_R-030549",
-        "locations": [
-            "Manchester, NH",
-            "Agawam, MA",
-            "New Britain, CT",
-            "Hartford, CT",
-            "Norwood, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Eversource-Energy",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "NVIDIA",
         "id": "f96fea5f-c7f1-4949-8f04-061ee0f7903f",
         "title": "Machine Learning Applications and Compiler Engineer New Grad",
