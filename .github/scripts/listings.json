@@ -335991,7 +335991,7 @@
         "company_name": "Kaluza",
         "id": "8e37e26a-be7e-49c5-bf48-3b363ba97af3",
         "title": "Software Engineer 1-2 - C2 Pipeline",
-        "active": false,
+        "active": true,
         "date_updated": 1796915733,
         "date_posted": 1796860800,
         "url": "https://jobs.ashbyhq.com/kaluza/79cbd3bd-f8c5-42ba-9594-f9dca20c1934/application?embed=true",
@@ -363707,5 +363707,85 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Manulife Financial",
+        "id": "95b54e99-9c11-4927-b65f-6b45e61e43c2",
+        "title": "Associate Data Scientist",
+        "active": true,
+        "date_updated": 1798733701,
+        "date_posted": 1798675200,
+        "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2",
+        "locations": [
+            "Boston, MA",
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Manulife-Financial",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "68cd9f0b-c44d-44fa-899a-1b433983c561",
+        "title": "SCA Engineering Technician 1",
+        "active": true,
+        "date_updated": 1798733211,
+        "date_posted": 1798733131,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308690",
+        "locations": [
+            "Patuxent River, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Avera",
+        "id": "01cedd17-174f-4899-a94b-8f8c77f1867f",
+        "title": "Data Scientist",
+        "active": true,
+        "date_updated": 1798732981,
+        "date_posted": 1798675200,
+        "url": "https://avera.wd5.myworkdayjobs.com/avera-careers/job/Sioux-Falls-SD/Data-Scientist_R-260032151",
+        "locations": [
+            "Sioux Falls, SD"
+        ],
+        "company_url": "https://simplify.jobs/c/Avera",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Red Hawk Technologies",
+        "id": "90cc9561-ef65-4a4c-84a5-43a7c77327c5",
+        "title": "Entry Level AI Engineer",
+        "active": true,
+        "date_updated": 1798732805,
+        "date_posted": 1798732801,
+        "url": "https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Red-Hawk-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
