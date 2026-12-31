@@ -363906,5 +363906,46 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Agiliti",
+        "id": "855f20c1-b1ff-4b71-8f79-a0094f844f58",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1798683148,
+        "date_posted": 1798588800,
+        "url": "https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226",
+        "locations": [
+            "Eden Prairie, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Agiliti",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SpaceX",
+        "id": "3784850e-3726-4193-bc18-5848b9416c0e",
+        "title": "AI Tutor \u2013 Math",
+        "active": true,
+        "date_updated": 1798683121,
+        "date_posted": 1798683054,
+        "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966546002",
+        "locations": [
+            "Remote in UK"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
