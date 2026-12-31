@@ -92580,24 +92580,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Mechanize",
-        "id": "25a28b63-1772-404b-a5c1-29c24b2ceb2d",
-        "title": "Junior Software Engineer",
-        "active": false,
-        "date_updated": 1779820740,
-        "date_posted": 1777941840,
-        "url": "https://www.mechanize.work/apply/software-engineer/?role=junior",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Mechanize",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Nokia",
         "id": "67d97fb0-e503-49a2-880a-869d7f4abcf6",
