@@ -309688,7 +309688,7 @@
         "company_name": "Fort Bend County",
         "id": "a43681bf-8c34-45b6-b4e2-2a15f57ba4a7",
         "title": "Web Developer - Web Development - Information Technology",
-        "active": true,
+        "active": false,
         "date_updated": 1794671298,
         "date_posted": 1794528000,
         "url": "https://fortbendcountytx.wd5.myworkdayjobs.com/externalcareers/job/Richmond-TX/Temporary-Position---Web-Development---Information-Technology_JR1694-11-26",
@@ -322554,7 +322554,7 @@
         "company_name": "TSC",
         "id": "de538fe7-720d-4c6d-81cf-4af9461b6179",
         "title": "Computer/Electrical Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1795830702,
         "date_posted": 1794960000,
         "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Bloomington-IN/Computer-Electrical-Engineer-I_JR2956-1",
@@ -339324,7 +339324,7 @@
         "company_name": "ASRC Federal",
         "id": "e63c2b25-2105-4c7d-aba5-f39fff2626ec",
         "title": "Associate Research Analyst - Supporting U.S. Space Force",
-        "active": false,
+        "active": true,
         "date_updated": 1797272830,
         "date_posted": 1795410000,
         "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32015",
@@ -363787,5 +363787,68 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "TikTok",
+        "id": "4542af03-756b-4a6a-bc2c-1d4e6b4c964d",
+        "title": "Product Manager - AI Agents & Creator Matchmaking",
+        "active": true,
+        "date_updated": 1798746841,
+        "date_posted": 1798746829,
+        "url": "https://lifeattiktok.com/search/7725198652123138309",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Northwestern Mutual",
+        "id": "0f4e0eaf-020c-465c-b7e3-118e39a53384",
+        "title": "Data Engineer 1",
+        "active": true,
+        "date_updated": 1798746322,
+        "date_posted": 1798675200,
+        "url": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1",
+        "locations": [
+            "Milwaukee, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Northwestern-Mutual",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "f9c2d3d6-08af-4f21-ae1f-ce61f74c2d6d",
+        "title": "Cloud Hardware Development Engineer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1798746149,
+        "date_posted": 1798746062,
+        "url": "https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027",
+        "locations": [
+            "Seattle, WA",
+            "Austin, TX",
+            "Cupertino, CA",
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
     }
 ]
