@@ -239578,7 +239578,7 @@
         "company_name": "Adobe",
         "id": "3248cc32-d514-472b-9277-9ee00783420d",
         "title": "Machine Learning Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1790288304,
         "date_posted": 1790208000,
         "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085",
@@ -252598,7 +252598,7 @@
         "company_name": "RTX",
         "id": "30f08773-3f97-4bba-bcfc-19963e4b0a78",
         "title": "Electrical Engineer 1 - Hardware Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1791240289,
         "date_posted": 1791158400,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-928--1151-E-Hermans-Rd--MULTI-PURPOSE-FAC-928/Electrical-Engineer-I---Hardware-Engineering_01879465",
@@ -285795,7 +285795,7 @@
         "company_name": "Sela AI",
         "id": "628df272-0373-4c1a-aeeb-b7c0e38191b5",
         "title": "Associate Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1793167742,
         "date_posted": 1786320000,
         "url": "https://jobs.ashbyhq.com/sela/bed4b178-8620-4e10-90b3-ff3898072c81/application?embed=true",
@@ -363843,5 +363843,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Auria",
+        "id": "63195d74-aea2-4010-848b-9cbadba7f72e",
+        "title": "Junior-Mid Software Engineer - Sentinel",
+        "active": true,
+        "date_updated": 1798712142,
+        "date_posted": 1798284702,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a7883aca184742f01a1c583303d71ac",
+        "locations": [
+            "Ogden, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Auria",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
