@@ -248573,7 +248573,7 @@
         "company_name": "Prosper AI",
         "id": "27c56883-2f89-4e43-af8d-dd718cb65243",
         "title": "AI Product Manager",
-        "active": false,
+        "active": true,
         "date_updated": 1791103684,
         "date_posted": 1782770928,
         "url": "https://jobs.ashbyhq.com/prosper-ai/7ad5dfff-0dd8-4e05-99ea-716cac730b30/application?embed=true",
@@ -363825,5 +363825,23 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Onyx Odds",
+        "id": "33ed3c6a-8792-49a4-a6b0-b0db4b3216e6",
+        "title": "Data Science Associate",
+        "active": true,
+        "date_updated": 1798709761,
+        "date_posted": 1789935007,
+        "url": "https://job-boards.greenhouse.io/onyxodds/jobs/4409822009",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Onyx-Odds",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
