@@ -2,203 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "RTX",
-        "id": "7b5dd98f-ae04-40d8-b19c-30d78c63ba95",
-        "title": "FPGA Engineer 1",
-        "active": false,
-        "date_updated": 1777990453,
-        "date_posted": 1777990184,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Raytheon-Full-Time-2026---Multi-Product-Power---Digital-FPGA-Engineer-I_01842702",
-        "locations": [
-            "McKinney, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "CACI",
-        "id": "e245a66a-83a2-42ec-89c0-01fbc9327255",
-        "title": "AI Prompt Engineer",
-        "active": false,
-        "date_updated": 1777989961,
-        "date_posted": 1777989926,
-        "url": "https://caci.wd1.myworkdayjobs.com/external/job/US-VA-Ashburn/AI-Prompt-Engineer_325674",
-        "locations": [
-            "Ashburn, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/CACI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Marvell",
-        "id": "02a385f4-2793-489d-aa7d-e99ac6a73a51",
-        "title": "Design Verification Engineer",
-        "active": false,
-        "date_updated": 1777990535,
-        "date_posted": 1777990119,
-        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Design-Verification-Engineer---Early-Career_2601228-1",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Marvell",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Goldman Sachs",
-        "id": "baacd394-e7e6-4722-b8de-dc92fc44ddb4",
-        "title": "Compliance - Data Engineering - Software Engineering",
-        "active": false,
-        "date_updated": 1777990141,
-        "date_posted": 1777990102,
-        "url": "https://higher.gs.com/roles/171671",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Goldman-Sachs",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "DAT Freight & Analytics",
-        "id": "80e82555-dfc1-423e-a834-e8f75063f914",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1777990681,
-        "date_posted": 1777990652,
-        "url": "https://careers.dat.com/jobs/5764870004?gh_jid=5764870004",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/DATFreight",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "RTX",
-        "id": "3ec717fb-b569-4591-a30c-0f70fbef3dfd",
-        "title": "Software Data Engineer 2",
-        "active": false,
-        "date_updated": 1777990400,
-        "date_posted": 1777990184,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-REMOTE/XMLNAME-2026-Raytheon-Full-Time--Software-Data-Engineer-II--Remote-_01842575",
-        "locations": [
-            "Indiana"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "RTX",
-        "id": "4130f209-6d36-45a3-9941-7171f491b058",
-        "title": "Software Data Engineer 1",
-        "active": false,
-        "date_updated": 1777990576,
-        "date_posted": 1777990184,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-REMOTE/XMLNAME-2026-Raytheon-Full-Time--Software-Data-Engineer-I--Remote-_01842571",
-        "locations": [
-            "United States"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Beth Israel Lahey Health",
-        "id": "cddb8f10-591f-40d9-834f-bbef03df324f",
-        "title": "AI Data Scientist",
-        "active": false,
-        "date_updated": 1777990141,
-        "date_posted": 1777990135,
-        "url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Lahey-Health/AI-Data-Scientist_JR95692",
-        "locations": [
-            "United States"
-        ],
-        "company_url": "https://simplify.jobs/c/Beth-Israel-Lahey-Health",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "CAE",
-        "id": "651d9369-79c2-4574-a1a5-feda1d7dd1c2",
-        "title": "Associate Software Engineer",
-        "active": false,
-        "date_updated": 1777990322,
-        "date_posted": 1777990153,
-        "url": "https://cae.wd3.myworkdayjobs.com/career/job/Binghamton-NY/Associate-Software-Engineer_121804",
-        "locations": [
-            "Binghamton, NY"
-        ],
-        "company_url": "https://simplify.jobs/c/CAE",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "The New York Times",
-        "id": "8a8c05d5-dfa5-477c-9dda-85ead19ecc86",
-        "title": "Scoop Core Software Engineer Associate",
-        "active": false,
-        "date_updated": 1777990631,
-        "date_posted": 1777990335,
-        "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4692121005",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/The-New-York-Times",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "The Boeing Company",
         "id": "8aa2bb01-7d1b-4e68-9bca-2f9baa91049e",
         "title": "Associate and Experienced Software Engineers - Secure Network & Protocols",
@@ -21929,24 +21732,6 @@
         "degrees": [
             "Bachelor's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "JP Morgan Chase",
-        "id": "c154ef99-a303-453d-a05f-36eece7cb1ca",
-        "title": "Global Credit Exotics Trading - Credit Exotics Trader - Analyst or Associate",
-        "active": false,
-        "date_updated": 1779820742,
-        "date_posted": 1777989921,
-        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210743938",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/JP-Morgan-Chase",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -64309,26 +64094,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Boom Supersonic",
-        "id": "f462955a-f1ed-48a4-8085-3a76617351b3",
-        "title": "Build Engineer",
-        "active": false,
-        "date_updated": 1781957186,
-        "date_posted": 1777990090,
-        "url": "https://ats.rippling.com/boom-supersonic/jobs/9a4d79c0-d602-4cb4-a1d3-629b13faaa74",
-        "locations": [
-            "Centennial, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/Boom-Supersonic",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "CVS Health",
         "id": "f1defd4a-8ef4-4174-b403-afa0950a48a1",
@@ -73719,26 +73484,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Western & Southern Financial Group",
-        "id": "9b835dda-52b8-4c98-b021-0657515884ed",
-        "title": "Software Developer 1 - Cobol",
-        "active": false,
-        "date_updated": 1782294913,
-        "date_posted": 1777989932,
-        "url": "https://careers-westernsouthern.icims.com/jobs/24925/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Cincinnati, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/Western-Southern-Financial-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -216114,26 +215859,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Man Group",
-        "id": "7530924d-1675-415e-a8e5-194c2ad28139",
-        "title": "Associate Portfolio Manager - Fixed Income",
-        "active": false,
-        "date_updated": 1788508261,
-        "date_posted": 1777990320,
-        "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4834536101",
-        "locations": [
-            "Massachusetts"
-        ],
-        "company_url": "https://simplify.jobs/c/Man-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Intel",
         "id": "040e15ef-bc1f-4476-981f-c2b51ee1c0ea",
@@ -350542,7 +350267,7 @@
         "company_name": "United Mailing Services",
         "id": "98f06715-3a66-4524-87d6-d2052e8ca9df",
         "title": "Entry-Level Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1798079941,
         "date_posted": 1798079898,
         "url": "https://unitedmailingservices.bamboohr.com/careers/48/",
@@ -363940,6 +363665,26 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mass General Brigham",
+        "id": "bcd03f52-929c-4de1-a038-5d7f100f24a2",
+        "title": "Computer Science Research Fellow",
+        "active": true,
+        "date_updated": 1798725612,
+        "date_posted": 1793923200,
+        "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Computer-Science-Research-Fellow_RQ4085623",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Mass-General-Brigham",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
