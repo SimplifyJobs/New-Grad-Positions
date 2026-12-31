@@ -364134,5 +364134,63 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WK Kellogg Co",
+        "id": "f150d73e-1add-4add-86bf-ab3ce8920a4b",
+        "title": "Temporary Student Support - Retail Strategy",
+        "active": true,
+        "date_updated": 1798676281,
+        "date_posted": 1798676177,
+        "url": "https://jobs.wkkellogg.com/us/en/job/18406",
+        "locations": [
+            "Battle Creek, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/WK-Kellogg-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SpaceX",
+        "id": "752a8ce5-2428-499e-9dc8-02819ea71194",
+        "title": "Software Engineer - Hardware Test & Automation, Starlink",
+        "active": true,
+        "date_updated": 1798675922,
+        "date_posted": 1798675214,
+        "url": "https://boards.greenhouse.io/spacex/jobs/9003982002",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Clever Devices",
+        "id": "b95816ef-cd67-49eb-9b8d-aef9569776f6",
+        "title": "Associate \u2013 Product Management",
+        "active": true,
+        "date_updated": 1798675843,
+        "date_posted": 1798675676,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a8470f6a-8e49-4f4f-816d-03db54cb3eac&jobId=9201324960337_6&requisitionId=9201324960337_6",
+        "locations": [
+            "Woodbury, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Clever-Devices",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
