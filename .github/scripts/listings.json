@@ -252885,7 +252885,7 @@
         "company_name": "Resmed",
         "id": "eeb61a55-e885-45c8-a56f-8a173d4848d6",
         "title": "Associate Android Developer",
-        "active": true,
+        "active": false,
         "date_updated": 1791249134,
         "date_posted": 1791158400,
         "url": "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/San-Diego-CA-United-States/Associate-Android-Developer_JR_053888-1",
@@ -289809,7 +289809,7 @@
         "company_name": "Morningstar",
         "id": "f0518227-634a-49fb-8e4e-eba9d347a10e",
         "title": "Associate Software Engineer - Central Tech AI",
-        "active": true,
+        "active": false,
         "date_updated": 1793313541,
         "date_posted": 1793232000,
         "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
@@ -359571,7 +359571,7 @@
         "company_name": "Charles River Laboratories International",
         "id": "f5cf8ed0-d1fc-4d43-930d-4053208b953a",
         "title": "Electronic Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1798485849,
         "date_posted": 1798485776,
         "url": "https://careers.criver.com/job/Charleston-Electronic-Technician-SC-29407/1459509700/?ats=successfactors",
@@ -363681,6 +363681,27 @@
             "Boston, MA"
         ],
         "company_url": "https://simplify.jobs/c/Mass-General-Brigham",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Google",
+        "id": "b2fde0d5-518f-440c-a295-8e232e8ee6f1",
+        "title": "Silicon Digital Design Engineer",
+        "active": true,
+        "date_updated": 1798730300,
+        "date_posted": 1798730132,
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139167400032379590",
+        "locations": [
+            "San Jose, CA",
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Google",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
