@@ -1,45 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "PNC Financial Services",
-        "id": "679727bc-927a-4a1c-b3da-0aaa13cbb3b7",
-        "title": "Software Engineer Associate",
-        "active": false,
-        "date_updated": 1777962061,
-        "date_posted": 1777961306,
-        "url": "https://pnc.wd5.myworkdayjobs.com/External/job/AL---Birmingham-35233/Software-Engineer-Associate_R219979",
-        "locations": [
-            "Birmingham, AL",
-            "Pittsburgh, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/PNC-Financial-Services",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "IBC Bank",
-        "id": "3dd4d9cb-af7d-42b4-9a5d-c4835d1e0ced",
-        "title": "Developer 1",
-        "active": false,
-        "date_updated": 1777961379,
-        "date_posted": 1777961083,
-        "url": "https://ibc.wd5.myworkdayjobs.com/ibc_careers/job/San-Antonio-TX/Developer-I_R15432",
-        "locations": [
-            "San Antonio, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/IBC-Bank",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Teledyne",
         "id": "093e9001-7172-43c2-bdc5-c19c25dd202b",
