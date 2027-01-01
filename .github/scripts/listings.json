@@ -136565,7 +136565,7 @@
         "company_name": "GABLETEK",
         "id": "93572b64-6a28-439a-89d6-02456d96879f",
         "title": "PLM Analyst / Spare Parts Coordinator",
-        "active": false,
+        "active": true,
         "date_updated": 1785737701,
         "date_posted": 1785737560,
         "url": "https://gabletek.applytojob.com/apply/DkUkUZXQUS/PLM-Analyst-Spare-Parts-Coordinator",
@@ -194871,7 +194871,7 @@
         "company_name": "Textron",
         "id": "40036615-7d95-4f3b-8105-226ddc924626",
         "title": "Software Engineer 1 - Electronic Systems",
-        "active": false,
+        "active": true,
         "date_updated": 1788255822,
         "date_posted": 1788255608,
         "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342666",
@@ -362584,6 +362584,42 @@
             "South SF"
         ],
         "company_url": "https://simplify.jobs/c/Verne-Robotics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stuller",
+        "id": "0b8216f8-6b63-4259-8441-160651a2fc7d",
+        "title": "Product Data Specialist",
+        "active": true,
+        "date_updated": 1798805521,
+        "date_posted": 1798805406,
+        "url": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1074024209&lang=en-US",
+        "locations": [
+            "Lafayette, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stuller",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Apogee Research",
+        "id": "00ee020a-e7d9-4a4e-a777-b7389b18dcde",
+        "title": "Embedded Software Engineer",
+        "active": true,
+        "date_updated": 1798805006,
+        "date_posted": 1798804889,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&jobId=9201233103824_1&requisitionId=9201233103824_1",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apogee-Research",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
