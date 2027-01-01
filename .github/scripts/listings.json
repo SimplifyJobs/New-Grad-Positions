@@ -264720,7 +264720,7 @@
         "company_name": "ZS",
         "id": "de0250e1-0963-49f6-91fa-1fa33cfe8528",
         "title": "Decision Analytics Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1792026183,
         "date_posted": 1792026123,
         "url": "https://jobs.zs.com/jobs/63654?icims=1",
@@ -351268,7 +351268,7 @@
         "company_name": "Lockheed Martin",
         "id": "ab40637c-dd97-4ddd-9559-8ce7366a044c",
         "title": "Software Engineer \u2013 Early Career - Space",
-        "active": true,
+        "active": false,
         "date_updated": 1798228622,
         "date_posted": 1798228525,
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477413305",
@@ -362569,5 +362569,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Verne Robotics",
+        "id": "b633a177-3145-46d2-8c07-1b4c1004ca92",
+        "title": "Robot Pilot",
+        "active": true,
+        "date_updated": 1798802104,
+        "date_posted": 1787875200,
+        "url": "https://jobs.ashbyhq.com/verne/8bb2da10-4622-4111-99a7-a8f3a996c79e/application?embed=true",
+        "locations": [
+            "South SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Verne-Robotics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
