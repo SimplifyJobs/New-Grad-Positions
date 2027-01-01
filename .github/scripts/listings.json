@@ -359878,5 +359878,25 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "JANSON",
+        "id": "f3b03198-02a1-45ad-a969-18a559c1d6d5",
+        "title": "Junior Data Analyst/Developer",
+        "active": true,
+        "date_updated": 1798845481,
+        "date_posted": 1798845316,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768",
+        "locations": [
+            "Fort Cavazos, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Janson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
