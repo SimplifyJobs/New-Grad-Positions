@@ -243845,7 +243845,7 @@
         "company_name": "ZS",
         "id": "38c76de4-70f2-4574-8eec-c61c26f0b76b",
         "title": "Business Technology Solutions Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1790848096,
         "date_posted": 1790115427,
         "url": "https://jobs.zs.com/jobs/67648?icims=1",
@@ -246843,7 +246843,7 @@
         "company_name": "Prosper AI",
         "id": "27c56883-2f89-4e43-af8d-dd718cb65243",
         "title": "AI Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1791103684,
         "date_posted": 1782770928,
         "url": "https://jobs.ashbyhq.com/prosper-ai/7ad5dfff-0dd8-4e05-99ea-716cac730b30/application?embed=true",
@@ -362549,5 +362549,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NetJets",
+        "id": "5d07a338-7e90-4e44-b20a-fc12e318d0d4",
+        "title": "Software Engineer New Grad",
+        "active": true,
+        "date_updated": 1798797444,
+        "date_posted": 1797272512,
+        "url": "https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/NetJets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
