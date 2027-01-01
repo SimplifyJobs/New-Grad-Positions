@@ -361038,5 +361038,45 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Apple",
+        "id": "2df0d44a-46c2-4457-a83f-be58471fcd4b",
+        "title": "Design Verification Engineer",
+        "active": true,
+        "date_updated": 1794266285,
+        "date_posted": 1794266277,
+        "url": "https://jobs.apple.com/en-us/details/200657224",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Apple",
+        "id": "cc07e63b-ac37-458d-83b1-c40ed9af146f",
+        "title": "ASIC Design and Integration Engineer - Silicon Security",
+        "active": true,
+        "date_updated": 1791541982,
+        "date_posted": 1785823960,
+        "url": "https://jobs.apple.com/en-us/details/200652710",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
