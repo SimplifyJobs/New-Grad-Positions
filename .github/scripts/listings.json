@@ -362807,5 +362807,43 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "S&P Global",
+        "id": "c01da5bb-4abf-4111-8acd-d1cf14775359",
+        "title": "Data Researcher - Data Research",
+        "active": true,
+        "date_updated": 1798762877,
+        "date_posted": 1798761600,
+        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cardiff-UK/Specialist--Data-Research_333330-2",
+        "locations": [
+            "Cardiff, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/SP-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Medical Mutual of Ohio",
+        "id": "3db7fec6-aa39-4fcf-89f6-f9784349a457",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798762514,
+        "date_posted": 1798762355,
+        "url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42",
+        "locations": [
+            "Brooklyn, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Medical-Mutual-Of-Ohio",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
