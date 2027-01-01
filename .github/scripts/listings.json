@@ -316225,7 +316225,7 @@
         "company_name": "The Federal Reserve System",
         "id": "526401b4-cc59-44dc-99c0-07554269037a",
         "title": "Quantitative Fellow",
-        "active": true,
+        "active": false,
         "date_updated": 1795362515,
         "date_posted": 1794787200,
         "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Quantitative-Fellowship-Program---Federal-Reserve-System_R-0000034088",
@@ -362764,6 +362764,44 @@
             "Honolulu, HI"
         ],
         "company_url": "https://simplify.jobs/c/HMSA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "AddSecure",
+        "id": "07ca90e5-5f4d-4928-bb8d-ea08eafd4bc3",
+        "title": "Junior Software Developer: Embedded Linux",
+        "active": true,
+        "date_updated": 1798761446,
+        "date_posted": 1790242326,
+        "url": "https://career.addsecure.com/jobs/8447809-junior-software-developer-working-on-embedded-linux-products?ats=teamtailor",
+        "locations": [
+            "Reading, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/AddSecure",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Fortinet",
+        "id": "63aeb6b8-ac78-405d-bcee-883c0951cf71",
+        "title": "Early Careers: Applied AI Engineer",
+        "active": true,
+        "date_updated": 1798761061,
+        "date_posted": 1798760900,
+        "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Fortinet",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
