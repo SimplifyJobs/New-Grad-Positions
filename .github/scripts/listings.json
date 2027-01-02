@@ -359898,5 +359898,23 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BritBox International",
+        "id": "8647bb31-d14d-4106-9c07-76ab922da1f4",
+        "title": "Junior Technical Architect",
+        "active": true,
+        "date_updated": 1798848721,
+        "date_posted": 1791818461,
+        "url": "https://jointheteam.britboxinternational.com/jobs/8533701-junior-technical-architect?ats=teamtailor",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/BritBox-International",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
