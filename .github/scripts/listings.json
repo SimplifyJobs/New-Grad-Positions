@@ -359774,5 +359774,25 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Flexi Software",
+        "id": "9fcdcfa8-456c-406a-b2fb-c681aebf6bfd",
+        "title": "Junior Full-Stack Software Engineer",
+        "active": true,
+        "date_updated": 1798856462,
+        "date_posted": 1798856411,
+        "url": "https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Flexi-Software",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
