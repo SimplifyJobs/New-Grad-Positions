@@ -1,62 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "f062cd77-bfb9-43cc-947d-1518a860c9db",
-        "title": "Metrology & Calibration Technicians \u2013 Associate or Mid-Level",
-        "active": false,
-        "date_updated": 1778134141,
-        "date_posted": 1778134077,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Metrology---Calibration-Technicians--Associate-or-Mid-Level-_JR2026507092-1",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "7e70be5d-fdbc-40a6-ad5c-8ff7c7776eb5",
-        "title": "Metrology & Calibration Technicians \u2013 Associate or Mid-Level",
-        "active": false,
-        "date_updated": 1778134141,
-        "date_posted": 1778134067,
-        "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Metrology---Calibration-Technicians--Associate-or-Mid-Level-_JR2026507092",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Nissan Global",
-        "id": "24ce730c-0a41-4a33-b597-9c79c886dc75",
-        "title": "Associate Analyst",
-        "active": false,
-        "date_updated": 1778133961,
-        "date_posted": 1778133890,
-        "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Associate-Analyst_R00202703-2",
-        "locations": [
-            "Franklin, TN"
-        ],
-        "company_url": "https://simplify.jobs/c/Nissan-Global",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Astronomer",
         "id": "a13a335f-6165-48db-9b40-c085ca476722",
@@ -6558,26 +6502,6 @@
             "SF"
         ],
         "company_url": "https://simplify.jobs/c/Twitch",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "General Dynamics Information Technology",
-        "id": "310410eb-8819-4abe-a905-751f6af418f7",
-        "title": "Modeling & Simulation Specialist Associate",
-        "active": false,
-        "date_updated": 1778707801,
-        "date_posted": 1778133986,
-        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-IN-Crane/Modeling---Simulation-Specialist-Associate_RQ219501-1",
-        "locations": [
-            "Bedford, IN"
-        ],
-        "company_url": "https://simplify.jobs/c/GDIT",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -349154,7 +349078,7 @@
         "company_name": "Lockheed Martin",
         "id": "c82558d0-b26d-4ac0-a3d5-35964092c6f8",
         "title": "Component Engineer Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1798228843,
         "date_posted": 1798228671,
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477701621",
