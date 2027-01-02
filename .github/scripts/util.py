@@ -276,23 +276,25 @@ def create_category_table(listings, category_name):
             "\n"
         )
 
-    # Sort and split
     active = sorted([l for l in category_listings if l["active"]], key=lambda l: l["date_posted"], reverse=True)
-    inactive = sorted([l for l in category_listings if not l["active"]], key=lambda l: l["date_posted"], reverse=True)
+    return header + (create_md_table(active) + "\n\n" if active else "No open roles right now.\n\n")
 
-    result = header
-    if active:
-        result += create_md_table(active) + "\n\n"
 
-    if inactive:
-        result += (
-            "<details>\n"
-            f"<summary>🗃️ Inactive roles ({len(inactive)})</summary>\n\n"
-            + create_md_table(inactive) +
-            "\n\n</details>\n\n"
-        )
+def create_inactive_table(listings, category_name):
+    inactive = sorted(
+        [l for l in listings if l["category"] == category_name and not l["active"]],
+        key=lambda l: l["date_posted"],
+        reverse=True,
+    )
+    if not inactive:
+        return ""
+    return (
+        "<details>\n"
+        f"<summary>🗃️ {category_name} ({len(inactive)})</summary>\n\n"
+        + create_md_table(inactive)
+        + "\n\n</details>\n\n"
+    )
 
-    return result
 
 def classifyJobCategory(job):
     # First check if there's an existing category
@@ -413,11 +415,14 @@ def embedTable(listings):
                 newText += line
                 # Add page break before first category
                 newText += "\n---\n\n"
-                # Add tables for each category
-                for category_key in category_order:
-                    if category_key in CATEGORIES:
-                        category_info = CATEGORIES[category_key]
-                        newText += create_category_table(listings, category_info["name"])
+                # Collapsed tables still count toward GitHub's rendering limit.
+                # Put every active category before the first closed role.
+                names = [CATEGORIES[key]["name"] for key in category_order if key in CATEGORIES]
+                for name in names:
+                    newText += create_category_table(listings, name)
+                archive = "".join(create_inactive_table(listings, name) for name in names)
+                if archive:
+                    newText += "\n## Inactive roles\n\n" + archive
                 newText += "\n"
                 continue
             
