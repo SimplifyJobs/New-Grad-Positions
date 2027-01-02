@@ -1,70 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Astronomer",
-        "id": "a13a335f-6165-48db-9b40-c085ca476722",
-        "title": "Software Engineer - Data Plane Management",
-        "active": false,
-        "date_updated": 1778144941,
-        "date_posted": 1778144836,
-        "url": "https://jobs.ashbyhq.com/astronomer/282736cd-6967-469b-b13d-63b54424ed1c/application",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Astronomer",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Corpay",
-        "id": "2d4ee2df-d5b7-4ac1-b34c-98371cff1fe3",
-        "title": "Graduate Software Engineer",
-        "active": false,
-        "date_updated": 1778145639,
-        "date_posted": 1778145364,
-        "url": "https://corpay.wd103.myworkdayjobs.com/en-US/ext_001/job/London-The-Point---Cross-Border/Graduate-Software-Engineer_R08243",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Corpay",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Uline",
-        "id": "82d3c709-66e7-4842-8efe-538eb41174f6",
-        "title": "Associate Ecommerce Data Analyst",
-        "active": false,
-        "date_updated": 1778145481,
-        "date_posted": 1778145343,
-        "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Associate-eCommerce-Data-Analyst_R263823-1",
-        "locations": [
-            "Waukegan, IL",
-            "Milwaukee, WI",
-            "Pleasant Prairie, WI",
-            "Morton Grove, IL",
-            "Kenosha, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Uline",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "date_updated": 1778678744,
         "sponsorship": "U.S. Citizenship is Required",
         "active": false,
@@ -11735,29 +11670,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Addepar",
-        "id": "a98ef4ad-c549-440e-9054-087a9929433a",
-        "title": "Associate Software Engineer - Data Intelligence - Adx",
-        "active": false,
-        "date_updated": 1779199741,
-        "date_posted": 1778144608,
-        "url": "https://job-boards.greenhouse.io/addepar1/jobs/8535085002",
-        "locations": [
-            "Edinburgh, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Addepar",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "MBA",
-            "PhD"
         ]
     },
     {
